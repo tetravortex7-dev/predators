@@ -1,0 +1,243 @@
+"DOTAAbilities"
+{
+	"evo_slardar_tide_innate"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/slardar/evo_slardar_tide"
+		"AbilityTextureName"			"slardar_seaborn_sentinel"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
+		"MaxLevel"						"1"
+		"Innate"						"1"
+		"IsBreakable"					"1"
+		"AbilityValues"
+		{
+			"max_water_ms"				"650"
+			"bonus_ms_pct"				"12"
+			"hp_regen"					"4"
+			"bonus_armor"				"3"
+			"ms_to_as_pct"				"18"
+			"water_evasion"				"12"
+		}
+	}
+
+	"evo_slardar_tide_innate_t3"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/slardar/evo_slardar_tide"
+		"AbilityTextureName"			"slardar_seaborn_sentinel"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
+		"MaxLevel"						"1"
+		"Innate"						"1"
+		"IsBreakable"					"1"
+		"AbilityValues"
+		{
+			"max_water_ms"				"650"
+			"bonus_ms_pct"				"16"
+			"hp_regen"					"7"
+			"bonus_armor"				"5"
+			"ms_to_as_pct"				"26"
+			"water_evasion"				"18"
+		}
+	}
+
+	"evo_slardar_tide_q"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/slardar/evo_slardar_tide"
+		"AbilityTextureName"			"slardar_sprint"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"MaxLevel"						"4"
+		"AbilityCastPoint"				"0.0"
+		"AbilityCooldown"				"13.0"
+		"AbilityManaCost"				"45"
+		"AbilityValues"
+		{
+			"duration"					"4.0"
+			"slow_immune_duration"		"2.5"
+			"bonus_ms_pct"				"16 19 22 25"
+			"water_ms_pct"				"32 38 44 50"
+		}
+	}
+
+	"evo_slardar_tide_q_t3"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/slardar/evo_slardar_tide"
+		"AbilityTextureName"			"slardar_sprint"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"MaxLevel"						"5"
+		"AbilityCastPoint"				"0.0"
+		"AbilityCooldown"				"13.0"
+		"AbilityManaCost"				"45"
+		"AbilityValues"
+		{
+			"duration"					"4.0"
+			"slow_immune_duration"		"2.5"
+			"bonus_ms_pct"				"23 26 29 32 35"
+			"water_ms_pct"				"46 52 58 64 70"
+		}
+	}
+
+	"evo_slardar_tide_w"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/slardar/evo_slardar_tide"
+		"AbilityTextureName"			"naga_siren_rip_tide"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES_STRONG"
+		"MaxLevel"						"4"
+		"AbilityCastPoint"				"0.0"
+		"AbilityCooldown"				"11.0"
+		"AbilityManaCost"				"75"
+		"AbilityValues"
+		{
+			"radius"					"325"
+			"base_damage"				"50 65 80 95"
+			"ms_damage_pct"				"12"
+			"stun_duration"				"0.85"
+			"puddle_radius"				"400"
+			"puddle_duration"			"5.5"
+			"creep_mult"				"1.5"
+		}
+	}
+
+	"evo_slardar_tide_w_t3"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/slardar/evo_slardar_tide"
+		"AbilityTextureName"			"naga_siren_rip_tide"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES_STRONG"
+		"MaxLevel"						"5"
+		"AbilityCastPoint"				"0.0"
+		"AbilityCooldown"				"11.0"
+		"AbilityManaCost"				"75"
+		"AbilityValues"
+		{
+			"radius"					"325"
+			"base_damage"				"80 95 110 125 140"
+			"ms_damage_pct"				"18"
+			"stun_duration"				"0.85"
+			"puddle_radius"				"400"
+			"puddle_duration"			"5.5"
+			"creep_mult"				"1.5"
+		}
+	}
+
+	"evo_slardar_tide_e"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/slardar/evo_slardar_tide"
+		"AbilityTextureName"			"kunkka_tidebringer"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES_STRONG"
+		"MaxLevel"						"4"
+		"AbilityValues"
+		{
+			"attack_threshold"			"4"
+			"stun_duration"				"0.7"
+			"base_damage"				"24 31 38 45"
+			"agi_damage_pct"			"35"
+			"ms_damage_pct"				"8"
+			"wave_radius"				"275"
+			"wave_back_distance"		"350"
+			"creep_mult"				"1.5"
+		}
+	}
+
+	"evo_slardar_tide_e_t3"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/slardar/evo_slardar_tide"
+		"AbilityTextureName"			"kunkka_tidebringer"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES_STRONG"
+		"MaxLevel"						"5"
+		"AbilityValues"
+		{
+			"attack_threshold"			"4"
+			"stun_duration"				"0.7"
+			"base_damage"				"38 46 54 62 70"
+			"agi_damage_pct"			"55"
+			"ms_damage_pct"				"12"
+			"wave_radius"				"275"
+			"wave_back_distance"		"350"
+			"creep_mult"				"1.5"
+		}
+	}
+
+	"evo_slardar_tide_d"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/slardar/evo_slardar_tide"
+		"AbilityTextureName"			"slardar_amplify_damage"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"MaxLevel"						"4"
+		"AbilityCastPoint"				"0.3"
+		"AbilityCastRange"				"650"
+		"AbilityCooldown"				"8.0"
+		"AbilityManaCost"				"25"
+		"AbilityValues"
+		{
+			"armor_reduction"			"2 2 3 3"
+			"duration"					"9.0"
+		}
+	}
+
+	"evo_slardar_tide_d_t3"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/slardar/evo_slardar_tide"
+		"AbilityTextureName"			"slardar_amplify_damage"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"MaxLevel"						"5"
+		"AbilityCastPoint"				"0.3"
+		"AbilityCastRange"				"650"
+		"AbilityCooldown"				"8.0"
+		"AbilityManaCost"				"25"
+		"AbilityValues"
+		{
+			"armor_reduction"			"3 3 4 4 5"
+			"duration"					"9.0"
+		}
+	}
+
+	"evo_slardar_tide_r"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/slardar/evo_slardar_tide"
+		"AbilityTextureName"			"naga_siren_mirror_image"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"MaxLevel"						"3"
+		"AbilityCastPoint"				"0.0"
+		"AbilityCooldown"				"60.0"
+		"AbilityManaCost"				"125"
+		"AbilityValues"
+		{
+			"duration"					"25.0"
+			"bonus_attack_speed"		"20 35 50"
+			"phantom_interval"			"3 3 2"
+			"phantom_damage_pct"		"45 60 75"
+		}
+	}
+}

@@ -1,49 +1,56 @@
 "itembuilds"
 {
-	"author"		"Turbo-"
-	"Title"			"Recommended items for every hero"
-	
-		"Items"
-	{		
-		"#DOTA_Item_Build_Potions"
+	"author"		"Evo"
+	"Title"			"Evo — Spectre"
+
+	"Items"
+	{
+		"#DOTA_Item_Build_Starting_Items"
 		{
-			"item"		"item_mana_potion"
-			"item"		"item_heal_potion"
-			"item"      "item_strength_potion"
-			"item"		"item_agility_potion"
-			"item"		"item_intellegence_potion"
-			"item"		"item_combined_potion"
-			"item"		"item_bottle"
+			"item"		"item_quelling_blade"
+			"item"		"item_circlet"
+			"item"		"item_branches"
+			"item"		"item_evo_greater_healing_salve"
+			"item"		"item_evo_cocktail"
 		}
-		
+
 		"#DOTA_Item_Build_Early_Game"
-		{	
-			"item"		"item_fireblend_lua"
-			"item"		"item_leaf_buckler_lua"
-		}
-		
-		"#DOTA_Item_Build_Mage"
 		{
-			"item"		"item_quibbela"
-			"item"		"item_durandal"
-			"item"		"item_manteau_invis"
-			"item"		"item_solomon_book"
+			"item"		"item_evo_greater_treads"
+			"item"		"item_evo_power_band"
+			"item"		"item_evo_armor_plate"
+			"item"		"item_evo_dragneels_ring"
+			"item"		"item_evo_hand_of_midas_2"
 		}
-		
-		"#DOTA_Item_Build_Carry"
-		{
 
-		}
-		
-		"#DOTA_Item_Build_Ganker"
+		"#DOTA_Item_Build_Core_Items"
 		{
-			"item"		"item_stalker_coat"
+			"item"		"item_evo_battle_wrath"
+			"item"		"item_manta"
+			"item"		"item_radiance"
+			"item"		"item_evo_bladedancer"
+			"item"		"item_evo_dark_bashilium"
+			"item"		"item_evo_bijou"
 		}
-		
-		"#DOTA_Item_Build_Ascention"
-		{
 
-			
+		"#DOTA_Item_Build_Luxury"
+		{
+			"item"		"item_black_king_bar"
+			"item"		"item_evo_ironclad_blink"
+			"item"		"item_evo_aegis_cloak"
+			"item"		"item_nullifier"
+			"item"		"item_skadi"
+			"item"		"item_butterfly"
+		}
+
+		"#DOTA_Item_Build_Late_Items"
+		{
+			"item"		"item_evo_reflect_shield"
+			"item"		"item_evo_bloodsucker"
+			"item"		"item_evo_scarlet_edge"
+			"item"		"item_evo_grand_cross"
+			"item"		"item_evo_tetragrammaton"
+			"item"		"item_evo_ahura_mazdah"
 		}
 	}
 }

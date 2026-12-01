@@ -6,7 +6,7 @@ local Map = ____lualib.Map
 local __TS__ObjectValues = ____lualib.__TS__ObjectValues
 local __TS__ObjectKeys = ____lualib.__TS__ObjectKeys
 local __TS__SourceMapTraceBack = ____lualib.__TS__SourceMapTraceBack
-__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["11"] = 2,["12"] = 3,["13"] = 4,["14"] = 5,["15"] = 6,["16"] = 7,["17"] = 8,["18"] = 10,["19"] = 10,["20"] = 14,["21"] = 14,["22"] = 14,["23"] = 14,["24"] = 14,["25"] = 14,["26"] = 14,["27"] = 14,["28"] = 14,["29"] = 14,["30"] = 25,["31"] = 31,["32"] = 37,["33"] = 37,["34"] = 37,["35"] = 42,["36"] = 42,["37"] = 43,["38"] = 44,["39"] = 38,["40"] = 39,["41"] = 41,["42"] = 47,["43"] = 48,["44"] = 50,["45"] = 51,["46"] = 52,["47"] = 52,["48"] = 52,["49"] = 52,["50"] = 52,["51"] = 51,["52"] = 55,["53"] = 55,["54"] = 55,["55"] = 55,["56"] = 55,["57"] = 55,["58"] = 55,["59"] = 56,["60"] = 55,["61"] = 55,["62"] = 58,["63"] = 58,["64"] = 58,["65"] = 58,["66"] = 58,["67"] = 59,["68"] = 58,["69"] = 58,["70"] = 62,["71"] = 62,["72"] = 62,["73"] = 62,["74"] = 62,["75"] = 63,["76"] = 63,["77"] = 63,["78"] = 63,["79"] = 63,["80"] = 64,["81"] = 64,["82"] = 64,["83"] = 64,["84"] = 64,["85"] = 66,["86"] = 66,["87"] = 68,["88"] = 69,["89"] = 70,["90"] = 66,["91"] = 66,["92"] = 66,["93"] = 47,["94"] = 76,["95"] = 77,["96"] = 78,["97"] = 79,["98"] = 80,["99"] = 81,["100"] = 82,["103"] = 86,["104"] = 87,["105"] = 88,["106"] = 89,["108"] = 90,["109"] = 91,["110"] = 91,["112"] = 92,["113"] = 93,["114"] = 94,["115"] = 95,["120"] = 98,["121"] = 99,["122"] = 100,["123"] = 101,["124"] = 102,["129"] = 108,["130"] = 109,["131"] = 111,["133"] = 112,["134"] = 111,["136"] = 111,["138"] = 114,["139"] = 111,["141"] = 111,["142"] = 116,["143"] = 117,["144"] = 118,["145"] = 119,["146"] = 120,["151"] = 126,["152"] = 76,["153"] = 129,["154"] = 130,["155"] = 130,["157"] = 131,["158"] = 132,["159"] = 132,["160"] = 132,["162"] = 133,["163"] = 129,["164"] = 136,["165"] = 137,["168"] = 138,["169"] = 139,["172"] = 140,["173"] = 136,["174"] = 143,["175"] = 150,["176"] = 153,["177"] = 158,["178"] = 159,["179"] = 160,["180"] = 160,["181"] = 160,["182"] = 160,["183"] = 161,["184"] = 162,["187"] = 166,["188"] = 167,["189"] = 168,["190"] = 169,["193"] = 174,["194"] = 179,["195"] = 181,["196"] = 184,["199"] = 189,["200"] = 193,["201"] = 194,["202"] = 195,["203"] = 196,["204"] = 197,["205"] = 198,["208"] = 203,["209"] = 210,["211"] = 143,["212"] = 214,["213"] = 215,["216"] = 216,["217"] = 217,["218"] = 218,["219"] = 218,["220"] = 218,["221"] = 218,["222"] = 219,["225"] = 222,["226"] = 223,["227"] = 224,["228"] = 224,["229"] = 224,["230"] = 224,["231"] = 225,["233"] = 214,["234"] = 229,["235"] = 230,["238"] = 231,["239"] = 232,["242"] = 233,["243"] = 229,["244"] = 236,["245"] = 237,["246"] = 238,["249"] = 239,["250"] = 236,["251"] = 242,["252"] = 243,["253"] = 244,["254"] = 245,["255"] = 246,["257"] = 248,["259"] = 242,["260"] = 252,["261"] = 253,["262"] = 254,["265"] = 256,["266"] = 257,["267"] = 258,["268"] = 260,["269"] = 261,["270"] = 262,["271"] = 263,["272"] = 264,["273"] = 265,["274"] = 266,["278"] = 272,["279"] = 276,["280"] = 278,["281"] = 282,["282"] = 283,["283"] = 284,["284"] = 284,["285"] = 284,["286"] = 284,["287"] = 285,["288"] = 286,["292"] = 291,["293"] = 293,["294"] = 294,["296"] = 295,["297"] = 295,["299"] = 296,["300"] = 297,["301"] = 297,["303"] = 298,["304"] = 298,["306"] = 299,["307"] = 300,["308"] = 301,["309"] = 303,["310"] = 304,["311"] = 305,["314"] = 295,["317"] = 307,["318"] = 308,["319"] = 309,["320"] = 310,["321"] = 310,["322"] = 310,["323"] = 310,["327"] = 252,["328"] = 316,["329"] = 317,["330"] = 318,["331"] = 319,["332"] = 320,["333"] = 321,["334"] = 322,["335"] = 323,["336"] = 324,["337"] = 325,["338"] = 325,["339"] = 325,["340"] = 325,["346"] = 331,["349"] = 332,["350"] = 333,["353"] = 335,["354"] = 336,["355"] = 337,["356"] = 339,["358"] = 340,["359"] = 340,["361"] = 341,["362"] = 342,["363"] = 342,["365"] = 343,["366"] = 343,["368"] = 344,["369"] = 345,["370"] = 346,["371"] = 347,["372"] = 348,["373"] = 349,["374"] = 350,["375"] = 351,["376"] = 352,["381"] = 340,["384"] = 357,["385"] = 358,["388"] = 362,["389"] = 362,["390"] = 364,["391"] = 365,["392"] = 366,["394"] = 367,["395"] = 368,["396"] = 368,["398"] = 369,["399"] = 370,["400"] = 371,["401"] = 372,["403"] = 374,["404"] = 374,["405"] = 374,["406"] = 374,["410"] = 376,["411"] = 377,["412"] = 362,["413"] = 362,["414"] = 362,["415"] = 316,["416"] = 383,["417"] = 384,["419"] = 385,["420"] = 385,["422"] = 386,["423"] = 387,["424"] = 387,["426"] = 388,["427"] = 389,["428"] = 389,["430"] = 390,["431"] = 390,["433"] = 391,["436"] = 385,["439"] = 383,["440"] = 395,["441"] = 396,["442"] = 397,["444"] = 398,["445"] = 398,["447"] = 399,["448"] = 400,["449"] = 400,["451"] = 401,["452"] = 402,["453"] = 403,["454"] = 404,["455"] = 405,["457"] = 407,["458"] = 407,["460"] = 408,["461"] = 409,["462"] = 410,["463"] = 410,["464"] = 410,["465"] = 410,["467"] = 412,["471"] = 398,["474"] = 415,["475"] = 416,["476"] = 417,["477"] = 418,["480"] = 395,["481"] = 423,["483"] = 424,["484"] = 424,["485"] = 425,["486"] = 426,["487"] = 427,["489"] = 424,["492"] = 430,["493"] = 423});
+__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["11"] = 2,["12"] = 3,["13"] = 4,["14"] = 5,["15"] = 6,["16"] = 7,["17"] = 8,["18"] = 10,["19"] = 10,["20"] = 14,["21"] = 14,["22"] = 14,["23"] = 14,["24"] = 14,["25"] = 14,["26"] = 14,["27"] = 14,["28"] = 14,["29"] = 24,["30"] = 30,["31"] = 36,["32"] = 36,["33"] = 36,["34"] = 41,["35"] = 41,["36"] = 42,["37"] = 43,["38"] = 37,["39"] = 38,["40"] = 40,["41"] = 46,["42"] = 47,["43"] = 49,["44"] = 50,["45"] = 51,["46"] = 51,["47"] = 51,["48"] = 51,["49"] = 51,["50"] = 50,["51"] = 54,["52"] = 54,["53"] = 54,["54"] = 54,["55"] = 54,["56"] = 54,["57"] = 54,["58"] = 55,["59"] = 54,["60"] = 54,["61"] = 57,["62"] = 57,["63"] = 57,["64"] = 57,["65"] = 57,["66"] = 58,["67"] = 57,["68"] = 57,["69"] = 61,["70"] = 61,["71"] = 61,["72"] = 61,["73"] = 61,["74"] = 62,["75"] = 62,["76"] = 62,["77"] = 62,["78"] = 62,["79"] = 63,["80"] = 63,["81"] = 63,["82"] = 63,["83"] = 63,["84"] = 65,["85"] = 65,["86"] = 67,["87"] = 68,["88"] = 69,["89"] = 65,["90"] = 65,["91"] = 65,["92"] = 46,["93"] = 75,["94"] = 76,["95"] = 77,["96"] = 78,["97"] = 79,["98"] = 80,["99"] = 81,["103"] = 86,["104"] = 87,["105"] = 87,["106"] = 87,["108"] = 87,["110"] = 87,["111"] = 88,["112"] = 90,["114"] = 91,["115"] = 92,["116"] = 92,["118"] = 94,["119"] = 95,["120"] = 96,["121"] = 97,["122"] = 98,["123"] = 99,["124"] = 100,["125"] = 101,["127"] = 104,["128"] = 104,["129"] = 104,["131"] = 104,["133"] = 104,["134"] = 105,["135"] = 108,["136"] = 109,["137"] = 110,["139"] = 113,["140"] = 114,["141"] = 115,["147"] = 120,["148"] = 121,["149"] = 123,["151"] = 124,["152"] = 123,["154"] = 123,["156"] = 126,["157"] = 123,["159"] = 123,["160"] = 128,["161"] = 129,["162"] = 130,["163"] = 131,["164"] = 132,["169"] = 138,["170"] = 75,["171"] = 141,["172"] = 142,["173"] = 142,["175"] = 143,["177"] = 144,["178"] = 144,["179"] = 145,["180"] = 146,["181"] = 147,["183"] = 144,["186"] = 150,["187"] = 141,["188"] = 153,["189"] = 154,["190"] = 154,["192"] = 155,["193"] = 156,["194"] = 156,["195"] = 156,["197"] = 157,["198"] = 153,["199"] = 160,["200"] = 161,["203"] = 162,["204"] = 163,["207"] = 164,["208"] = 160,["209"] = 167,["210"] = 174,["211"] = 177,["212"] = 182,["213"] = 183,["214"] = 184,["215"] = 184,["216"] = 184,["217"] = 184,["218"] = 185,["219"] = 186,["222"] = 190,["223"] = 191,["224"] = 192,["225"] = 193,["228"] = 198,["229"] = 203,["230"] = 205,["231"] = 208,["234"] = 213,["235"] = 217,["236"] = 218,["237"] = 219,["238"] = 220,["239"] = 221,["240"] = 222,["243"] = 227,["244"] = 234,["246"] = 167,["247"] = 238,["248"] = 239,["251"] = 240,["252"] = 241,["253"] = 242,["254"] = 242,["255"] = 242,["256"] = 242,["257"] = 243,["260"] = 246,["261"] = 247,["262"] = 248,["263"] = 248,["264"] = 248,["265"] = 248,["266"] = 249,["268"] = 238,["269"] = 253,["270"] = 254,["273"] = 255,["274"] = 256,["277"] = 257,["278"] = 253,["279"] = 260,["280"] = 261,["281"] = 262,["284"] = 263,["285"] = 260,["286"] = 266,["287"] = 267,["288"] = 268,["289"] = 269,["290"] = 270,["292"] = 272,["294"] = 266,["295"] = 276,["296"] = 277,["297"] = 278,["300"] = 280,["301"] = 281,["302"] = 282,["303"] = 284,["304"] = 285,["305"] = 286,["306"] = 287,["307"] = 288,["308"] = 289,["309"] = 290,["313"] = 296,["314"] = 300,["315"] = 302,["316"] = 306,["317"] = 307,["318"] = 308,["319"] = 308,["320"] = 308,["321"] = 308,["322"] = 309,["323"] = 310,["327"] = 315,["328"] = 317,["329"] = 318,["331"] = 319,["332"] = 319,["334"] = 320,["335"] = 321,["336"] = 321,["338"] = 322,["339"] = 322,["341"] = 323,["342"] = 324,["343"] = 325,["344"] = 327,["345"] = 328,["346"] = 329,["349"] = 319,["352"] = 331,["353"] = 332,["354"] = 333,["355"] = 334,["356"] = 334,["357"] = 334,["358"] = 334,["362"] = 276,["363"] = 340,["364"] = 341,["365"] = 342,["366"] = 343,["367"] = 344,["368"] = 345,["369"] = 346,["370"] = 347,["371"] = 348,["372"] = 349,["373"] = 349,["374"] = 349,["375"] = 349,["381"] = 355,["384"] = 356,["385"] = 357,["388"] = 359,["389"] = 360,["390"] = 361,["391"] = 363,["393"] = 364,["394"] = 364,["396"] = 365,["397"] = 366,["398"] = 366,["400"] = 367,["401"] = 367,["403"] = 368,["404"] = 369,["405"] = 370,["406"] = 371,["407"] = 372,["408"] = 373,["409"] = 374,["410"] = 375,["411"] = 376,["416"] = 364,["419"] = 381,["420"] = 382,["423"] = 386,["424"] = 386,["425"] = 388,["426"] = 389,["427"] = 390,["429"] = 391,["430"] = 392,["431"] = 392,["433"] = 393,["434"] = 394,["435"] = 395,["436"] = 396,["438"] = 398,["439"] = 398,["440"] = 398,["441"] = 398,["445"] = 400,["446"] = 401,["447"] = 386,["448"] = 386,["449"] = 386,["450"] = 340,["451"] = 407,["452"] = 408,["454"] = 409,["455"] = 409,["457"] = 410,["458"] = 411,["459"] = 411,["461"] = 412,["462"] = 413,["463"] = 413,["465"] = 414,["466"] = 414,["468"] = 415,["471"] = 409,["474"] = 407,["475"] = 419,["476"] = 420,["477"] = 421,["479"] = 422,["480"] = 422,["482"] = 423,["483"] = 424,["484"] = 424,["486"] = 425,["487"] = 426,["488"] = 427,["489"] = 428,["490"] = 429,["492"] = 431,["493"] = 431,["495"] = 432,["496"] = 433,["497"] = 434,["498"] = 434,["499"] = 434,["500"] = 434,["502"] = 436,["506"] = 422,["509"] = 439,["510"] = 440,["511"] = 441,["512"] = 442,["515"] = 419,["516"] = 447,["518"] = 448,["519"] = 448,["520"] = 449,["521"] = 450,["522"] = 451,["524"] = 448,["527"] = 454,["528"] = 447});
 local ____exports = {}
 local ____item_helpers = require("items.item_helpers")
 local EvoItemStateStore = ____item_helpers.EvoItemStateStore
@@ -18,7 +18,6 @@ local markMidasXpBypassUntil = ____item_helpers.markMidasXpBypassUntil
 local ____modifier_evo_fortified_bonus = require("modifiers.modifier_evo_fortified_bonus")
 local linkItemSystemModifiers = ____modifier_evo_fortified_bonus.linkItemSystemModifiers
 local FORTIFIED_BLOCKED_ORDERS = __TS__New(Set, {
-    19,
     12,
     17,
     42,
@@ -100,45 +99,64 @@ function ItemSystemManager.prototype.onExecuteOrder(self, event)
                 return false
             end
         end
-        if event.order_type == 19 then
-            local targetSlot = event.entindex_target
-            if targetSlot >= 0 and targetSlot <= 16 then
-                for ____, unitIdx in ipairs(__TS__ObjectValues(event.units)) do
-                    do
-                        local unit = EntIndexToHScript(unitIdx)
-                        if not isValidUnit(nil, unit) then
-                            goto __continue18
-                        end
-                        local slotItem = unit:GetItemInSlot(targetSlot)
-                        if slotItem and not slotItem:IsNull() and IsValidEntity(slotItem) and EvoItemStateStore:isItemFortified(slotItem) then
-                            self:notifyBlockedOrder(event.issuer_player_id_const)
-                            return false
-                        end
-                    end
-                    ::__continue18::
+    end
+    if event.order_type == 19 then
+        local ____temp_0
+        if event.entindex_ability > 0 then
+            ____temp_0 = EntIndexToHScript(event.entindex_ability)
+        else
+            ____temp_0 = nil
+        end
+        local sourceEnt = ____temp_0
+        local sourceFortified = self:isFortifiedItemEntity(sourceEnt)
+        for ____, unitIdx in ipairs(__TS__ObjectValues(event.units)) do
+            do
+                local unit = EntIndexToHScript(unitIdx)
+                if not isValidUnit(nil, unit) then
+                    goto __continue17
                 end
-            elseif targetSlot > 16 then
-                local targetEnt = EntIndexToHScript(targetSlot)
-                if self:isFortifiedItemEntity(targetEnt) then
+                local sourceSlot = self:findSlotOfItem(unit, sourceEnt)
+                local targetSlot = -1
+                local targetEntFromIdx
+                if event.entindex_target >= 0 and event.entindex_target <= 16 then
+                    targetSlot = event.entindex_target
+                elseif event.entindex_target > 16 then
+                    targetEntFromIdx = EntIndexToHScript(event.entindex_target)
+                    targetSlot = self:findSlotOfItem(unit, targetEntFromIdx)
+                end
+                local ____temp_1
+                if targetSlot >= 0 and targetSlot <= 16 then
+                    ____temp_1 = unit:GetItemInSlot(targetSlot)
+                else
+                    ____temp_1 = nil
+                end
+                local targetItem = ____temp_1
+                local targetFortified = self:isFortifiedItemEntity(targetItem) or self:isFortifiedItemEntity(targetEntFromIdx)
+                if sourceFortified and (targetSlot < 0 or targetSlot > 5) then
+                    self:notifyBlockedOrder(event.issuer_player_id_const)
+                    return false
+                end
+                if targetFortified and (sourceSlot < 0 or sourceSlot > 5 or targetSlot < 0 or targetSlot > 5) then
                     self:notifyBlockedOrder(event.issuer_player_id_const)
                     return false
                 end
             end
+            ::__continue17::
         end
     end
     if event.order_type == 8 and event.entindex_ability > 0 then
         local abilityEnt = EntIndexToHScript(event.entindex_ability)
-        local ____abilityEnt_2 = abilityEnt
-        if ____abilityEnt_2 then
-            local ____opt_0 = abilityEnt.IsNull
-            ____abilityEnt_2 = not (____opt_0 and ____opt_0(abilityEnt))
+        local ____abilityEnt_4 = abilityEnt
+        if ____abilityEnt_4 then
+            local ____opt_2 = abilityEnt.IsNull
+            ____abilityEnt_4 = not (____opt_2 and ____opt_2(abilityEnt))
         end
-        local ____temp_5 = ____abilityEnt_2 and IsValidEntity(abilityEnt)
-        if ____temp_5 then
-            local ____opt_3 = abilityEnt.GetAbilityName
-            ____temp_5 = (____opt_3 and ____opt_3(abilityEnt)) == "item_refresher"
+        local ____temp_7 = ____abilityEnt_4 and IsValidEntity(abilityEnt)
+        if ____temp_7 then
+            local ____opt_5 = abilityEnt.GetAbilityName
+            ____temp_7 = (____opt_5 and ____opt_5(abilityEnt)) == "item_refresher"
         end
-        if ____temp_5 then
+        if ____temp_7 then
             local now = GameRules:GetDOTATime(false, true)
             for ____, unitIdx in ipairs(__TS__ObjectValues(event.units)) do
                 local unit = EntIndexToHScript(unitIdx)
@@ -150,13 +168,30 @@ function ItemSystemManager.prototype.onExecuteOrder(self, event)
     end
     return true
 end
+function ItemSystemManager.prototype.findSlotOfItem(self, unit, itemEnt)
+    if not itemEnt or itemEnt:IsNull() or not IsValidEntity(itemEnt) then
+        return -1
+    end
+    local targetIdx = itemEnt:entindex()
+    do
+        local slot = 0
+        while slot <= 16 do
+            local slotItem = unit:GetItemInSlot(slot)
+            if slotItem and not slotItem:IsNull() and IsValidEntity(slotItem) and slotItem:entindex() == targetIdx then
+                return slot
+            end
+            slot = slot + 1
+        end
+    end
+    return -1
+end
 function ItemSystemManager.prototype.isFortifiedItemEntity(self, ent)
     if not ent or ent:IsNull() or not IsValidEntity(ent) then
         return false
     end
     local candidate = ent
-    local ____opt_6 = candidate.IsItem
-    if not (____opt_6 and ____opt_6(candidate)) then
+    local ____opt_8 = candidate.IsItem
+    if not (____opt_8 and ____opt_8(candidate)) then
         return false
     end
     return EvoItemStateStore:isItemFortified(ent)
@@ -298,10 +333,10 @@ function ItemSystemManager.prototype.onEntityKilled(self, event)
                 do
                     local item = victim:GetItemInSlot(slot)
                     if not item or item:IsNull() or not IsValidEntity(item) then
-                        goto __continue66
+                        goto __continue70
                     end
                     if not CHAMPION_CHARGE_ITEMS:has(item:GetAbilityName()) then
-                        goto __continue66
+                        goto __continue70
                     end
                     foundChampionItem = true
                     local currentCharges = item:GetCurrentCharges()
@@ -310,7 +345,7 @@ function ItemSystemManager.prototype.onEntityKilled(self, event)
                     item:SetCurrentCharges(nextCharges)
                     EvoItemStateStore:setSavedChampionCharges(victimPid, nextCharges)
                 end
-                ::__continue66::
+                ::__continue70::
                 slot = slot + 1
             end
         end
@@ -360,10 +395,10 @@ function ItemSystemManager.prototype.onAbilityUsed(self, event)
             do
                 local item = caster:GetItemInSlot(slot)
                 if not item or item:IsNull() or not IsValidEntity(item) then
-                    goto __continue78
+                    goto __continue82
                 end
                 if not REFRESHER_IMMUNE_ITEMS:has(item:GetAbilityName()) then
-                    goto __continue78
+                    goto __continue82
                 end
                 local currentCd = item:GetCooldownTimeRemaining()
                 local snapEnd = self.protectedCooldownEndTimes:get(item:entindex()) or 0
@@ -377,7 +412,7 @@ function ItemSystemManager.prototype.onAbilityUsed(self, event)
                     end
                 end
             end
-            ::__continue78::
+            ::__continue82::
             slot = slot + 1
         end
     end
@@ -393,7 +428,7 @@ function ItemSystemManager.prototype.onAbilityUsed(self, event)
                 do
                     local item = entry.item
                     if not item or item:IsNull() or not IsValidEntity(item) then
-                        goto __continue85
+                        goto __continue89
                     end
                     local targetCd = math.max(0.05, entry.cd - 0.03)
                     if item:GetCooldownTimeRemaining() < targetCd - 0.05 then
@@ -405,7 +440,7 @@ function ItemSystemManager.prototype.onAbilityUsed(self, event)
                         checkNow + item:GetCooldownTimeRemaining()
                     )
                 end
-                ::__continue85::
+                ::__continue89::
             end
             self.refresherRestoreActive:delete(casterIdx)
             return nil
@@ -421,18 +456,18 @@ function ItemSystemManager.prototype.onCooldownSnapshotTick(self)
             do
                 local playerId = i
                 if not PlayerResource:IsValidPlayerID(playerId) then
-                    goto __continue90
+                    goto __continue94
                 end
                 local hero = PlayerResource:GetSelectedHeroEntity(playerId)
                 if not isValidUnit(nil, hero) then
-                    goto __continue90
+                    goto __continue94
                 end
                 if self.refresherRestoreActive:has(hero:entindex()) then
-                    goto __continue90
+                    goto __continue94
                 end
                 self:snapshotProtectedCooldowns(hero, now)
             end
-            ::__continue90::
+            ::__continue94::
             i = i + 1
         end
     end
@@ -446,7 +481,7 @@ function ItemSystemManager.prototype.snapshotProtectedCooldowns(self, unit, now)
             do
                 local item = unit:GetItemInSlot(slot)
                 if not item or item:IsNull() or not IsValidEntity(item) then
-                    goto __continue95
+                    goto __continue99
                 end
                 local itemName = item:GetAbilityName()
                 if itemName == "item_evo_hand_of_midas_2" or itemName == "item_evo_midas_blade" then
@@ -455,7 +490,7 @@ function ItemSystemManager.prototype.snapshotProtectedCooldowns(self, unit, now)
                     vanillaMidasCharges = item:GetCurrentCharges()
                 end
                 if not REFRESHER_IMMUNE_ITEMS:has(itemName) then
-                    goto __continue95
+                    goto __continue99
                 end
                 local rem = item:GetCooldownTimeRemaining()
                 if rem > 0 then
@@ -467,7 +502,7 @@ function ItemSystemManager.prototype.snapshotProtectedCooldowns(self, unit, now)
                     self.protectedCooldownEndTimes:delete(item:entindex())
                 end
             end
-            ::__continue95::
+            ::__continue99::
             slot = slot + 1
         end
     end

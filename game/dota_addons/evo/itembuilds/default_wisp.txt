@@ -1,63 +1,49 @@
 "itembuilds"
 {
-	"author"		"Turbo-"
-	"Title"			"Recommended items for every hero"
+	"author"		"Evo"
+	"Title"			"Evo — Starter Wisp (T0)"
 
 	"Items"
 	{
-		"#DOTA_Item_Build_Potions"
+		"#DOTA_Item_Build_Starting_Items"
 		{
-			"item"		"item_mana_potion"
-			"item"		"item_heal_potion"
-			"item"		"item_strength_potion"
-			"item"		"item_agility_potion"
-			"item"		"item_intellegence_potion"
-			"item"		"item_combined_potion"
-			"item"		"item_bottle"
-			"item"		"item_experience_tome"
-			"item"		"item_spellshop_sell_lua"
+			"item"		"item_quelling_blade"
+			"item"		"item_branches"
+			"item"		"item_circlet"
+			"item"		"item_evo_greater_healing_salve"
+			"item"		"item_evo_greater_clarity"
+			"item"		"item_evo_cocktail"
 		}
 
 		"#DOTA_Item_Build_Early_Game"
 		{
-			"item"		"item_leaf_buckler_lua"
-			"item"		"item_fireblend_lua"
-			"item"		"item_polar_spear_lua"
-			"item"		"item_mask_of_rage_lua"
+			"item"		"item_boots"
+			"item"		"item_magic_wand"
+			"item"		"item_evo_leaf_buckler"
+			"item"		"item_evo_mana_amulet"
+			"item"		"item_evo_power_band"
+			"item"		"item_evo_dragneels_ring"
+			"item"		"item_hand_of_midas"
 		}
 
-		"#DOTA_Item_Build_Support"
+		"#DOTA_Item_Build_Core_Items"
 		{
-			"item"		"item_mantlet_lua"
-			"item"		"item_pavise_cape_lua"
+			"item"		"item_evo_greater_treads"
+			"item"		"item_evo_sleipnir_boots"
+			"item"		"item_evo_champion_mentality"
+			"item"		"item_evo_foliant_of_knowledge"
+			"item"		"item_evo_hand_of_midas_2"
 		}
 
-		"#DOTA_Item_Build_Mage"
+		"#DOTA_Item_Build_Luxury"
 		{
-			"item"		"item_quibbela"
-			"item"		"item_solomon_book"
-			"item"		"item_slice_of_static_lua"
-			"item"		"item_durandal"
-		}
-
-		"#DOTA_Item_Build_Carry"
-		{
-			"item"		"item_blaze_lance_lua"
-			"item"		"item_amulet_of_chronos_lua"
-		}
-
-		"#DOTA_Item_Build_Ganker"
-		{
-			"item"		"item_stalker_coat"
-			"item"		"item_manteau_invis"
-		}
-
-		"#DOTA_Item_Build_Boss"
-		{
-			"item"		"item_demons_claw_lua"
-			"item"		"item_ring_of_the_void_lua"
-			"item"		"item_evo_boss_core_alpha"
-			"item"		"item_evo_boss_core_beta"
+			"item"		"item_evo_strength_potion"
+			"item"		"item_evo_agility_potion"
+			"item"		"item_evo_intelligence_potion"
+			"item"		"item_evo_combined_potion"
+			"item"		"item_evo_grand_cocktail"
+			"item"		"item_ward_observer"
+			"item"		"item_dust"
 		}
 	}
 }

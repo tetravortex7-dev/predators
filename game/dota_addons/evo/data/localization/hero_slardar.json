@@ -1,0 +1,1758 @@
+{
+  "DOTA_Tooltip_ability_evo_slardar_innate": {
+    "ru": "Страж глубин",
+    "en": "Seaborn Sentinel"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_innate_Description": {
+    "ru": "Находясь в <b>воде</b> <font color='#7d7d7d'>(в реке или в созданной луже)</font>, герой получает <font color='#9acd32'>+%bonus_ms_pct%%%</font> к скорости передвижения, <font color='#9acd32'>+%hp_regen%</font> к восстановлению здоровья и +%bonus_armor% к броне.",
+    "en": "While standing in <b>water</b> <font color='#7d7d7d'>(in the river or a puddle)</font>, gains <font color='#9acd32'>+%bonus_ms_pct%%%</font> movement speed, <font color='#9acd32'>+%hp_regen%</font> health regeneration, and +%bonus_armor% armor."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_innate_Note0": {
+    "ru": "Эффект отключается истощением.",
+    "en": "Disabled by Break."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_innate_bonus_ms_pct": {
+    "ru": "%БОНУСА К СКОРОСТИ В ВОДЕ:",
+    "en": "%WATER MOVE SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_innate_hp_regen": {
+    "ru": "ВОССТ. ЗДОРОВЬЯ В ВОДЕ:",
+    "en": "WATER HP REGEN:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_innate_bonus_armor": {
+    "ru": "БОНУС БРОНИ В ВОДЕ:",
+    "en": "WATER BONUS ARMOR:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_t1_q": {
+    "ru": "Рывок глубин",
+    "en": "Guardian Sprint"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_t1_q_Description": {
+    "ru": "Увеличивает скорость передвижения на <font color='#9acd32'>+%bonus_ms_pct%%%</font> и дарует <b>прохождение сквозь существ</b> на %duration% сек.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">обычное</span>",
+    "en": "Increases movement speed by <font color='#9acd32'>+%bonus_ms_pct%%%</font> and grants <b>phased movement</b> for %duration%s.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_t1_q_Note0": {
+    "ru": "Не прерывает текущие команды и поддерживаемые способности.",
+    "en": "Does not interrupt active orders or channeling abilities."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_t1_q_bonus_ms_pct": {
+    "ru": "%БОНУСА К СКОРОСТИ:",
+    "en": "%BONUS MOVE SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_t1_q_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ:",
+    "en": "DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_t1_w": {
+    "ru": "Сокрушение",
+    "en": "Slithereen Crush"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_t1_w_Description": {
+    "ru": "Герой бьёт по земле, нанося врагам в радиусе %radius% <font color='#e03e2e'>%damage% физического урона</font>, <font color='#7998b5'>оглушая</font> их на <font color='#7998b5'>%stun_duration%</font> сек. и <font color='#7998b5'>замедляя</font> скорость передвижения на <font color='#7998b5'>%slow_pct%%%</font> на %slow_duration% сек.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">сильное</span>",
+    "en": "Slams the ground, dealing <font color='#e03e2e'>%damage% physical damage</font> to enemies within %radius% radius, <font color='#7998b5'>stunning</font> them for <font color='#7998b5'>%stun_duration%</font>s and <font color='#7998b5'>slowing</font> their movement speed by <font color='#7998b5'>%slow_pct%%%</font> for %slow_duration%s.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Strong Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_t1_w_Note0": {
+    "ru": "Замедление снимается обычным развеиванием, оглушение — только сильным.",
+    "en": "The movement slow can be removed by a Basic Dispel, while the stun requires a Strong Dispel."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_t1_w_radius": {
+    "ru": "РАДИУС:",
+    "en": "RADIUS:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_t1_w_damage": {
+    "ru": "УРОН:",
+    "en": "DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_t1_w_stun_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ ОГЛУШЕНИЯ:",
+    "en": "STUN DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_t1_w_slow_pct": {
+    "ru": "%ЗАМЕДЛЕНИЯ:",
+    "en": "%MOVE SLOW:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_t1_w_slow_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ ЗАМЕДЛЕНИЯ:",
+    "en": "SLOW DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_t1_e": {
+    "ru": "Глубокий удар",
+    "en": "Bash of the Deep"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_t1_e_Description": {
+    "ru": "Каждая <b>%attack_threshold%-я атака</b> по врагу <font color='#7998b5'>оглушает</font> цель на <font color='#7998b5'>%stun_duration%</font> сек. и наносит <font color='#e03e2e'>%bonus_damage% дополнительного физического урона</font>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">сильное</span>",
+    "en": "Every <b>%attack_threshold%th attack</b> against an enemy <font color='#7998b5'>bashes</font> the target for <font color='#7998b5'>%stun_duration%</font>s and deals <font color='#e03e2e'>%bonus_damage% bonus physical damage</font>.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Strong Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_t1_e_Note0": {
+    "ru": "Проходит сквозь невосприимчивость к эффектам, не срабатывает по постройкам и отключается истощением.",
+    "en": "Pierces debuff immunity, does not trigger against buildings, and is disabled by Break."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_t1_e_attack_threshold": {
+    "ru": "АТАК ДО СРАБАТЫВАНИЯ:",
+    "en": "ATTACKS REQUIRED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_t1_e_stun_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ ОГЛУШЕНИЯ:",
+    "en": "BASH DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_t1_e_bonus_damage": {
+    "ru": "ДОП. УРОН:",
+    "en": "BONUS DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_t1_d": {
+    "ru": "Едкая дымка",
+    "en": "Corrosive Haze"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_t1_d_Description": {
+    "ru": "Накладывает на врага метку на %duration% сек., снижающую его броню на %armor_reduction%, раскрывающую <b>невидимость</b> <font color='#7d7d7d'>(<b>True Sight</b> и обзор)</font> и оставляющую за целью <b>водный след</b>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">обычное</span>",
+    "en": "Marks an enemy for %duration%s, reducing its armor by %armor_reduction%, granting <b>True Sight</b> and vision over it, and leaving a <b>water trail</b> behind the target.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_t1_d_Note0": {
+    "ru": "Водный след активирует бонусы от способности Страж глубин. Проходит сквозь невосприимчивость к эффектам.",
+    "en": "The water trail activates Seaborn Sentinel bonuses. Pierces debuff immunity."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_t1_d_armor_reduction": {
+    "ru": "СНИЖЕНИЕ БРОНИ:",
+    "en": "ARMOR REDUCTION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_t1_d_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ:",
+    "en": "DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_innate": {
+    "ru": "Слизистый покров",
+    "en": "Slime Sentinel"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_innate_Description": {
+    "ru": "Находясь в <b>воде</b> или <b>слизи</b>, герой восстанавливает <font color='#9acd32'>%hp_regen_pct%%%</font> от макс. здоровья в сек., а также получает <font color='#9acd32'>+%bonus_ms_pct%%%</font> к скорости передвижения, +%bonus_armor% к броне и <font color='#d8ae53'>+%status_resist%%%</font> к сопротивлению эффектам.",
+    "en": "While standing in <b>water</b> or <b>slime</b>, regenerates <font color='#9acd32'>%hp_regen_pct%%%</font> of Max Health per second, and gains <font color='#9acd32'>+%bonus_ms_pct%%%</font> movement speed, +%bonus_armor% armor, and <font color='#d8ae53'>+%status_resist%%%</font> status resistance."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_innate_Note0": {
+    "ru": "Эффект отключается истощением.",
+    "en": "Disabled by Break."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_innate_hp_regen_pct": {
+    "ru": "%ВОССТ. ЗДОРОВЬЯ В СЕК.:",
+    "en": "%MAX HP REGEN/SEC:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_innate_bonus_ms_pct": {
+    "ru": "%БОНУСА К СКОРОСТИ:",
+    "en": "%WATER MOVE SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_innate_bonus_armor": {
+    "ru": "БОНУС БРОНИ:",
+    "en": "WATER BONUS ARMOR:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_innate_status_resist": {
+    "ru": "%СОПРОТИВЛЕНИЯ ЭФФЕКТАМ:",
+    "en": "%STATUS RESISTANCE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_innate_t3": {
+    "ru": "Слизистый покров",
+    "en": "Slime Sentinel"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_innate_t3_Description": {
+    "ru": "Находясь в <b>воде</b> или <b>слизи</b>, герой восстанавливает <font color='#9acd32'>%hp_regen_pct%%%</font> от макс. здоровья в сек., а также получает <font color='#9acd32'>+%bonus_ms_pct%%%</font> к скорости передвижения, +%bonus_armor% к броне и <font color='#d8ae53'>+%status_resist%%%</font> к сопротивлению эффектам.",
+    "en": "While standing in <b>water</b> or <b>slime</b>, regenerates <font color='#9acd32'>%hp_regen_pct%%%</font> of Max Health per second, and gains <font color='#9acd32'>+%bonus_ms_pct%%%</font> movement speed, +%bonus_armor% armor, and <font color='#d8ae53'>+%status_resist%%%</font> status resistance."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_innate_t3_Note0": {
+    "ru": "Эффект отключается истощением.",
+    "en": "Disabled by Break."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_innate_t3_hp_regen_pct": {
+    "ru": "%ВОССТ. ЗДОРОВЬЯ В СЕК.:",
+    "en": "%MAX HP REGEN/SEC:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_innate_t3_bonus_ms_pct": {
+    "ru": "%БОНУСА К СКОРОСТИ:",
+    "en": "%WATER MOVE SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_innate_t3_bonus_armor": {
+    "ru": "БОНУС БРОНИ:",
+    "en": "WATER BONUS ARMOR:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_innate_t3_status_resist": {
+    "ru": "%СОПРОТИВЛЕНИЯ ЭФФЕКТАМ:",
+    "en": "%STATUS RESISTANCE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_q": {
+    "ru": "Скольжение",
+    "en": "Slug Glide"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_q_Description": {
+    "ru": "Увеличивает скорость передвижения на <font color='#9acd32'>+%bonus_ms_pct%%%</font>, скорость атаки на <font color='#9acd32'>+%bonus_attack_speed%</font> и дарует <b>прохождение сквозь существ</b> на %duration% сек. В <b>воде</b> или <b>слизи</b> даёт ещё <font color='#9acd32'>+%water_ms_pct%%%</font> к скорости передвижения.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">обычное</span>",
+    "en": "Increases movement speed by <font color='#9acd32'>+%bonus_ms_pct%%%</font>, attack speed by <font color='#9acd32'>+%bonus_attack_speed%</font>, and grants <b>phased movement</b> for %duration%s. Gains an extra <font color='#9acd32'>+%water_ms_pct%%%</font> movement speed while in <b>water</b> or <b>slime</b>.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_q_Note0": {
+    "ru": "Не прерывает текущие команды и поддерживаемые способности.",
+    "en": "Does not interrupt active orders or channeling abilities."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_q_bonus_ms_pct": {
+    "ru": "%БОНУСА К СКОРОСТИ:",
+    "en": "%BONUS MOVE SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_q_bonus_attack_speed": {
+    "ru": "СКОРОСТЬ АТАКИ:",
+    "en": "BONUS ATTACK SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_q_water_ms_pct": {
+    "ru": "%ДОП. СКОРОСТИ В ВОДЕ:",
+    "en": "%EXTRA WATER SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_q_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ:",
+    "en": "DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_q_t3": {
+    "ru": "Скольжение",
+    "en": "Slug Glide"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_q_t3_Description": {
+    "ru": "Увеличивает скорость передвижения на <font color='#9acd32'>+%bonus_ms_pct%%%</font>, скорость атаки на <font color='#9acd32'>+%bonus_attack_speed%</font> и дарует <b>прохождение сквозь существ</b> на %duration% сек. В <b>воде</b> или <b>слизи</b> даёт ещё <font color='#9acd32'>+%water_ms_pct%%%</font> к скорости передвижения.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">обычное</span>",
+    "en": "Increases movement speed by <font color='#9acd32'>+%bonus_ms_pct%%%</font>, attack speed by <font color='#9acd32'>+%bonus_attack_speed%</font>, and grants <b>phased movement</b> for %duration%s. Gains an extra <font color='#9acd32'>+%water_ms_pct%%%</font> movement speed while in <b>water</b> or <b>slime</b>.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_q_t3_Note0": {
+    "ru": "Не прерывает текущие команды и поддерживаемые способности.",
+    "en": "Does not interrupt active orders or channeling abilities."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_q_t3_bonus_ms_pct": {
+    "ru": "%БОНУСА К СКОРОСТИ:",
+    "en": "%BONUS MOVE SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_q_t3_bonus_attack_speed": {
+    "ru": "СКОРОСТЬ АТАКИ:",
+    "en": "BONUS ATTACK SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_q_t3_water_ms_pct": {
+    "ru": "%ДОП. СКОРОСТИ В ВОДЕ:",
+    "en": "%EXTRA WATER SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_q_t3_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ:",
+    "en": "DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_w": {
+    "ru": "Вязкий плюх",
+    "en": "Viscous Splash"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_w_Description": {
+    "ru": "Герой бьёт по земле, нанося врагам в радиусе %radius% <font color='#e03e2e'>%damage% физического урона</font> и <font color='#7998b5'>оглушая</font> их на <font color='#7998b5'>%stun_duration%</font> сек.<br><br>На месте удара остаётся <b>лужа слизи</b> радиусом %puddle_radius% на %puddle_duration% сек., которая <font color='#7998b5'>замедляет</font> врагов на <font color='#7998b5'>%puddle_slow_pct%%%</font> и после окончания оглушения мягко притягивает их к центру со скоростью %pull_speed% в течение %pull_duration% сек.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">сильное</span>",
+    "en": "Slams the ground, dealing <font color='#e03e2e'>%damage% physical damage</font> to enemies within %radius% radius and <font color='#7998b5'>stunning</font> them for <font color='#7998b5'>%stun_duration%</font>s.<br><br>Leaves behind a <b>slime puddle</b> of %puddle_radius% radius for %puddle_duration%s that <font color='#7998b5'>slows</font> enemies by <font color='#7998b5'>%puddle_slow_pct%%%</font> and gently pulls them toward the center at %pull_speed% speed for %pull_duration%s after the stun ends.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Strong Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_w_Note0": {
+    "ru": "Лужа слизи считается водой и активирует способность Слизистый покров.",
+    "en": "The slime puddle counts as water and activates Slime Sentinel bonuses."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_w_radius": {
+    "ru": "РАДИУС УДАРА:",
+    "en": "IMPACT RADIUS:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_w_damage": {
+    "ru": "УРОН:",
+    "en": "DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_w_stun_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ ОГЛУШЕНИЯ:",
+    "en": "STUN DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_w_puddle_radius": {
+    "ru": "РАДИУС ЛУЖИ:",
+    "en": "PUDDLE RADIUS:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_w_puddle_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ ЛУЖИ:",
+    "en": "PUDDLE DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_w_puddle_slow_pct": {
+    "ru": "%ЗАМЕДЛЕНИЯ В ЛУЖЕ:",
+    "en": "%PUDDLE SLOW:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_w_pull_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ ПРИТЯЖЕНИЯ:",
+    "en": "PULL DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_w_pull_speed": {
+    "ru": "СКОРОСТЬ ПРИТЯЖЕНИЯ:",
+    "en": "PULL SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_w_t3": {
+    "ru": "Вязкий плюх",
+    "en": "Viscous Splash"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_w_t3_Description": {
+    "ru": "Герой бьёт по земле, нанося врагам в радиусе %radius% <font color='#e03e2e'>%damage% физического урона</font> и <font color='#7998b5'>оглушая</font> их на <font color='#7998b5'>%stun_duration%</font> сек.<br><br>На месте удара остаётся <b>лужа слизи</b> радиусом %puddle_radius% на %puddle_duration% сек., которая <font color='#7998b5'>замедляет</font> врагов на <font color='#7998b5'>%puddle_slow_pct%%%</font> и после окончания оглушения мягко притягивает их к центру со скоростью %pull_speed% в течение %pull_duration% сек.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">сильное</span>",
+    "en": "Slams the ground, dealing <font color='#e03e2e'>%damage% physical damage</font> to enemies within %radius% radius and <font color='#7998b5'>stunning</font> them for <font color='#7998b5'>%stun_duration%</font>s.<br><br>Leaves behind a <b>slime puddle</b> of %puddle_radius% radius for %puddle_duration%s that <font color='#7998b5'>slows</font> enemies by <font color='#7998b5'>%puddle_slow_pct%%%</font> and gently pulls them toward the center at %pull_speed% speed for %pull_duration%s after the stun ends.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Strong Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_w_t3_Note0": {
+    "ru": "Лужа слизи считается водой и активирует способность Слизистый покров.",
+    "en": "The slime puddle counts as water and activates Slime Sentinel bonuses."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_w_t3_radius": {
+    "ru": "РАДИУС УДАРА:",
+    "en": "IMPACT RADIUS:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_w_t3_damage": {
+    "ru": "УРОН:",
+    "en": "DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_w_t3_stun_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ ОГЛУШЕНИЯ:",
+    "en": "STUN DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_w_t3_puddle_radius": {
+    "ru": "РАДИУС ЛУЖИ:",
+    "en": "PUDDLE RADIUS:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_w_t3_puddle_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ ЛУЖИ:",
+    "en": "PUDDLE DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_w_t3_puddle_slow_pct": {
+    "ru": "%ЗАМЕДЛЕНИЯ В ЛУЖЕ:",
+    "en": "%PUDDLE SLOW:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_w_t3_pull_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ ПРИТЯЖЕНИЯ:",
+    "en": "PULL DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_w_t3_pull_speed": {
+    "ru": "СКОРОСТЬ ПРИТЯЖЕНИЯ:",
+    "en": "PULL SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_e": {
+    "ru": "Парализующая слизь",
+    "en": "Paralyzing Slime"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_e_Description": {
+    "ru": "Каждая <b>%attack_threshold%-я атака</b> покрывает цель вязкой слизью на %debuff_duration% сек., нанося <font color='#e03e2e'>%dps% физического урона</font> в сек.<br><br>В первые %paralysis_duration% сек. цель <font color='#7998b5'>парализована</font> <font color='#7d7d7d'>(-%paralysis_ms_slow%%% скорости передвижения и -%paralysis_as_slow% скорости атаки)</font>, после чего остаётся замедлена на <font color='#7998b5'>%linger_ms_slow%%%</font> и -%linger_as_slow% скорости атаки.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">обычное</span>",
+    "en": "Every <b>%attack_threshold%th attack</b> coats the target in toxic slime for %debuff_duration%s, dealing <font color='#e03e2e'>%dps% physical damage</font> per second.<br><br>For the first %paralysis_duration%s the target is <font color='#7998b5'>paralyzed</font> <font color='#7d7d7d'>(-%paralysis_ms_slow%%% move speed and -%paralysis_as_slow% attack speed)</font>, then remains <font color='#7998b5'>slowed</font> by <font color='#7998b5'>%linger_ms_slow%%%</font> move speed and -%linger_as_slow% attack speed.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_e_Note0": {
+    "ru": "Проходит сквозь невосприимчивость к эффектам, не срабатывает по постройкам и отключается истощением.",
+    "en": "Pierces debuff immunity, does not trigger against buildings, and is disabled by Break."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_e_attack_threshold": {
+    "ru": "АТАК ДО СРАБАТЫВАНИЯ:",
+    "en": "ATTACKS REQUIRED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_e_debuff_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ СЛИЗИ:",
+    "en": "SLIME DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_e_paralysis_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ ПАРАЛИЧА:",
+    "en": "PARALYSIS DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_e_paralysis_ms_slow": {
+    "ru": "%ЗАМЕДЛЕНИЯ ПАРАЛИЧА:",
+    "en": "%PARALYSIS MOVE SLOW:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_e_paralysis_as_slow": {
+    "ru": "СНИЖ. СКОР. АТАКИ (ПАРАЛИЧ):",
+    "en": "PARALYSIS AS SLOW:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_e_linger_ms_slow": {
+    "ru": "%ОСТАТОЧНОГО ЗАМЕДЛЕНИЯ:",
+    "en": "%LINGERING MOVE SLOW:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_e_linger_as_slow": {
+    "ru": "ОСТАТ. СНИЖ. СКОР. АТАКИ:",
+    "en": "LINGERING AS SLOW:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_e_dps": {
+    "ru": "ФИЗ. УРОН В СЕК.:",
+    "en": "PHYSICAL DPS:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_e_t3": {
+    "ru": "Парализующая слизь",
+    "en": "Paralyzing Slime"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_e_t3_Description": {
+    "ru": "Каждая <b>%attack_threshold%-я атака</b> покрывает цель вязкой слизью на %debuff_duration% сек., нанося %dps% + %str_dps_pct%%% от <font color='#e03e2e'>силы</font> <font color='#e03e2e'>физического урона</font> в сек.<br><br>В первые %paralysis_duration% сек. цель <font color='#7998b5'>парализована</font> <font color='#7d7d7d'>(-%paralysis_ms_slow%%% скорости передвижения и -%paralysis_as_slow% скорости атаки)</font>, после чего остаётся замедлена на <font color='#7998b5'>%linger_ms_slow%%%</font> и -%linger_as_slow% скорости атаки.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">обычное</span>",
+    "en": "Every <b>%attack_threshold%th attack</b> coats the target in toxic slime for %debuff_duration%s, dealing %dps% + %str_dps_pct%%% of <font color='#e03e2e'>Strength</font> as <font color='#e03e2e'>physical damage</font> per second.<br><br>For the first %paralysis_duration%s the target is <font color='#7998b5'>paralyzed</font> <font color='#7d7d7d'>(-%paralysis_ms_slow%%% move speed and -%paralysis_as_slow% attack speed)</font>, then remains <font color='#7998b5'>slowed</font> by <font color='#7998b5'>%linger_ms_slow%%%</font> move speed and -%linger_as_slow% attack speed.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_e_t3_Note0": {
+    "ru": "Проходит сквозь невосприимчивость к эффектам, не срабатывает по постройкам и отключается истощением.",
+    "en": "Pierces debuff immunity, does not trigger against buildings, and is disabled by Break."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_e_t3_attack_threshold": {
+    "ru": "АТАК ДО СРАБАТЫВАНИЯ:",
+    "en": "ATTACKS REQUIRED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_e_t3_debuff_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ СЛИЗИ:",
+    "en": "SLIME DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_e_t3_paralysis_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ ПАРАЛИЧА:",
+    "en": "PARALYSIS DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_e_t3_paralysis_ms_slow": {
+    "ru": "%ЗАМЕДЛЕНИЯ ПАРАЛИЧА:",
+    "en": "%PARALYSIS MOVE SLOW:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_e_t3_paralysis_as_slow": {
+    "ru": "СНИЖ. СКОР. АТАКИ (ПАРАЛИЧ):",
+    "en": "PARALYSIS AS SLOW:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_e_t3_linger_ms_slow": {
+    "ru": "%ОСТАТОЧНОГО ЗАМЕДЛЕНИЯ:",
+    "en": "%LINGERING MOVE SLOW:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_e_t3_linger_as_slow": {
+    "ru": "ОСТАТ. СНИЖ. СКОР. АТАКИ:",
+    "en": "LINGERING AS SLOW:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_e_t3_dps": {
+    "ru": "БАЗОВЫЙ ФИЗ. УРОН В СЕК.:",
+    "en": "BASE PHYSICAL DPS:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_e_t3_str_dps_pct": {
+    "ru": "%УРОНА ОТ СИЛЫ В СЕК.:",
+    "en": "%STRENGTH DPS:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_d": {
+    "ru": "Кислотный след",
+    "en": "Corrosive Slime"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_d_Description": {
+    "ru": "Накладывает на врага едкую метку слизи на %duration% сек., снижающую его броню на %armor_reduction%, раскрывающую <b>невидимость</b> <font color='#7d7d7d'>(<b>True Sight</b> и обзор)</font> и оставляющую за целью <b>след из воды</b>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">обычное</span>",
+    "en": "Coats an enemy in corrosive slime for %duration%s, reducing its armor by %armor_reduction%, granting <b>True Sight</b> and vision over it, and leaving a <b>water trail</b> behind the target.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_d_Note0": {
+    "ru": "Водный след активирует бонусы способности Слизистый покров. Проходит сквозь невосприимчивость к эффектам.",
+    "en": "The water trail activates Slime Sentinel bonuses. Pierces debuff immunity."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_d_armor_reduction": {
+    "ru": "СНИЖЕНИЕ БРОНИ:",
+    "en": "ARMOR REDUCTION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_d_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ:",
+    "en": "DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_r": {
+    "ru": "Абиссальная вязкость",
+    "en": "Abyssal Viscosity"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_r_Description": {
+    "ru": "Пассивно увеличивает радиус лужи от способности <b>Вязкий плюх</b> до %puddle_radius_override% и её длительность до %puddle_duration_override% сек.<br><br>Нахождение в <b>воде</b> или <b>слизи</b> дополнительно даёт <font color='#d8ae53'>+%bonus_status_resist%%%</font> к сопротивлению эффектам, а весь <font color='#e03e2e'>физический урон</font> способностей усиливается на <font color='#e03e2e'>+%phys_ability_amp_pct%%%</font>.",
+    "en": "Passively expands <b>Viscous Splash</b> puddles to %puddle_radius_override% radius and extends their duration to %puddle_duration_override%s.<br><br>Standing in <b>water</b> or <b>slime</b> grants an extra <font color='#d8ae53'>+%bonus_status_resist%%%</font> status resistance, and all <font color='#e03e2e'>physical ability damage</font> is amplified by <font color='#e03e2e'>+%phys_ability_amp_pct%%%</font>."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_r_Note0": {
+    "ru": "Усиление физического урона действует на Вязкий плюх и периодический урон Парализующей слизи.",
+    "en": "Physical ability damage amplification applies to Viscous Splash and Paralyzing Slime damage over time."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_r_puddle_radius_override": {
+    "ru": "НОВЫЙ РАДИУС ЛУЖИ:",
+    "en": "OVERRIDE PUDDLE RADIUS:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_r_puddle_duration_override": {
+    "ru": "НОВАЯ ДЛИТЕЛЬНОСТЬ ЛУЖИ:",
+    "en": "OVERRIDE PUDDLE DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_r_bonus_status_resist": {
+    "ru": "%ДОП. СОПР. ЭФФЕКТАМ В ВОДЕ:",
+    "en": "%EXTRA WATER STATUS RESIST:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_slug_r_phys_ability_amp_pct": {
+    "ru": "%УСИЛЕНИЯ ФИЗ. СПОСОБНОСТЕЙ:",
+    "en": "%PHYS ABILITY AMP:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_innate": {
+    "ru": "Повелитель прилива",
+    "en": "Tide Sentinel"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_innate_Description": {
+    "ru": "Находясь в <b>воде</b>, герой снимает стандартное ограничение скорости до %max_water_ms%, получает <font color='#9acd32'>+%bonus_ms_pct%%%</font> к скорости передвижения, <font color='#9acd32'>+%hp_regen%</font> к восстановлению здоровья и +%bonus_armor% к броне.<br><br>Кроме того, скорость передвижения даёт <font color='#9acd32'>%ms_to_as_pct%%%</font> в виде дополнительной скорости атаки и <font color='#9acd32'>%water_evasion%%%</font> уклонения.",
+    "en": "While standing in <b>water</b>, raises the movement speed cap to %max_water_ms%, grants <font color='#9acd32'>+%bonus_ms_pct%%%</font> movement speed, <font color='#9acd32'>+%hp_regen%</font> health regeneration, and +%bonus_armor% armor.<br><br>Also converts <font color='#9acd32'>%ms_to_as_pct%%%</font> of movement speed into bonus attack speed and grants <font color='#9acd32'>%water_evasion%%%</font> evasion."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_innate_Note0": {
+    "ru": "Эффект отключается истощением.",
+    "en": "Disabled by Break."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_innate_max_water_ms": {
+    "ru": "ЛИМИТ СКОРОСТИ В ВОДЕ:",
+    "en": "WATER SPEED CAP:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_innate_bonus_ms_pct": {
+    "ru": "%БОНУСА К СКОРОСТИ:",
+    "en": "%WATER MOVE SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_innate_hp_regen": {
+    "ru": "ВОССТ. ЗДОРОВЬЯ В ВОДЕ:",
+    "en": "WATER HP REGEN:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_innate_bonus_armor": {
+    "ru": "БОНУС БРОНИ В ВОДЕ:",
+    "en": "WATER BONUS ARMOR:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_innate_ms_to_as_pct": {
+    "ru": "%СКОР. ПЕРЕДВ. В СКОР. АТАКИ:",
+    "en": "%MS TO ATTACK SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_innate_water_evasion": {
+    "ru": "%УКЛОНЕНИЯ В ВОДЕ:",
+    "en": "%WATER EVASION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_innate_t3": {
+    "ru": "Повелитель прилива",
+    "en": "Tide Sentinel"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_innate_t3_Description": {
+    "ru": "Находясь в <b>воде</b>, герой снимает стандартное ограничение скорости до %max_water_ms%, получает <font color='#9acd32'>+%bonus_ms_pct%%%</font> к скорости передвижения, <font color='#9acd32'>+%hp_regen%</font> к восстановлению здоровья и +%bonus_armor% к броне.<br><br>Кроме того, скорость передвижения даёт <font color='#9acd32'>%ms_to_as_pct%%%</font> в виде дополнительной скорости атаки и <font color='#9acd32'>%water_evasion%%%</font> уклонения.",
+    "en": "While standing in <b>water</b>, raises the movement speed cap to %max_water_ms%, grants <font color='#9acd32'>+%bonus_ms_pct%%%</font> movement speed, <font color='#9acd32'>+%hp_regen%</font> health regeneration, and +%bonus_armor% armor.<br><br>Also converts <font color='#9acd32'>%ms_to_as_pct%%%</font> of movement speed into bonus attack speed and grants <font color='#9acd32'>%water_evasion%%%</font> evasion."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_innate_t3_Note0": {
+    "ru": "Эффект отключается истощением.",
+    "en": "Disabled by Break."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_innate_t3_max_water_ms": {
+    "ru": "ЛИМИТ СКОРОСТИ В ВОДЕ:",
+    "en": "WATER SPEED CAP:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_innate_t3_bonus_ms_pct": {
+    "ru": "%БОНУСА К СКОРОСТИ:",
+    "en": "%WATER MOVE SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_innate_t3_hp_regen": {
+    "ru": "ВОССТ. ЗДОРОВЬЯ В ВОДЕ:",
+    "en": "WATER HP REGEN:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_innate_t3_bonus_armor": {
+    "ru": "БОНУС БРОНИ В ВОДЕ:",
+    "en": "WATER BONUS ARMOR:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_innate_t3_ms_to_as_pct": {
+    "ru": "%СКОР. ПЕРЕДВ. В СКОР. АТАКИ:",
+    "en": "%MS TO ATTACK SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_innate_t3_water_evasion": {
+    "ru": "%УКЛОНЕНИЯ В ВОДЕ:",
+    "en": "%WATER EVASION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_q": {
+    "ru": "Неудержимый рывок",
+    "en": "Surge Sprint"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_q_Description": {
+    "ru": "Увеличивает скорость передвижения на <font color='#9acd32'>+%bonus_ms_pct%%%</font> <font color='#7d7d7d'>(до <font color='#9acd32'>+%water_ms_pct%%%</font> в воде)</font> и дарует <b>прохождение сквозь существ</b> на %duration% сек.<br><br>В первые %slow_immune_duration% сек. герой получает полный <b>иммунитет к замедлениям</b>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">обычное</span>",
+    "en": "Increases movement speed by <font color='#9acd32'>+%bonus_ms_pct%%%</font> <font color='#7d7d7d'>(<font color='#9acd32'>+%water_ms_pct%%%</font> in water)</font> and grants <b>phased movement</b> for %duration%s.<br><br>Grants complete <b>slow immunity</b> for the first %slow_immune_duration%s.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_q_Note0": {
+    "ru": "Не прерывает текущие команды и поддерживаемые способности.",
+    "en": "Does not interrupt active orders or channeling abilities."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_q_bonus_ms_pct": {
+    "ru": "%БОНУСА К СКОРОСТИ:",
+    "en": "%BONUS MOVE SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_q_water_ms_pct": {
+    "ru": "%СКОРОСТИ В ВОДЕ:",
+    "en": "%WATER MOVE SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_q_slow_immune_duration": {
+    "ru": "ИММУНИТЕТ К ЗАМЕДЛЕНИЮ:",
+    "en": "SLOW IMMUNITY DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_q_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ:",
+    "en": "DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_q_t3": {
+    "ru": "Неудержимый рывок",
+    "en": "Surge Sprint"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_q_t3_Description": {
+    "ru": "Увеличивает скорость передвижения на <font color='#9acd32'>+%bonus_ms_pct%%%</font> <font color='#7d7d7d'>(до <font color='#9acd32'>+%water_ms_pct%%%</font> в воде)</font> и дарует <b>прохождение сквозь существ</b> на %duration% сек.<br><br>В первые %slow_immune_duration% сек. герой получает полный <b>иммунитет к замедлениям</b>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">обычное</span>",
+    "en": "Increases movement speed by <font color='#9acd32'>+%bonus_ms_pct%%%</font> <font color='#7d7d7d'>(<font color='#9acd32'>+%water_ms_pct%%%</font> in water)</font> and grants <b>phased movement</b> for %duration%s.<br><br>Grants complete <b>slow immunity</b> for the first %slow_immune_duration%s.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_q_t3_Note0": {
+    "ru": "Не прерывает текущие команды и поддерживаемые способности.",
+    "en": "Does not interrupt active orders or channeling abilities."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_q_t3_bonus_ms_pct": {
+    "ru": "%БОНУСА К СКОРОСТИ:",
+    "en": "%BONUS MOVE SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_q_t3_water_ms_pct": {
+    "ru": "%СКОРОСТИ В ВОДЕ:",
+    "en": "%WATER MOVE SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_q_t3_slow_immune_duration": {
+    "ru": "ИММУНИТЕТ К ЗАМЕДЛЕНИЮ:",
+    "en": "SLOW IMMUNITY DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_q_t3_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ:",
+    "en": "DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_w": {
+    "ru": "Гребень волны",
+    "en": "Rip Tide Crush"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_w_Description": {
+    "ru": "Мгновенно применяемый на ходу удар, наносящий врагам в радиусе %radius% %base_damage% + <font color='#9acd32'>%ms_damage_pct%%% от скорости передвижения</font> <font color='#e03e2e'>физического урона</font> <font color='#9acd32'>(×%creep_mult% по крипам)</font> и <font color='#7998b5'>оглушающий</font> их на <font color='#7998b5'>%stun_duration%</font> сек.<br><br>Создаёт на месте применения <b>водный пруд</b> радиусом %puddle_radius% на %puddle_duration% сек.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">сильное</span>",
+    "en": "Instantly slams on the move, dealing %base_damage% + <font color='#9acd32'>%ms_damage_pct%%% of movement speed</font> as <font color='#e03e2e'>physical damage</font> <font color='#9acd32'>(×%creep_mult% vs creeps)</font> to enemies within %radius% radius and <font color='#7998b5'>stunning</font> them for <font color='#7998b5'>%stun_duration%</font>s.<br><br>Creates a <b>water puddle</b> of %puddle_radius% radius for %puddle_duration%s.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Strong Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_w_Note0": {
+    "ru": "Водный пруд активирует бонусы способности Повелитель прилива.",
+    "en": "The water puddle activates Tide Sentinel bonuses."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_w_radius": {
+    "ru": "РАДИУС УДАРА:",
+    "en": "IMPACT RADIUS:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_w_base_damage": {
+    "ru": "БАЗОВЫЙ УРОН:",
+    "en": "BASE DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_w_ms_damage_pct": {
+    "ru": "%УРОНА ОТ СКОРОСТИ:",
+    "en": "%MOVE SPEED DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_w_stun_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ ОГЛУШЕНИЯ:",
+    "en": "STUN DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_w_puddle_radius": {
+    "ru": "РАДИУС ПРУДА:",
+    "en": "PUDDLE RADIUS:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_w_puddle_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ ПРУДА:",
+    "en": "PUDDLE DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_w_creep_mult": {
+    "ru": "МНОЖИТЕЛЬ ПО КРИПАМ:",
+    "en": "CREEP MULTIPLIER:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_w_t3": {
+    "ru": "Гребень волны",
+    "en": "Rip Tide Crush"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_w_t3_Description": {
+    "ru": "Мгновенно применяемый на ходу удар, наносящий врагам в радиусе %radius% %base_damage% + <font color='#9acd32'>%ms_damage_pct%%% от скорости передвижения</font> <font color='#e03e2e'>физического урона</font> <font color='#9acd32'>(×%creep_mult% по крипам)</font> и <font color='#7998b5'>оглушающий</font> их на <font color='#7998b5'>%stun_duration%</font> сек.<br><br>Создаёт на месте применения <b>водный пруд</b> радиусом %puddle_radius% на %puddle_duration% сек.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">сильное</span>",
+    "en": "Instantly slams on the move, dealing %base_damage% + <font color='#9acd32'>%ms_damage_pct%%% of movement speed</font> as <font color='#e03e2e'>physical damage</font> <font color='#9acd32'>(×%creep_mult% vs creeps)</font> to enemies within %radius% radius and <font color='#7998b5'>stunning</font> them for <font color='#7998b5'>%stun_duration%</font>s.<br><br>Creates a <b>water puddle</b> of %puddle_radius% radius for %puddle_duration%s.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Strong Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_w_t3_Note0": {
+    "ru": "Водный пруд активирует бонусы способности Повелитель прилива.",
+    "en": "The water puddle activates Tide Sentinel bonuses."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_w_t3_radius": {
+    "ru": "РАДИУС УДАРА:",
+    "en": "IMPACT RADIUS:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_w_t3_base_damage": {
+    "ru": "БАЗОВЫЙ УРОН:",
+    "en": "BASE DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_w_t3_ms_damage_pct": {
+    "ru": "%УРОНА ОТ СКОРОСТИ:",
+    "en": "%MOVE SPEED DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_w_t3_stun_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ ОГЛУШЕНИЯ:",
+    "en": "STUN DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_w_t3_puddle_radius": {
+    "ru": "РАДИУС ПРУДА:",
+    "en": "PUDDLE RADIUS:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_w_t3_puddle_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ ПРУДА:",
+    "en": "PUDDLE DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_w_t3_creep_mult": {
+    "ru": "МНОЖИТЕЛЬ ПО КРИПАМ:",
+    "en": "CREEP MULTIPLIER:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_e": {
+    "ru": "Приливная волна",
+    "en": "Tidal Bash"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_e_Description": {
+    "ru": "Каждая <b>%attack_threshold%-я атака</b> <font color='#7998b5'>оглушает</font> цель на <font color='#7998b5'>%stun_duration%</font> сек. и выпускает проходящую на %wave_back_distance% дальше волну радиусом %wave_radius%, наносящую всем задетым врагам %base_damage% + %agi_damage_pct%%% от <font color='#9acd32'>ловкости</font> + <font color='#9acd32'>%ms_damage_pct%%% от скорости передвижения</font> <font color='#e03e2e'>физического урона</font> <font color='#9acd32'>(×%creep_mult% по крипам)</font>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">сильное</span>",
+    "en": "Every <b>%attack_threshold%th attack</b> <font color='#7998b5'>bashes</font> the primary target for <font color='#7998b5'>%stun_duration%</font>s and unleashes a tidal wave <font color='#7d7d7d'>(%wave_radius% radius, %wave_back_distance% trail)</font> dealing %base_damage% + %agi_damage_pct%%% of <font color='#9acd32'>Agility</font> + <font color='#9acd32'>%ms_damage_pct%%% of movement speed</font> as <font color='#e03e2e'>physical damage</font> <font color='#9acd32'>(×%creep_mult% vs creeps)</font>.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Strong Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_e_Note0": {
+    "ru": "Оглушение проходит сквозь невосприимчивость к эффектам. Не срабатывает по постройкам и отключается истощением.",
+    "en": "The bash pierces debuff immunity. Does not trigger against buildings and is disabled by Break."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_e_attack_threshold": {
+    "ru": "АТАК ДО СРАБАТЫВАНИЯ:",
+    "en": "ATTACKS REQUIRED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_e_stun_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ ОГЛУШЕНИЯ:",
+    "en": "BASH DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_e_base_damage": {
+    "ru": "БАЗОВЫЙ УРОН:",
+    "en": "BASE DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_e_agi_damage_pct": {
+    "ru": "%УРОНА ОТ ЛОВКОСТИ:",
+    "en": "%AGILITY DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_e_ms_damage_pct": {
+    "ru": "%УРОНА ОТ СКОРОСТИ:",
+    "en": "%MOVE SPEED DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_e_wave_radius": {
+    "ru": "РАДИУС ВОЛНЫ:",
+    "en": "WAVE RADIUS:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_e_wave_back_distance": {
+    "ru": "ДАЛЬНОСТЬ ВОЛНЫ:",
+    "en": "WAVE DISTANCE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_e_creep_mult": {
+    "ru": "МНОЖИТЕЛЬ ПО КРИПАМ:",
+    "en": "CREEP MULTIPLIER:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_e_t3": {
+    "ru": "Приливная волна",
+    "en": "Tidal Bash"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_e_t3_Description": {
+    "ru": "Каждая <b>%attack_threshold%-я атака</b> <font color='#7998b5'>оглушает</font> цель на <font color='#7998b5'>%stun_duration%</font> сек. и выпускает проходящую на %wave_back_distance% дальше волну радиусом %wave_radius%, наносящую всем задетым врагам %base_damage% + %agi_damage_pct%%% от <font color='#9acd32'>ловкости</font> + <font color='#9acd32'>%ms_damage_pct%%% от скорости передвижения</font> <font color='#e03e2e'>физического урона</font> <font color='#9acd32'>(×%creep_mult% по крипам)</font>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">сильное</span>",
+    "en": "Every <b>%attack_threshold%th attack</b> <font color='#7998b5'>bashes</font> the primary target for <font color='#7998b5'>%stun_duration%</font>s and unleashes a tidal wave <font color='#7d7d7d'>(%wave_radius% radius, %wave_back_distance% trail)</font> dealing %base_damage% + %agi_damage_pct%%% of <font color='#9acd32'>Agility</font> + <font color='#9acd32'>%ms_damage_pct%%% of movement speed</font> as <font color='#e03e2e'>physical damage</font> <font color='#9acd32'>(×%creep_mult% vs creeps)</font>.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Strong Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_e_t3_Note0": {
+    "ru": "Оглушение проходит сквозь невосприимчивость к эффектам. Не срабатывает по постройкам и отключается истощением.",
+    "en": "The bash pierces debuff immunity. Does not trigger against buildings and is disabled by Break."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_e_t3_attack_threshold": {
+    "ru": "АТАК ДО СРАБАТЫВАНИЯ:",
+    "en": "ATTACKS REQUIRED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_e_t3_stun_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ ОГЛУШЕНИЯ:",
+    "en": "BASH DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_e_t3_base_damage": {
+    "ru": "БАЗОВЫЙ УРОН:",
+    "en": "BASE DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_e_t3_agi_damage_pct": {
+    "ru": "%УРОНА ОТ ЛОВКОСТИ:",
+    "en": "%AGILITY DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_e_t3_ms_damage_pct": {
+    "ru": "%УРОНА ОТ СКОРОСТИ:",
+    "en": "%MOVE SPEED DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_e_t3_wave_radius": {
+    "ru": "РАДИУС ВОЛНЫ:",
+    "en": "WAVE RADIUS:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_e_t3_wave_back_distance": {
+    "ru": "ДАЛЬНОСТЬ ВОЛНЫ:",
+    "en": "WAVE DISTANCE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_e_t3_creep_mult": {
+    "ru": "МНОЖИТЕЛЬ ПО КРИПАМ:",
+    "en": "CREEP MULTIPLIER:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_d": {
+    "ru": "Метка прибоя",
+    "en": "Surge Haze"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_d_Description": {
+    "ru": "Накладывает на врага метку на %duration% сек., снижающую его броню на %armor_reduction%, раскрывающую <b>невидимость</b> <font color='#7d7d7d'>(<b>True Sight</b> и обзор)</font> и оставляющую за целью <b>водный след</b>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">обычное</span>",
+    "en": "Marks an enemy for %duration%s, reducing its armor by %armor_reduction%, granting <b>True Sight</b> and vision over it, and leaving a <b>water trail</b> behind the target.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_d_Note0": {
+    "ru": "Водный след активирует бонусы способности Повелитель прилива. Проходит сквозь невосприимчивость к эффектам.",
+    "en": "The water trail activates Tide Sentinel bonuses. Pierces debuff immunity."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_d_armor_reduction": {
+    "ru": "СНИЖЕНИЕ БРОНИ:",
+    "en": "ARMOR REDUCTION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_d_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ:",
+    "en": "DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_d_t3": {
+    "ru": "Метка прибоя",
+    "en": "Surge Haze"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_d_t3_Description": {
+    "ru": "Накладывает на врага метку на %duration% сек., снижающую его броню на %armor_reduction%, раскрывающую <b>невидимость</b> <font color='#7d7d7d'>(<b>True Sight</b> и обзор)</font> и оставляющую за целью <b>водный след</b>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">обычное</span>",
+    "en": "Marks an enemy for %duration%s, reducing its armor by %armor_reduction%, granting <b>True Sight</b> and vision over it, and leaving a <b>water trail</b> behind the target.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_d_t3_Note0": {
+    "ru": "Водный след активирует бонусы способности Повелитель прилива. Проходит сквозь невосприимчивость к эффектам.",
+    "en": "The water trail activates Tide Sentinel bonuses. Pierces debuff immunity."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_d_t3_armor_reduction": {
+    "ru": "СНИЖЕНИЕ БРОНИ:",
+    "en": "ARMOR REDUCTION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_d_t3_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ:",
+    "en": "DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_r": {
+    "ru": "Неудержимый прилив",
+    "en": "Unstoppable Tide"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_r_Description": {
+    "ru": "Окружает героя неудержимым течением на %duration% сек.: он постоянно считается стоящим в <b>воде</b> и получает <font color='#9acd32'>+%bonus_attack_speed%</font> к скорости атаки.<br><br>Каждая %phantom_interval%-я атака вызывает <b>фантомный водный удар</b>, наносящий %phantom_damage_pct%%% от урона атаки и накладывающий эффекты при попадании.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">не развеивается</span>",
+    "en": "Surrounds the hero with an unstoppable current for %duration%s: always counts as standing in <b>water</b> and gains <font color='#9acd32'>+%bonus_attack_speed%</font> attack speed.<br><br>Every %phantom_interval% attack triggers a <b>phantom water strike</b> dealing %phantom_damage_pct%%% attack damage and applying on-hit effects.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Not Dispellable</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_r_Note0": {
+    "ru": "Фантомные водные удары заряжают способность Приливная волна и сами срабатывают сквозь прочие баффы.",
+    "en": "Phantom water strikes advance Tidal Bash stacks and trigger on-hit modifiers."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_r_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ:",
+    "en": "DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_r_bonus_attack_speed": {
+    "ru": "БОНУС СКОРОСТИ АТАКИ:",
+    "en": "BONUS ATTACK SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_r_phantom_interval": {
+    "ru": "АТАК ДО ФАНТОМНОГО УДАРА:",
+    "en": "PHANTOM STRIKE INTERVAL:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_tide_r_phantom_damage_pct": {
+    "ru": "%УРОНА ФАНТОМНОГО УДАРА:",
+    "en": "%PHANTOM STRIKE DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_innate": {
+    "ru": "Источник бездны",
+    "en": "Abyssal Conduit"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_innate_Description": {
+    "ru": "Находясь в <b>воде</b>, герой получает <font color='#9acd32'>+%bonus_ms_pct%%%</font> к скорости передвижения, <font color='#87ceeb'>+%mana_regen%</font> к восстановлению маны и <font color='#87ceeb'>+%spell_amp%%%</font> к урону от заклинаний.",
+    "en": "While standing in <b>water</b>, gains <font color='#9acd32'>+%bonus_ms_pct%%%</font> movement speed, <font color='#87ceeb'>+%mana_regen%</font> mana regeneration, and <font color='#87ceeb'>+%spell_amp%%%</font> spell damage amplification."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_innate_Note0": {
+    "ru": "Эффект отключается истощением.",
+    "en": "Disabled by Break."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_innate_bonus_ms_pct": {
+    "ru": "%БОНУСА К СКОРОСТИ В ВОДЕ:",
+    "en": "%WATER MOVE SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_innate_mana_regen": {
+    "ru": "ВОССТ. МАНЫ В ВОДЕ:",
+    "en": "WATER MANA REGEN:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_innate_spell_amp": {
+    "ru": "%УСИЛЕНИЯ ЗАКЛИНАНИЙ:",
+    "en": "%SPELL AMPLIFICATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_innate_t3": {
+    "ru": "Источник бездны",
+    "en": "Abyssal Conduit"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_innate_t3_Description": {
+    "ru": "Находясь в <b>воде</b>, герой получает <font color='#9acd32'>+%bonus_ms_pct%%%</font> к скорости передвижения, <font color='#87ceeb'>+%mana_regen%</font> к восстановлению маны, <font color='#87ceeb'>+%spell_amp%%%</font> к урону от заклинаний и дополнительный базовый урон от атак в размере <font color='#87ceeb'>%int_to_attack_pct%%% от интеллекта</font>.",
+    "en": "While standing in <b>water</b>, gains <font color='#9acd32'>+%bonus_ms_pct%%%</font> movement speed, <font color='#87ceeb'>+%mana_regen%</font> mana regeneration, <font color='#87ceeb'>+%spell_amp%%%</font> spell damage amplification, and bonus base attack damage equal to <font color='#87ceeb'>%int_to_attack_pct%%% of Intelligence</font>."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_innate_t3_Note0": {
+    "ru": "Эффект отключается истощением.",
+    "en": "Disabled by Break."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_innate_t3_bonus_ms_pct": {
+    "ru": "%БОНУСА К СКОРОСТИ В ВОДЕ:",
+    "en": "%WATER MOVE SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_innate_t3_mana_regen": {
+    "ru": "ВОССТ. МАНЫ В ВОДЕ:",
+    "en": "WATER MANA REGEN:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_innate_t3_spell_amp": {
+    "ru": "%УСИЛЕНИЯ ЗАКЛИНАНИЙ:",
+    "en": "%SPELL AMPLIFICATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_innate_t3_int_to_attack_pct": {
+    "ru": "%ИНТЕЛЛЕКТА В УРОН АТАК:",
+    "en": "%INT TO ATTACK DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_q": {
+    "ru": "Воля бездны",
+    "en": "Abyssal Stride"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_q_Description": {
+    "ru": "Увеличивает скорость передвижения на <font color='#9acd32'>+%bonus_ms_pct%%%</font>, скорость атаки на <font color='#9acd32'>+%bonus_attack_speed%</font> и дарует <b>прохождение сквозь существ</b> на %duration% сек.<br><br>В первые %peak_duration% сек. дарует <font color='#d8ae53'>%peak_status_resist%%%</font> к сопротивлению эффектам, которое затем плавно снижается до <font color='#d8ae53'>%end_status_resist%%%</font> к концу действия.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">обычное</span>",
+    "en": "Increases movement speed by <font color='#9acd32'>+%bonus_ms_pct%%%</font>, attack speed by <font color='#9acd32'>+%bonus_attack_speed%</font>, and grants <b>phased movement</b> for %duration%s.<br><br>Grants <font color='#d8ae53'>%peak_status_resist%%%</font> status resistance for the first %peak_duration%s, then decays linearly to <font color='#d8ae53'>%end_status_resist%%%</font> by the end of the duration.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_q_Note0": {
+    "ru": "Не прерывает текущие команды и поддерживаемые способности.",
+    "en": "Does not interrupt active orders or channeling abilities."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_q_bonus_ms_pct": {
+    "ru": "%БОНУСА К СКОРОСТИ:",
+    "en": "%BONUS MOVE SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_q_bonus_attack_speed": {
+    "ru": "СКОРОСТЬ АТАКИ:",
+    "en": "BONUS ATTACK SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_q_peak_status_resist": {
+    "ru": "%ПИКОВОГО СОПР. ЭФФЕКТАМ:",
+    "en": "%PEAK STATUS RESIST:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_q_peak_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ ПИКА:",
+    "en": "PEAK DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_q_end_status_resist": {
+    "ru": "%КОНЕЧНОГО СОПР. ЭФФЕКТАМ:",
+    "en": "%END STATUS RESIST:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_q_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ:",
+    "en": "DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_q_t3": {
+    "ru": "Воля бездны",
+    "en": "Abyssal Stride"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_q_t3_Description": {
+    "ru": "Увеличивает скорость передвижения на <font color='#9acd32'>+%bonus_ms_pct%%%</font>, скорость атаки на <font color='#9acd32'>+%bonus_attack_speed%</font> и дарует <b>прохождение сквозь существ</b> на %duration% сек.<br><br>В первые %peak_duration% сек. дарует <font color='#d8ae53'>%peak_status_resist%%%</font> к сопротивлению эффектам, которое затем плавно снижается до <font color='#d8ae53'>%end_status_resist%%%</font> к концу действия.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">обычное</span>",
+    "en": "Increases movement speed by <font color='#9acd32'>+%bonus_ms_pct%%%</font>, attack speed by <font color='#9acd32'>+%bonus_attack_speed%</font>, and grants <b>phased movement</b> for %duration%s.<br><br>Grants <font color='#d8ae53'>%peak_status_resist%%%</font> status resistance for the first %peak_duration%s, then decays linearly to <font color='#d8ae53'>%end_status_resist%%%</font> by the end of the duration.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_q_t3_Note0": {
+    "ru": "Не прерывает текущие команды и поддерживаемые способности.",
+    "en": "Does not interrupt active orders or channeling abilities."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_q_t3_bonus_ms_pct": {
+    "ru": "%БОНУСА К СКОРОСТИ:",
+    "en": "%BONUS MOVE SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_q_t3_bonus_attack_speed": {
+    "ru": "СКОРОСТЬ АТАКИ:",
+    "en": "BONUS ATTACK SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_q_t3_peak_status_resist": {
+    "ru": "%ПИКОВОГО СОПР. ЭФФЕКТАМ:",
+    "en": "%PEAK STATUS RESIST:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_q_t3_peak_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ ПИКА:",
+    "en": "PEAK DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_q_t3_end_status_resist": {
+    "ru": "%КОНЕЧНОГО СОПР. ЭФФЕКТАМ:",
+    "en": "%END STATUS RESIST:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_q_t3_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ:",
+    "en": "DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_w": {
+    "ru": "Тайное сокрушение",
+    "en": "Arcane Crush"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_w_Description": {
+    "ru": "Герой бьёт по земле, нанося врагам в радиусе %radius% %base_damage% + %int_damage_pct%%% от <font color='#87ceeb'>интеллекта</font> <font color='#87ceeb'>магического урона</font>, <font color='#7998b5'>оглушая</font> их на <font color='#7998b5'>%stun_duration%</font> сек. и <font color='#7998b5'>замедляя</font> на <font color='#7998b5'>%slow_pct%%%</font> на %slow_duration% сек.<br><br>После удара герой получает +%buff_armor% к броне на %buff_duration% сек., а его атаки дополнительно наносят <font color='#87ceeb'>магический урон</font> в размере %onhit_int_pct%%% от <font color='#87ceeb'>интеллекта</font>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">сильное</span>",
+    "en": "Slams the ground, dealing %base_damage% + %int_damage_pct%%% of <font color='#87ceeb'>Intelligence</font> as <font color='#87ceeb'>magical damage</font> to enemies within %radius% radius, <font color='#7998b5'>stunning</font> them for <font color='#7998b5'>%stun_duration%</font>s and <font color='#7998b5'>slowing</font> them by <font color='#7998b5'>%slow_pct%%%</font> for %slow_duration%s.<br><br>Also grants the caster +%buff_armor% armor and causes attacks to deal <font color='#87ceeb'>%onhit_int_pct%%% of Intelligence</font> as bonus <font color='#87ceeb'>magical damage</font> for %buff_duration%s.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Strong Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_w_Note0": {
+    "ru": "Усиление героя и замедление врагов снимаются обычным развеиванием; оглушение — только сильным.",
+    "en": "The caster buff and enemy slow can be removed by a Basic Dispel, while the stun requires a Strong Dispel."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_w_radius": {
+    "ru": "РАДИУС:",
+    "en": "RADIUS:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_w_base_damage": {
+    "ru": "БАЗОВЫЙ МАГ. УРОН:",
+    "en": "BASE MAGIC DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_w_int_damage_pct": {
+    "ru": "%УРОНА ОТ ИНТЕЛЛЕКТА:",
+    "en": "%INT DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_w_stun_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ ОГЛУШЕНИЯ:",
+    "en": "STUN DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_w_slow_pct": {
+    "ru": "%ЗАМЕДЛЕНИЯ:",
+    "en": "%MOVE SLOW:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_w_buff_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ БАФФА:",
+    "en": "BUFF DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_w_buff_armor": {
+    "ru": "БОНУС БРОНИ:",
+    "en": "BONUS ARMOR:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_w_onhit_int_pct": {
+    "ru": "%ИНТЕЛЛЕКТА ПРИ АТАКЕ:",
+    "en": "%ON-HIT INT DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_w_t3": {
+    "ru": "Тайное сокрушение",
+    "en": "Arcane Crush"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_w_t3_Description": {
+    "ru": "Герой бьёт по земле, нанося врагам в радиусе %radius% %base_damage% + %int_damage_pct%%% от <font color='#87ceeb'>интеллекта</font> <font color='#87ceeb'>магического урона</font>, <font color='#7998b5'>оглушая</font> их на <font color='#7998b5'>%stun_duration%</font> сек. и <font color='#7998b5'>замедляя</font> на <font color='#7998b5'>%slow_pct%%%</font> на %slow_duration% сек.<br><br>После удара герой получает +%buff_armor% к броне на %buff_duration% сек., а его атаки дополнительно наносят <font color='#87ceeb'>магический урон</font> в размере %onhit_int_pct%%% от <font color='#87ceeb'>интеллекта</font>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">сильное</span>",
+    "en": "Slams the ground, dealing %base_damage% + %int_damage_pct%%% of <font color='#87ceeb'>Intelligence</font> as <font color='#87ceeb'>magical damage</font> to enemies within %radius% radius, <font color='#7998b5'>stunning</font> them for <font color='#7998b5'>%stun_duration%</font>s and <font color='#7998b5'>slowing</font> them by <font color='#7998b5'>%slow_pct%%%</font> for %slow_duration%s.<br><br>Also grants the caster +%buff_armor% armor and causes attacks to deal <font color='#87ceeb'>%onhit_int_pct%%% of Intelligence</font> as bonus <font color='#87ceeb'>magical damage</font> for %buff_duration%s.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Strong Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_w_t3_Note0": {
+    "ru": "Усиление героя и замедление врагов снимаются обычным развеиванием; оглушение — только сильным.",
+    "en": "The caster buff and enemy slow can be removed by a Basic Dispel, while the stun requires a Strong Dispel."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_w_t3_radius": {
+    "ru": "РАДИУС:",
+    "en": "RADIUS:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_w_t3_base_damage": {
+    "ru": "БАЗОВЫЙ МАГ. УРОН:",
+    "en": "BASE MAGIC DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_w_t3_int_damage_pct": {
+    "ru": "%УРОНА ОТ ИНТЕЛЛЕКТА:",
+    "en": "%INT DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_w_t3_stun_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ ОГЛУШЕНИЯ:",
+    "en": "STUN DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_w_t3_slow_pct": {
+    "ru": "%ЗАМЕДЛЕНИЯ:",
+    "en": "%MOVE SLOW:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_w_t3_buff_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ БАФФА:",
+    "en": "BUFF DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_w_t3_buff_armor": {
+    "ru": "БОНУС БРОНИ:",
+    "en": "BONUS ARMOR:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_w_t3_onhit_int_pct": {
+    "ru": "%ИНТЕЛЛЕКТА ПРИ АТАКЕ:",
+    "en": "%ON-HIT INT DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_e": {
+    "ru": "Водяная сфера",
+    "en": "Water Ball"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_e_Description": {
+    "ru": "Каждые %interval% сек. автоматически запускает водяной снаряд в ближайшего врага в радиусе %aoe_radius% <font color='#7d7d7d'>(приоритет у героев)</font>.<br><br>Снаряд наносит %base_damage% + %int_damage_pct%%% от <font color='#87ceeb'>интеллекта</font> <font color='#87ceeb'>магического урона</font> и <font color='#7998b5'>замедляет</font> цель на <font color='#7998b5'>%slow_pct%%%</font> на %slow_duration% сек.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">обычное</span>",
+    "en": "Every %interval%s, automatically fires a water bolt at the closest enemy within %aoe_radius% radius <font color='#7d7d7d'>(prioritizing heroes)</font>.<br><br>Deals %base_damage% + %int_damage_pct%%% of <font color='#87ceeb'>Intelligence</font> as <font color='#87ceeb'>magical damage</font> and <font color='#7998b5'>slows</font> the target by <font color='#7998b5'>%slow_pct%%%</font> for %slow_duration%s.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_e_Note0": {
+    "ru": "Отключается истощением. От снаряда можно увернуться.",
+    "en": "Disabled by Break. The projectile can be disjointed."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_e_interval": {
+    "ru": "ИНТЕРВАЛ:",
+    "en": "INTERVAL:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_e_aoe_radius": {
+    "ru": "РАДИУС ПОИСКА:",
+    "en": "SEARCH RADIUS:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_e_base_damage": {
+    "ru": "БАЗОВЫЙ МАГ. УРОН:",
+    "en": "BASE MAGIC DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_e_int_damage_pct": {
+    "ru": "%УРОНА ОТ ИНТЕЛЛЕКТА:",
+    "en": "%INT DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_e_slow_pct": {
+    "ru": "%ЗАМЕДЛЕНИЯ:",
+    "en": "%MOVE SLOW:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_e_slow_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ ЗАМЕДЛЕНИЯ:",
+    "en": "SLOW DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_e_t3": {
+    "ru": "Водяная сфера",
+    "en": "Water Ball"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_e_t3_Description": {
+    "ru": "Каждые %interval% сек. автоматически запускает водяной снаряд в ближайшего врага в радиусе %aoe_radius% <font color='#7d7d7d'>(приоритет у героев)</font>.<br><br>Снаряд наносит %base_damage% + %int_damage_pct%%% от <font color='#87ceeb'>интеллекта</font> <font color='#87ceeb'>магического урона</font> и <font color='#7998b5'>замедляет</font> цель на <font color='#7998b5'>%slow_pct%%%</font> на %slow_duration% сек.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">обычное</span>",
+    "en": "Every %interval%s, automatically fires a water bolt at the closest enemy within %aoe_radius% radius <font color='#7d7d7d'>(prioritizing heroes)</font>.<br><br>Deals %base_damage% + %int_damage_pct%%% of <font color='#87ceeb'>Intelligence</font> as <font color='#87ceeb'>magical damage</font> and <font color='#7998b5'>slows</font> the target by <font color='#7998b5'>%slow_pct%%%</font> for %slow_duration%s.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_e_t3_Note0": {
+    "ru": "Отключается истощением. От снаряда можно увернуться.",
+    "en": "Disabled by Break. The projectile can be disjointed."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_e_t3_interval": {
+    "ru": "ИНТЕРВАЛ:",
+    "en": "INTERVAL:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_e_t3_aoe_radius": {
+    "ru": "РАДИУС ПОИСКА:",
+    "en": "SEARCH RADIUS:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_e_t3_base_damage": {
+    "ru": "БАЗОВЫЙ МАГ. УРОН:",
+    "en": "BASE MAGIC DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_e_t3_int_damage_pct": {
+    "ru": "%УРОНА ОТ ИНТЕЛЛЕКТА:",
+    "en": "%INT DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_e_t3_slow_pct": {
+    "ru": "%ЗАМЕДЛЕНИЯ:",
+    "en": "%MOVE SLOW:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_e_t3_slow_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ ЗАМЕДЛЕНИЯ:",
+    "en": "SLOW DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_d": {
+    "ru": "Метка смерти",
+    "en": "Death Mark"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_d_Description": {
+    "ru": "Накладывает метку на всех врагов в радиусе %aoe_radius% от выбранной точки на %duration% сек., увеличивая весь получаемый ими урон на <font color='#d8ae53'>%incoming_dmg_amp%%%</font>, раскрывая <b>невидимость</b> <font color='#7d7d7d'>(<b>True Sight</b> и обзор)</font> и оставляя за целями <b>водный след</b>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">обычное</span>",
+    "en": "Marks all enemies within %aoe_radius% radius of the target point for %duration%s, amplifying all incoming damage they take by <font color='#d8ae53'>%incoming_dmg_amp%%%</font>, granting <b>True Sight</b> and vision, and leaving a <b>water trail</b> behind them.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_d_Note0": {
+    "ru": "Водный след активирует бонусы способности Источник бездны. Проходит сквозь невосприимчивость к эффектам.",
+    "en": "The water trail activates Abyssal Conduit bonuses. Pierces debuff immunity."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_d_aoe_radius": {
+    "ru": "РАДИУС:",
+    "en": "RADIUS:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_d_incoming_dmg_amp": {
+    "ru": "%УСИЛЕНИЯ ВХОД. УРОНА:",
+    "en": "%INCOMING DAMAGE AMP:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_d_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ:",
+    "en": "DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_d_t3": {
+    "ru": "Метка смерти",
+    "en": "Death Mark"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_d_t3_Description": {
+    "ru": "Накладывает метку на всех врагов в радиусе %aoe_radius% от выбранной точки на %duration% сек., увеличивая весь получаемый ими урон на <font color='#d8ae53'>%incoming_dmg_amp%%%</font>, раскрывая <b>невидимость</b> <font color='#7d7d7d'>(<b>True Sight</b> и обзор)</font> и оставляя за целями <b>водный след</b>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">обычное</span>",
+    "en": "Marks all enemies within %aoe_radius% radius of the target point for %duration%s, amplifying all incoming damage they take by <font color='#d8ae53'>%incoming_dmg_amp%%%</font>, granting <b>True Sight</b> and vision, and leaving a <b>water trail</b> behind them.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_d_t3_Note0": {
+    "ru": "Водный след активирует бонусы способности Источник бездны. Проходит сквозь невосприимчивость к эффектам.",
+    "en": "The water trail activates Abyssal Conduit bonuses. Pierces debuff immunity."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_d_t3_aoe_radius": {
+    "ru": "РАДИУС:",
+    "en": "RADIUS:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_d_t3_incoming_dmg_amp": {
+    "ru": "%УСИЛЕНИЯ ВХОД. УРОНА:",
+    "en": "%INCOMING DAMAGE AMP:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_d_t3_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ:",
+    "en": "DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_d_t4": {
+    "ru": "Метка смерти",
+    "en": "Death Mark"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_d_t4_Description": {
+    "ru": "Накладывает метку на всех врагов в радиусе %aoe_radius% от выбранной точки на %duration% сек., увеличивая весь получаемый ими урон на <font color='#d8ae53'>%incoming_dmg_amp%%%</font>, раскрывая <b>невидимость</b> <font color='#7d7d7d'>(<b>True Sight</b> и обзор)</font> и оставляя за целями <b>водный след</b>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">обычное</span>",
+    "en": "Marks all enemies within %aoe_radius% radius of the target point for %duration%s, amplifying all incoming damage they take by <font color='#d8ae53'>%incoming_dmg_amp%%%</font>, granting <b>True Sight</b> and vision, and leaving a <b>water trail</b> behind them.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_d_t4_Note0": {
+    "ru": "Водный след активирует бонусы способности Источник бездны. Проходит сквозь невосприимчивость к эффектам.",
+    "en": "The water trail activates Abyssal Conduit bonuses. Pierces debuff immunity."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_d_t4_aoe_radius": {
+    "ru": "РАДИУС:",
+    "en": "RADIUS:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_d_t4_incoming_dmg_amp": {
+    "ru": "%УСИЛЕНИЯ ВХОД. УРОНА:",
+    "en": "%INCOMING DAMAGE AMP:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_d_t4_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ:",
+    "en": "DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_r": {
+    "ru": "Перегрузка глубин",
+    "en": "Abyssal Overload"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_r_Description": {
+    "ru": "Погружает героя в силу глубин на %duration% сек.: он постоянно считается стоящим в <b>воде</b>, получает <font color='#87ceeb'>+%bonus_int% к интеллекту</font> и <font color='#9acd32'>%spell_lifesteal%%%</font> вампиризма от способностей.<br><br>На время действия <b>Водяная сфера</b> поражает до %water_ball_count% целей в увеличенном радиусе %water_ball_radius%.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">не развеивается</span>",
+    "en": "Overloads the caster with abyssal energy for %duration%s: always counts as standing in <b>water</b>, grants <font color='#87ceeb'>+%bonus_int% Intelligence</font>, and provides <font color='#9acd32'>%spell_lifesteal%%%</font> spell lifesteal.<br><br>While active, <b>Water Ball</b> strikes up to %water_ball_count% targets within an expanded %water_ball_radius% radius.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Not Dispellable</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_r_Note0": {
+    "ru": "Вампиризм не срабатывает от отражённого урона.",
+    "en": "Spell lifesteal does not trigger on reflected damage."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_r_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ:",
+    "en": "DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_r_bonus_int": {
+    "ru": "БОНУС ИНТЕЛЛЕКТА:",
+    "en": "BONUS INTELLIGENCE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_r_spell_lifesteal": {
+    "ru": "%ВАМПИРИЗМА ЗАКЛИНАНИЙ:",
+    "en": "%SPELL LIFESTEAL:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_r_water_ball_radius": {
+    "ru": "РАДИУС СФЕРЫ:",
+    "en": "WATER BALL RADIUS:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_exec_r_water_ball_count": {
+    "ru": "ЦЕЛЕЙ СФЕРЫ:",
+    "en": "WATER BALL TARGETS:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_innate": {
+    "ru": "Оплот глубин",
+    "en": "Abyssal Bastion"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_innate_Description": {
+    "ru": "Пассивно дарует <font color='#d8ae53'>%slow_knockback_resist%%%</font> сопротивления замедлениям и эффектам отталкивания.<br><br>Находясь в <b>воде</b>, герой дополнительно получает <font color='#9acd32'>+%bonus_ms_pct%%%</font> к скорости передвижения, <font color='#9acd32'>+%hp_regen%</font> к восстановлению здоровья и +%bonus_armor% к броне.",
+    "en": "Passively grants <font color='#d8ae53'>%slow_knockback_resist%%%</font> slow and knockback resistance.<br><br>While standing in <b>water</b>, also gains <font color='#9acd32'>+%bonus_ms_pct%%%</font> movement speed, <font color='#9acd32'>+%hp_regen%</font> health regeneration, and +%bonus_armor% armor."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_innate_Note0": {
+    "ru": "Все эффекты отключаются истощением.",
+    "en": "All effects are disabled by Break."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_innate_slow_knockback_resist": {
+    "ru": "%СОПР. ЗАМЕДЛЕНИЮ И ОТТАЛК.:",
+    "en": "%SLOW/KNOCKBACK RESIST:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_innate_bonus_ms_pct": {
+    "ru": "%БОНУСА К СКОРОСТИ В ВОДЕ:",
+    "en": "%WATER MOVE SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_innate_hp_regen": {
+    "ru": "ВОССТ. ЗДОРОВЬЯ В ВОДЕ:",
+    "en": "WATER HP REGEN:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_innate_bonus_armor": {
+    "ru": "БОНУС БРОНИ В ВОДЕ:",
+    "en": "WATER BONUS ARMOR:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_innate_t3": {
+    "ru": "Оплот глубин",
+    "en": "Abyssal Bastion"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_innate_t3_Description": {
+    "ru": "Пассивно дарует <font color='#d8ae53'>%slow_knockback_resist%%%</font> сопротивления замедлениям и эффектам отталкивания.<br><br>Находясь в <b>воде</b>, герой дополнительно получает <font color='#9acd32'>+%bonus_ms_pct%%%</font> к скорости передвижения, <font color='#9acd32'>+%hp_regen%</font> к восстановлению здоровья и +%bonus_armor% к броне.",
+    "en": "Passively grants <font color='#d8ae53'>%slow_knockback_resist%%%</font> slow and knockback resistance.<br><br>While standing in <b>water</b>, also gains <font color='#9acd32'>+%bonus_ms_pct%%%</font> movement speed, <font color='#9acd32'>+%hp_regen%</font> health regeneration, and +%bonus_armor% armor."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_innate_t3_Note0": {
+    "ru": "Все эффекты отключаются истощением.",
+    "en": "All effects are disabled by Break."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_innate_t3_slow_knockback_resist": {
+    "ru": "%СОПР. ЗАМЕДЛЕНИЮ И ОТТАЛК.:",
+    "en": "%SLOW/KNOCKBACK RESIST:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_innate_t3_bonus_ms_pct": {
+    "ru": "%БОНУСА К СКОРОСТИ В ВОДЕ:",
+    "en": "%WATER MOVE SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_innate_t3_hp_regen": {
+    "ru": "ВОССТ. ЗДОРОВЬЯ В ВОДЕ:",
+    "en": "WATER HP REGEN:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_innate_t3_bonus_armor": {
+    "ru": "БОНУС БРОНИ В ВОДЕ:",
+    "en": "WATER BONUS ARMOR:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_q": {
+    "ru": "Натиск архонта",
+    "en": "Paragon Surge"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_q_Description": {
+    "ru": "Увеличивает скорость передвижения на <font color='#9acd32'>+%bonus_ms_pct%%%</font> и дарует <b>прохождение сквозь существ</b> на %duration% сек.<br><br>Каждая атака наносит дополнительный урон в размере <font color='#d8ae53'>%all_stats_onhit_pct%%% от суммы всех атрибутов</font> <font color='#7d7d7d'>(поровну <font color='#e03e2e'>физическим</font> и <font color='#87ceeb'>магическим</font> уроном)</font>. Удары по целям под меткой <b>Печати бездны</b> похищают по %stat_steal% ед. каждого атрибута на %steal_duration% сек.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">обычное</span>",
+    "en": "Increases movement speed by <font color='#9acd32'>+%bonus_ms_pct%%%</font> and grants <b>phased movement</b> for %duration%s.<br><br>Attacks deal bonus damage equal to <font color='#d8ae53'>%all_stats_onhit_pct%%% of all attributes combined</font> <font color='#7d7d7d'>(split evenly between <font color='#e03e2e'>physical</font> and <font color='#87ceeb'>magical</font>)</font>. Hitting enemies affected by <b>Abyssal Seal</b> steals %stat_steal% of each attribute for %steal_duration%s.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_q_Note0": {
+    "ru": "Эффект похищения атрибутов суммируется и не снимается обычным развеиванием.",
+    "en": "Attribute steal stacks and cannot be removed by a Basic Dispel."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_q_bonus_ms_pct": {
+    "ru": "%БОНУСА К СКОРОСТИ:",
+    "en": "%BONUS MOVE SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_q_all_stats_onhit_pct": {
+    "ru": "%ВСЕХ АТРИБУТОВ ПРИ АТАКЕ:",
+    "en": "%ALL STATS ON-HIT DMG:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_q_stat_steal": {
+    "ru": "КРАЖА КАЖДОГО АТРИБУТА:",
+    "en": "ALL STATS STOLEN:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_q_steal_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ КРАЖИ:",
+    "en": "STEAL DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_q_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ:",
+    "en": "DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_q_t3": {
+    "ru": "Натиск архонта",
+    "en": "Paragon Surge"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_q_t3_Description": {
+    "ru": "Увеличивает скорость передвижения на <font color='#9acd32'>+%bonus_ms_pct%%%</font> и дарует <b>прохождение сквозь существ</b> на %duration% сек.<br><br>Каждая атака наносит дополнительный урон в размере <font color='#d8ae53'>%all_stats_onhit_pct%%% от суммы всех атрибутов</font> <font color='#7d7d7d'>(поровну <font color='#e03e2e'>физическим</font> и <font color='#87ceeb'>магическим</font> уроном)</font>. Удары по целям под меткой <b>Печати бездны</b> похищают по %stat_steal% ед. каждого атрибута на %steal_duration% сек.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">обычное</span>",
+    "en": "Increases movement speed by <font color='#9acd32'>+%bonus_ms_pct%%%</font> and grants <b>phased movement</b> for %duration%s.<br><br>Attacks deal bonus damage equal to <font color='#d8ae53'>%all_stats_onhit_pct%%% of all attributes combined</font> <font color='#7d7d7d'>(split evenly between <font color='#e03e2e'>physical</font> and <font color='#87ceeb'>magical</font>)</font>. Hitting enemies affected by <b>Abyssal Seal</b> steals %stat_steal% of each attribute for %steal_duration%s.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_q_t3_Note0": {
+    "ru": "Эффект похищения атрибутов суммируется и не снимается обычным развеиванием.",
+    "en": "Attribute steal stacks and cannot be removed by a Basic Dispel."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_q_t3_bonus_ms_pct": {
+    "ru": "%БОНУСА К СКОРОСТИ:",
+    "en": "%BONUS MOVE SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_q_t3_all_stats_onhit_pct": {
+    "ru": "%ВСЕХ АТРИБУТОВ ПРИ АТАКЕ:",
+    "en": "%ALL STATS ON-HIT DMG:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_q_t3_stat_steal": {
+    "ru": "КРАЖА КАЖДОГО АТРИБУТА:",
+    "en": "ALL STATS STOLEN:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_q_t3_steal_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ КРАЖИ:",
+    "en": "STEAL DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_q_t3_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ:",
+    "en": "DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_w": {
+    "ru": "Сокрушение стихий",
+    "en": "Elemental Crush"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_w_Description": {
+    "ru": "Герой бьёт по земле, нанося врагам в радиусе %radius% <font color='#e03e2e'>%phys_damage% физического урона</font> и <font color='#d8ae53'>%all_stats_magic_pct%%% от суммы всех атрибутов</font> <font color='#87ceeb'>магического урона</font>, а также <font color='#7998b5'>оглушая</font> их на <font color='#7998b5'>%stun_duration%</font> сек.<br><br>Накладывает на всех задетых врагов метку <b>Печати бездны</b>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">сильное</span>",
+    "en": "Slams the ground, dealing <font color='#e03e2e'>%phys_damage% physical damage</font> plus <font color='#d8ae53'>%all_stats_magic_pct%%% of all attributes combined</font> as <font color='#87ceeb'>magical damage</font> to enemies within %radius% radius and <font color='#7998b5'>stunning</font> them for <font color='#7998b5'>%stun_duration%</font>s.<br><br>Applies <b>Abyssal Seal</b> to all enemies hit.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Strong Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_w_Note0": {
+    "ru": "Метка накладывается только при изученной способности Печать бездны.",
+    "en": "Abyssal Seal is applied only if Abyssal Seal has been learned."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_w_radius": {
+    "ru": "РАДИУС:",
+    "en": "RADIUS:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_w_phys_damage": {
+    "ru": "ФИЗИЧЕСКИЙ УРОН:",
+    "en": "PHYSICAL DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_w_all_stats_magic_pct": {
+    "ru": "%ВСЕХ АТРИБУТОВ В МАГ. УРОН:",
+    "en": "%ALL STATS MAGIC DMG:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_w_stun_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ ОГЛУШЕНИЯ:",
+    "en": "STUN DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_w_t3": {
+    "ru": "Сокрушение стихий",
+    "en": "Elemental Crush"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_w_t3_Description": {
+    "ru": "Герой бьёт по земле, нанося врагам в радиусе %radius% <font color='#e03e2e'>%phys_damage% физического урона</font> и <font color='#d8ae53'>%all_stats_magic_pct%%% от суммы всех атрибутов</font> <font color='#87ceeb'>магического урона</font>, а также <font color='#7998b5'>оглушая</font> их на <font color='#7998b5'>%stun_duration%</font> сек.<br><br>Накладывает на всех задетых врагов метку <b>Печати бездны</b>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">сильное</span>",
+    "en": "Slams the ground, dealing <font color='#e03e2e'>%phys_damage% physical damage</font> plus <font color='#d8ae53'>%all_stats_magic_pct%%% of all attributes combined</font> as <font color='#87ceeb'>magical damage</font> to enemies within %radius% radius and <font color='#7998b5'>stunning</font> them for <font color='#7998b5'>%stun_duration%</font>s.<br><br>Applies <b>Abyssal Seal</b> to all enemies hit.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Strong Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_w_t3_Note0": {
+    "ru": "Метка накладывается только при изученной способности Печать бездны.",
+    "en": "Abyssal Seal is applied only if Abyssal Seal has been learned."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_w_t3_radius": {
+    "ru": "РАДИУС:",
+    "en": "RADIUS:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_w_t3_phys_damage": {
+    "ru": "ФИЗИЧЕСКИЙ УРОН:",
+    "en": "PHYSICAL DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_w_t3_all_stats_magic_pct": {
+    "ru": "%ВСЕХ АТРИБУТОВ В МАГ. УРОН:",
+    "en": "%ALL STATS MAGIC DMG:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_w_t3_stun_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ ОГЛУШЕНИЯ:",
+    "en": "STUN DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_e": {
+    "ru": "Удар равновесия",
+    "en": "Equilibrium Bash"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_e_Description": {
+    "ru": "Каждая <b>%attack_threshold%-я атака</b> <font color='#7998b5'>оглушает</font> цель на <font color='#7998b5'>%stun_duration%</font> сек. и наносит %base_damage% + <font color='#d8ae53'>%all_stats_dmg_pct%%% от суммы всех атрибутов</font> дополнительного урона <font color='#7d7d7d'>(поровну <font color='#e03e2e'>физического</font> и <font color='#87ceeb'>магического</font>)</font>.<br><br>Удар испускает волну радиусом %wave_radius%, накладывающую на врагов метку <b>Печати бездны</b> и <font color='#9acd32'>лечащую</font> героя на <font color='#d8ae53'>%heal_all_stats_pct%%% от суммы всех атрибутов</font> за каждого помеченного вражеского героя.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">сильное</span>",
+    "en": "Every <b>%attack_threshold%th attack</b> <font color='#7998b5'>bashes</font> the target for <font color='#7998b5'>%stun_duration%</font>s and deals %base_damage% + <font color='#d8ae53'>%all_stats_dmg_pct%%% of all attributes combined</font> bonus damage <font color='#7d7d7d'>(split evenly between <font color='#e03e2e'>physical</font> and <font color='#87ceeb'>magical</font>)</font>.<br><br>Emits a %wave_radius%-radius shockwave that applies <b>Abyssal Seal</b> and <font color='#9acd32'>heals</font> the hero for <font color='#d8ae53'>%heal_all_stats_pct%%% of all attributes combined</font> per marked enemy hero in range.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Strong Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_e_Note0": {
+    "ru": "Оглушение проходит сквозь невосприимчивость к эффектам. Не срабатывает по постройкам и отключается истощением.",
+    "en": "The bash pierces debuff immunity. Does not trigger against buildings and is disabled by Break."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_e_attack_threshold": {
+    "ru": "АТАК ДО СРАБАТЫВАНИЯ:",
+    "en": "ATTACKS REQUIRED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_e_stun_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ ОГЛУШЕНИЯ:",
+    "en": "BASH DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_e_base_damage": {
+    "ru": "БАЗОВЫЙ УРОН:",
+    "en": "BASE DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_e_all_stats_dmg_pct": {
+    "ru": "%ВСЕХ АТРИБУТОВ В УРОН:",
+    "en": "%ALL STATS DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_e_wave_radius": {
+    "ru": "РАДИУС ВОЛНЫ:",
+    "en": "WAVE RADIUS:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_e_heal_all_stats_pct": {
+    "ru": "%ВСЕХ АТРИБУТОВ В ЛЕЧЕНИЕ:",
+    "en": "%ALL STATS HEAL:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_e_t3": {
+    "ru": "Удар равновесия",
+    "en": "Equilibrium Bash"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_e_t3_Description": {
+    "ru": "Каждая <b>%attack_threshold%-я атака</b> <font color='#7998b5'>оглушает</font> цель на <font color='#7998b5'>%stun_duration%</font> сек. и наносит %base_damage% + <font color='#d8ae53'>%all_stats_dmg_pct%%% от суммы всех атрибутов</font> дополнительного урона <font color='#7d7d7d'>(поровну <font color='#e03e2e'>физического</font> и <font color='#87ceeb'>магического</font>)</font>.<br><br>Удар испускает волну радиусом %wave_radius%, накладывающую на врагов метку <b>Печати бездны</b> и <font color='#9acd32'>лечащую</font> героя на <font color='#d8ae53'>%heal_all_stats_pct%%% от суммы всех атрибутов</font> за каждого помеченного вражеского героя.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">сильное</span>",
+    "en": "Every <b>%attack_threshold%th attack</b> <font color='#7998b5'>bashes</font> the target for <font color='#7998b5'>%stun_duration%</font>s and deals %base_damage% + <font color='#d8ae53'>%all_stats_dmg_pct%%% of all attributes combined</font> bonus damage <font color='#7d7d7d'>(split evenly between <font color='#e03e2e'>physical</font> and <font color='#87ceeb'>magical</font>)</font>.<br><br>Emits a %wave_radius%-radius shockwave that applies <b>Abyssal Seal</b> and <font color='#9acd32'>heals</font> the hero for <font color='#d8ae53'>%heal_all_stats_pct%%% of all attributes combined</font> per marked enemy hero in range.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Strong Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_e_t3_Note0": {
+    "ru": "Оглушение проходит сквозь невосприимчивость к эффектам. Не срабатывает по постройкам и отключается истощением.",
+    "en": "The bash pierces debuff immunity. Does not trigger against buildings and is disabled by Break."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_e_t3_attack_threshold": {
+    "ru": "АТАК ДО СРАБАТЫВАНИЯ:",
+    "en": "ATTACKS REQUIRED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_e_t3_stun_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ ОГЛУШЕНИЯ:",
+    "en": "BASH DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_e_t3_base_damage": {
+    "ru": "БАЗОВЫЙ УРОН:",
+    "en": "BASE DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_e_t3_all_stats_dmg_pct": {
+    "ru": "%ВСЕХ АТРИБУТОВ В УРОН:",
+    "en": "%ALL STATS DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_e_t3_wave_radius": {
+    "ru": "РАДИУС ВОЛНЫ:",
+    "en": "WAVE RADIUS:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_e_t3_heal_all_stats_pct": {
+    "ru": "%ВСЕХ АТРИБУТОВ В ЛЕЧЕНИЕ:",
+    "en": "%ALL STATS HEAL:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_d": {
+    "ru": "Печать бездны",
+    "en": "Abyssal Seal"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_d_Description": {
+    "ru": "Пассивно увеличивает броню и <font color='#87ceeb'>сопротивление магии</font> героя на <font color='#d8ae53'>%all_stats_defense_pct%%% от суммы всех атрибутов</font>.<br><br>Способности <b>Сокрушение стихий</b> и <b>Удар равновесия</b> накладывают на врагов метку на %mark_duration% сек., снижая их броню на %armor_reduction%, раскрывая <b>невидимость</b> <font color='#7d7d7d'>(<b>True Sight</b> и обзор)</font> и оставляя за целями <b>водный след</b>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">обычное</span>",
+    "en": "Passively increases armor and <font color='#87ceeb'>Magic Resistance</font> by <font color='#d8ae53'>%all_stats_defense_pct%%% of all attributes combined</font>.<br><br><b>Elemental Crush</b> and <b>Equilibrium Bash</b> mark enemies for %mark_duration%s, reducing their armor by %armor_reduction%, granting <b>True Sight</b> and vision, and leaving a <b>water trail</b> behind them.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_d_Note0": {
+    "ru": "Бонус защиты отключается истощением. Метка проходит сквозь невосприимчивость к эффектам.",
+    "en": "The passive defense bonus is disabled by Break. The mark pierces debuff immunity."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_d_armor_reduction": {
+    "ru": "СНИЖЕНИЕ БРОНИ:",
+    "en": "ARMOR REDUCTION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_d_mark_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ МЕТКИ:",
+    "en": "MARK DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_d_all_stats_defense_pct": {
+    "ru": "%ВСЕХ АТРИБУТОВ В ЗАЩИТУ:",
+    "en": "%ALL STATS TO DEFENSE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_d_t3": {
+    "ru": "Печать бездны",
+    "en": "Abyssal Seal"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_d_t3_Description": {
+    "ru": "Пассивно увеличивает броню и <font color='#87ceeb'>сопротивление магии</font> героя на <font color='#d8ae53'>%all_stats_defense_pct%%% от суммы всех атрибутов</font>.<br><br>Способности <b>Сокрушение стихий</b> и <b>Удар равновесия</b> накладывают на врагов метку на %mark_duration% сек., снижая их броню на %armor_reduction%, раскрывая <b>невидимость</b> <font color='#7d7d7d'>(<b>True Sight</b> и обзор)</font> и оставляя за целями <b>водный след</b>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">обычное</span>",
+    "en": "Passively increases armor and <font color='#87ceeb'>Magic Resistance</font> by <font color='#d8ae53'>%all_stats_defense_pct%%% of all attributes combined</font>.<br><br><b>Elemental Crush</b> and <b>Equilibrium Bash</b> mark enemies for %mark_duration%s, reducing their armor by %armor_reduction%, granting <b>True Sight</b> and vision, and leaving a <b>water trail</b> behind them.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_d_t3_Note0": {
+    "ru": "Бонус защиты отключается истощением. Метка проходит сквозь невосприимчивость к эффектам.",
+    "en": "The passive defense bonus is disabled by Break. The mark pierces debuff immunity."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_d_t3_armor_reduction": {
+    "ru": "СНИЖЕНИЕ БРОНИ:",
+    "en": "ARMOR REDUCTION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_d_t3_mark_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ МЕТКИ:",
+    "en": "MARK DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_d_t3_all_stats_defense_pct": {
+    "ru": "%ВСЕХ АТРИБУТОВ В ЗАЩИТУ:",
+    "en": "%ALL STATS TO DEFENSE:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_r": {
+    "ru": "Апофеоз глубин",
+    "en": "Abyssal Apotheosis"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_r_Description": {
+    "ru": "Пробуждает истинную мощь глубин на %duration% сек.: герой постоянно считается стоящим в <b>воде</b>, получает <font color='#9acd32'>+%bonus_attack_speed%</font> к скорости атаки, а сопротивление замедлениям и принудительному перемещению повышается до <font color='#d8ae53'>%resist_override%%%</font>.<br><br>Все атаки <font color='#7998b5'>замедляют</font> врагов на <font color='#7998b5'>%attack_slow_pct%%%</font> на %attack_slow_duration% сек., а дополнительный урон способности <b>Удар равновесия</b> становится <font color='#d8ae53'>чистым уроном</font>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">не развеивается</span>",
+    "en": "Awakens true abyssal supremacy for %duration%s: always counts as standing in <b>water</b>, grants <font color='#9acd32'>+%bonus_attack_speed%</font> attack speed, and raises slow and forced-movement resistance to <font color='#d8ae53'>%resist_override%%%</font>.<br><br>All attacks <font color='#7998b5'>slow</font> enemies by <font color='#7998b5'>%attack_slow_pct%%%</font> for %attack_slow_duration%s, and <b>Equilibrium Bash</b> bonus damage becomes <font color='#d8ae53'>Pure damage</font>.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Not Dispellable</span>"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_r_Note0": {
+    "ru": "Замедление от атак можно снять обычным развеиванием, но само усиление развеять нельзя.",
+    "en": "The attack slow can be removed by a Basic Dispel, while the transformation itself cannot be dispelled."
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_r_duration": {
+    "ru": "ДЛИТЕЛЬНОСТЬ:",
+    "en": "DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_r_bonus_attack_speed": {
+    "ru": "БОНУС СКОРОСТИ АТАКИ:",
+    "en": "BONUS ATTACK SPEED:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_r_attack_slow_pct": {
+    "ru": "%ЗАМЕДЛЕНИЯ ОТ АТАК:",
+    "en": "%ATTACK MOVE SLOW:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_r_attack_slow_duration": {
+    "ru": "ДЛИТ. ЗАМЕДЛЕНИЯ:",
+    "en": "SLOW DURATION:"
+  },
+  "DOTA_Tooltip_ability_evo_slardar_paragon_r_resist_override": {
+    "ru": "%СОПР. ЗАМЕДЛ. И СДВИГУ:",
+    "en": "%SLOW/KNOCKBACK IMMUNITY:"
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_mark": {
+    "ru": "Метка глубин",
+    "en": "Abyssal Mark"
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_mark_Description": {
+    "ru": "Броня снижена или входящий урон увеличен; цель раскрыта эффектом <b>True Sight</b> и оставляет за собой <b>водный след</b>.",
+    "en": "Armor reduced or incoming damage amplified; reveals the target with <b>True Sight</b> and leaves a <b>water trail</b>."
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_puddle_slow": {
+    "ru": "Вязкая лужа",
+    "en": "Slime Puddle"
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_puddle_slow_Description": {
+    "ru": "Скорость передвижения изменена на <font color='#7998b5'>%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>.",
+    "en": "Movement speed modified by <font color='#7998b5'>%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>."
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_t1_innate_buff": {
+    "ru": "Страж глубин",
+    "en": "Seaborn Sentinel"
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_t1_innate_buff_Description": {
+    "ru": "Находится в воде: скорость передвижения <font color='#9acd32'>+%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>, восстановление здоровья <font color='#9acd32'>+%fMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%</font>, броня +%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%.",
+    "en": "Standing in water: movement speed <font color='#9acd32'>+%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>, health regeneration <font color='#9acd32'>+%fMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%</font>, armor +%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%."
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_t1_q_buff": {
+    "ru": "Рывок глубин",
+    "en": "Guardian Sprint"
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_t1_q_buff_Description": {
+    "ru": "Скорость передвижения увеличена на <font color='#9acd32'>+%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>; герой проходит сквозь существ.",
+    "en": "Movement speed increased by <font color='#9acd32'>+%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font> with <b>phased movement</b>."
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_t1_w_slow": {
+    "ru": "Сокрушение",
+    "en": "Slithereen Crush"
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_t1_w_slow_Description": {
+    "ru": "Скорость передвижения изменена на <font color='#7998b5'>%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>.",
+    "en": "Movement speed modified by <font color='#7998b5'>%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>."
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_t1_e_passive": {
+    "ru": "Глубокий удар",
+    "en": "Bash of the Deep"
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_t1_e_passive_Description": {
+    "ru": "Счётчик атак способности <b>Глубокий удар</b>. На 4-й атаке цель будет <font color='#7998b5'>оглушена</font> и получит дополнительный <font color='#e03e2e'>физический урон</font>.",
+    "en": "Attack counter for <b>Bash of the Deep</b>. The 4th attack will <font color='#7998b5'>bash</font> the target and deal bonus <font color='#e03e2e'>physical damage</font>."
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_slug_innate_buff": {
+    "ru": "Слизистый покров",
+    "en": "Slime Sentinel"
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_slug_innate_buff_Description": {
+    "ru": "Находится в воде или слизи: восстановление макс. здоровья <font color='#9acd32'>+%fMODIFIER_PROPERTY_HEALTH_REGEN_PERCENTAGE%%%</font>, скорость передвижения <font color='#9acd32'>+%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>, броня +%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%, сопротивление эффектам <font color='#d8ae53'>+%dMODIFIER_PROPERTY_STATUS_RESISTANCE_STACKING%%%</font>.",
+    "en": "In water or slime: max HP regen <font color='#9acd32'>+%fMODIFIER_PROPERTY_HEALTH_REGEN_PERCENTAGE%%%</font>, movement speed <font color='#9acd32'>+%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>, armor +%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%, status resistance <font color='#d8ae53'>+%dMODIFIER_PROPERTY_STATUS_RESISTANCE_STACKING%%%</font>."
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_slug_q_buff": {
+    "ru": "Скольжение",
+    "en": "Slug Glide"
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_slug_q_buff_Description": {
+    "ru": "Скорость передвижения <font color='#9acd32'>+%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>, скорость атаки <font color='#9acd32'>+%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%</font>; герой проходит сквозь существ.",
+    "en": "Movement speed <font color='#9acd32'>+%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>, attack speed <font color='#9acd32'>+%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%</font>, and <b>phased movement</b>."
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_slug_e_passive": {
+    "ru": "Парализующая слизь",
+    "en": "Paralyzing Slime"
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_slug_e_passive_Description": {
+    "ru": "Счётчик атак способности <b>Парализующая слизь</b>. 4-я атака покроет цель вязкой слизью с <font color='#7998b5'>параличом</font> и периодическим <font color='#e03e2e'>физическим уроном</font>.",
+    "en": "Attack counter for <b>Paralyzing Slime</b>. The 4th attack coats the target in toxic slime, <font color='#7998b5'>paralyzing</font> it and dealing <font color='#e03e2e'>physical damage</font> over time."
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_slug_e_debuff": {
+    "ru": "Парализующая слизь",
+    "en": "Paralyzing Slime"
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_slug_e_debuff_Description": {
+    "ru": "Покрыт вязкой слизью: получает периодический <font color='#e03e2e'>физический урон</font>, скорость передвижения <font color='#7998b5'>%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>, скорость атаки %dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%.",
+    "en": "Coated in toxic slime: taking <font color='#e03e2e'>physical damage</font> over time, movement speed <font color='#7998b5'>%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>, attack speed %dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%."
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_tide_innate_buff": {
+    "ru": "Повелитель прилива",
+    "en": "Tide Sentinel"
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_tide_innate_buff_Description": {
+    "ru": "Находится в воде: скорость передвижения <font color='#9acd32'>+%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font> <font color='#7d7d7d'>(лимит %dMODIFIER_PROPERTY_MOVESPEED_LIMIT%)</font>, восстановление здоровья <font color='#9acd32'>+%fMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%</font>, броня +%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%, скорость атаки <font color='#9acd32'>+%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%</font>, уклонение <font color='#9acd32'>+%dMODIFIER_PROPERTY_EVASION_CONSTANT%%%</font>.",
+    "en": "Standing in water: movement speed <font color='#9acd32'>+%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font> <font color='#7d7d7d'>(cap %dMODIFIER_PROPERTY_MOVESPEED_LIMIT%)</font>, health regeneration <font color='#9acd32'>+%fMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%</font>, armor +%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%, attack speed <font color='#9acd32'>+%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%</font>, evasion <font color='#9acd32'>+%dMODIFIER_PROPERTY_EVASION_CONSTANT%%%</font>."
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_tide_q_buff": {
+    "ru": "Неудержимый рывок",
+    "en": "Surge Sprint"
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_tide_q_buff_Description": {
+    "ru": "Скорость передвижения увеличена на <font color='#9acd32'>+%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>; герой проходит сквозь существ.",
+    "en": "Movement speed increased by <font color='#9acd32'>+%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font> with <b>phased movement</b>."
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_tide_q_slow_immune": {
+    "ru": "Иммунитет к замедлению",
+    "en": "Slow Immunity"
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_tide_q_slow_immune_Description": {
+    "ru": "Герой полностью <b>невосприимчив к замедлениям</b>.",
+    "en": "Completely <b>immune to movement slows</b>."
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_tide_e_passive": {
+    "ru": "Приливная волна",
+    "en": "Tidal Bash"
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_tide_e_passive_Description": {
+    "ru": "Счётчик атак способности <b>Приливная волна</b>. 4-я атака <font color='#7998b5'>оглушит</font> цель и выпустит волну с <font color='#e03e2e'>физическим уроном</font>.",
+    "en": "Attack counter for <b>Tidal Bash</b>. The 4th attack will <font color='#7998b5'>bash</font> the target and unleash a <font color='#e03e2e'>physical damage</font> wave."
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_tide_r_buff": {
+    "ru": "Неудержимый прилив",
+    "en": "Unstoppable Tide"
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_tide_r_buff_Description": {
+    "ru": "Герой постоянно считается стоящим в <b>воде</b>, скорость атаки увеличена на <font color='#9acd32'>+%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%</font>, а периодические атаки вызывают <b>фантомные водные удары</b>.",
+    "en": "Always counts as standing in <b>water</b>, attack speed increased by <font color='#9acd32'>+%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%</font>, and periodic attacks trigger <b>phantom water strikes</b>."
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_exec_innate_buff": {
+    "ru": "Источник бездны",
+    "en": "Abyssal Conduit"
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_exec_innate_buff_Description": {
+    "ru": "Находится в воде: скорость передвижения <font color='#9acd32'>+%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>, восстановление маны <font color='#87ceeb'>+%fMODIFIER_PROPERTY_MANA_REGEN_CONSTANT%</font>, урон заклинаний <font color='#87ceeb'>+%dMODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE%%%</font>, доп. базовый урон +%dMODIFIER_PROPERTY_BASEATTACK_BONUSDAMAGE%.",
+    "en": "Standing in water: movement speed <font color='#9acd32'>+%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>, mana regeneration <font color='#87ceeb'>+%fMODIFIER_PROPERTY_MANA_REGEN_CONSTANT%</font>, spell amplification <font color='#87ceeb'>+%dMODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE%%%</font>, bonus base damage +%dMODIFIER_PROPERTY_BASEATTACK_BONUSDAMAGE%."
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_exec_q_buff": {
+    "ru": "Воля бездны",
+    "en": "Abyssal Stride"
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_exec_q_buff_Description": {
+    "ru": "Скорость передвижения <font color='#9acd32'>+%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>, скорость атаки <font color='#9acd32'>+%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%</font>, сопротивление эффектам <font color='#d8ae53'>+%dMODIFIER_PROPERTY_STATUS_RESISTANCE_STACKING%%%</font>; герой проходит сквозь существ.",
+    "en": "Movement speed <font color='#9acd32'>+%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>, attack speed <font color='#9acd32'>+%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%</font>, status resistance <font color='#d8ae53'>+%dMODIFIER_PROPERTY_STATUS_RESISTANCE_STACKING%%%</font>, and <b>phased movement</b>."
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_exec_w_slow": {
+    "ru": "Тайное сокрушение",
+    "en": "Arcane Crush"
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_exec_w_slow_Description": {
+    "ru": "Скорость передвижения изменена на <font color='#7998b5'>%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>.",
+    "en": "Movement speed modified by <font color='#7998b5'>%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>."
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_exec_w_buff": {
+    "ru": "Броня сокрушения",
+    "en": "Arcane Crush Empowerment"
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_exec_w_buff_Description": {
+    "ru": "Броня увеличена на +%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%, а атаки наносят дополнительный <font color='#87ceeb'>магический урон</font> от <font color='#87ceeb'>интеллекта</font>.",
+    "en": "Armor increased by +%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS% and attacks deal bonus <font color='#87ceeb'>magical damage</font> based on <font color='#87ceeb'>Intelligence</font>."
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_exec_e_slow": {
+    "ru": "Водяная сфера",
+    "en": "Water Ball"
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_exec_e_slow_Description": {
+    "ru": "Скорость передвижения изменена на <font color='#7998b5'>%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>.",
+    "en": "Movement speed modified by <font color='#7998b5'>%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>."
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_exec_r_buff": {
+    "ru": "Перегрузка глубин",
+    "en": "Abyssal Overload"
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_exec_r_buff_Description": {
+    "ru": "Постоянно считается стоящим в <b>воде</b>, получает <font color='#87ceeb'>+%dMODIFIER_PROPERTY_STATS_INTELLECT_BONUS% к интеллекту</font>, <font color='#9acd32'>вампиризм</font> от заклинаний и усиление <b>Водяной сферы</b>.",
+    "en": "Always counts as standing in <b>water</b>, gains <font color='#87ceeb'>+%dMODIFIER_PROPERTY_STATS_INTELLECT_BONUS% Intelligence</font>, spell <font color='#9acd32'>lifesteal</font>, and empowers <b>Water Ball</b>."
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_paragon_innate_buff": {
+    "ru": "Оплот глубин",
+    "en": "Abyssal Bastion"
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_paragon_innate_buff_Description": {
+    "ru": "Находится в воде: скорость передвижения <font color='#9acd32'>+%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>, восстановление здоровья <font color='#9acd32'>+%fMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%</font>, броня +%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%.",
+    "en": "Standing in water: movement speed <font color='#9acd32'>+%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>, health regeneration <font color='#9acd32'>+%fMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%</font>, armor +%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%."
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_paragon_q_buff": {
+    "ru": "Натиск архонта",
+    "en": "Paragon Surge"
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_paragon_q_buff_Description": {
+    "ru": "Скорость передвижения <font color='#9acd32'>+%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>; герой проходит сквозь существ, атаки наносят гибридный урон от <font color='#d8ae53'>всех атрибутов</font> и крадут атрибуты у помеченных врагов.",
+    "en": "Movement speed <font color='#9acd32'>+%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font> with <b>phased movement</b>; attacks deal hybrid damage from <font color='#d8ae53'>all attributes</font> and steal attributes from marked enemies."
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_paragon_stat_steal_self": {
+    "ru": "Похищение атрибутов",
+    "en": "Stolen Essence"
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_paragon_stat_steal_self_Description": {
+    "ru": "Сила, ловкость и интеллект увеличены на <font color='#d8ae53'>+%dMODIFIER_PROPERTY_STATS_STRENGTH_BONUS%</font> за счёт похищенных атрибутов.",
+    "en": "Strength, Agility, and Intelligence increased by <font color='#d8ae53'>+%dMODIFIER_PROPERTY_STATS_STRENGTH_BONUS%</font> from stolen attributes."
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_paragon_stat_steal_enemy": {
+    "ru": "Истощение атрибутов",
+    "en": "Drained Essence"
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_paragon_stat_steal_enemy_Description": {
+    "ru": "Сила, ловкость и интеллект изменены на <font color='#d8ae53'>%dMODIFIER_PROPERTY_STATS_STRENGTH_BONUS%</font>.",
+    "en": "Strength, Agility, and Intelligence modified by <font color='#d8ae53'>%dMODIFIER_PROPERTY_STATS_STRENGTH_BONUS%</font>."
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_paragon_r_buff": {
+    "ru": "Апофеоз глубин",
+    "en": "Abyssal Apotheosis"
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_paragon_r_buff_Description": {
+    "ru": "Постоянно считается стоящим в <b>воде</b>, скорость атаки <font color='#9acd32'>+%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%</font>, 100%% иммунитет к замедлениям и сдвигам, атаки <font color='#7998b5'>замедляют</font> врагов, а <b>Удар равновесия</b> наносит <font color='#d8ae53'>чистый урон</font>.",
+    "en": "Always counts as standing in <b>water</b>, attack speed <font color='#9acd32'>+%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%</font>, 100%% slow and forced-movement immunity, attacks <font color='#7998b5'>slow</font> enemies, and <b>Equilibrium Bash</b> deals <font color='#d8ae53'>Pure damage</font>."
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_paragon_r_slow": {
+    "ru": "Апофеоз глубин",
+    "en": "Abyssal Apotheosis"
+  },
+  "DOTA_Tooltip_modifier_evo_slardar_paragon_r_slow_Description": {
+    "ru": "Скорость передвижения изменена на <font color='#7998b5'>%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>.",
+    "en": "Movement speed modified by <font color='#7998b5'>%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>."
+  }
+}

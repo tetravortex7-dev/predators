@@ -1,49 +1,57 @@
 "itembuilds"
 {
-	"author"		"Turbo-"
-	"Title"			"Recommended items for every hero"
-	
-		"Items"
-	{		
-		"#DOTA_Item_Build_Potions"
+	"author"		"Evo"
+	"Title"			"Evo — Morphling"
+
+	"Items"
+	{
+		"#DOTA_Item_Build_Starting_Items"
 		{
-			"item"		"item_mana_potion"
-			"item"		"item_heal_potion"
-			"item"      "item_strength_potion"
-			"item"		"item_agility_potion"
-			"item"		"item_intellegence_potion"
-			"item"		"item_combined_potion"
-			"item"		"item_bottle"
+			"item"		"item_slippers"
+			"item"		"item_circlet"
+			"item"		"item_branches"
+			"item"		"item_evo_greater_healing_salve"
+			"item"		"item_evo_greater_clarity"
 		}
-		
+
 		"#DOTA_Item_Build_Early_Game"
-		{	
-			"item"		"item_fireblend_lua"
-			"item"		"item_leaf_buckler_lua"
-		}
-		
-		"#DOTA_Item_Build_Mage"
 		{
-			"item"		"item_quibbela"
-			"item"		"item_durandal"
-			"item"		"item_manteau_invis"
-			"item"		"item_solomon_book"
+			"item"		"item_evo_greater_treads"
+			"item"		"item_evo_power_band"
+			"item"		"item_evo_champion_mentality"
+			"item"		"item_evo_hand_of_midas_2"
+			"item"		"item_dragon_lance"
 		}
-		
-		"#DOTA_Item_Build_Carry"
-		{
 
-		}
-		
-		"#DOTA_Item_Build_Ganker"
+		"#DOTA_Item_Build_Core_Items"
 		{
-			"item"		"item_stalker_coat"
+			"item"		"item_evo_boomerang_of_luck"
+			"item"		"item_evo_armorbreaker"
+			"item"		"item_evo_bounty_katana"
+			"item"		"item_evo_qanaghat"
+			"item"		"item_manta"
+			"item"		"item_evo_sovereign_lance"
 		}
-		
-		"#DOTA_Item_Build_Ascention"
-		{
 
-			
+		"#DOTA_Item_Build_Luxury"
+		{
+			"item"		"item_black_king_bar"
+			"item"		"item_sphere"
+			"item"		"item_hurricane_pike"
+			"item"		"item_evo_phantom_blink"
+			"item"		"item_evo_shieldbreaker"
+			"item"		"item_skadi"
+			"item"		"item_satanic"
+		}
+
+		"#DOTA_Item_Build_Late_Items"
+		{
+			"item"		"item_evo_polar_spear"
+			"item"		"item_evo_grand_cross"
+			"item"		"item_evo_scarlet_edge"
+			"item"		"item_evo_tetragrammaton"
+			"item"		"item_evo_midas_blade"
+			"item"		"item_butterfly"
 		}
 	}
 }

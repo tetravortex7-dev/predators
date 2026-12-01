@@ -104,6 +104,9 @@ function Precache(this: void, context: CScriptPrecacheContext): void {
         "particles/items5_fx/javelin_tgt.vpcf",
         "particles/status_fx/status_effect_avatar.vpcf",
         "particles/status_fx/status_effect_blademail.vpcf",
+        "particles/status_fx/status_effect_invis.vpcf",
+        "particles/units/heroes/hero_morphling/morphling_base_attack.vpcf",
+        "particles/units/heroes/hero_slardar/slardar_water_puddle.vpcf",
         "particles/units/heroes/hero_abaddon/abaddon_aphotic_shield.vpcf",
         "particles/units/heroes/hero_abaddon/abaddon_aphotic_shield_explosion.vpcf",
         "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit.vpcf",
@@ -145,6 +148,7 @@ function Precache(this: void, context: CScriptPrecacheContext): void {
         }
     }
     PrecacheResource("soundfile", "soundevents/game_sounds_heroes/game_sounds_wisp.vsndevts", context);
+    PrecacheResource("soundfile", "soundevents/game_sounds_heroes/game_sounds_slardar.vsndevts", context);
     PrecacheResource("soundfile", "soundevents/game_sounds_heroes/game_sounds_spectre.vsndevts", context);
     PrecacheResource("soundfile", "soundevents/game_sounds_heroes/game_sounds_abaddon.vsndevts", context);
     PrecacheResource("soundfile", "soundevents/game_sounds_heroes/game_sounds_void_spirit.vsndevts", context);

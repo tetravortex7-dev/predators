@@ -12,7 +12,6 @@ import { DamageFilterManager } from "./DamageFilterManager";
 import { OrderFilterManager } from "./OrderFilterManager";
 
 const FORTIFIED_BLOCKED_ORDERS: ReadonlySet<dotaunitorder_t> = new Set([
-    UnitOrder.MOVE_ITEM,
     UnitOrder.DROP_ITEM,
     UnitOrder.SELL_ITEM,
     UnitOrder.SET_ITEM_MARK_FOR_SELL,
@@ -82,25 +81,38 @@ export class ItemSystemManager {
                     return false;
                 }
             }
+        }
 
-            if (event.order_type === UnitOrder.MOVE_ITEM) {
-                const targetSlot = event.entindex_target;
-                if (targetSlot >= 0 && targetSlot <= 16) {
-                    for (const unitIdx of Object.values(event.units)) {
-                        const unit = EntIndexToHScript(unitIdx);
-                        if (!isValidUnit(unit)) continue;
-                        const slotItem = unit.GetItemInSlot(targetSlot);
-                        if (slotItem && !slotItem.IsNull() && IsValidEntity(slotItem) && EvoItemStateStore.isItemFortified(slotItem)) {
-                            this.notifyBlockedOrder(event.issuer_player_id_const);
-                            return false;
-                        }
-                    }
-                } else if (targetSlot > 16) {
-                    const targetEnt = EntIndexToHScript(targetSlot);
-                    if (this.isFortifiedItemEntity(targetEnt)) {
-                        this.notifyBlockedOrder(event.issuer_player_id_const);
-                        return false;
-                    }
+        if (event.order_type === UnitOrder.MOVE_ITEM) {
+            const sourceEnt = event.entindex_ability > 0 ? EntIndexToHScript(event.entindex_ability) : undefined;
+            const sourceFortified = this.isFortifiedItemEntity(sourceEnt);
+
+            for (const unitIdx of Object.values(event.units)) {
+                const unit = EntIndexToHScript(unitIdx);
+                if (!isValidUnit(unit)) continue;
+
+                const sourceSlot = this.findSlotOfItem(unit, sourceEnt);
+                let targetSlot = -1;
+                let targetEntFromIdx: CBaseEntity | undefined;
+                if (event.entindex_target >= 0 && event.entindex_target <= 16) {
+                    targetSlot = event.entindex_target;
+                } else if (event.entindex_target > 16) {
+                    targetEntFromIdx = EntIndexToHScript(event.entindex_target);
+                    targetSlot = this.findSlotOfItem(unit, targetEntFromIdx);
+                }
+
+                const targetItem = targetSlot >= 0 && targetSlot <= 16 ? unit.GetItemInSlot(targetSlot) : undefined;
+                const targetFortified =
+                    this.isFortifiedItemEntity(targetItem) || this.isFortifiedItemEntity(targetEntFromIdx);
+
+                if (sourceFortified && (targetSlot < 0 || targetSlot > 5)) {
+                    this.notifyBlockedOrder(event.issuer_player_id_const);
+                    return false;
+                }
+
+                if (targetFortified && (sourceSlot < 0 || sourceSlot > 5 || targetSlot < 0 || targetSlot > 5)) {
+                    this.notifyBlockedOrder(event.issuer_player_id_const);
+                    return false;
                 }
             }
         }
@@ -124,6 +136,18 @@ export class ItemSystemManager {
         }
 
         return true;
+    }
+
+    private findSlotOfItem(unit: CDOTA_BaseNPC, itemEnt: CBaseEntity | undefined): number {
+        if (!itemEnt || itemEnt.IsNull() || !IsValidEntity(itemEnt)) return -1;
+        const targetIdx = itemEnt.entindex();
+        for (let slot = 0; slot <= 16; slot++) {
+            const slotItem = unit.GetItemInSlot(slot);
+            if (slotItem && !slotItem.IsNull() && IsValidEntity(slotItem) && slotItem.entindex() === targetIdx) {
+                return slot;
+            }
+        }
+        return -1;
     }
 
     private isFortifiedItemEntity(ent: CBaseEntity | undefined): boolean {

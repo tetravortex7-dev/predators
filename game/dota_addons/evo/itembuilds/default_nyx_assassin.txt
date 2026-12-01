@@ -1,49 +1,56 @@
 "itembuilds"
 {
-	"author"		"Turbo-"
-	"Title"			"Recommended items for every hero"
-	
-		"Items"
-	{		
-		"#DOTA_Item_Build_Potions"
+	"author"		"Evo"
+	"Title"			"Evo — Nyx Assassin"
+
+	"Items"
+	{
+		"#DOTA_Item_Build_Starting_Items"
 		{
-			"item"		"item_mana_potion"
-			"item"		"item_heal_potion"
-			"item"      "item_strength_potion"
-			"item"		"item_agility_potion"
-			"item"		"item_intellegence_potion"
-			"item"		"item_combined_potion"
-			"item"		"item_bottle"
+			"item"		"item_mantle"
+			"item"		"item_circlet"
+			"item"		"item_branches"
+			"item"		"item_evo_greater_clarity"
+			"item"		"item_evo_cocktail"
 		}
-		
+
 		"#DOTA_Item_Build_Early_Game"
-		{	
-			"item"		"item_fireblend_lua"
-			"item"		"item_leaf_buckler_lua"
-		}
-		
-		"#DOTA_Item_Build_Mage"
 		{
-			"item"		"item_quibbela"
-			"item"		"item_durandal"
-			"item"		"item_manteau_invis"
-			"item"		"item_solomon_book"
+			"item"		"item_evo_sleipnir_boots"
+			"item"		"item_evo_mana_amulet"
+			"item"		"item_evo_pyrexia"
+			"item"		"item_evo_almas_grimoire"
+			"item"		"item_evo_half_octarine_amulet"
 		}
-		
-		"#DOTA_Item_Build_Carry"
-		{
 
-		}
-		
-		"#DOTA_Item_Build_Ganker"
+		"#DOTA_Item_Build_Core_Items"
 		{
-			"item"		"item_stalker_coat"
+			"item"		"item_evo_cute_broonch"
+			"item"		"item_evo_renegra"
+			"item"		"item_evo_bazerald"
+			"item"		"item_evo_aether_blink"
+			"item"		"item_dagon"
+			"item"		"item_evo_solomons_grimoire"
 		}
-		
-		"#DOTA_Item_Build_Ascention"
-		{
 
-			
+		"#DOTA_Item_Build_Luxury"
+		{
+			"item"		"item_evo_stalkers_coat"
+			"item"		"item_cyclone"
+			"item"		"item_black_king_bar"
+			"item"		"item_sheepstick"
+			"item"		"item_evo_cat_figure_of_resistance"
+			"item"		"item_dust"
+		}
+
+		"#DOTA_Item_Build_Late_Items"
+		{
+			"item"		"item_evo_durandal"
+			"item"		"item_evo_archmages_staff"
+			"item"		"item_evo_tome_of_gaben_newell"
+			"item"		"item_evo_codex_of_evolution"
+			"item"		"item_evo_grand_cross"
+			"item"		"item_refresher"
 		}
 	}
 }
