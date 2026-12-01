@@ -8,6 +8,7 @@ interface CampTriggerState {
     size: string;
     biome: string;
     aliveCreepEntIndexes: EntityIndex[];
+    madstoneReady: boolean;
 }
 
 type CampTable = Record<string, Record<string, Record<string, Record<string, number | string>>>>;
@@ -17,6 +18,13 @@ const CAMP_BIOMASS_BY_SIZE: Record<string, number> = {
     medium: 2,
     hard: 3,
     strong: 4,
+};
+
+const CAMP_MADSTONE_LEVEL_BY_SIZE: Record<string, number> = {
+    small: 1,
+    medium: 1,
+    hard: 2,
+    strong: 3,
 };
 
 const CAMP_TIER_BY_SIZE: Record<string, number> = {
@@ -41,6 +49,7 @@ const ABILITY_CHANCE_BY_TIER: Record<number, number> = {
 export class NeutralCampsManager {
     private readonly camps: CampTriggerState[] = [];
     private readonly creepSizeByEntIndex: Map<EntityIndex, string> = new Map();
+    private readonly creepCampByEntIndex: Map<EntityIndex, CampTriggerState> = new Map();
     private campConfig: CampTable = {};
     private sizeKeys: string[] = [];
     private started = false;
@@ -97,6 +106,7 @@ export class NeutralCampsManager {
                 size,
                 biome,
                 aliveCreepEntIndexes: [],
+                madstoneReady: false,
             });
         }
         print(`[Evo] NeutralCampsManager discovered ${this.camps.length} neutral camp trigger(s).`);
@@ -131,17 +141,7 @@ export class NeutralCampsManager {
                 continue;
             }
 
-            camp.aliveCreepEntIndexes = camp.aliveCreepEntIndexes.filter((entIndex) => {
-                const ent = EntIndexToHScript(entIndex);
-                return (
-                    ent !== undefined &&
-                    !ent.IsNull() &&
-                    IsValidEntity(ent) &&
-                    ent.IsBaseNPC() &&
-                    ent.IsAlive() &&
-                    ent.GetTeamNumber() === DotaTeam.NEUTRALS
-                );
-            });
+            this.pruneCampAliveCreeps(camp);
 
             const maxUnits = IsInToolsMode()
                 ? EVO_CONSTANTS.NEUTRAL_CAMP_MAX_UNITS_DEV
@@ -210,6 +210,8 @@ export class NeutralCampsManager {
                         const entIndex = unit.entindex();
                         camp.aliveCreepEntIndexes.push(entIndex);
                         this.creepSizeByEntIndex.set(entIndex, size);
+                        this.creepCampByEntIndex.set(entIndex, camp);
+                        camp.madstoneReady = true;
                         if (unit.IsCreature()) {
                             const levelDelta = targetLevel - unit.GetLevel();
                             if (levelDelta > 0) {
@@ -273,6 +275,12 @@ export class NeutralCampsManager {
         if (size === undefined) return;
         this.creepSizeByEntIndex.delete(victimIndex);
 
+        const camp = this.creepCampByEntIndex.get(victimIndex);
+        this.creepCampByEntIndex.delete(victimIndex);
+        if (camp) {
+            this.pruneCampAliveCreeps(camp, victimIndex);
+        }
+
         if (event.entindex_attacker === undefined) return;
         const attacker = EntIndexToHScript(event.entindex_attacker);
         if (!attacker || attacker.IsNull() || !IsValidEntity(attacker) || !attacker.IsBaseNPC()) return;
@@ -280,11 +288,56 @@ export class NeutralCampsManager {
         const playerId = attacker.GetPlayerOwnerID();
         if (!PlayerResource.IsValidPlayerID(playerId)) return;
 
+        if (camp && camp.madstoneReady && camp.aliveCreepEntIndexes.length === 0) {
+            camp.madstoneReady = false;
+            const victim = EntIndexToHScript(victimIndex);
+            const dropPos =
+                victim && !victim.IsNull() && IsValidEntity(victim)
+                    ? victim.GetAbsOrigin()
+                    : camp.trigger && !camp.trigger.IsNull() && IsValidEntity(camp.trigger)
+                        ? camp.trigger.GetAbsOrigin()
+                        : undefined;
+            if (dropPos !== undefined) {
+                this.dropMadstoneBundle(dropPos, size);
+            }
+        }
+
         const reward = CAMP_BIOMASS_BY_SIZE[size] ?? 1;
         this.eventBus.emit("biomass_collected", {
             playerId,
             amount: reward,
         });
+    }
+
+    private pruneCampAliveCreeps(camp: CampTriggerState, excludeEntIndex?: EntityIndex): void {
+        camp.aliveCreepEntIndexes = camp.aliveCreepEntIndexes.filter((entIndex) => {
+            if (excludeEntIndex !== undefined && entIndex === excludeEntIndex) {
+                return false;
+            }
+            const ent = EntIndexToHScript(entIndex);
+            return (
+                ent !== undefined &&
+                !ent.IsNull() &&
+                IsValidEntity(ent) &&
+                ent.IsBaseNPC() &&
+                ent.IsAlive() &&
+                ent.GetTeamNumber() === DotaTeam.NEUTRALS
+            );
+        });
+    }
+
+    private dropMadstoneBundle(origin: Vector, size: string): void {
+        const bundle = CreateItem("item_madstone_bundle", undefined, undefined);
+        if (!bundle || bundle.IsNull() || !IsValidEntity(bundle)) return;
+        bundle.SetLevel(CAMP_MADSTONE_LEVEL_BY_SIZE[size] ?? 1);
+        bundle.SetPurchaseTime(0);
+        CreateItemOnPositionSync(origin, bundle);
+        const destination = Vector(
+            origin.x + RandomFloat(-75, 75),
+            origin.y + RandomFloat(-75, 75),
+            origin.z
+        );
+        bundle.LaunchLoot(false, 200, 0.5, destination, undefined);
     }
 
     private getNeutralLevel(): number {

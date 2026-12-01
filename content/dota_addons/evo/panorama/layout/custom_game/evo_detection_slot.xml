@@ -1,0 +1,41 @@
+<root>
+    <styles>
+        <include src="s2r://panorama/styles/dotastyles.vcss" />
+        <include src="file://{resources}/styles/custom_game/evo_detection_slot.css" />
+    </styles>
+    <scripts>
+        <include src="file://{resources}/scripts/custom_game/evo_detection_slot.js" />
+    </scripts>
+    <Panel class="EvoDetectionRoot" hittest="false">
+        <Panel id="EvoDetectionAnchor" class="EvoDetectionAnchor" hittest="false">
+            <Button id="EvoDetectionSlotBtn" class="EvoDetectionSlotBtn Empty">
+                <Panel class="EvoDetectionBgBevel" hittest="false" />
+                <Panel id="EvoDetectionEmptyIcon" class="EvoDetectionEmptyIcon" hittest="false" />
+                <DOTAItemImage id="EvoDetectionItemImg" class="EvoDetectionItemImg" hittest="false" />
+                <Panel id="EvoDetectionCooldownOverlay" class="EvoDetectionCooldownOverlay" hittest="false">
+                    <Label id="EvoDetectionCooldownLabel" class="EvoDetectionCooldownLabel" text="" hittest="false" />
+                </Panel>
+                <Label id="EvoDetectionChargeLabel" class="EvoDetectionChargeLabel" text="" hittest="false" />
+            </Button>
+            <Button id="EvoDetectionKeyBtn" class="EvoDetectionKeyBtn">
+                <Label id="EvoDetectionKeyLabel" class="EvoDetectionKeyLabel" text="N" hittest="false" />
+            </Button>
+        </Panel>
+
+        <Panel id="EvoDetectionRebindPopup" class="EvoDetectionRebindPopup">
+            <Panel class="EvoDetectionRebindHeader">
+                <Label class="EvoDetectionRebindTitle" text="#evo_detection_hotkey_title" />
+                <Button id="EvoDetectionRebindClose" class="EvoDetectionRebindClose">
+                    <Label class="EvoDetectionRebindCloseText" text="×" />
+                </Button>
+            </Panel>
+            <Panel id="EvoDetectionPresetGrid" class="EvoDetectionPresetGrid" />
+            <Panel class="EvoDetectionCustomRow">
+                <TextEntry id="EvoDetectionCustomKeyInput" class="EvoDetectionCustomKeyInput" maxchars="12" placeholder="#evo_detection_hotkey_custom_placeholder" />
+                <Button id="EvoDetectionCustomKeyApply" class="EvoDetectionCustomKeyApply">
+                    <Label class="EvoDetectionCustomKeyApplyLabel" text="#evo_detection_hotkey_apply" />
+                </Button>
+            </Panel>
+        </Panel>
+    </Panel>
+</root>

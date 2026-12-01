@@ -3,7 +3,7 @@ local __TS__Class = ____lualib.__TS__Class
 local Map = ____lualib.Map
 local __TS__New = ____lualib.__TS__New
 local __TS__SourceMapTraceBack = ____lualib.__TS__SourceMapTraceBack
-__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["8"] = 1,["9"] = 5,["10"] = 6,["11"] = 8,["12"] = 8,["13"] = 12,["14"] = 12,["15"] = 12,["17"] = 13,["18"] = 14,["19"] = 15,["20"] = 12,["21"] = 17,["22"] = 18,["23"] = 19,["24"] = 19,["26"] = 21,["27"] = 22,["28"] = 22,["29"] = 22,["30"] = 22,["31"] = 17,["32"] = 25,["33"] = 26,["34"] = 26,["35"] = 25,["36"] = 29,["37"] = 30,["38"] = 30,["39"] = 29,["40"] = 33,["41"] = 34,["42"] = 33,["43"] = 37,["44"] = 38,["45"] = 37,["46"] = 41,["47"] = 44,["48"] = 45,["50"] = 47,["51"] = 48,["52"] = 49,["54"] = 51,["55"] = 55,["56"] = 56,["58"] = 58,["59"] = 59,["60"] = 60,["61"] = 60,["62"] = 60,["64"] = 60,["66"] = 60,["67"] = 61,["68"] = 41,["69"] = 64,["70"] = 65,["71"] = 66,["72"] = 67,["75"] = 71,["76"] = 72,["78"] = 75,["79"] = 76,["80"] = 77,["81"] = 78,["83"] = 80,["84"] = 81,["86"] = 84,["87"] = 84,["88"] = 84,["89"] = 84,["90"] = 85,["91"] = 86,["93"] = 89,["94"] = 90,["95"] = 90,["96"] = 90,["97"] = 90,["98"] = 91,["99"] = 91,["100"] = 91,["101"] = 91,["102"] = 91,["103"] = 91,["104"] = 91,["105"] = 91,["106"] = 91,["107"] = 91,["108"] = 102,["109"] = 103,["110"] = 104,["112"] = 106,["113"] = 108,["114"] = 64});
+__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["8"] = 1,["9"] = 5,["10"] = 6,["11"] = 8,["12"] = 8,["13"] = 19,["14"] = 19,["15"] = 19,["17"] = 20,["18"] = 21,["19"] = 22,["20"] = 23,["21"] = 19,["22"] = 25,["23"] = 26,["24"] = 27,["25"] = 27,["27"] = 29,["28"] = 30,["29"] = 30,["30"] = 30,["31"] = 30,["32"] = 25,["33"] = 33,["34"] = 34,["35"] = 34,["36"] = 33,["37"] = 37,["38"] = 38,["39"] = 38,["40"] = 37,["41"] = 41,["42"] = 42,["43"] = 42,["44"] = 41,["45"] = 45,["46"] = 46,["47"] = 45,["48"] = 49,["49"] = 50,["50"] = 49,["51"] = 53,["52"] = 56,["53"] = 57,["55"] = 59,["56"] = 60,["57"] = 61,["59"] = 63,["60"] = 67,["61"] = 68,["63"] = 70,["64"] = 71,["65"] = 72,["66"] = 72,["67"] = 72,["69"] = 72,["71"] = 72,["72"] = 73,["73"] = 53,["74"] = 76,["75"] = 77,["76"] = 78,["77"] = 79,["80"] = 83,["81"] = 84,["83"] = 87,["84"] = 88,["85"] = 89,["86"] = 90,["88"] = 92,["89"] = 93,["91"] = 96,["92"] = 96,["93"] = 96,["94"] = 96,["95"] = 97,["96"] = 98,["97"] = 98,["98"] = 98,["99"] = 98,["100"] = 98,["101"] = 98,["102"] = 98,["103"] = 98,["105"] = 100,["106"] = 101,["108"] = 103,["109"] = 104,["111"] = 107,["112"] = 108,["113"] = 108,["114"] = 108,["115"] = 108,["116"] = 109,["117"] = 109,["118"] = 109,["119"] = 109,["120"] = 109,["121"] = 109,["122"] = 109,["123"] = 109,["124"] = 109,["125"] = 109,["126"] = 120,["127"] = 121,["128"] = 122,["130"] = 124,["131"] = 126,["132"] = 76});
 local ____exports = {}
 local ____damage_rules = require("data.damage_rules")
 local getDamageRule = ____damage_rules.getDamageRule
@@ -15,6 +15,7 @@ local DamageFilterManager = ____exports.DamageFilterManager
 DamageFilterManager.name = "DamageFilterManager"
 function DamageFilterManager.prototype.____constructor(self)
     self.guards = {}
+    self.rawHooks = {}
     self.postModifiers = {}
     self.runtimeRules = __TS__New(Map)
 end
@@ -33,9 +34,13 @@ function DamageFilterManager.prototype.registerGuard(self, guard)
     local ____self_guards_1 = self.guards
     ____self_guards_1[#____self_guards_1 + 1] = guard
 end
+function DamageFilterManager.prototype.registerRawHook(self, hook)
+    local ____self_rawHooks_2 = self.rawHooks
+    ____self_rawHooks_2[#____self_rawHooks_2 + 1] = hook
+end
 function DamageFilterManager.prototype.registerPostModifier(self, hook)
-    local ____self_postModifiers_2 = self.postModifiers
-    ____self_postModifiers_2[#____self_postModifiers_2 + 1] = hook
+    local ____self_postModifiers_3 = self.postModifiers
+    ____self_postModifiers_3[#____self_postModifiers_3 + 1] = hook
 end
 function DamageFilterManager.prototype.registerRule(self, inflictorName, rule)
     self.runtimeRules:set(inflictorName, rule)
@@ -57,13 +62,13 @@ function DamageFilterManager.prototype.resolveInflictor(self, inflictorIndex)
     end
     local inflictor = scriptEnt
     local abilityName = candidate:GetAbilityName()
-    local ____temp_3
+    local ____temp_4
     if candidate.IsItem ~= nil then
-        ____temp_3 = candidate:IsItem()
+        ____temp_4 = candidate:IsItem()
     else
-        ____temp_3 = false
+        ____temp_4 = false
     end
-    local isItem = ____temp_3
+    local isItem = ____temp_4
     return {inflictor = inflictor, abilityName = abilityName, isItem = isItem}
 end
 function DamageFilterManager.prototype.onDamageFilter(self, event)
@@ -83,10 +88,23 @@ function DamageFilterManager.prototype.onDamageFilter(self, event)
     if not victim or victim:IsNull() or not IsValidEntity(victim) or not victim:IsBaseNPC() then
         return true
     end
-    local ____temp_4 = self:resolveInflictor(event.entindex_inflictor_const)
-    local inflictor = ____temp_4.inflictor
-    local abilityName = ____temp_4.abilityName
-    local isItem = ____temp_4.isItem
+    local ____temp_5 = self:resolveInflictor(event.entindex_inflictor_const)
+    local inflictor = ____temp_5.inflictor
+    local abilityName = ____temp_5.abilityName
+    local isItem = ____temp_5.isItem
+    for ____, hook in ipairs(self.rawHooks) do
+        hook(
+            nil,
+            event,
+            attacker,
+            victim,
+            isItem,
+            abilityName
+        )
+    end
+    if event.damage < 0 then
+        event.damage = 0
+    end
     if not abilityName then
         return true
     end

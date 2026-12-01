@@ -1,0 +1,170 @@
+{
+  "DOTA_Tooltip_ability_item_recipe_evo_champion_mentality": {
+    "ru": "Рецепт: Champion Mentality",
+    "en": "Recipe: Champion Mentality"
+  },
+  "DOTA_Tooltip_ability_item_evo_champion_mentality": {
+    "ru": "Champion Mentality",
+    "en": "Champion Mentality"
+  },
+  "DOTA_Tooltip_ability_item_evo_champion_mentality_Description": {
+    "ru": "<h1>Пассивная: Crown of Glory</h1> Начинает с 0 зарядов <font color='#7d7d7d'>(макс. %max_stacks%)</font>. Убийство вражеского героя даёт <b>+%kill_stacks%</b> заряда, ассист — <b>+%assist_stacks%</b> заряд; смерть сбрасывает половину зарядов <font color='#7d7d7d'>(с округлением вниз)</font>.<br><br>Каждый заряд даёт <b>+%stats_per_stack%</b> ко <font color='#d8ae53'>всем атрибутам</font>.",
+    "en": "<h1>Passive: Crown of Glory</h1> Starts with 0 charges <font color='#7d7d7d'>(max %max_stacks%)</font>. Killing an enemy hero grants <b>+%kill_stacks%</b> charges, and assisting grants <b>+%assist_stacks%</b> charge; dying halves current charges <font color='#7d7d7d'>(rounded down)</font>.<br><br>Each charge grants <b>+%stats_per_stack%</b> to <font color='#d8ae53'>All Attributes</font>."
+  },
+  "DOTA_Tooltip_ability_item_evo_champion_mentality_Note0": {
+    "ru": "Заряды сохраняются при эволюции и переключении тела.",
+    "en": "Charges persist through evolution and body morphs."
+  },
+  "DOTA_Tooltip_ability_item_evo_champion_mentality_bonus_all_stats": {
+    "ru": "+$all",
+    "en": "+$all"
+  },
+  "DOTA_Tooltip_ability_item_evo_champion_mentality_bonus_health": {
+    "ru": "+$health",
+    "en": "+$health"
+  },
+  "DOTA_Tooltip_ability_item_evo_champion_mentality_bonus_mana": {
+    "ru": "+$mana",
+    "en": "+$mana"
+  },
+  "DOTA_Tooltip_ability_item_evo_champion_mentality_bonus_hp_regen": {
+    "ru": "+$hp_regen",
+    "en": "+$hp_regen"
+  },
+  "DOTA_Tooltip_ability_item_evo_champion_mentality_bonus_mana_regen": {
+    "ru": "+$mana_regen",
+    "en": "+$mana_regen"
+  },
+  "DOTA_Tooltip_modifier_evo_champion_mentality": {
+    "ru": "Crown of Glory",
+    "en": "Crown of Glory"
+  },
+  "DOTA_Tooltip_modifier_evo_champion_mentality_Description": {
+    "ru": "Даёт дополнительно +%dMODIFIER_PROPERTY_TOOLTIP% ко <font color='#d8ae53'>всем атрибутам</font> за накопленные заряды.",
+    "en": "Grants +%dMODIFIER_PROPERTY_TOOLTIP% bonus <font color='#d8ae53'>All Attributes</font> from accumulated charges."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_hood_of_defiance": {
+    "ru": "Рецепт: Hood of Defiance",
+    "en": "Recipe: Hood of Defiance"
+  },
+  "DOTA_Tooltip_ability_item_evo_hood_of_defiance": {
+    "ru": "Hood of Defiance",
+    "en": "Hood of Defiance"
+  },
+  "DOTA_Tooltip_ability_item_evo_hood_of_defiance_Description": {
+    "ru": "<h1>Активная: Magic Barrier</h1> Накладывает на владельца <font color='#87ceeb'>магический барьер</font> прочностью <b>%barrier_amount%</b> <font color='#e03e2e'>здоровья</font> на %barrier_duration% сек.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Обычное</span>",
+    "en": "<h1>Active: Magic Barrier</h1> Grants the wearer a <font color='#87ceeb'>magic barrier</font> that absorbs up to <b>%barrier_amount%</b> <font color='#87ceeb'>magical damage</font> for %barrier_duration% seconds.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_item_evo_hood_of_defiance_Note0": {
+    "ru": "Барьер поглощает только <font color='#87ceeb'>магический урон</font>.",
+    "en": "The barrier absorbs <font color='#87ceeb'>magical damage</font> only."
+  },
+  "DOTA_Tooltip_ability_item_evo_hood_of_defiance_bonus_magic_resist": {
+    "ru": "%+$spell_resist",
+    "en": "%+$spell_resist"
+  },
+  "DOTA_Tooltip_ability_item_evo_hood_of_defiance_bonus_hp_regen": {
+    "ru": "+$hp_regen",
+    "en": "+$hp_regen"
+  },
+  "DOTA_Tooltip_ability_item_evo_hood_of_defiance_bonus_health": {
+    "ru": "+$health",
+    "en": "+$health"
+  },
+  "DOTA_Tooltip_modifier_evo_hood_of_defiance_barrier": {
+    "ru": "Magic Barrier",
+    "en": "Magic Barrier"
+  },
+  "DOTA_Tooltip_modifier_evo_hood_of_defiance_barrier_Description": {
+    "ru": "Поглощает до %dMODIFIER_PROPERTY_INCOMING_SPELL_DAMAGE_CONSTANT% <font color='#87ceeb'>магического урона</font>.",
+    "en": "Absorbs up to %dMODIFIER_PROPERTY_INCOMING_SPELL_DAMAGE_CONSTANT% <font color='#87ceeb'>magical damage</font>."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_pyrexia": {
+    "ru": "Рецепт: Pyrexia",
+    "en": "Recipe: Pyrexia"
+  },
+  "DOTA_Tooltip_ability_item_evo_pyrexia": {
+    "ru": "Pyrexia",
+    "en": "Pyrexia"
+  },
+  "DOTA_Tooltip_ability_item_evo_pyrexia_Description": {
+    "ru": "<h1>Пассивная: Gu Poison</h1> Нанесение урона способностями или периодического урона обволакивает врага руническим ветром на %duration% сек.: цель <font color='#7998b5'>замедляется</font> на <b>%slow_pct%%%</b> и получает <b>%dps%</b> <font color='#87ceeb'>магического урона</font> в секунду.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Обычное</span>",
+    "en": "<h1>Passive: Gu Poison</h1> Dealing ability or periodic damage enshrouds the enemy in runic wind for %duration% seconds: the target is <font color='#7998b5'>slowed</font> by <b>%slow_pct%%%</b> and takes <b>%dps%</b> <font color='#87ceeb'>magical damage</font> per second.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_item_evo_pyrexia_Note0": {
+    "ru": "Эффект не суммируется, а обновляется при получении урона. <font color='#9acd32'>По крипам</font> наносится %creep_damage_pct%%% урона.",
+    "en": "Does not stack; refreshes duration on qualifying damage. Deals %creep_damage_pct%%% damage <font color='#9acd32'>vs creeps</font>."
+  },
+  "DOTA_Tooltip_ability_item_evo_pyrexia_bonus_health": {
+    "ru": "+$health",
+    "en": "+$health"
+  },
+  "DOTA_Tooltip_ability_item_evo_pyrexia_bonus_intellect": {
+    "ru": "+$int",
+    "en": "+$int"
+  },
+  "DOTA_Tooltip_modifier_evo_pyrexia_poison": {
+    "ru": "Gu Poison",
+    "en": "Gu Poison"
+  },
+  "DOTA_Tooltip_modifier_evo_pyrexia_poison_Description": {
+    "ru": "<font color='#7998b5'>Замедление</font> передвижения на %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%% и получение %dMODIFIER_PROPERTY_TOOLTIP% <font color='#87ceeb'>магического урона</font> в секунду.",
+    "en": "Movement speed <font color='#7998b5'>slowed</font> by %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%% and taking %dMODIFIER_PROPERTY_TOOLTIP% <font color='#87ceeb'>magical damage</font> per second."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_dragneels_ring": {
+    "ru": "Рецепт: Dragneel's Ring",
+    "en": "Recipe: Dragneel's Ring"
+  },
+  "DOTA_Tooltip_ability_item_evo_dragneels_ring": {
+    "ru": "Dragneel's Ring",
+    "en": "Dragneel's Ring"
+  },
+  "DOTA_Tooltip_ability_item_evo_dragneels_ring_Description": {
+    "ru": "<h1>Активная: Crimson Pulse</h1> Мгновенно восстанавливает <b>%active_heal%</b> здоровья и на %active_duration% сек. увеличивает весь получаемый владельцем <font color='#9acd32'>отхил</font> <font color='#7d7d7d'>(от регенерации, вампиризма, заклинаний и предметов)</font> на <b>+%active_heal_amp%%%</b>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Обычное</span>",
+    "en": "<h1>Active: Crimson Pulse</h1> Instantly restores <b>%active_heal%</b> health and increases all <font color='#9acd32'>healing</font> received by the wearer <font color='#7d7d7d'>(from regeneration, lifesteal, spells, and consumables)</font> by <b>+%active_heal_amp%%%</b> for %active_duration% seconds.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_item_evo_dragneels_ring_bonus_hp_regen": {
+    "ru": "+$hp_regen",
+    "en": "+$hp_regen"
+  },
+  "DOTA_Tooltip_ability_item_evo_dragneels_ring_bonus_all_stats": {
+    "ru": "+$all",
+    "en": "+$all"
+  },
+  "DOTA_Tooltip_ability_item_evo_dragneels_ring_passive_heal_amp": {
+    "ru": "%+К УСИЛЕНИЮ ЛЕЧЕНИЯ И РЕГЕНЕРАЦИИ:",
+    "en": "%+HEAL AND REGEN AMPLIFICATION:"
+  },
+  "DOTA_Tooltip_modifier_evo_dragneels_ring_active": {
+    "ru": "Crimson Pulse",
+    "en": "Crimson Pulse"
+  },
+  "DOTA_Tooltip_modifier_evo_dragneels_ring_active_Description": {
+    "ru": "Увеличивает всё получаемое <font color='#9acd32'>лечение</font>, регенерацию и <font color='#9acd32'>вампиризм</font> на +%dMODIFIER_PROPERTY_HP_REGEN_AMPLIFY_PERCENTAGE%%%.",
+    "en": "Increases all incoming <font color='#9acd32'>healing</font>, regeneration, and <font color='#9acd32'>lifesteal</font> by +%dMODIFIER_PROPERTY_HP_REGEN_AMPLIFY_PERCENTAGE%%%."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_almas_grimoire": {
+    "ru": "Рецепт: Almas' Grimoire",
+    "en": "Recipe: Almas' Grimoire"
+  },
+  "DOTA_Tooltip_ability_item_evo_almas_grimoire": {
+    "ru": "Almas' Grimoire",
+    "en": "Almas' Grimoire"
+  },
+  "DOTA_Tooltip_ability_item_evo_almas_grimoire_Description": {
+    "ru": "<h1>Пассивная: Accelerated Evolution</h1> Увеличивает весь получаемый владельцем опыт на <b>+%xp_bonus_pct%%%</b>.<br><br>При повышении уровня мгновенно восстанавливает <b>%levelup_heal_flat% + %levelup_heal_pct%%%</b> от <font color='#e03e2e'>макс. здоровья</font> и <b>%levelup_mana_flat% + %levelup_mana_pct%%%</b> от <font color='#87ceeb'>макс. маны</font>.",
+    "en": "<h1>Passive: Accelerated Evolution</h1> Increases all experience gained by the wearer by <b>+%xp_bonus_pct%%%</b>.<br><br>Upon leveling up, instantly restores <b>%levelup_heal_flat% + %levelup_heal_pct%%%</b> <font color='#e03e2e'>Max Health</font> and <b>%levelup_mana_flat% + %levelup_mana_pct%%%</b> <font color='#87ceeb'>Max Mana</font>."
+  },
+  "DOTA_Tooltip_ability_item_evo_almas_grimoire_Note0": {
+    "ru": "Не умножает опыт от Transmute и Golden Transmute предметов Hand of Midas, Hand of Midas 2 и Midas Blade.",
+    "en": "Does not multiply experience from Transmute or Golden Transmute on Hand of Midas, Hand of Midas 2, and Midas Blade."
+  },
+  "DOTA_Tooltip_ability_item_evo_almas_grimoire_bonus_all_stats": {
+    "ru": "+$all",
+    "en": "+$all"
+  },
+  "DOTA_Tooltip_ability_item_evo_almas_grimoire_bonus_mana_regen": {
+    "ru": "+$mana_regen",
+    "en": "+$mana_regen"
+  }
+}

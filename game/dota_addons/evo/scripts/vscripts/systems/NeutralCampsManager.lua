@@ -5,11 +5,11 @@ local __TS__New = ____lualib.__TS__New
 local __TS__ObjectKeys = ____lualib.__TS__ObjectKeys
 local __TS__StringStartsWith = ____lualib.__TS__StringStartsWith
 local __TS__StringSplit = ____lualib.__TS__StringSplit
-local __TS__ArrayFilter = ____lualib.__TS__ArrayFilter
 local __TS__StringIncludes = ____lualib.__TS__StringIncludes
+local __TS__ArrayFilter = ____lualib.__TS__ArrayFilter
 local __TS__ObjectEntries = ____lualib.__TS__ObjectEntries
 local __TS__SourceMapTraceBack = ____lualib.__TS__SourceMapTraceBack
-__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["14"] = 2,["15"] = 2,["16"] = 3,["17"] = 3,["18"] = 3,["19"] = 4,["20"] = 4,["21"] = 4,["22"] = 15,["23"] = 22,["24"] = 29,["25"] = 35,["26"] = 41,["27"] = 41,["28"] = 41,["29"] = 48,["30"] = 48,["31"] = 42,["32"] = 43,["33"] = 44,["34"] = 45,["35"] = 46,["36"] = 48,["37"] = 50,["38"] = 51,["39"] = 52,["40"] = 53,["41"] = 54,["42"] = 55,["43"] = 57,["44"] = 57,["45"] = 57,["46"] = 57,["47"] = 57,["48"] = 58,["49"] = 58,["50"] = 58,["51"] = 58,["52"] = 58,["53"] = 59,["54"] = 59,["55"] = 59,["56"] = 59,["57"] = 59,["58"] = 50,["59"] = 62,["60"] = 63,["61"] = 64,["62"] = 65,["64"] = 72,["65"] = 73,["67"] = 62,["68"] = 77,["69"] = 78,["70"] = 79,["73"] = 80,["74"] = 81,["75"] = 77,["76"] = 84,["77"] = 85,["78"] = 86,["80"] = 87,["81"] = 87,["83"] = 88,["84"] = 89,["85"] = 89,["87"] = 91,["88"] = 92,["89"] = 93,["90"] = 95,["91"] = 95,["95"] = 102,["96"] = 84,["97"] = 105,["98"] = 106,["99"] = 107,["100"] = 108,["101"] = 109,["102"] = 109,["103"] = 109,["104"] = 109,["105"] = 109,["107"] = 105,["108"] = 117,["109"] = 118,["110"] = 119,["111"] = 117,["112"] = 122,["113"] = 123,["114"] = 124,["115"] = 125,["116"] = 127,["118"] = 128,["119"] = 128,["121"] = 130,["122"] = 131,["124"] = 134,["125"] = 134,["126"] = 134,["127"] = 135,["128"] = 136,["129"] = 134,["130"] = 134,["131"] = 146,["132"] = 149,["133"] = 150,["134"] = 150,["136"] = 152,["137"] = 153,["138"] = 154,["139"] = 156,["140"] = 156,["141"] = 156,["142"] = 157,["143"] = 157,["145"] = 158,["147"] = 161,["148"] = 162,["149"] = 162,["151"] = 164,["152"] = 165,["153"] = 165,["155"] = 167,["156"] = 168,["157"] = 168,["159"] = 170,["160"] = 171,["161"] = 172,["162"] = 172,["164"] = 174,["165"] = 175,["166"] = 176,["167"] = 178,["168"] = 178,["169"] = 178,["170"] = 179,["172"] = 180,["173"] = 180,["174"] = 181,["177"] = 182,["178"] = 180,["181"] = 184,["185"] = 187,["186"] = 188,["187"] = 189,["188"] = 190,["189"] = 191,["193"] = 195,["194"] = 195,["195"] = 196,["196"] = 197,["197"] = 198,["198"] = 198,["199"] = 198,["200"] = 198,["201"] = 198,["202"] = 199,["203"] = 201,["204"] = 201,["205"] = 201,["206"] = 201,["207"] = 201,["208"] = 201,["209"] = 201,["210"] = 208,["211"] = 209,["214"] = 210,["215"] = 211,["216"] = 211,["217"] = 212,["218"] = 213,["219"] = 214,["220"] = 215,["221"] = 216,["224"] = 219,["225"] = 220,["227"] = 201,["228"] = 201,["229"] = 195,["235"] = 122,["236"] = 228,["237"] = 229,["238"] = 230,["239"] = 231,["240"] = 232,["241"] = 233,["243"] = 235,["245"] = 238,["246"] = 239,["247"] = 240,["248"] = 241,["249"] = 242,["250"] = 243,["253"] = 228,["254"] = 248,["255"] = 249,["258"] = 250,["259"] = 251,["262"] = 252,["265"] = 254,["266"] = 257,["267"] = 259,["268"] = 259,["269"] = 260,["271"] = 261,["273"] = 258,["274"] = 263,["275"] = 263,["276"] = 264,["278"] = 265,["280"] = 262,["281"] = 266,["283"] = 248,["284"] = 270,["285"] = 271,["286"] = 272,["287"] = 273,["290"] = 274,["291"] = 276,["294"] = 277,["295"] = 278,["298"] = 280,["299"] = 281,["302"] = 283,["303"] = 284,["304"] = 270,["305"] = 290,["306"] = 291,["307"] = 292,["308"] = 293,["309"] = 293,["310"] = 293,["311"] = 293,["312"] = 290});
+__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["14"] = 2,["15"] = 2,["16"] = 3,["17"] = 3,["18"] = 3,["19"] = 4,["20"] = 4,["21"] = 4,["22"] = 16,["23"] = 23,["24"] = 30,["25"] = 37,["26"] = 43,["27"] = 49,["28"] = 49,["29"] = 49,["30"] = 57,["31"] = 57,["32"] = 50,["33"] = 51,["34"] = 52,["35"] = 53,["36"] = 54,["37"] = 55,["38"] = 57,["39"] = 59,["40"] = 60,["41"] = 61,["42"] = 62,["43"] = 63,["44"] = 64,["45"] = 66,["46"] = 66,["47"] = 66,["48"] = 66,["49"] = 66,["50"] = 67,["51"] = 67,["52"] = 67,["53"] = 67,["54"] = 67,["55"] = 68,["56"] = 68,["57"] = 68,["58"] = 68,["59"] = 68,["60"] = 59,["61"] = 71,["62"] = 72,["63"] = 73,["64"] = 74,["66"] = 81,["67"] = 82,["69"] = 71,["70"] = 86,["71"] = 87,["72"] = 88,["75"] = 89,["76"] = 90,["77"] = 86,["78"] = 93,["79"] = 94,["80"] = 95,["82"] = 96,["83"] = 96,["85"] = 97,["86"] = 98,["87"] = 98,["89"] = 100,["90"] = 101,["91"] = 102,["92"] = 104,["93"] = 104,["94"] = 104,["95"] = 104,["96"] = 104,["97"] = 104,["98"] = 104,["99"] = 104,["103"] = 112,["104"] = 93,["105"] = 115,["106"] = 116,["107"] = 117,["108"] = 118,["109"] = 119,["110"] = 119,["111"] = 119,["112"] = 119,["113"] = 119,["115"] = 115,["116"] = 127,["117"] = 128,["118"] = 129,["119"] = 127,["120"] = 132,["121"] = 133,["122"] = 134,["123"] = 135,["124"] = 137,["126"] = 138,["127"] = 138,["129"] = 140,["130"] = 141,["132"] = 144,["133"] = 146,["134"] = 149,["135"] = 150,["136"] = 150,["138"] = 152,["139"] = 153,["140"] = 154,["141"] = 156,["142"] = 156,["143"] = 156,["144"] = 157,["145"] = 157,["147"] = 158,["149"] = 161,["150"] = 162,["151"] = 162,["153"] = 164,["154"] = 165,["155"] = 165,["157"] = 167,["158"] = 168,["159"] = 168,["161"] = 170,["162"] = 171,["163"] = 172,["164"] = 172,["166"] = 174,["167"] = 175,["168"] = 176,["169"] = 178,["170"] = 178,["171"] = 178,["172"] = 179,["174"] = 180,["175"] = 180,["176"] = 181,["179"] = 182,["180"] = 180,["183"] = 184,["187"] = 187,["188"] = 188,["189"] = 189,["190"] = 190,["191"] = 191,["195"] = 195,["196"] = 195,["197"] = 196,["198"] = 197,["199"] = 198,["200"] = 198,["201"] = 198,["202"] = 198,["203"] = 198,["204"] = 199,["205"] = 201,["206"] = 201,["207"] = 201,["208"] = 201,["209"] = 201,["210"] = 201,["211"] = 201,["212"] = 208,["213"] = 209,["216"] = 210,["217"] = 211,["218"] = 211,["219"] = 212,["220"] = 213,["221"] = 214,["222"] = 215,["223"] = 216,["224"] = 217,["225"] = 218,["228"] = 221,["229"] = 222,["231"] = 201,["232"] = 201,["233"] = 195,["239"] = 132,["240"] = 230,["241"] = 231,["242"] = 232,["243"] = 233,["244"] = 234,["245"] = 235,["247"] = 237,["249"] = 240,["250"] = 241,["251"] = 242,["252"] = 243,["253"] = 244,["254"] = 245,["257"] = 230,["258"] = 250,["259"] = 251,["262"] = 252,["263"] = 253,["266"] = 254,["269"] = 256,["270"] = 259,["271"] = 261,["272"] = 261,["273"] = 262,["275"] = 263,["277"] = 260,["278"] = 265,["279"] = 265,["280"] = 266,["282"] = 267,["284"] = 264,["285"] = 268,["287"] = 250,["288"] = 272,["289"] = 273,["290"] = 274,["291"] = 275,["294"] = 276,["295"] = 278,["296"] = 279,["297"] = 280,["298"] = 281,["300"] = 284,["303"] = 285,["304"] = 286,["307"] = 288,["308"] = 289,["311"] = 291,["312"] = 292,["313"] = 293,["314"] = 294,["315"] = 300,["316"] = 301,["319"] = 305,["320"] = 306,["321"] = 272,["322"] = 312,["323"] = 313,["324"] = 313,["325"] = 313,["326"] = 314,["327"] = 315,["329"] = 317,["330"] = 318,["331"] = 313,["332"] = 313,["333"] = 312,["334"] = 329,["335"] = 330,["336"] = 331,["339"] = 332,["340"] = 333,["341"] = 334,["342"] = 335,["343"] = 335,["344"] = 335,["345"] = 335,["346"] = 335,["347"] = 340,["348"] = 340,["349"] = 340,["350"] = 340,["351"] = 340,["352"] = 340,["353"] = 340,["354"] = 329,["355"] = 343,["356"] = 344,["357"] = 345,["358"] = 346,["359"] = 346,["360"] = 346,["361"] = 346,["362"] = 343});
 local ____exports = {}
 local ____game_constants = require("data.game_constants")
 local EVO_CONSTANTS = ____game_constants.EVO_CONSTANTS
@@ -20,6 +20,7 @@ local ____modifier_evo_creep_abilities = require("modifiers.neutrals.modifier_ev
 local EVO_CREEP_ABILITY_MODIFIERS = ____modifier_evo_creep_abilities.EVO_CREEP_ABILITY_MODIFIERS
 local linkCreepAbilityModifiers = ____modifier_evo_creep_abilities.linkCreepAbilityModifiers
 local CAMP_BIOMASS_BY_SIZE = {small = 1, medium = 2, hard = 3, strong = 4}
+local CAMP_MADSTONE_LEVEL_BY_SIZE = {small = 1, medium = 1, hard = 2, strong = 3}
 local CAMP_TIER_BY_SIZE = {small = 0, medium = 1, hard = 2, strong = 3}
 local AURA_CHANCE_BY_TIER = {[1] = 40, [2] = 65, [3] = 100}
 local ABILITY_CHANCE_BY_TIER = {[1] = 30, [2] = 45, [3] = 70}
@@ -30,6 +31,7 @@ function NeutralCampsManager.prototype.____constructor(self, eventBus)
     self.eventBus = eventBus
     self.camps = {}
     self.creepSizeByEntIndex = __TS__New(Map)
+    self.creepCampByEntIndex = __TS__New(Map)
     self.campConfig = {}
     self.sizeKeys = {}
     self.started = false
@@ -88,7 +90,13 @@ function NeutralCampsManager.prototype.discoverCampTriggers(self)
             local size = parts[2] or "small"
             local biome = parts[3] or "middle"
             local ____self_camps_0 = self.camps
-            ____self_camps_0[#____self_camps_0 + 1] = {trigger = trigger, size = size, biome = biome, aliveCreepEntIndexes = {}}
+            ____self_camps_0[#____self_camps_0 + 1] = {
+                trigger = trigger,
+                size = size,
+                biome = biome,
+                aliveCreepEntIndexes = {},
+                madstoneReady = false
+            }
         end
         ::__continue13::
     end
@@ -121,13 +129,7 @@ function NeutralCampsManager.prototype.spawnAllCamps(self)
             if not allowHardAndStrong and (camp.size == "hard" or camp.size == "strong") then
                 goto __continue22
             end
-            camp.aliveCreepEntIndexes = __TS__ArrayFilter(
-                camp.aliveCreepEntIndexes,
-                function(____, entIndex)
-                    local ent = EntIndexToHScript(entIndex)
-                    return ent ~= nil and not ent:IsNull() and IsValidEntity(ent) and ent:IsBaseNPC() and ent:IsAlive() and ent:GetTeamNumber() == 4
-                end
-            )
+            self:pruneCampAliveCreeps(camp)
             local maxUnits = IsInToolsMode() and EVO_CONSTANTS.NEUTRAL_CAMP_MAX_UNITS_DEV or EVO_CONSTANTS.NEUTRAL_CAMP_MAX_UNITS
             local remainingSlots = maxUnits - #camp.aliveCreepEntIndexes
             if remainingSlots <= 0 then
@@ -215,6 +217,8 @@ function NeutralCampsManager.prototype.spawnAllCamps(self)
                             local ____camp_aliveCreepEntIndexes_1 = camp.aliveCreepEntIndexes
                             ____camp_aliveCreepEntIndexes_1[#____camp_aliveCreepEntIndexes_1 + 1] = entIndex
                             self.creepSizeByEntIndex:set(entIndex, size)
+                            self.creepCampByEntIndex:set(entIndex, camp)
+                            camp.madstoneReady = true
                             if unit:IsCreature() then
                                 local levelDelta = targetLevel - unit:GetLevel()
                                 if levelDelta > 0 then
@@ -288,6 +292,11 @@ function NeutralCampsManager.prototype.onEntityKilled(self, event)
         return
     end
     self.creepSizeByEntIndex:delete(victimIndex)
+    local camp = self.creepCampByEntIndex:get(victimIndex)
+    self.creepCampByEntIndex:delete(victimIndex)
+    if camp then
+        self:pruneCampAliveCreeps(camp, victimIndex)
+    end
     if event.entindex_attacker == nil then
         return
     end
@@ -299,8 +308,49 @@ function NeutralCampsManager.prototype.onEntityKilled(self, event)
     if not PlayerResource:IsValidPlayerID(playerId) then
         return
     end
+    if camp and camp.madstoneReady and #camp.aliveCreepEntIndexes == 0 then
+        camp.madstoneReady = false
+        local victim = EntIndexToHScript(victimIndex)
+        local dropPos = victim and not victim:IsNull() and IsValidEntity(victim) and victim:GetAbsOrigin() or (camp.trigger and not camp.trigger:IsNull() and IsValidEntity(camp.trigger) and camp.trigger:GetAbsOrigin() or nil)
+        if dropPos ~= nil then
+            self:dropMadstoneBundle(dropPos, size)
+        end
+    end
     local reward = CAMP_BIOMASS_BY_SIZE[size] or 1
     self.eventBus:emit("biomass_collected", {playerId = playerId, amount = reward})
+end
+function NeutralCampsManager.prototype.pruneCampAliveCreeps(self, camp, excludeEntIndex)
+    camp.aliveCreepEntIndexes = __TS__ArrayFilter(
+        camp.aliveCreepEntIndexes,
+        function(____, entIndex)
+            if excludeEntIndex ~= nil and entIndex == excludeEntIndex then
+                return false
+            end
+            local ent = EntIndexToHScript(entIndex)
+            return ent ~= nil and not ent:IsNull() and IsValidEntity(ent) and ent:IsBaseNPC() and ent:IsAlive() and ent:GetTeamNumber() == 4
+        end
+    )
+end
+function NeutralCampsManager.prototype.dropMadstoneBundle(self, origin, size)
+    local bundle = CreateItem("item_madstone_bundle", nil, nil)
+    if not bundle or bundle:IsNull() or not IsValidEntity(bundle) then
+        return
+    end
+    bundle:SetLevel(CAMP_MADSTONE_LEVEL_BY_SIZE[size] or 1)
+    bundle:SetPurchaseTime(0)
+    CreateItemOnPositionSync(origin, bundle)
+    local destination = Vector(
+        origin.x + RandomFloat(-75, 75),
+        origin.y + RandomFloat(-75, 75),
+        origin.z
+    )
+    bundle:LaunchLoot(
+        false,
+        200,
+        0.5,
+        destination,
+        nil
+    )
 end
 function NeutralCampsManager.prototype.getNeutralLevel(self)
     local minutes = GameRules:GetDOTATime(false, false) / 60

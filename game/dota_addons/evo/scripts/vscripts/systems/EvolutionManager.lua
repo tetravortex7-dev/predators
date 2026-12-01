@@ -5,7 +5,7 @@ local __TS__New = ____lualib.__TS__New
 local __TS__ArrayMap = ____lualib.__TS__ArrayMap
 local __TS__ArrayFilter = ____lualib.__TS__ArrayFilter
 local __TS__SourceMapTraceBack = ____lualib.__TS__SourceMapTraceBack
-__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["10"] = 3,["11"] = 4,["12"] = 5,["13"] = 6,["14"] = 8,["15"] = 8,["16"] = 10,["17"] = 11,["18"] = 12,["19"] = 13,["20"] = 15,["21"] = 15,["22"] = 16,["23"] = 16,["24"] = 18,["25"] = 19,["26"] = 20,["27"] = 21,["28"] = 23,["29"] = 24,["30"] = 25,["31"] = 26,["32"] = 28,["33"] = 33,["34"] = 34,["35"] = 35,["36"] = 36,["37"] = 37,["38"] = 40,["39"] = 40,["40"] = 40,["41"] = 44,["42"] = 44,["43"] = 45,["44"] = 46,["45"] = 41,["46"] = 43,["47"] = 49,["48"] = 50,["49"] = 50,["50"] = 50,["51"] = 50,["52"] = 50,["53"] = 51,["54"] = 51,["55"] = 51,["56"] = 51,["57"] = 51,["58"] = 53,["59"] = 53,["60"] = 53,["61"] = 54,["62"] = 53,["63"] = 53,["64"] = 56,["65"] = 56,["66"] = 56,["67"] = 57,["68"] = 56,["69"] = 56,["70"] = 59,["71"] = 59,["72"] = 59,["73"] = 60,["74"] = 59,["75"] = 59,["76"] = 62,["77"] = 62,["78"] = 62,["79"] = 63,["80"] = 62,["81"] = 62,["82"] = 66,["83"] = 66,["84"] = 66,["85"] = 66,["86"] = 66,["87"] = 66,["88"] = 66,["89"] = 67,["90"] = 66,["91"] = 66,["92"] = 69,["93"] = 69,["94"] = 69,["95"] = 69,["96"] = 69,["97"] = 69,["98"] = 69,["99"] = 70,["100"] = 69,["101"] = 69,["102"] = 72,["103"] = 72,["104"] = 72,["105"] = 72,["106"] = 72,["107"] = 72,["108"] = 72,["109"] = 72,["110"] = 72,["111"] = 73,["112"] = 72,["113"] = 72,["114"] = 49,["115"] = 77,["116"] = 78,["117"] = 79,["118"] = 79,["120"] = 80,["121"] = 77,["122"] = 83,["123"] = 84,["124"] = 83,["125"] = 87,["126"] = 88,["127"] = 89,["128"] = 89,["130"] = 90,["131"] = 91,["132"] = 92,["133"] = 93,["136"] = 96,["137"] = 87,["138"] = 99,["139"] = 100,["142"] = 101,["143"] = 102,["144"] = 103,["145"] = 99,["146"] = 106,["147"] = 107,["150"] = 108,["151"] = 109,["152"] = 110,["153"] = 112,["154"] = 119,["155"] = 120,["156"] = 106,["157"] = 123,["158"] = 124,["159"] = 124,["161"] = 125,["162"] = 126,["163"] = 126,["165"] = 128,["166"] = 129,["167"] = 129,["169"] = 131,["170"] = 133,["171"] = 138,["172"] = 139,["173"] = 140,["174"] = 141,["175"] = 141,["176"] = 141,["177"] = 141,["178"] = 142,["179"] = 141,["180"] = 141,["181"] = 144,["183"] = 147,["184"] = 123,["185"] = 150,["186"] = 151,["187"] = 151,["189"] = 152,["190"] = 153,["191"] = 153,["193"] = 155,["194"] = 156,["195"] = 156,["197"] = 158,["198"] = 159,["199"] = 161,["200"] = 163,["201"] = 164,["202"] = 164,["203"] = 164,["204"] = 164,["205"] = 164,["206"] = 164,["207"] = 164,["208"] = 165,["209"] = 165,["210"] = 165,["211"] = 165,["212"] = 165,["213"] = 165,["214"] = 165,["215"] = 166,["216"] = 167,["217"] = 168,["218"] = 173,["219"] = 173,["221"] = 174,["222"] = 175,["224"] = 178,["225"] = 180,["226"] = 181,["228"] = 184,["229"] = 185,["230"] = 186,["231"] = 187,["233"] = 189,["234"] = 190,["235"] = 192,["236"] = 199,["237"] = 201,["238"] = 202,["239"] = 203,["240"] = 150,["241"] = 206,["242"] = 207,["243"] = 208,["246"] = 209,["249"] = 211,["250"] = 212,["253"] = 214,["254"] = 215,["255"] = 216,["256"] = 217,["257"] = 218,["258"] = 219,["259"] = 220,["260"] = 221,["261"] = 222,["262"] = 223,["264"] = 225,["266"] = 232,["268"] = 206,["269"] = 236,["270"] = 237,["271"] = 238,["274"] = 239,["277"] = 241,["278"] = 242,["281"] = 244,["282"] = 245,["283"] = 246,["284"] = 247,["285"] = 248,["286"] = 249,["287"] = 255,["289"] = 236,["290"] = 259,["291"] = 260,["294"] = 261,["295"] = 262,["296"] = 263,["297"] = 264,["300"] = 267,["301"] = 268,["302"] = 259,["303"] = 271,["304"] = 272,["305"] = 273,["308"] = 275,["309"] = 276,["310"] = 278,["311"] = 280,["313"] = 281,["314"] = 281,["316"] = 282,["317"] = 283,["318"] = 284,["319"] = 285,["320"] = 285,["321"] = 285,["322"] = 285,["323"] = 285,["324"] = 285,["325"] = 285,["326"] = 288,["327"] = 289,["329"] = 291,["330"] = 292,["331"] = 296,["332"] = 297,["333"] = 297,["334"] = 297,["335"] = 297,["342"] = 303,["344"] = 304,["345"] = 304,["346"] = 305,["347"] = 306,["348"] = 307,["349"] = 308,["350"] = 309,["351"] = 310,["352"] = 315,["353"] = 316,["354"] = 317,["359"] = 304,["363"] = 325,["365"] = 326,["366"] = 326,["367"] = 327,["368"] = 328,["369"] = 329,["370"] = 330,["371"] = 335,["372"] = 336,["373"] = 337,["374"] = 338,["378"] = 326,["382"] = 271,["383"] = 346,["384"] = 347,["385"] = 348,["388"] = 350,["389"] = 351,["392"] = 353,["393"] = 354,["396"] = 356,["397"] = 357,["400"] = 361,["401"] = 362,["404"] = 366,["405"] = 367,["406"] = 369,["407"] = 370,["408"] = 346,["409"] = 373,["410"] = 374,["411"] = 375,["414"] = 377,["415"] = 378,["418"] = 380,["419"] = 381,["422"] = 383,["423"] = 384,["426"] = 388,["427"] = 389,["428"] = 373,["429"] = 392,["430"] = 393,["431"] = 393,["432"] = 393,["433"] = 393,["434"] = 393,["435"] = 393,["436"] = 393,["437"] = 393,["438"] = 393,["439"] = 392,["440"] = 401,["441"] = 402,["442"] = 402,["443"] = 402,["444"] = 402,["445"] = 402,["446"] = 402,["447"] = 402,["448"] = 401,["449"] = 408,["450"] = 409,["451"] = 410,["452"] = 410,["453"] = 410,["454"] = 410,["455"] = 410,["458"] = 413,["459"] = 414,["460"] = 415,["463"] = 418,["464"] = 419,["465"] = 420,["466"] = 421,["469"] = 424,["470"] = 425,["471"] = 426,["474"] = 427,["475"] = 428,["476"] = 429,["479"] = 408,["480"] = 434,["481"] = 435,["482"] = 436,["483"] = 437,["484"] = 438,["485"] = 439,["486"] = 439,["487"] = 439,["488"] = 439,["489"] = 439,["490"] = 439,["491"] = 439,["492"] = 439,["493"] = 439,["494"] = 439,["495"] = 439,["496"] = 439,["497"] = 439,["498"] = 439,["499"] = 439,["500"] = 454,["502"] = 456,["503"] = 434});
+__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["10"] = 4,["11"] = 5,["12"] = 6,["13"] = 7,["14"] = 9,["15"] = 9,["16"] = 11,["17"] = 12,["18"] = 13,["19"] = 14,["20"] = 15,["21"] = 17,["22"] = 17,["23"] = 18,["24"] = 18,["25"] = 21,["26"] = 22,["27"] = 23,["28"] = 24,["29"] = 25,["30"] = 26,["31"] = 28,["32"] = 29,["33"] = 30,["34"] = 31,["35"] = 33,["36"] = 38,["37"] = 39,["38"] = 40,["39"] = 41,["40"] = 42,["41"] = 45,["42"] = 45,["43"] = 45,["44"] = 49,["45"] = 49,["46"] = 50,["47"] = 51,["48"] = 52,["49"] = 53,["50"] = 46,["51"] = 48,["52"] = 56,["53"] = 57,["54"] = 57,["55"] = 57,["56"] = 57,["57"] = 57,["58"] = 58,["59"] = 58,["60"] = 58,["61"] = 58,["62"] = 58,["63"] = 60,["64"] = 60,["65"] = 60,["66"] = 61,["67"] = 60,["68"] = 60,["69"] = 63,["70"] = 63,["71"] = 63,["72"] = 64,["73"] = 63,["74"] = 63,["75"] = 66,["76"] = 66,["77"] = 66,["78"] = 67,["79"] = 66,["80"] = 66,["81"] = 69,["82"] = 69,["83"] = 69,["84"] = 70,["85"] = 69,["86"] = 69,["87"] = 73,["88"] = 73,["89"] = 73,["90"] = 73,["91"] = 73,["92"] = 73,["93"] = 73,["94"] = 74,["95"] = 73,["96"] = 73,["97"] = 76,["98"] = 76,["99"] = 76,["100"] = 76,["101"] = 76,["102"] = 76,["103"] = 76,["104"] = 77,["105"] = 76,["106"] = 76,["107"] = 79,["108"] = 79,["109"] = 79,["110"] = 79,["111"] = 79,["112"] = 79,["113"] = 79,["114"] = 79,["115"] = 79,["116"] = 80,["117"] = 79,["118"] = 79,["119"] = 56,["120"] = 84,["121"] = 85,["122"] = 86,["123"] = 86,["125"] = 87,["126"] = 84,["127"] = 90,["128"] = 91,["129"] = 90,["130"] = 94,["131"] = 95,["132"] = 96,["133"] = 96,["135"] = 97,["136"] = 98,["137"] = 99,["138"] = 100,["141"] = 103,["142"] = 94,["143"] = 106,["144"] = 107,["147"] = 108,["148"] = 109,["149"] = 110,["150"] = 106,["151"] = 113,["152"] = 114,["155"] = 115,["156"] = 116,["157"] = 117,["158"] = 119,["159"] = 126,["160"] = 127,["161"] = 113,["162"] = 130,["163"] = 131,["164"] = 131,["166"] = 132,["167"] = 133,["168"] = 133,["170"] = 135,["171"] = 136,["172"] = 136,["174"] = 138,["175"] = 140,["176"] = 145,["177"] = 146,["178"] = 147,["179"] = 148,["180"] = 148,["181"] = 148,["182"] = 148,["183"] = 149,["184"] = 148,["185"] = 148,["186"] = 151,["188"] = 154,["189"] = 130,["190"] = 157,["191"] = 158,["192"] = 158,["194"] = 159,["195"] = 160,["196"] = 160,["198"] = 162,["199"] = 163,["200"] = 163,["202"] = 165,["203"] = 166,["204"] = 168,["205"] = 170,["206"] = 171,["207"] = 172,["208"] = 173,["209"] = 174,["210"] = 178,["211"] = 182,["212"] = 185,["213"] = 185,["214"] = 185,["215"] = 185,["216"] = 185,["217"] = 185,["218"] = 185,["219"] = 186,["220"] = 186,["221"] = 186,["222"] = 186,["223"] = 186,["224"] = 186,["225"] = 186,["226"] = 188,["229"] = 190,["230"] = 191,["231"] = 192,["232"] = 192,["233"] = 192,["234"] = 192,["235"] = 192,["236"] = 192,["237"] = 192,["238"] = 199,["239"] = 199,["241"] = 200,["242"] = 201,["244"] = 204,["245"] = 204,["246"] = 204,["247"] = 204,["248"] = 204,["249"] = 204,["250"] = 204,["251"] = 206,["252"] = 207,["254"] = 210,["255"] = 211,["256"] = 212,["257"] = 213,["259"] = 215,["260"] = 216,["261"] = 218,["262"] = 225,["263"] = 226,["264"] = 227,["265"] = 228,["266"] = 229,["270"] = 232,["271"] = 234,["274"] = 189,["277"] = 237,["278"] = 238,["279"] = 240,["280"] = 241,["281"] = 242,["282"] = 157,["283"] = 245,["284"] = 246,["285"] = 247,["288"] = 248,["291"] = 250,["292"] = 251,["295"] = 253,["296"] = 254,["297"] = 255,["298"] = 256,["299"] = 257,["300"] = 258,["301"] = 259,["302"] = 260,["303"] = 261,["304"] = 262,["306"] = 264,["308"] = 271,["310"] = 245,["311"] = 275,["312"] = 276,["313"] = 277,["316"] = 278,["319"] = 280,["320"] = 281,["323"] = 283,["324"] = 284,["325"] = 285,["326"] = 286,["327"] = 287,["328"] = 288,["329"] = 294,["331"] = 275,["332"] = 298,["333"] = 299,["336"] = 300,["337"] = 301,["338"] = 302,["339"] = 303,["342"] = 306,["343"] = 307,["344"] = 298,["345"] = 310,["346"] = 311,["347"] = 312,["350"] = 314,["351"] = 315,["352"] = 317,["353"] = 319,["355"] = 320,["356"] = 320,["358"] = 321,["359"] = 322,["360"] = 323,["361"] = 324,["362"] = 324,["363"] = 324,["364"] = 324,["365"] = 324,["366"] = 324,["367"] = 324,["368"] = 327,["369"] = 328,["371"] = 330,["372"] = 331,["373"] = 335,["374"] = 336,["375"] = 336,["376"] = 336,["377"] = 336,["384"] = 342,["386"] = 343,["387"] = 343,["388"] = 344,["389"] = 345,["390"] = 346,["391"] = 347,["392"] = 348,["393"] = 349,["394"] = 354,["395"] = 355,["396"] = 356,["401"] = 343,["405"] = 364,["407"] = 365,["408"] = 365,["409"] = 366,["410"] = 367,["411"] = 368,["412"] = 369,["413"] = 374,["414"] = 375,["415"] = 376,["416"] = 377,["420"] = 365,["424"] = 310,["425"] = 385,["426"] = 386,["427"] = 387,["430"] = 389,["431"] = 390,["434"] = 392,["435"] = 393,["438"] = 395,["439"] = 396,["442"] = 400,["443"] = 401,["446"] = 405,["447"] = 406,["448"] = 408,["449"] = 409,["450"] = 385,["451"] = 412,["452"] = 413,["453"] = 414,["456"] = 416,["457"] = 417,["460"] = 419,["461"] = 420,["464"] = 422,["465"] = 423,["468"] = 427,["469"] = 428,["470"] = 412,["471"] = 431,["472"] = 432,["473"] = 432,["474"] = 432,["475"] = 432,["476"] = 432,["477"] = 432,["478"] = 432,["479"] = 432,["480"] = 432,["481"] = 431,["482"] = 440,["483"] = 441,["484"] = 441,["485"] = 441,["486"] = 441,["487"] = 441,["488"] = 441,["489"] = 441,["490"] = 440,["491"] = 447,["492"] = 448,["493"] = 449,["494"] = 449,["495"] = 449,["496"] = 449,["497"] = 449,["500"] = 452,["501"] = 453,["502"] = 454,["505"] = 457,["506"] = 458,["507"] = 459,["508"] = 460,["511"] = 463,["512"] = 464,["513"] = 465,["516"] = 466,["517"] = 467,["518"] = 468,["521"] = 447,["522"] = 473,["523"] = 474,["524"] = 475,["525"] = 476,["526"] = 477,["527"] = 478,["528"] = 478,["529"] = 478,["530"] = 478,["531"] = 478,["532"] = 478,["533"] = 478,["534"] = 478,["535"] = 478,["536"] = 478,["537"] = 478,["538"] = 478,["539"] = 478,["540"] = 478,["541"] = 478,["542"] = 493,["544"] = 495,["545"] = 473});
 local ____exports = {}
 local ____bodies_catalog = require("data.bodies_catalog")
 local EVO_DEFAULT_START_BODY_ID = ____bodies_catalog.EVO_DEFAULT_START_BODY_ID
@@ -16,6 +16,7 @@ local getInitialStartBody = ____start_body_override.getInitialStartBody
 local ____game_constants = require("data.game_constants")
 local EVO_CONSTANTS = ____game_constants.EVO_CONSTANTS
 local EVO_TIERS = ____game_constants.EVO_TIERS
+local EVO_XP_PER_LEVEL_TABLE = ____game_constants.EVO_XP_PER_LEVEL_TABLE
 local getNextTierConfig = ____game_constants.getNextTierConfig
 local ____HeroAppearance = require("lib.HeroAppearance")
 local HeroAppearance = ____HeroAppearance.HeroAppearance
@@ -23,7 +24,9 @@ local ____hero_state_transfer = require("lib.hero_state_transfer")
 local applyHeroResourceRatios = ____hero_state_transfer.applyHeroResourceRatios
 local ____evolution_hero_kit = require("systems.evolution.evolution_hero_kit")
 local applyBodyToHero = ____evolution_hero_kit.applyBodyToHero
+local captureKitAbilityLevels = ____evolution_hero_kit.captureKitAbilityLevels
 local collectPurchasedAbilities = ____evolution_hero_kit.collectPurchasedAbilities
+local countSpentAbilityLevels = ____evolution_hero_kit.countSpentAbilityLevels
 local stripDefaultHeroAbilities = ____evolution_hero_kit.stripDefaultHeroAbilities
 local ____evolution_mutations = require("systems.evolution.evolution_mutations")
 local handleRerollMutationDraft = ____evolution_mutations.handleRerollMutationDraft
@@ -38,10 +41,12 @@ local syncPlayerEvoNetTable = ____evolution_types.syncPlayerEvoNetTable
 ____exports.EvolutionManager = __TS__Class()
 local EvolutionManager = ____exports.EvolutionManager
 EvolutionManager.name = "EvolutionManager"
-function EvolutionManager.prototype.____constructor(self, eventBus, spellShopManager, lazyPrecacheManager)
+function EvolutionManager.prototype.____constructor(self, eventBus, spellShopManager, lazyPrecacheManager, levelingManager, talentTreeManager)
     self.eventBus = eventBus
     self.spellShopManager = spellShopManager
     self.lazyPrecacheManager = lazyPrecacheManager
+    self.levelingManager = levelingManager
+    self.talentTreeManager = talentTreeManager
     self.playerStates = __TS__New(Map)
 end
 function EvolutionManager.prototype.init(self)
@@ -197,7 +202,13 @@ function EvolutionManager.prototype.completeMorphHero(self, playerId, bodyId)
     local state = self:getOrCreateState(playerId)
     local previousBodyId = state.bodyId
     local targetHeroClass = body.heroClass and #body.heroClass > 0 and body.heroClass or hero:GetUnitName()
-    local resetHeroLevel = previousBodyId ~= body.id or state.tierIndex ~= body.tierIndex
+    local isTierOrBodyChange = previousBodyId ~= body.id or state.tierIndex ~= body.tierIndex
+    local currentLevel = hero:GetLevel()
+    local currentXp = hero:GetCurrentXP()
+    local isStarterToT1 = state.tierIndex == 0 and body.tierIndex == 1
+    local targetLevel = (not isTierOrBodyChange or isStarterToT1) and currentLevel or math.max(1, currentLevel - EVO_CONSTANTS.EVOLUTION_LEVEL_ROLLBACK)
+    local targetXp = (not isTierOrBodyChange or isStarterToT1) and currentXp or (EVO_XP_PER_LEVEL_TABLE[targetLevel] or 0)
+    local preservedKitLevels = isTierOrBodyChange and captureKitAbilityLevels(nil, hero, state) or nil
     local preMorphHpPct = math.max(
         0.01,
         math.min(
@@ -212,27 +223,58 @@ function EvolutionManager.prototype.completeMorphHero(self, playerId, bodyId)
             hero:GetManaPercent() / 100
         )
     )
-    if hero:GetUnitName() ~= targetHeroClass or resetHeroLevel then
-        local preservedAbilities = collectPurchasedAbilities(nil, hero, state)
-        local replaced = HeroAppearance:replaceHeroPreservingState(playerId, targetHeroClass, {stripDefaultAbilities = body.keepDefaultHeroAbilities ~= true, preserveAbilities = preservedAbilities, resetHeroLevel = resetHeroLevel})
-        if not replaced then
-            return false
+    self.levelingManager:beginHeroMorph(playerId, currentLevel)
+    do
+        local ____try, ____hasReturned, ____returnValue = pcall(function()
+            if hero:GetUnitName() ~= targetHeroClass or isTierOrBodyChange then
+                local preservedAbilities = collectPurchasedAbilities(nil, hero, state)
+                local replaced = HeroAppearance:replaceHeroPreservingState(playerId, targetHeroClass, {
+                    stripDefaultAbilities = body.keepDefaultHeroAbilities ~= true,
+                    preserveAbilities = preservedAbilities,
+                    forceReplace = isTierOrBodyChange,
+                    targetLevel = targetLevel,
+                    targetXp = targetXp
+                })
+                if not replaced then
+                    return true, false
+                end
+                hero = replaced
+                reapplyMutationsToHero(nil, hero, state)
+            end
+            applyBodyToHero(
+                nil,
+                hero,
+                state,
+                body,
+                preservedKitLevels
+            )
+            if body.appearance then
+                HeroAppearance:applyPreset(hero, body.appearance)
+            end
+            state.bodyId = body.id
+            state.tierIndex = body.tierIndex
+            if body.tierIndex > state.highestTierUnlocked then
+                state.highestTierUnlocked = body.tierIndex
+            end
+            state.pendingDraftType = "NONE"
+            state.draftOptions = {}
+            self.eventBus:emit("body_morphed", {playerId = playerId, previousBodyId = previousBodyId, newBodyId = body.id, tierIndex = body.tierIndex})
+            if isTierOrBodyChange then
+                local pointBudget = self.levelingManager:getHighestLevelReached(playerId)
+                local spentAbilities = countSpentAbilityLevels(nil, hero, body.innateAbility)
+                local spentTalents = self.talentTreeManager:getLearnedTalentCount(playerId)
+                hero:SetAbilityPoints(math.max(0, pointBudget - spentAbilities - spentTalents))
+            end
+        end)
+        do
+            local finalLevel = hero and not hero:IsNull() and IsValidEntity(hero) and hero:GetLevel() or currentLevel
+            self.levelingManager:endHeroMorph(playerId, finalLevel)
         end
-        hero = replaced
-        reapplyMutationsToHero(nil, hero, state)
+        if ____try and ____hasReturned then
+            return ____returnValue
+        end
     end
-    applyBodyToHero(nil, hero, state, body)
-    if body.appearance then
-        HeroAppearance:applyPreset(hero, body.appearance)
-    end
-    state.bodyId = body.id
-    state.tierIndex = body.tierIndex
-    if body.tierIndex > state.highestTierUnlocked then
-        state.highestTierUnlocked = body.tierIndex
-    end
-    state.pendingDraftType = "NONE"
-    state.draftOptions = {}
-    self.eventBus:emit("body_morphed", {playerId = playerId, previousBodyId = previousBodyId, newBodyId = body.id, tierIndex = body.tierIndex})
+    self.talentTreeManager:syncPlayer(playerId)
     applyHeroResourceRatios(nil, hero, preMorphHpPct, preMorphMpPct)
     self:checkEvolutionProgress(playerId)
     syncPlayerEvoNetTable(nil, playerId, state)
@@ -311,7 +353,7 @@ function EvolutionManager.prototype.checkEvolutionProgress(self, playerId)
     for ____, tier in ipairs(EVO_TIERS) do
         do
             if tier.tierIndex <= state.tierIndex then
-                goto __continue58
+                goto __continue61
             end
             if heroLevel >= tier.requiredHeroLevel then
                 local candidates = {}
@@ -337,7 +379,7 @@ function EvolutionManager.prototype.checkEvolutionProgress(self, playerId)
                 end
             end
         end
-        ::__continue58::
+        ::__continue61::
     end
     if EVO_CONSTANTS.ENABLE_ABILITY_DRAFT then
         do

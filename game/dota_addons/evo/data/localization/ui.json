@@ -187,6 +187,14 @@
     "ru": "Выбор эволюции",
     "en": "Choose Evolution"
   },
+  "evo_draft_body_cost_notice": {
+    "ru": "Смена тира откатывает уровень героя на -2 (изученные способности и таланты сохраняются)",
+    "en": "Tier evolution rolls back hero level by -2 (learned abilities and talents are preserved)"
+  },
+  "evo_draft_body_t1_notice": {
+    "ru": "Выбор стартового героя (без потери уровня)",
+    "en": "Choose your starter hero (no level penalty)"
+  },
   "evo_draft_ability_title": {
     "ru": "Выбор способности",
     "en": "Choose Ability"
@@ -302,5 +310,117 @@
   "DOTA_Tooltip_modifier_evo_mutation_runtime_Description": {
     "ru": "Активный эффект выбранной мутации эволюции.",
     "en": "Active effect of your chosen evolution mutation."
+  },
+  "DOTA_Tooltip_modifier_evo_detection_gem_aura": {
+    "ru": "Слот детекции: Gem of True Sight",
+    "en": "Detection Slot: Gem of True Sight"
+  },
+  "DOTA_Tooltip_modifier_evo_detection_gem_aura_Description": {
+    "ru": "Раскрывает невидимых врагов и варды в радиусе 900. Выпадает на землю при смерти владельца.",
+    "en": "Reveals invisible enemies and wards within 900 radius. Drops on death."
+  },
+  "DOTA_Tooltip_modifier_evo_detection_dust_debuff": {
+    "ru": "Пыль проявления (Слот детекции)",
+    "en": "Dust of Appearance (Detection Slot)"
+  },
+  "DOTA_Tooltip_modifier_evo_detection_dust_debuff_Description": {
+    "ru": "Раскрыт. Скорость передвижения в невидимости изменена на <font color='#7998b5'>%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>.",
+    "en": "Revealed. Movement speed while invisible modified by <font color='#7998b5'>%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>."
+  },
+  "evo_detection_slot_title": {
+    "ru": "Слот детекции",
+    "en": "Detection Slot"
+  },
+  "evo_detection_slot_empty_desc": {
+    "ru": "Автоматически принимает Dust of Appearance или Gem of True Sight (только один тип одновременно).\n\nКлавиша: {key} (нажмите на значок клавиши, чтобы изменить).",
+    "en": "Automatically absorbs Dust of Appearance or Gem of True Sight (only one type at a time).\n\nHotkey: {key} (click the key badge to rebind)."
+  },
+  "evo_detection_slot_dust_desc": {
+    "ru": "Активировать Dust of Appearance ({charges} шт.): облако 1050 на 12 сек., раскрывает невидимых врагов и замедляет их на 20%.\n\nЛКМ / {key} — применить | ПКМ — выложить.",
+    "en": "Activate Dust of Appearance ({charges}): 1050 radius cloud for 12s, revealing invisible enemies and slowing them by 20%.\n\nLMB / {key} — use | RMB — eject."
+  },
+  "evo_detection_slot_gem_desc": {
+    "ru": "Пассивно: True Sight в радиусе 900 (выпадает при смерти).\nАктивно: раскрытие области 300 на 4 сек. (КД 12 сек.).\n\nЛКМ / {key} — раскрыть область | ПКМ — выложить.",
+    "en": "Passive: 900 radius True Sight aura (drops on death).\nActive: reveals a 300 radius area for 4s (12s CD).\n\nLMB / {key} — reveal area | RMB — eject."
+  },
+  "evo_detection_hotkey_title": {
+    "ru": "Хоткей детекции",
+    "en": "Detection Hotkey"
+  },
+  "evo_detection_hotkey_custom_placeholder": {
+    "ru": "Клавиша...",
+    "en": "Key..."
+  },
+  "evo_detection_hotkey_apply": {
+    "ru": "ОК",
+    "en": "OK"
+  },
+  "evo_detection_hotkey_tooltip": {
+    "ru": "Нажмите, чтобы выбрать хоткей для слота детекции",
+    "en": "Click to rebind the Detection Slot hotkey"
+  },
+  "evo_gem_no_fortifiable_item": {
+    "ru": "Нет подходящего неукреплённого постоянного предмета в основном инвентаре",
+    "en": "No eligible unfortified permanent item in main inventory"
+  },
+  "evo_gem_socket_title": {
+    "ru": "Инкрустация гема",
+    "en": "Socket Inlay Gem"
+  },
+  "evo_gem_socket_subtitle": {
+    "ru": "Выберите постоянный предмет из основного инвентаря. Предмет станет привязанным к душе (нельзя продать или выбросить), но сохранит гем при улучшении.",
+    "en": "Choose a permanent item from your main inventory. The item becomes Soulbound (unsellable and undroppable) and keeps its gem through upgrades."
+  },
+  "evo_gem_conflict_title": {
+    "ru": "Конфликт инкрустации при крафте",
+    "en": "Upgrade Gem Conflict"
+  },
+  "evo_gem_conflict_subtitle": {
+    "ru": "Объединены два укреплённых предмета. Выберите, какой гем и его бонусы сохранить в итоговом предмете.",
+    "en": "Two fortified items were combined. Choose which gem and bonuses to keep on the resulting item."
+  },
+  "evo_gem_cancel": {
+    "ru": "Отмена",
+    "en": "Cancel"
+  },
+  "evo_gem_keep_btn": {
+    "ru": "Сохранить этот гем",
+    "en": "Keep This Gem"
+  },
+  "evo_gem_stat_bonus_health": {
+    "ru": "Здоровье",
+    "en": "Health"
+  },
+  "evo_gem_stat_bonus_armor": {
+    "ru": "Броня",
+    "en": "Armor"
+  },
+  "evo_gem_stat_bonus_damage": {
+    "ru": "Урон",
+    "en": "Damage"
+  },
+  "evo_gem_stat_bonus_attack_speed": {
+    "ru": "Скорость атаки",
+    "en": "Attack Speed"
+  },
+  "evo_gem_stat_bonus_agi": {
+    "ru": "Ловкость",
+    "en": "Agility"
+  },
+  "evo_gem_stat_bonus_move_speed": {
+    "ru": "Скорость передвижения",
+    "en": "Move Speed"
+  },
+  "evo_gem_stat_bonus_int": {
+    "ru": "Интеллект",
+    "en": "Intelligence"
+  },
+  "evo_gem_stat_bonus_spell_amp": {
+    "ru": "Урон от заклинаний",
+    "en": "Spell Amp"
+  },
+  "evo_gem_stat_bonus_str": {
+    "ru": "Сила",
+    "en": "Strength"
   }
 }

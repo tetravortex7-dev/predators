@@ -18,6 +18,9 @@
                     <Panel class="EvoDraftMinimizeIcon" />
                 </Button>
             </Panel>
+            <Panel id="EvoDraftNoticeRow" class="EvoDraftNoticeRow">
+                <Label id="EvoDraftNoticeLabel" class="EvoDraftNoticeLabel" text="" />
+            </Panel>
             <Panel id="EvoDraftCards" class="EvoDraftCards" />
             <Panel id="EvoDraftRerollRow" class="EvoDraftRerollRow">
                 <Button id="EvoDraftRerollBtn" class="EvoDraftRerollBtn">

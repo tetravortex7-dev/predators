@@ -8,9 +8,17 @@ import {
 import { computeModifiedDamage } from "./damage/damage_mitigation";
 
 export type DamageGuardHook = (event: DamageFilterEvent) => boolean;
+export type RawDamageHook = (
+    event: DamageFilterEvent,
+    attacker: CDOTA_BaseNPC,
+    victim: CDOTA_BaseNPC,
+    isItem: boolean,
+    abilityName: string | undefined
+) => void;
 
 export class DamageFilterManager {
     private readonly guards: DamageGuardHook[] = [];
+    private readonly rawHooks: RawDamageHook[] = [];
     private readonly postModifiers: DamagePostModifier[] = [];
     private readonly runtimeRules: Map<string, DamageScaleRule> = new Map();
 
@@ -24,6 +32,10 @@ export class DamageFilterManager {
 
     public registerGuard(guard: DamageGuardHook): void {
         this.guards.push(guard);
+    }
+
+    public registerRawHook(hook: RawDamageHook): void {
+        this.rawHooks.push(hook);
     }
 
     public registerPostModifier(hook: DamagePostModifier): void {
@@ -82,6 +94,12 @@ export class DamageFilterManager {
         }
 
         const { inflictor, abilityName, isItem } = this.resolveInflictor(event.entindex_inflictor_const);
+        for (const hook of this.rawHooks) {
+            hook(event, attacker, victim, isItem, abilityName);
+        }
+        if (event.damage < 0) {
+            event.damage = 0;
+        }
         if (!abilityName) {
             return true;
         }

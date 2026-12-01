@@ -1,0 +1,205 @@
+"DOTAAbilities"
+{
+	"item_recipe_evo_champion_mentality"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"350"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_champion_mentality"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_diadem;item_crown"
+		}
+	}
+	"item_evo_champion_mentality"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t2/evo_t2_magic"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"ItemShopTags"					"str;agi;int;health;mana;regen_health;regen_mana"
+		"ItemQuality"					"rare"
+		"ItemAliases"					"champion mentality;majesty;circlet;stats"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"1800"
+		"AbilityTextureName"			"item_circlet_of_majesty"
+		"AbilityValues"
+		{
+			"bonus_all_stats"			"12"
+			"bonus_health"				"100"
+			"bonus_mana"				"100"
+			"bonus_hp_regen"			"1.5"
+			"bonus_mana_regen"			"1"
+			"max_stacks"				"10"
+			"kill_stacks"				"2"
+			"assist_stacks"				"1"
+			"stats_per_stack"			"1"
+			"assist_radius"				"1300"
+			"assist_window"				"15"
+		}
+	}
+
+	"item_recipe_evo_hood_of_defiance"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"300"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_hood_of_defiance"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_cloak;item_ring_of_health;item_fluffy_hat"
+		}
+	}
+	"item_evo_hood_of_defiance"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t2/evo_t2_magic"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"ItemShopTags"					"regen_health;magic_resist;health;barrier"
+		"ItemQuality"					"rare"
+		"ItemAliases"					"hood of defiance;barrier;magic resistance"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"2150"
+		"AbilityCooldown"				"24"
+		"AbilityManaCost"				"50"
+		"AbilityTextureName"			"item_black_king_hood"
+		"AbilityValues"
+		{
+			"bonus_magic_resist"		"20"
+			"bonus_hp_regen"			"6"
+			"bonus_health"				"150"
+			"barrier_amount"			"375"
+			"barrier_duration"			"8"
+		}
+	}
+
+	"item_recipe_evo_pyrexia"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"300"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_pyrexia"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_vitality_booster;item_staff_of_wizardry"
+		}
+	}
+	"item_evo_pyrexia"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t2/evo_t2_magic"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"ItemShopTags"					"health;int;poison;slow"
+		"ItemQuality"					"artifact"
+		"ItemAliases"					"pyrexia;gu;poison;dot;slow"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"2300"
+		"AbilityTextureName"			"item_gu"
+		"AbilityValues"
+		{
+			"bonus_health"				"275"
+			"bonus_intellect"			"14"
+			"duration"					"3.5"
+			"slow_pct"					"16"
+			"dps"						"24"
+			"tick_interval"				"0.5"
+			"creep_damage_pct"			"50"
+		}
+	}
+
+	"item_recipe_evo_dragneels_ring"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"1250"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_dragneels_ring"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_ring_of_health;item_crown"
+		}
+	}
+	"item_evo_dragneels_ring"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t2/evo_t2_magic"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"ItemShopTags"					"regen_health;str;agi;int;heal"
+		"ItemQuality"					"artifact"
+		"ItemAliases"					"dragneel;healing ring;crimson pulse;heal amp"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"2400"
+		"AbilityCooldown"				"25"
+		"AbilityManaCost"				"65"
+		"AbilityTextureName"			"item_healing_ring"
+		"AbilityValues"
+		{
+			"bonus_hp_regen"			"7"
+			"bonus_all_stats"			"5"
+			"passive_heal_amp"			"18"
+			"active_heal"				"180"
+			"active_heal_amp"			"20"
+			"active_duration"			"4"
+		}
+	}
+
+	"item_recipe_evo_almas_grimoire"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"750"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_almas_grimoire"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_diadem;item_void_stone"
+		}
+	}
+	"item_evo_almas_grimoire"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t2/evo_t2_magic"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"ItemShopTags"					"str;agi;int;regen_mana;exp"
+		"ItemQuality"					"artifact"
+		"ItemAliases"					"almas grimoire;experience;xp;tome;book"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"2450"
+		"AbilityTextureName"			"item_experience_tome"
+		"AbilityValues"
+		{
+			"bonus_all_stats"			"8"
+			"bonus_mana_regen"			"2"
+			"xp_bonus_pct"				"25"
+			"levelup_heal_flat"			"75"
+			"levelup_heal_pct"			"7.5"
+			"levelup_mana_flat"			"75"
+			"levelup_mana_pct"			"7.5"
+		}
+	}
+}

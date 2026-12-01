@@ -1,0 +1,90 @@
+{
+  "DOTA_Tooltip_ability_item_evo_relic_mask": {
+    "ru": "Маска-реликвия",
+    "en": "Relic Mask"
+  },
+  "DOTA_Tooltip_ability_item_evo_relic_mask_Description": {
+    "ru": "<h1>Пассивно: Древний трофей босса</h1> Не даёт характеристик и пассивных эффектов, занимая слот инвентаря до дальнейшего крафта.<br><br>Используется как ключевой компонент для <b>3 различных T5-улучшений</b> на выбор игрока <font color='#7d7d7d'>(силовой, ловкостной и магический варианты)</font>.",
+    "en": "<h1>Passive: Ancient Boss Trophy</h1> Grants no stats or passive effects, occupying an inventory slot until crafted.<br><br>Serves as a core crafting component for <b>3 distinct T5 upgrades</b> of the player's choice <font color='#7d7d7d'>(Strength, Agility, and Magic variants)</font>."
+  },
+  "DOTA_Tooltip_ability_item_evo_relic_mask_Note0": {
+    "ru": "Временно исключена из таблицы дропа боссов и Сундука награды босса до ввода T5-рецептов крафта.",
+    "en": "Temporarily excluded from boss drop tables and the Boss Reward Chest until T5 crafting recipes are added."
+  },
+  "DOTA_Tooltip_ability_item_evo_gem_amber": {
+    "ru": "Янтарный гем инкрустации",
+    "en": "Amber Inlay Gem"
+  },
+  "DOTA_Tooltip_ability_item_evo_gem_amber_Description": {
+    "ru": "<h1>Активка: Янтарная инкрустация</h1> Открывает окно выбора цели и инкрустирует выбранный постоянный неукреплённый предмет из основного инвентаря, добавляя случайные защитные бонусы:<br><br><b>+%min_health%–%max_health%</b> к <font color='#e03e2e'>здоровью</font><br><b>+%min_armor%–%max_armor%</b> к броне",
+    "en": "<h1>Use: Amber Inlay</h1> Opens a target selection window to socket into a chosen unfortified permanent item in your main inventory, granting randomized defensive bonuses:<br><br><b>+%min_health%–%max_health%</b> Health<br><b>+%min_armor%–%max_armor%</b> Armor"
+  },
+  "DOTA_Tooltip_ability_item_evo_gem_amber_Note0": {
+    "ru": "Укреплённый предмет становится <b>привязанным к душе</b> <font color='#7d7d7d'>(нельзя продать или выбросить)</font>. Гем и его бонусы сохраняются при улучшении предмета; при объединении двух укреплённых предметов откроется окно выбора гема.",
+    "en": "The fortified item becomes <b>Soulbound</b> <font color='#7d7d7d'>(cannot be sold or dropped)</font>. The gem and its bonuses carry over through item upgrades; combining two fortified items prompts a choice of which gem to keep."
+  },
+  "DOTA_Tooltip_ability_item_evo_gem_dark": {
+    "ru": "Тёмный гем инкрустации",
+    "en": "Dark Inlay Gem"
+  },
+  "DOTA_Tooltip_ability_item_evo_gem_dark_Description": {
+    "ru": "<h1>Активка: Тёмная инкрустация</h1> Открывает окно выбора цели и инкрустирует выбранный постоянный неукреплённый предмет из основного инвентаря, добавляя случайные боевые бонусы:<br><br><b>+%min_damage%–%max_damage%</b> к урону<br><b>+%min_attack_speed%–%max_attack_speed%</b> к скорости атаки",
+    "en": "<h1>Use: Dark Inlay</h1> Opens a target selection window to socket into a chosen unfortified permanent item in your main inventory, granting randomized combat bonuses:<br><br><b>+%min_damage%–%max_damage%</b> Damage<br><b>+%min_attack_speed%–%max_attack_speed%</b> Attack Speed"
+  },
+  "DOTA_Tooltip_ability_item_evo_gem_dark_Note0": {
+    "ru": "Укреплённый предмет становится <b>привязанным к душе</b> <font color='#7d7d7d'>(нельзя продать или выбросить)</font>. Гем и его бонусы сохраняются при улучшении предмета; при объединении двух укреплённых предметов откроется окно выбора гема.",
+    "en": "The fortified item becomes <b>Soulbound</b> <font color='#7d7d7d'>(cannot be sold or dropped)</font>. The gem and its bonuses carry over through item upgrades; combining two fortified items prompts a choice of which gem to keep."
+  },
+  "DOTA_Tooltip_ability_item_evo_gem_emerald": {
+    "ru": "Изумрудный гем инкрустации",
+    "en": "Emerald Inlay Gem"
+  },
+  "DOTA_Tooltip_ability_item_evo_gem_emerald_Description": {
+    "ru": "<h1>Активка: Изумрудная инкрустация</h1> Открывает окно выбора цели и инкрустирует выбранный постоянный неукреплённый предмет из основного инвентаря, добавляя случайные бонусы:<br><br><b>+%min_agi%–%max_agi%</b> к <font color='#9acd32'>ловкости</font><br><b>+%min_move_speed%–%max_move_speed%</b> к скорости передвижения",
+    "en": "<h1>Use: Emerald Inlay</h1> Opens a target selection window to socket into a chosen unfortified permanent item in your main inventory, granting randomized bonuses:<br><br><b>+%min_agi%–%max_agi%</b> <font color='#9acd32'>Agility</font><br><b>+%min_move_speed%–%max_move_speed%</b> Move Speed"
+  },
+  "DOTA_Tooltip_ability_item_evo_gem_emerald_Note0": {
+    "ru": "Укреплённый предмет становится <b>привязанным к душе</b> <font color='#7d7d7d'>(нельзя продать или выбросить)</font>. Гем и его бонусы сохраняются при улучшении предмета; при объединении двух укреплённых предметов откроется окно выбора гема.",
+    "en": "The fortified item becomes <b>Soulbound</b> <font color='#7d7d7d'>(cannot be sold or dropped)</font>. The gem and its bonuses carry over through item upgrades; combining two fortified items prompts a choice of which gem to keep."
+  },
+  "DOTA_Tooltip_ability_item_evo_gem_solar": {
+    "ru": "Солнечный гем инкрустации",
+    "en": "Solar Inlay Gem"
+  },
+  "DOTA_Tooltip_ability_item_evo_gem_solar_Description": {
+    "ru": "<h1>Активка: Солнечная инкрустация</h1> Открывает окно выбора цели и инкрустирует выбранный постоянный неукреплённый предмет из основного инвентаря, добавляя случайные магические бонусы:<br><br><b>+%min_int%–%max_int%</b> к <font color='#87ceeb'>интеллекту</font><br><b>+%min_spell_amp%–%max_spell_amp%%%</b> к <font color='#87ceeb'>урону от заклинаний</font>",
+    "en": "<h1>Use: Solar Inlay</h1> Opens a target selection window to socket into a chosen unfortified permanent item in your main inventory, granting randomized arcane bonuses:<br><br><b>+%min_int%–%max_int%</b> <font color='#87ceeb'>Intelligence</font><br><b>+%min_spell_amp%–%max_spell_amp%%%</b> <font color='#87ceeb'>Spell Amplification</font>"
+  },
+  "DOTA_Tooltip_ability_item_evo_gem_solar_Note0": {
+    "ru": "Укреплённый предмет становится <b>привязанным к душе</b> <font color='#7d7d7d'>(нельзя продать или выбросить)</font>. Гем и его бонусы сохраняются при улучшении предмета; при объединении двух укреплённых предметов откроется окно выбора гема.",
+    "en": "The fortified item becomes <b>Soulbound</b> <font color='#7d7d7d'>(cannot be sold or dropped)</font>. The gem and its bonuses carry over through item upgrades; combining two fortified items prompts a choice of which gem to keep."
+  },
+  "DOTA_Tooltip_ability_item_evo_grand_magus_core": {
+    "ru": "Ядро Великого Магуса",
+    "en": "Grand Magus Core"
+  },
+  "DOTA_Tooltip_ability_item_evo_grand_magus_core_Description": {
+    "ru": "<h1>Активка: Элитная инкрустация</h1> Сверхредкий элитный катализатор. Открывает окно выбора цели и инкрустирует выбранный постоянный неукреплённый предмет из основного инвентаря, даруя мощнейший набор случайных характеристик:<br><br><b>+%min_str%–%max_str%</b> к <font color='#e03e2e'>силе</font><br><b>+%min_agi%–%max_agi%</b> к <font color='#9acd32'>ловкости</font><br><b>+%min_int%–%max_int%</b> к <font color='#87ceeb'>интеллекту</font><br><b>+%min_damage%–%max_damage%</b> к урону<br><b>+%min_health%–%max_health%</b> к здоровью",
+    "en": "<h1>Use: Elite Inlay</h1> Ultra-rare elite catalyst. Opens a target selection window to socket into a chosen unfortified permanent item in your main inventory, granting a massive suite of randomized bonuses:<br><br><b>+%min_str%–%max_str%</b> <font color='#e03e2e'>Strength</font><br><b>+%min_agi%–%max_agi%</b> <font color='#9acd32'>Agility</font><br><b>+%min_int%–%max_int%</b> <font color='#87ceeb'>Intelligence</font><br><b>+%min_damage%–%max_damage%</b> Damage<br><b>+%min_health%–%max_health%</b> Health"
+  },
+  "DOTA_Tooltip_ability_item_evo_grand_magus_core_Note0": {
+    "ru": "Укреплённый предмет становится <b>привязанным к душе</b> <font color='#7d7d7d'>(нельзя продать или выбросить)</font>. Гем и его бонусы сохраняются при улучшении предмета; при объединении двух укреплённых предметов откроется окно выбора гема.",
+    "en": "The fortified item becomes <b>Soulbound</b> <font color='#7d7d7d'>(cannot be sold or dropped)</font>. The gem and its bonuses carry over through item upgrades; combining two fortified items prompts a choice of which gem to keep."
+  },
+  "DOTA_Tooltip_ability_item_evo_boss_reward_chest": {
+    "ru": "Сундук награды босса",
+    "en": "Boss Reward Chest"
+  },
+  "DOTA_Tooltip_ability_item_evo_boss_reward_chest_Description": {
+    "ru": "<h1>Активка: Открыть награду босса</h1> Содержит случайный гем инкрустации:<br><br><b>%regular_gem_chance%%%</b> — Янтарный, Тёмный, Изумрудный или Солнечный гем<br><font color='#d8ae53'><b>%elite_core_chance%%%</b> — Ядро Великого Магуса</font>",
+    "en": "<h1>Use: Open Boss Reward</h1> Rolls a random inlay gem:<br><br><b>%regular_gem_chance%%%</b> — Amber, Dark, Emerald, or Solar Inlay Gem<br><font color='#d8ae53'><b>%elite_core_chance%%%</b> — Grand Magus Core</font>"
+  },
+  "DOTA_Tooltip_ability_item_evo_boss_reward_chest_Note0": {
+    "ru": "Не содержит Маску-реликвию. Если инвентарь полон, награда выпадает под ноги владельцу.",
+    "en": "Excludes Relic Mask. Drops the rolled reward at the hero's feet if the inventory is full."
+  },
+  "evo_gem_no_fortifiable_item": {
+    "ru": "Нет подходящего неукреплённого постоянного предмета в основном инвентаре",
+    "en": "No eligible unfortified permanent item in main inventory"
+  }
+}

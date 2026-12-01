@@ -1,0 +1,262 @@
+{
+  "DOTA_Tooltip_ability_item_recipe_evo_ahura_mazdah": {
+    "ru": "Рецепт: Ahura Mazdah",
+    "en": "Recipe: Ahura Mazdah"
+  },
+  "DOTA_Tooltip_ability_item_evo_ahura_mazdah": {
+    "ru": "Ahura Mazdah",
+    "en": "Ahura Mazdah"
+  },
+  "DOTA_Tooltip_ability_item_evo_ahura_mazdah_Description": {
+    "ru": "<h1>Пассивно: Sacred Aegis</h1> Когда <font color='#e03e2e'>здоровье</font> владельца падает ниже <b>%hp_threshold_pct%%%</b> от урона вражеского героя, автоматически применяет <b>базовое развеивание</b> и накладывает <font color='#d8ae53'>универсальный барьер</font> прочностью <b>%barrier_flat% + %barrier_max_hp_pct%%%</b> от <font color='#e03e2e'>макс. здоровья</font> на %barrier_duration% сек.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Обычное</span>",
+    "en": "<h1>Passive: Sacred Aegis</h1> When the wearer's health drops below <b>%hp_threshold_pct%%%</b> from enemy hero damage, automatically applies a <b>Basic Dispel</b> and grants a <font color='#d8ae53'>universal barrier</font> absorbing <b>%barrier_flat% + %barrier_max_hp_pct%%%</b> <font color='#e03e2e'>Max Health</font> for %barrier_duration% seconds.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_item_evo_ahura_mazdah_Note0": {
+    "ru": "Перезарядка (%aegis_cooldown% сек.) не сбрасывается предметом Refresher Orb.",
+    "en": "Cooldown (%aegis_cooldown%s) cannot be refreshed by Refresher Orb."
+  },
+  "DOTA_Tooltip_ability_item_evo_ahura_mazdah_bonus_all_stats": {
+    "ru": "+$all",
+    "en": "+$all"
+  },
+  "DOTA_Tooltip_ability_item_evo_ahura_mazdah_bonus_health": {
+    "ru": "+$health",
+    "en": "+$health"
+  },
+  "DOTA_Tooltip_modifier_evo_ahura_mazdah_barrier": {
+    "ru": "Sacred Aegis",
+    "en": "Sacred Aegis"
+  },
+  "DOTA_Tooltip_modifier_evo_ahura_mazdah_barrier_Description": {
+    "ru": "Поглощает до %dMODIFIER_PROPERTY_INCOMING_DAMAGE_CONSTANT% урона <font color='#d8ae53'>любого типа</font>.",
+    "en": "Absorbs up to %dMODIFIER_PROPERTY_INCOMING_DAMAGE_CONSTANT% <font color='#d8ae53'>all-type damage</font>."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_bounty_katana": {
+    "ru": "Рецепт: Bounty Katana",
+    "en": "Recipe: Bounty Katana"
+  },
+  "DOTA_Tooltip_ability_item_evo_bounty_katana": {
+    "ru": "Bounty Katana",
+    "en": "Bounty Katana"
+  },
+  "DOTA_Tooltip_ability_item_evo_bounty_katana_Description": {
+    "ru": "<h1>Пассивно: Giant Slayer</h1> Атаки и способности владельца наносят на <b>+%giant_slayer_dmg_pct%%%</b> больше урона вражеским героям, чей уровень выше вашего, либо героям на серии убийств <font color='#7d7d7d'>(%giant_slayer_streak%+ убийств без смерти)</font>.<br><br>Убийство такой цели приносит дополнительно <font color='#d8ae53'>%bonus_gold_base% + %bonus_gold_per_lvl% × разницу уровней</font> золота и навсегда даёт <b>+%bonus_dmg_per_kill%</b> к урону <font color='#7d7d7d'>(до +%max_bonus_dmg% за матч)</font>.",
+    "en": "<h1>Passive: Giant Slayer</h1> Attacks and abilities deal <b>+%giant_slayer_dmg_pct%%%</b> bonus damage to enemy heroes higher level than you or on a kill streak <font color='#7d7d7d'>(%giant_slayer_streak%+ kills without dying)</font>.<br><br>Killing such a target grants <font color='#d8ae53'>%bonus_gold_base% + %bonus_gold_per_lvl% × level difference</font> bonus gold and permanently grants <b>+%bonus_dmg_per_kill%</b> damage <font color='#7d7d7d'>(up to +%max_bonus_dmg% per match)</font>."
+  },
+  "DOTA_Tooltip_ability_item_evo_bounty_katana_Note0": {
+    "ru": "Накопленный бонусный урон сохраняется при смене тела.",
+    "en": "Accumulated bonus damage persists through body morphs."
+  },
+  "DOTA_Tooltip_ability_item_evo_bounty_katana_bonus_agility": {
+    "ru": "+$agi",
+    "en": "+$agi"
+  },
+  "DOTA_Tooltip_ability_item_evo_bounty_katana_bonus_damage": {
+    "ru": "+$damage",
+    "en": "+$damage"
+  },
+  "DOTA_Tooltip_ability_item_evo_bounty_katana_bonus_health": {
+    "ru": "+$health",
+    "en": "+$health"
+  },
+  "DOTA_Tooltip_ability_item_evo_bounty_katana_bonus_mana_regen": {
+    "ru": "+$mana_regen",
+    "en": "+$mana_regen"
+  },
+  "DOTA_Tooltip_ability_item_evo_bounty_katana_bonus_attack_speed": {
+    "ru": "+$attack",
+    "en": "+$attack"
+  },
+  "DOTA_Tooltip_ability_item_evo_bounty_katana_bonus_movement_speed_pct": {
+    "ru": "%+$move_speed",
+    "en": "%+$move_speed"
+  },
+  "DOTA_Tooltip_modifier_evo_bounty_katana_passive": {
+    "ru": "Giant Slayer",
+    "en": "Giant Slayer"
+  },
+  "DOTA_Tooltip_modifier_evo_bounty_katana_passive_Description": {
+    "ru": "Даёт дополнительно +%dMODIFIER_PROPERTY_TOOLTIP% к урону от атак за убийства сильных целей.",
+    "en": "Grants +%dMODIFIER_PROPERTY_TOOLTIP% bonus attack damage from Giant Slayer kills."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_solomons_grimoire": {
+    "ru": "Рецепт: Solomon's Grimoire",
+    "en": "Recipe: Solomon's Grimoire"
+  },
+  "DOTA_Tooltip_ability_item_evo_solomons_grimoire": {
+    "ru": "Solomon's Grimoire",
+    "en": "Solomon's Grimoire"
+  },
+  "DOTA_Tooltip_ability_item_evo_solomons_grimoire_Description": {
+    "ru": "<h1>Пассивно: Plague of Solomon</h1> Нанесение урона способностями или периодического урона накладывает на врага проклятие на %duration% сек.: <font color='#7998b5'>замедляет</font> передвижение на <b>%slow_pct%%%</b>, снижает входящее <font color='#9acd32'>лечение</font>, регенерацию здоровья и <font color='#9acd32'>вампиризм</font> на <b>%heal_reduction_pct%%%</b> и наносит <b>%base_dps% + %int_dps_pct%%%</b> от <font color='#87ceeb'>интеллекта</font> <font color='#87ceeb'>магического урона</font> в секунду.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Обычное</span>",
+    "en": "<h1>Passive: Plague of Solomon</h1> Dealing ability or periodic damage afflicts enemies with a curse for %duration% seconds: <font color='#7998b5'>slows</font> movement speed by <b>%slow_pct%%%</b>, reduces incoming <font color='#9acd32'>healing</font>, health regeneration, and <font color='#9acd32'>lifesteal</font> by <b>%heal_reduction_pct%%%</b>, and deals <b>%base_dps% + %int_dps_pct%%%</b> <font color='#87ceeb'>Intelligence</font> <font color='#87ceeb'>magical damage</font> per second.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_item_evo_solomons_grimoire_Note0": {
+    "ru": "Не суммируется и обновляется при тике; не срабатывает от атак вардов, иллюзий и био-турелей. Наносит %creep_damage_pct%%% урона <font color='#9acd32'>по крипам</font>. Бонус радиуса не складывается с Chasm Stone.",
+    "en": "Does not stack and refreshes on tick; does not trigger from wards, illusions, or bio-turrets. Deals %creep_damage_pct%%% damage <font color='#9acd32'>vs creeps</font>. AoE bonus does not stack with Chasm Stone."
+  },
+  "DOTA_Tooltip_ability_item_evo_solomons_grimoire_bonus_health": {
+    "ru": "+$health",
+    "en": "+$health"
+  },
+  "DOTA_Tooltip_ability_item_evo_solomons_grimoire_bonus_intellect": {
+    "ru": "+$int",
+    "en": "+$int"
+  },
+  "DOTA_Tooltip_ability_item_evo_solomons_grimoire_bonus_mana": {
+    "ru": "+$mana",
+    "en": "+$mana"
+  },
+  "DOTA_Tooltip_ability_item_evo_solomons_grimoire_bonus_mana_regen": {
+    "ru": "+$mana_regen",
+    "en": "+$mana_regen"
+  },
+  "DOTA_Tooltip_ability_item_evo_solomons_grimoire_spell_amp": {
+    "ru": "%+К УРОНУ ОТ ЗАКЛИНАНИЙ:",
+    "en": "%+SPELL AMPLIFICATION:"
+  },
+  "DOTA_Tooltip_ability_item_evo_solomons_grimoire_aoe_bonus": {
+    "ru": "+К РАДИУСУ СПОСОБНОСТЕЙ:",
+    "en": "+ABILITY AOE RADIUS:"
+  },
+  "DOTA_Tooltip_modifier_evo_solomons_grimoire_plague": {
+    "ru": "Plague of Solomon",
+    "en": "Plague of Solomon"
+  },
+  "DOTA_Tooltip_modifier_evo_solomons_grimoire_plague_Description": {
+    "ru": "<font color='#7998b5'>Замедление</font> передвижения на %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%, снижение <font color='#9acd32'>лечения</font>, регенерации и <font color='#9acd32'>вампиризма</font> на %dMODIFIER_PROPERTY_HP_REGEN_AMPLIFY_PERCENTAGE%%% и получение %dMODIFIER_PROPERTY_TOOLTIP% <font color='#87ceeb'>магического урона</font> в секунду.",
+    "en": "Movement speed <font color='#7998b5'>slowed</font> by %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%, <font color='#9acd32'>healing</font>, regeneration, and <font color='#9acd32'>lifesteal</font> reduced by %dMODIFIER_PROPERTY_HP_REGEN_AMPLIFY_PERCENTAGE%%%, and taking %dMODIFIER_PROPERTY_TOOLTIP% <font color='#87ceeb'>magical damage</font> per second."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_aegis_cloak": {
+    "ru": "Рецепт: Aegis Cloak",
+    "en": "Recipe: Aegis Cloak"
+  },
+  "DOTA_Tooltip_ability_item_evo_aegis_cloak": {
+    "ru": "Aegis Cloak",
+    "en": "Aegis Cloak"
+  },
+  "DOTA_Tooltip_ability_item_evo_aegis_cloak_Description": {
+    "ru": "<h1>Активно: Bulwark Ward</h1> Накладывает на выбранного союзника или себя <font color='#d8ae53'>универсальный барьер</font> прочностью <b>%barrier_flat% + %barrier_max_hp_pct%%%</b> от <font color='#e03e2e'>макс. здоровья</font> владельца на %barrier_duration% сек. и даёт <b>+%status_resistance%%%</b> к сопротивлению эффектам на время действия барьера.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Обычное</span>",
+    "en": "<h1>Active: Bulwark Ward</h1> Grants the target ally or self a <font color='#d8ae53'>universal barrier</font> absorbing <b>%barrier_flat% + %barrier_max_hp_pct%%%</b> of the caster's <font color='#e03e2e'>Max Health</font> for %barrier_duration% seconds, plus <b>+%status_resistance%%%</b> status resistance while active.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_item_evo_aegis_cloak_Note0": {
+    "ru": "Барьер поглощает физический и <font color='#87ceeb'>магический урон</font>.",
+    "en": "The barrier absorbs both physical and <font color='#87ceeb'>magical damage</font>."
+  },
+  "DOTA_Tooltip_ability_item_evo_aegis_cloak_bonus_health": {
+    "ru": "+$health",
+    "en": "+$health"
+  },
+  "DOTA_Tooltip_ability_item_evo_aegis_cloak_bonus_mana": {
+    "ru": "+$mana",
+    "en": "+$mana"
+  },
+  "DOTA_Tooltip_ability_item_evo_aegis_cloak_bonus_armor": {
+    "ru": "+$armor",
+    "en": "+$armor"
+  },
+  "DOTA_Tooltip_ability_item_evo_aegis_cloak_bonus_magic_resist": {
+    "ru": "%+$spell_resist",
+    "en": "%+$spell_resist"
+  },
+  "DOTA_Tooltip_ability_item_evo_aegis_cloak_bonus_hp_regen": {
+    "ru": "+$hp_regen",
+    "en": "+$hp_regen"
+  },
+  "DOTA_Tooltip_modifier_evo_aegis_cloak_barrier": {
+    "ru": "Bulwark Ward",
+    "en": "Bulwark Ward"
+  },
+  "DOTA_Tooltip_modifier_evo_aegis_cloak_barrier_Description": {
+    "ru": "Поглощает до %dMODIFIER_PROPERTY_INCOMING_DAMAGE_CONSTANT% урона и даёт +%dMODIFIER_PROPERTY_STATUS_RESISTANCE_STACKING%%% к сопротивлению эффектам.",
+    "en": "Absorbs up to %dMODIFIER_PROPERTY_INCOMING_DAMAGE_CONSTANT% damage and grants +%dMODIFIER_PROPERTY_STATUS_RESISTANCE_STACKING%%% status resistance."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_archmages_staff": {
+    "ru": "Рецепт: Archmage's Staff",
+    "en": "Recipe: Archmage's Staff"
+  },
+  "DOTA_Tooltip_ability_item_evo_archmages_staff": {
+    "ru": "Archmage's Staff",
+    "en": "Archmage's Staff"
+  },
+  "DOTA_Tooltip_ability_item_evo_archmages_staff_Description": {
+    "ru": "<h1>Пассивно: Arcane Piercing</h1> Способности владельца наносят <b>+%barrier_bonus_pct%%%</b> бонусного урона по любым магическим и <font color='#d8ae53'>универсальным</font> барьерам.<br><br><h1>Активно: Astral Nova</h1> Испускает волну в радиусе %nova_radius% <font color='#7d7d7d'>(можно применять во время прерываемых способностей)</font>, нанося <b>%nova_base_damage% + %nova_int_pct%%%</b> от <font color='#87ceeb'>интеллекта</font> <font color='#87ceeb'>магического урона</font>, снижая <font color='#87ceeb'>сопротивление магии</font> врагов на <b>-%magic_resist_reduction%%%</b> и увеличивая получаемый ими урон от заклинаний на <b>+%spell_amp_taken%%%</b> на %nova_duration% сек.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Обычное</span>",
+    "en": "<h1>Passive: Arcane Piercing</h1> Wearer's abilities deal <b>+%barrier_bonus_pct%%%</b> bonus damage to all magical and <font color='#d8ae53'>universal</font> barriers.<br><br><h1>Active: Astral Nova</h1> Emits a wave in a %nova_radius% radius <font color='#7d7d7d'>(can be cast while channeling)</font>, dealing <b>%nova_base_damage% + %nova_int_pct%%%</b> <font color='#87ceeb'>Intelligence</font> <font color='#87ceeb'>magical damage</font>, reducing enemy <font color='#87ceeb'>magic resistance</font> by <b>-%magic_resist_reduction%%%</b> and increasing their spell damage taken by <b>+%spell_amp_taken%%%</b> for %nova_duration% seconds.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_item_evo_archmages_staff_Note0": {
+    "ru": "Увеличение урона от заклинаний по цели не складывается с Veil of Discord, Bloodstone и Cute Broonch.",
+    "en": "Spell damage amplification on enemies does not stack with Veil of Discord, Bloodstone, or Cute Broonch."
+  },
+  "DOTA_Tooltip_ability_item_evo_archmages_staff_bonus_intellect": {
+    "ru": "+$int",
+    "en": "+$int"
+  },
+  "DOTA_Tooltip_ability_item_evo_archmages_staff_bonus_health": {
+    "ru": "+$health",
+    "en": "+$health"
+  },
+  "DOTA_Tooltip_ability_item_evo_archmages_staff_spell_lifesteal": {
+    "ru": "%+К ВАМПИРИЗМУ ОТ ЗАКЛИНАНИЙ:",
+    "en": "%+SPELL LIFESTEAL:"
+  },
+  "DOTA_Tooltip_ability_item_evo_archmages_staff_spell_amp": {
+    "ru": "%+К УРОНУ ОТ ЗАКЛИНАНИЙ:",
+    "en": "%+SPELL AMPLIFICATION:"
+  },
+  "DOTA_Tooltip_modifier_evo_archmages_staff_debuff": {
+    "ru": "Astral Nova",
+    "en": "Astral Nova"
+  },
+  "DOTA_Tooltip_modifier_evo_archmages_staff_debuff_Description": {
+    "ru": "<font color='#87ceeb'>Сопротивление магии</font> снижено на %dMODIFIER_PROPERTY_MAGICAL_RESISTANCE_BONUS%%%, а получаемый урон от заклинаний увеличен на +%dMODIFIER_PROPERTY_TOOLTIP%%%.",
+    "en": "<font color='#87ceeb'>Magic resistance</font> reduced by %dMODIFIER_PROPERTY_MAGICAL_RESISTANCE_BONUS%%% and spell damage taken increased by +%dMODIFIER_PROPERTY_TOOLTIP%%%."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_soul_shard": {
+    "ru": "Рецепт: Soul Shard",
+    "en": "Recipe: Soul Shard"
+  },
+  "DOTA_Tooltip_ability_item_evo_soul_shard": {
+    "ru": "Soul Shard",
+    "en": "Soul Shard"
+  },
+  "DOTA_Tooltip_ability_item_evo_soul_shard_Description": {
+    "ru": "<h1>Пассивно: Silence of the Soul</h1> Атаки накладывают на врага проклятие на %debuff_duration% сек.: снижают исходящий урон его заклинаний на <b>-%spell_dmg_reduction_pct%%%</b>, увеличивают <font color='#87ceeb'>расход маны</font> его способностей на <b>+%manacost_increase_pct%%%</b>, снижают скорость применения способностей на <b>-%cast_speed_reduction_pct%%%</b> и наносят <b>%dps%</b> <font color='#e03e2e'>физического урона</font> в секунду.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Обычное</span>",
+    "en": "<h1>Passive: Silence of the Soul</h1> Attacks afflict the target with a curse for %debuff_duration% seconds: reduces outgoing spell damage by <b>-%spell_dmg_reduction_pct%%%</b>, increases ability <font color='#87ceeb'>mana costs</font> by <b>+%manacost_increase_pct%%%</b>, reduces cast speed by <b>-%cast_speed_reduction_pct%%%</b>, and deals <b>%dps%</b> <font color='#e03e2e'>physical damage</font> per second.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_item_evo_soul_shard_Note0": {
+    "ru": "Эффект не суммируется и обновляется при каждом ударе.",
+    "en": "Does not stack; duration refreshes on each attack."
+  },
+  "DOTA_Tooltip_ability_item_evo_soul_shard_bonus_attack_speed": {
+    "ru": "+$attack",
+    "en": "+$attack"
+  },
+  "DOTA_Tooltip_ability_item_evo_soul_shard_bonus_damage": {
+    "ru": "+$damage",
+    "en": "+$damage"
+  },
+  "DOTA_Tooltip_ability_item_evo_soul_shard_bonus_intellect": {
+    "ru": "+$int",
+    "en": "+$int"
+  },
+  "DOTA_Tooltip_ability_item_evo_soul_shard_bonus_magic_resist": {
+    "ru": "%+$spell_resist",
+    "en": "%+$spell_resist"
+  },
+  "DOTA_Tooltip_ability_item_evo_soul_shard_bonus_hp_regen": {
+    "ru": "+$hp_regen",
+    "en": "+$hp_regen"
+  },
+  "DOTA_Tooltip_ability_item_evo_soul_shard_bonus_mana_regen": {
+    "ru": "+$mana_regen",
+    "en": "+$mana_regen"
+  },
+  "DOTA_Tooltip_modifier_evo_soul_shard_debuff": {
+    "ru": "Silence of the Soul",
+    "en": "Silence of the Soul"
+  },
+  "DOTA_Tooltip_modifier_evo_soul_shard_debuff_Description": {
+    "ru": "Исходящий урон заклинаний снижен на 40%%, расход <font color='#87ceeb'>маны</font> увеличен на 30%%, скорость применения способностей снижена на 30%%, и цель получает %dMODIFIER_PROPERTY_TOOLTIP% <font color='#e03e2e'>физического урона</font> в секунду.",
+    "en": "Outgoing spell damage reduced by 40%%, <font color='#87ceeb'>mana costs</font> increased by 30%%, cast speed reduced by 30%%, and taking %dMODIFIER_PROPERTY_TOOLTIP% <font color='#e03e2e'>physical damage</font> per second."
+  }
+}

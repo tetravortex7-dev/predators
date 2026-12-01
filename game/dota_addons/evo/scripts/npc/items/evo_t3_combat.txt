@@ -1,0 +1,242 @@
+"DOTAAbilities"
+{
+	"item_recipe_evo_shieldbreaker"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"800"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_shieldbreaker"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_mithril_hammer;item_ogre_axe"
+		}
+	}
+	"item_evo_shieldbreaker"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t3/evo_t3_combat"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"ItemShopTags"					"damage;str;barrier"
+		"ItemQuality"					"artifact"
+		"ItemAliases"					"shieldbreaker;shatter;alebard;barrier"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"3400"
+		"AbilityTextureName"			"item_alebard"
+		"AbilityValues"
+		{
+			"bonus_damage"				"30"
+			"bonus_strength"			"12"
+			"shatter_melee_pct"			"4"
+			"shatter_ranged_pct"		"2.5"
+			"shatter_creep_cap"			"60"
+			"barrier_bonus_pct"			"60"
+		}
+	}
+
+	"item_recipe_evo_cursed_gloves"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"900"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_cursed_gloves"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_oblivion_staff;item_quarterstaff"
+		}
+	}
+	"item_evo_cursed_gloves"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t3/evo_t3_combat"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"ItemShopTags"					"attack_speed;damage;int;regen_mana"
+		"ItemQuality"					"artifact"
+		"ItemAliases"					"cursed gloves;hexed touch;manacost;cast speed"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"3425"
+		"AbilityTextureName"			"item_cursed_gloves"
+		"AbilityValues"
+		{
+			"bonus_attack_speed"		"50"
+			"bonus_damage"				"15"
+			"bonus_intellect"			"12"
+			"bonus_mana_regen"			"1.5"
+			"curse_duration"			"3.5"
+			"manacost_increase_pct"		"25"
+			"cast_speed_slow_pct"		"25"
+		}
+	}
+
+	"item_recipe_evo_dark_bashilium"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"350"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_dark_bashilium"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_basher;item_ring_of_basilius"
+		}
+	}
+	"item_evo_dark_bashilium"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t3/evo_t3_combat"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"ItemShopTags"					"str;damage;regen_mana;bash;stun"
+		"ItemQuality"					"artifact"
+		"ItemAliases"					"dark bashilium;basher;basilius;stun"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES_STRONG"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"3650"
+		"AbilityCooldown"				"2.3"
+		"AbilityTextureName"			"item_dark_bashilium"
+		"AbilityValues"
+		{
+			"bonus_strength"			"16"
+			"bonus_damage"				"34"
+			"bonus_mana_regen"			"1.75"
+			"bash_chance_melee"			"25"
+			"bash_chance_ranged"		"10"
+			"bash_duration"				"0.8"
+			"bash_damage"				"120"
+			"bash_cooldown"				"2.3"
+		}
+	}
+
+	"item_recipe_evo_qanaghat"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"900"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_qanaghat"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_blade_of_alacrity;item_talisman_of_evasion;item_crown"
+		}
+	}
+	"item_evo_qanaghat"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t3/evo_t3_combat"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"ItemShopTags"					"agi;str;int;evasion;move_speed"
+		"ItemQuality"					"artifact"
+		"ItemAliases"					"qanaghat;evasion wings;gale dash;phase;move speed"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"3650"
+		"AbilityCooldown"				"20"
+		"AbilityManaCost"				"40"
+		"AbilityTextureName"			"item_evasion_wings"
+		"AbilityValues"
+		{
+			"bonus_agility"				"18"
+			"bonus_all_stats"			"4"
+			"bonus_evasion"				"20"
+			"bonus_move_speed"			"20"
+			"active_movespeed_pct"		"25"
+			"active_duration"			"3"
+			"evade_extend_duration"		"1"
+		}
+	}
+
+	"item_recipe_evo_bijou"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"800"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_bijou"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_lifesteal;item_vitality_booster;item_diadem"
+		}
+	}
+	"item_evo_bijou"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t3/evo_t3_combat"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"ItemShopTags"					"health_pool;str;agi;int;lifesteal;barrier"
+		"ItemQuality"					"artifact"
+		"ItemAliases"					"bijou;amulet of life;lifesteal;overheal;barrier"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"3700"
+		"AbilityTextureName"			"item_amulet_of_life"
+		"AbilityValues"
+		{
+			"bonus_health"				"250"
+			"bonus_all_stats"			"8"
+			"lifesteal_pct"				"20"
+			"lifesteal_creeps_pct"		"50"
+			"max_barrier_pct"			"20"
+			"barrier_duration"			"6"
+		}
+	}
+
+	"item_recipe_evo_arc_wand"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"1550"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_arc_wand"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_lifesteal;item_voodoo_mask;item_diadem"
+		}
+	}
+	"item_evo_arc_wand"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t3/evo_t3_combat"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"ItemShopTags"					"str;agi;int;lifesteal;spell_lifesteal"
+		"ItemQuality"					"epic"
+		"ItemAliases"					"arc wand;demon lifesteal;crimson feast;spell lifesteal"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"4100"
+		"AbilityTextureName"			"item_demon_lifesteal"
+		"AbilityValues"
+		{
+			"bonus_all_stats"			"12"
+			"lifesteal_pct"				"18"
+			"lifesteal_creeps_pct"		"50"
+			"spell_lifesteal_pct"		"18"
+			"crimson_hp_threshold"		"45"
+			"crimson_lifesteal_amp_pct"	"25"
+			"crimson_effective_pct"		"22.5"
+		}
+	}
+}

@@ -14,6 +14,7 @@ export interface EvoEventMap {
         playerId: PlayerID;
         hero: CDOTA_BaseNPC_Hero;
         newLevel: number;
+        newUniqueLevels: number;
     };
     fortification_charge_granted: {
         playerId: PlayerID;

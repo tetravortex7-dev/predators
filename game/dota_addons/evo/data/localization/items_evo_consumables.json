@@ -1,0 +1,146 @@
+{
+  "DOTA_Tooltip_ability_item_evo_agility_potion": {
+    "ru": "Зелье ловкости",
+    "en": "Agility Potion"
+  },
+  "DOTA_Tooltip_ability_item_evo_agility_potion_Description": {
+    "ru": "<h1>Активка: Прилив ловкости</h1> Даёт +%bonus_agility% к <font color='#9acd32'>ловкости</font> и +%bonus_attack_speed% к скорости атаки на %duration% сек.",
+    "en": "<h1>Use: Agility Surge</h1> Grants +%bonus_agility% <font color='#9acd32'>Agility</font> and +%bonus_attack_speed% Attack Speed for %duration% seconds."
+  },
+  "DOTA_Tooltip_ability_item_evo_agility_potion_Note0": {
+    "ru": "Не сбивается входящим уроном и не снимается базовым развеиванием. Одновременно на герое может действовать только одно зелье статов <font color='#7d7d7d'>(новое перебивает старое)</font>.",
+    "en": "Not interrupted by incoming damage and cannot be purged by basic dispels. Only one stat potion from the trio can be active at a time <font color='#7d7d7d'>(a new one replaces the previous)</font>."
+  },
+  "DOTA_Tooltip_modifier_evo_agility_potion": {
+    "ru": "Зелье ловкости",
+    "en": "Agility Potion"
+  },
+  "DOTA_Tooltip_modifier_evo_agility_potion_Description": {
+    "ru": "<font color='#9acd32'>Ловкость</font> увеличена на %dMODIFIER_PROPERTY_STATS_AGILITY_BONUS%, а скорость атаки — на %dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%.",
+    "en": "<font color='#9acd32'>Agility</font> increased by %dMODIFIER_PROPERTY_STATS_AGILITY_BONUS% and attack speed by %dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%."
+  },
+  "DOTA_Tooltip_ability_item_evo_strength_potion": {
+    "ru": "Зелье силы",
+    "en": "Strength Potion"
+  },
+  "DOTA_Tooltip_ability_item_evo_strength_potion_Description": {
+    "ru": "<h1>Активка: Прилив силы</h1> Даёт +%bonus_strength% к <font color='#e03e2e'>силе</font> и +%bonus_health_regen% к регенерации здоровья на %duration% сек.",
+    "en": "<h1>Use: Strength Surge</h1> Grants +%bonus_strength% <font color='#e03e2e'>Strength</font> and +%bonus_health_regen% Health Regeneration for %duration% seconds."
+  },
+  "DOTA_Tooltip_ability_item_evo_strength_potion_Note0": {
+    "ru": "Не сбивается входящим уроном и не снимается базовым развеиванием. Одновременно на герое может действовать только одно зелье статов <font color='#7d7d7d'>(новое перебивает старое)</font>.",
+    "en": "Not interrupted by incoming damage and cannot be purged by basic dispels. Only one stat potion from the trio can be active at a time <font color='#7d7d7d'>(a new one replaces the previous)</font>."
+  },
+  "DOTA_Tooltip_modifier_evo_strength_potion": {
+    "ru": "Зелье силы",
+    "en": "Strength Potion"
+  },
+  "DOTA_Tooltip_modifier_evo_strength_potion_Description": {
+    "ru": "<font color='#e03e2e'>Сила</font> увеличена на %dMODIFIER_PROPERTY_STATS_STRENGTH_BONUS%, а регенерация здоровья — на %dMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%.",
+    "en": "<font color='#e03e2e'>Strength</font> increased by %dMODIFIER_PROPERTY_STATS_STRENGTH_BONUS% and health regeneration by %dMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%."
+  },
+  "DOTA_Tooltip_ability_item_evo_intelligence_potion": {
+    "ru": "Зелье интеллекта",
+    "en": "Intelligence Potion"
+  },
+  "DOTA_Tooltip_ability_item_evo_intelligence_potion_Description": {
+    "ru": "<h1>Активка: Прилив интеллекта</h1> Даёт +%bonus_intelligence% к <font color='#87ceeb'>интеллекту</font> и +%bonus_spell_amp%%% к урону от заклинаний на %duration% сек.",
+    "en": "<h1>Use: Intelligence Surge</h1> Grants +%bonus_intelligence% <font color='#87ceeb'>Intelligence</font> and +%bonus_spell_amp%%% <font color='#87ceeb'>Spell Amplification</font> for %duration% seconds."
+  },
+  "DOTA_Tooltip_ability_item_evo_intelligence_potion_Note0": {
+    "ru": "Не сбивается входящим уроном и не снимается базовым развеиванием. Одновременно на герое может действовать только одно зелье статов <font color='#7d7d7d'>(новое перебивает старое)</font>.",
+    "en": "Not interrupted by incoming damage and cannot be purged by basic dispels. Only one stat potion from the trio can be active at a time <font color='#7d7d7d'>(a new one replaces the previous)</font>."
+  },
+  "DOTA_Tooltip_modifier_evo_intelligence_potion": {
+    "ru": "Зелье интеллекта",
+    "en": "Intelligence Potion"
+  },
+  "DOTA_Tooltip_modifier_evo_intelligence_potion_Description": {
+    "ru": "<font color='#87ceeb'>Интеллект</font> увеличен на %dMODIFIER_PROPERTY_STATS_INTELLECT_BONUS%, а урон от заклинаний — на %dMODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE%%%.",
+    "en": "<font color='#87ceeb'>Intelligence</font> increased by %dMODIFIER_PROPERTY_STATS_INTELLECT_BONUS% and <font color='#87ceeb'>spell amplification</font> by %dMODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE%%%."
+  },
+  "DOTA_Tooltip_ability_item_evo_greater_clarity": {
+    "ru": "Greater Clarity",
+    "en": "Greater Clarity"
+  },
+  "DOTA_Tooltip_ability_item_evo_greater_clarity_Description": {
+    "ru": "<h1>Активка: Восстановление маны</h1> Восстанавливает %total_mana% <font color='#87ceeb'>маны</font> за %duration% сек (+%mana_per_second% <font color='#87ceeb'>маны</font>/сек).",
+    "en": "<h1>Use: Replenish Mana</h1> Restores %total_mana% <font color='#87ceeb'>mana</font> over %duration% seconds (+%mana_per_second% <font color='#87ceeb'>mana</font>/sec)."
+  },
+  "DOTA_Tooltip_ability_item_evo_greater_clarity_Note0": {
+    "ru": "Сбивается при получении урона от вражеских героев или боссов <font color='#7d7d7d'>(не сбивается крипами)</font>.",
+    "en": "Dispelled upon taking damage from enemy heroes or bosses <font color='#7d7d7d'>(not broken by creeps)</font>."
+  },
+  "DOTA_Tooltip_modifier_evo_greater_clarity": {
+    "ru": "Greater Clarity",
+    "en": "Greater Clarity"
+  },
+  "DOTA_Tooltip_modifier_evo_greater_clarity_Description": {
+    "ru": "Восстанавливает %dMODIFIER_PROPERTY_MANA_REGEN_CONSTANT% <font color='#87ceeb'>маны</font> в секунду. Сбивается уроном от вражеских героев или боссов.",
+    "en": "Restoring %dMODIFIER_PROPERTY_MANA_REGEN_CONSTANT% <font color='#87ceeb'>mana</font> per second. Broken on damage from enemy heroes or bosses."
+  },
+  "DOTA_Tooltip_ability_item_evo_greater_healing_salve": {
+    "ru": "Greater Healing Salve",
+    "en": "Greater Healing Salve"
+  },
+  "DOTA_Tooltip_ability_item_evo_greater_healing_salve_Description": {
+    "ru": "<h1>Активка: Восстановление здоровья</h1> Восстанавливает %total_health% здоровья за %duration% сек (+%health_per_second% ХП/сек).",
+    "en": "<h1>Use: Salve</h1> Restores %total_health% health over %duration% seconds (+%health_per_second% HP/sec)."
+  },
+  "DOTA_Tooltip_ability_item_evo_greater_healing_salve_Note0": {
+    "ru": "Сбивается при получении урона от вражеских героев или боссов <font color='#7d7d7d'>(не сбивается крипами)</font>.",
+    "en": "Dispelled upon taking damage from enemy heroes or bosses <font color='#7d7d7d'>(not broken by creeps)</font>."
+  },
+  "DOTA_Tooltip_modifier_evo_greater_healing_salve": {
+    "ru": "Greater Healing Salve",
+    "en": "Greater Healing Salve"
+  },
+  "DOTA_Tooltip_modifier_evo_greater_healing_salve_Description": {
+    "ru": "Восстанавливает %dMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT% здоровья в секунду. Сбивается уроном от вражеских героев или боссов.",
+    "en": "Restoring %dMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT% health per second. Broken on damage from enemy heroes or bosses."
+  },
+  "DOTA_Tooltip_ability_item_evo_cocktail": {
+    "ru": "Cocktail",
+    "en": "Cocktail"
+  },
+  "DOTA_Tooltip_ability_item_evo_cocktail_Description": {
+    "ru": "<h1>Активка: Бодрящий глоток</h1> Мгновенно восстанавливает %restore_health% здоровья и %restore_mana% <font color='#87ceeb'>маны</font>.",
+    "en": "<h1>Use: Refreshing Sip</h1> Instantly restores %restore_health% health and %restore_mana% <font color='#87ceeb'>mana</font>."
+  },
+  "DOTA_Tooltip_ability_item_evo_cocktail_Note0": {
+    "ru": "Имеет общую перезарядку с Grand Cocktail.",
+    "en": "Shares cooldown with Grand Cocktail."
+  },
+  "DOTA_Tooltip_ability_item_evo_combined_potion": {
+    "ru": "Combined Potion",
+    "en": "Combined Potion"
+  },
+  "DOTA_Tooltip_ability_item_evo_combined_potion_Description": {
+    "ru": "<h1>Активка: Тройной синтез</h1> Даёт +%bonus_all_stats% к <font color='#e03e2e'>силе</font>, +%bonus_all_stats% к <font color='#9acd32'>ловкости</font> и +%bonus_all_stats% к <font color='#87ceeb'>интеллекту</font> на %duration% сек.",
+    "en": "<h1>Use: Tri-Synthesis</h1> Grants +%bonus_all_stats% <font color='#e03e2e'>Strength</font>, +%bonus_all_stats% <font color='#9acd32'>Agility</font>, and +%bonus_all_stats% <font color='#87ceeb'>Intelligence</font> for %duration% seconds."
+  },
+  "DOTA_Tooltip_ability_item_evo_combined_potion_Note0": {
+    "ru": "Не сбивается входящим уроном и не снимается базовым развеиванием.",
+    "en": "Not interrupted by incoming damage and cannot be purged by basic dispels."
+  },
+  "DOTA_Tooltip_modifier_evo_combined_potion": {
+    "ru": "Combined Potion",
+    "en": "Combined Potion"
+  },
+  "DOTA_Tooltip_modifier_evo_combined_potion_Description": {
+    "ru": "<font color='#e03e2e'>Сила</font>, <font color='#9acd32'>ловкость</font> и <font color='#87ceeb'>интеллект</font> увеличены на %dMODIFIER_PROPERTY_STATS_STRENGTH_BONUS%.",
+    "en": "<font color='#e03e2e'>Strength</font>, <font color='#9acd32'>Agility</font>, and <font color='#87ceeb'>Intelligence</font> increased by %dMODIFIER_PROPERTY_STATS_STRENGTH_BONUS%."
+  },
+  "DOTA_Tooltip_ability_item_evo_grand_cocktail": {
+    "ru": "Grand Cocktail",
+    "en": "Grand Cocktail"
+  },
+  "DOTA_Tooltip_ability_item_evo_grand_cocktail_Description": {
+    "ru": "<h1>Активка: Мощный глоток</h1> Мгновенно восстанавливает %restore_health% здоровья и %restore_mana% <font color='#87ceeb'>маны</font>.",
+    "en": "<h1>Use: Grand Sip</h1> Instantly restores %restore_health% health and %restore_mana% <font color='#87ceeb'>mana</font>."
+  },
+  "DOTA_Tooltip_ability_item_evo_grand_cocktail_Note0": {
+    "ru": "Не сбивается уроном. Имеет общую перезарядку с Cocktail.",
+    "en": "Not interrupted by damage. Shares cooldown with Cocktail."
+  }
+}

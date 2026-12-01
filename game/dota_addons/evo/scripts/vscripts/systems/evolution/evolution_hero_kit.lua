@@ -2,9 +2,12 @@ local ____lualib = require("lualib_bundle")
 local Set = ____lualib.Set
 local __TS__New = ____lualib.__TS__New
 local __TS__StringStartsWith = ____lualib.__TS__StringStartsWith
+local __TS__StringEndsWith = ____lualib.__TS__StringEndsWith
+local Map = ____lualib.Map
+local __TS__Iterator = ____lualib.__TS__Iterator
 local __TS__ArrayIncludes = ____lualib.__TS__ArrayIncludes
 local __TS__SourceMapTraceBack = ____lualib.__TS__SourceMapTraceBack
-__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["9"] = 2,["10"] = 2,["11"] = 5,["12"] = 6,["13"] = 6,["14"] = 6,["15"] = 6,["16"] = 6,["17"] = 6,["18"] = 6,["20"] = 14,["21"] = 14,["23"] = 15,["24"] = 16,["25"] = 16,["27"] = 17,["28"] = 18,["29"] = 18,["31"] = 19,["32"] = 19,["34"] = 20,["37"] = 14,["40"] = 5,["41"] = 24,["42"] = 28,["44"] = 29,["45"] = 29,["47"] = 30,["48"] = 31,["49"] = 31,["51"] = 32,["52"] = 33,["53"] = 33,["55"] = 34,["56"] = 34,["58"] = 35,["59"] = 35,["61"] = 36,["64"] = 29,["67"] = 38,["68"] = 24,["69"] = 41,["70"] = 42,["71"] = 43,["73"] = 44,["74"] = 44,["75"] = 45,["76"] = 46,["77"] = 47,["78"] = 47,["79"] = 47,["80"] = 47,["81"] = 47,["82"] = 47,["85"] = 44,["89"] = 52,["90"] = 41,["91"] = 55,["92"] = 60,["95"] = 61,["96"] = 62,["97"] = 63,["98"] = 64,["99"] = 65,["100"] = 66,["103"] = 55,["104"] = 71,["105"] = 76,["106"] = 77,["107"] = 79,["108"] = 80,["109"] = 81,["111"] = 83,["112"] = 85,["113"] = 91,["114"] = 93,["115"] = 93,["116"] = 93,["117"] = 93,["118"] = 94,["119"] = 95,["120"] = 96,["121"] = 98,["122"] = 99,["123"] = 100,["124"] = 101,["125"] = 103,["126"] = 104,["127"] = 105,["129"] = 108,["130"] = 109,["131"] = 110,["132"] = 111,["133"] = 112,["134"] = 113,["135"] = 114,["139"] = 118,["140"] = 119,["141"] = 120,["142"] = 120,["145"] = 122,["146"] = 123,["147"] = 124,["148"] = 124,["151"] = 127,["152"] = 128,["153"] = 129,["154"] = 130,["155"] = 131,["156"] = 132,["157"] = 133,["158"] = 134,["159"] = 135,["160"] = 136,["161"] = 137,["162"] = 138,["163"] = 139,["166"] = 142,["167"] = 143,["168"] = 144,["169"] = 145,["172"] = 148,["174"] = 150,["175"] = 151,["176"] = 152,["178"] = 154,["179"] = 155,["180"] = 156,["181"] = 157,["182"] = 157,["186"] = 160,["187"] = 162,["188"] = 163,["189"] = 164,["190"] = 165,["193"] = 168,["194"] = 169,["195"] = 170,["196"] = 171,["199"] = 175,["200"] = 177,["201"] = 178,["202"] = 179,["203"] = 180,["204"] = 181,["207"] = 185,["208"] = 186,["209"] = 187,["210"] = 188,["211"] = 189,["212"] = 190,["215"] = 194,["216"] = 195,["219"] = 198,["220"] = 199,["221"] = 200,["223"] = 203,["224"] = 71});
+__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["12"] = 2,["13"] = 2,["14"] = 5,["15"] = 6,["16"] = 6,["17"] = 6,["18"] = 6,["19"] = 6,["20"] = 6,["21"] = 6,["23"] = 14,["24"] = 14,["26"] = 15,["27"] = 16,["28"] = 16,["30"] = 17,["31"] = 18,["32"] = 18,["34"] = 19,["35"] = 19,["37"] = 20,["40"] = 14,["43"] = 5,["44"] = 24,["45"] = 25,["46"] = 26,["48"] = 28,["49"] = 24,["50"] = 31,["51"] = 32,["52"] = 32,["53"] = 32,["54"] = 32,["55"] = 31,["56"] = 35,["57"] = 39,["58"] = 40,["59"] = 41,["60"] = 42,["62"] = 44,["64"] = 45,["65"] = 45,["67"] = 46,["68"] = 47,["69"] = 47,["71"] = 48,["72"] = 49,["73"] = 50,["74"] = 50,["75"] = 50,["76"] = 50,["81"] = 53,["82"] = 35,["83"] = 56,["84"] = 60,["86"] = 61,["87"] = 61,["89"] = 62,["90"] = 63,["91"] = 63,["93"] = 64,["94"] = 66,["95"] = 71,["97"] = 73,["98"] = 73,["100"] = 74,["103"] = 61,["106"] = 76,["107"] = 56,["108"] = 79,["109"] = 83,["111"] = 84,["112"] = 84,["114"] = 85,["115"] = 86,["116"] = 86,["118"] = 87,["119"] = 88,["120"] = 88,["122"] = 89,["123"] = 89,["125"] = 90,["126"] = 90,["128"] = 91,["131"] = 84,["134"] = 93,["135"] = 79,["136"] = 96,["137"] = 97,["138"] = 98,["140"] = 99,["141"] = 99,["142"] = 100,["143"] = 101,["144"] = 102,["145"] = 102,["146"] = 102,["147"] = 102,["148"] = 102,["149"] = 102,["152"] = 99,["156"] = 107,["157"] = 96,["158"] = 110,["159"] = 115,["162"] = 116,["163"] = 117,["164"] = 118,["165"] = 119,["166"] = 120,["167"] = 121,["170"] = 110,["171"] = 126,["172"] = 132,["173"] = 133,["174"] = 135,["175"] = 136,["176"] = 137,["178"] = 139,["179"] = 141,["180"] = 147,["181"] = 149,["182"] = 149,["183"] = 149,["184"] = 149,["185"] = 150,["186"] = 151,["187"] = 152,["188"] = 154,["189"] = 155,["190"] = 156,["191"] = 157,["192"] = 159,["193"] = 160,["194"] = 161,["196"] = 164,["197"] = 165,["198"] = 166,["199"] = 167,["200"] = 168,["201"] = 169,["202"] = 170,["206"] = 174,["207"] = 175,["208"] = 176,["209"] = 176,["212"] = 178,["213"] = 179,["214"] = 180,["215"] = 180,["218"] = 183,["219"] = 184,["220"] = 185,["221"] = 186,["222"] = 187,["223"] = 188,["224"] = 189,["225"] = 190,["226"] = 191,["227"] = 192,["228"] = 193,["229"] = 194,["232"] = 197,["233"] = 198,["234"] = 199,["235"] = 200,["236"] = 201,["237"] = 202,["238"] = 203,["239"] = 204,["240"] = 204,["241"] = 204,["242"] = 204,["245"] = 207,["246"] = 208,["249"] = 211,["251"] = 213,["252"] = 214,["253"] = 215,["255"] = 217,["256"] = 218,["257"] = 219,["258"] = 220,["259"] = 220,["263"] = 223,["264"] = 225,["265"] = 226,["266"] = 227,["267"] = 228,["270"] = 231,["271"] = 232,["272"] = 233,["273"] = 234,["276"] = 238,["277"] = 240,["278"] = 241,["279"] = 242,["280"] = 243,["281"] = 244,["284"] = 248,["285"] = 249,["286"] = 250,["287"] = 251,["288"] = 252,["289"] = 253,["292"] = 257,["293"] = 258,["296"] = 261,["297"] = 262,["298"] = 263,["300"] = 266,["301"] = 126});
 local ____exports = {}
 local ____game_constants = require("data.game_constants")
 local getTierConfig = ____game_constants.getTierConfig
@@ -38,6 +41,70 @@ function ____exports.stripDefaultHeroAbilities(self, hero)
         end
     end
 end
+function ____exports.normalizeTieredAbilityKey(self, name)
+    if __TS__StringEndsWith(name, "_t3") or __TS__StringEndsWith(name, "_t4") then
+        return string.sub(name, 1, -4)
+    end
+    return name
+end
+function ____exports.isLearnableAbility(self, ability)
+    return bit.band(
+        ability:GetBehaviorInt(),
+        64
+    ) == 0
+end
+function ____exports.captureKitAbilityLevels(self, hero, state)
+    local result = __TS__New(Map)
+    local names = __TS__New(Set, state.kitAbilityNames)
+    if state.signatureAbilityName then
+        names:add(state.signatureAbilityName)
+    end
+    for ____, abName in __TS__Iterator(names) do
+        do
+            if abName == state.innateAbilityName then
+                goto __continue12
+            end
+            local ab = hero:FindAbilityByName(abName)
+            if not ab or ab:IsNull() then
+                goto __continue12
+            end
+            local level = ab:GetLevel()
+            if level > 0 then
+                result:set(
+                    ____exports.normalizeTieredAbilityKey(nil, abName),
+                    level
+                )
+            end
+        end
+        ::__continue12::
+    end
+    return result
+end
+function ____exports.countSpentAbilityLevels(self, hero, innateAbilityName)
+    local spent = 0
+    do
+        local i = 0
+        while i < hero:GetAbilityCount() do
+            do
+                local ab = hero:GetAbilityByIndex(i)
+                if not ab or ab:IsNull() or ab:IsHidden() then
+                    goto __continue18
+                end
+                local name = ab:GetAbilityName()
+                if __TS__StringStartsWith(name, "special_bonus_") or __TS__StringStartsWith(name, "evo_empty_slot_") or name == "generic_hidden" or name == innateAbilityName then
+                    goto __continue18
+                end
+                if not ____exports.isLearnableAbility(nil, ab) then
+                    goto __continue18
+                end
+                spent = spent + ab:GetLevel()
+            end
+            ::__continue18::
+            i = i + 1
+        end
+    end
+    return spent
+end
 function ____exports.collectPurchasedAbilities(self, hero, state)
     local result = {}
     do
@@ -46,21 +113,21 @@ function ____exports.collectPurchasedAbilities(self, hero, state)
             do
                 local ability = hero:GetAbilityByIndex(i)
                 if not ability or ability:IsNull() or ability:IsHidden() then
-                    goto __continue8
+                    goto __continue23
                 end
                 local name = ability:GetAbilityName()
                 if __TS__StringStartsWith(name, "special_bonus_") then
-                    goto __continue8
+                    goto __continue23
                 end
                 if name == state.innateAbilityName or name == state.signatureAbilityName then
-                    goto __continue8
+                    goto __continue23
                 end
                 if __TS__ArrayIncludes(state.kitAbilityNames, name) then
-                    goto __continue8
+                    goto __continue23
                 end
                 result[#result + 1] = name
             end
-            ::__continue8::
+            ::__continue23::
             i = i + 1
         end
     end
@@ -101,7 +168,7 @@ local function placeAbilityInSlot(self, hero, ability, targetSlot)
         end
     end
 end
-function ____exports.applyBodyToHero(self, hero, state, body)
+function ____exports.applyBodyToHero(self, hero, state, body, preservedKitLevels)
     local tierConfig = getTierConfig(nil, body.tierIndex)
     local mult = tierConfig.statMultiplier
     if not body.heroClass or #body.heroClass == 0 then
@@ -149,7 +216,6 @@ function ____exports.applyBodyToHero(self, hero, state, body)
                 end
             end
             local granted = {}
-            local targetKitLevel = body.kitAbilityLevel or 1
             local activeSlot = 0
             for ____, abName in ipairs(body.kitAbilities) do
                 local ab = hero:FindAbilityByName(abName) or hero:AddAbility(abName)
@@ -164,7 +230,18 @@ function ____exports.applyBodyToHero(self, hero, state, body)
                         end
                     end
                     ab:SetHidden(false)
-                    local desiredLevel = isInnate and 1 or 0
+                    local desiredLevel = 0
+                    if isInnate then
+                        desiredLevel = 1
+                    elseif preservedKitLevels then
+                        local saved = preservedKitLevels:get(____exports.normalizeTieredAbilityKey(nil, abName)) or 0
+                        if saved > 0 then
+                            desiredLevel = math.min(
+                                ab:GetMaxLevel(),
+                                saved
+                            )
+                        end
+                    end
                     if ab:GetLevel() ~= desiredLevel then
                         ab:SetLevel(desiredLevel)
                     end

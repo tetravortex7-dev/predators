@@ -1,0 +1,206 @@
+{
+  "DOTA_Tooltip_ability_item_recipe_evo_shieldbreaker": {
+    "ru": "Рецепт: Shieldbreaker",
+    "en": "Recipe: Shieldbreaker"
+  },
+  "DOTA_Tooltip_ability_item_evo_shieldbreaker": {
+    "ru": "Shieldbreaker",
+    "en": "Shieldbreaker"
+  },
+  "DOTA_Tooltip_ability_item_evo_shieldbreaker_Description": {
+    "ru": "<h1>Пассивно: Shatter</h1>Атаки дополнительно наносят <font color='#e03e2e'>физический урон</font> в размере <b>%shatter_melee_pct%%%</b> <font color='#7d7d7d'>(%shatter_ranged_pct%%% в дальнем бою)</font> от текущего здоровья цели <font color='#7d7d7d'>(макс. %shatter_creep_cap% по крипам и боссам)</font>, а также наносят <b>+%barrier_bonus_pct%%%</b> бонусного урона по любым <font color='#d8ae53'>барьерам и щитам</font>.",
+    "en": "<h1>Passive: Shatter</h1>Attacks deal bonus <font color='#e03e2e'>physical damage</font> equal to <b>%shatter_melee_pct%%%</b> <font color='#7d7d7d'>(%shatter_ranged_pct%%% for ranged)</font> of the target's current health <font color='#7d7d7d'>(capped at %shatter_creep_cap% against creeps and bosses)</font>, and deal <b>+%barrier_bonus_pct%%%</b> bonus damage to all <font color='#d8ae53'>barriers and shields</font>."
+  },
+  "DOTA_Tooltip_ability_item_evo_shieldbreaker_Note0": {
+    "ru": "Не срабатывает от иллюзий и не действует на постройки.",
+    "en": "Does not trigger on illusions or affect buildings."
+  },
+  "DOTA_Tooltip_ability_item_evo_shieldbreaker_bonus_damage": {
+    "ru": "+$damage",
+    "en": "+$damage"
+  },
+  "DOTA_Tooltip_ability_item_evo_shieldbreaker_bonus_strength": {
+    "ru": "+$str",
+    "en": "+$str"
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_cursed_gloves": {
+    "ru": "Рецепт: Cursed Gloves",
+    "en": "Recipe: Cursed Gloves"
+  },
+  "DOTA_Tooltip_ability_item_evo_cursed_gloves": {
+    "ru": "Cursed Gloves",
+    "en": "Cursed Gloves"
+  },
+  "DOTA_Tooltip_ability_item_evo_cursed_gloves_Description": {
+    "ru": "<h1>Пассивно: Hexed Touch</h1>Атаки накладывают на врага проклятие на %curse_duration% сек., увеличивая расход <font color='#87ceeb'>маны</font> на его способности на <b>+%manacost_increase_pct%%%</b> и снижая скорость применения способностей на <b>-%cast_speed_slow_pct%%%</b>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Обычное</span>",
+    "en": "<h1>Passive: Hexed Touch</h1>Attacks curse the enemy for %curse_duration% seconds, increasing the <font color='#87ceeb'>mana</font> cost of their abilities by <b>+%manacost_increase_pct%%%</b> and reducing their cast speed by <b>-%cast_speed_slow_pct%%%</b>.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_item_evo_cursed_gloves_Note0": {
+    "ru": "Эффект не суммируется, а обновляется при каждой атаке. Не действует на постройки.",
+    "en": "Does not stack; refreshes duration on each attack. Does not affect buildings."
+  },
+  "DOTA_Tooltip_ability_item_evo_cursed_gloves_bonus_attack_speed": {
+    "ru": "+$attack",
+    "en": "+$attack"
+  },
+  "DOTA_Tooltip_ability_item_evo_cursed_gloves_bonus_damage": {
+    "ru": "+$damage",
+    "en": "+$damage"
+  },
+  "DOTA_Tooltip_ability_item_evo_cursed_gloves_bonus_intellect": {
+    "ru": "+$int",
+    "en": "+$int"
+  },
+  "DOTA_Tooltip_ability_item_evo_cursed_gloves_bonus_mana_regen": {
+    "ru": "+$mana_regen",
+    "en": "+$mana_regen"
+  },
+  "DOTA_Tooltip_modifier_evo_cursed_gloves_debuff": {
+    "ru": "Hexed Touch",
+    "en": "Hexed Touch"
+  },
+  "DOTA_Tooltip_modifier_evo_cursed_gloves_debuff_Description": {
+    "ru": "Расход <font color='#87ceeb'>маны</font> способностей увеличен на +%dMODIFIER_PROPERTY_TOOLTIP%%%, а скорость применения снижена на -%dMODIFIER_PROPERTY_TOOLTIP%%%.",
+    "en": "Ability <font color='#87ceeb'>mana</font> cost increased by +%dMODIFIER_PROPERTY_TOOLTIP%%% and cast speed reduced by -%dMODIFIER_PROPERTY_TOOLTIP%%%."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_dark_bashilium": {
+    "ru": "Рецепт: Dark Bashilium",
+    "en": "Recipe: Dark Bashilium"
+  },
+  "DOTA_Tooltip_ability_item_evo_dark_bashilium": {
+    "ru": "Dark Bashilium",
+    "en": "Dark Bashilium"
+  },
+  "DOTA_Tooltip_ability_item_evo_dark_bashilium_Description": {
+    "ru": "<h1>Пассивно: Dark Bash</h1>Атаки с шансом <b>%bash_chance_melee%%%</b> в ближнем бою <font color='#7d7d7d'>(%bash_chance_ranged%%% в дальнем)</font> <font color='#7998b5'>оглушают</font> цель на %bash_duration% сек. и наносят <b>%bash_damage%</b> дополнительного <font color='#e03e2e'>физического урона</font>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Сильное</span>",
+    "en": "<h1>Passive: Dark Bash</h1>Attacks have a <b>%bash_chance_melee%%%</b> chance for melee heroes <font color='#7d7d7d'>(%bash_chance_ranged%%% for ranged)</font> to <font color='#7998b5'>stun</font> the target for %bash_duration% seconds and deal <b>%bash_damage%</b> bonus <font color='#e03e2e'>physical damage</font>.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Strong Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_item_evo_dark_bashilium_Note0": {
+    "ru": "Не работает на иллюзиях и не складывается с Skull Basher или Abyssal Blade. Перезарядка: %bash_cooldown% сек.",
+    "en": "Does not work on illusions and does not stack with Skull Basher or Abyssal Blade. Cooldown: %bash_cooldown% seconds."
+  },
+  "DOTA_Tooltip_ability_item_evo_dark_bashilium_bonus_strength": {
+    "ru": "+$str",
+    "en": "+$str"
+  },
+  "DOTA_Tooltip_ability_item_evo_dark_bashilium_bonus_damage": {
+    "ru": "+$damage",
+    "en": "+$damage"
+  },
+  "DOTA_Tooltip_ability_item_evo_dark_bashilium_bonus_mana_regen": {
+    "ru": "+$mana_regen",
+    "en": "+$mana_regen"
+  },
+  "DOTA_Tooltip_modifier_evo_dark_bashilium_stun": {
+    "ru": "Dark Bash",
+    "en": "Dark Bash"
+  },
+  "DOTA_Tooltip_modifier_evo_dark_bashilium_stun_Description": {
+    "ru": "<font color='#7998b5'>Оглушение</font> от удара Dark Bashilium.",
+    "en": "<font color='#7998b5'>Stunned</font> by Dark Bashilium."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_qanaghat": {
+    "ru": "Рецепт: Қанағаттандырылмағандықтарыңыздан",
+    "en": "Recipe: Qanaghattandyrylmaghandyqtaryngyzdan"
+  },
+  "DOTA_Tooltip_ability_item_evo_qanaghat": {
+    "ru": "Қанағаттандырылмағандықтарыңыздан",
+    "en": "Qanaghattandyrylmaghandyqtaryngyzdan"
+  },
+  "DOTA_Tooltip_ability_item_evo_qanaghat_Description": {
+    "ru": "<h1>Активно: Gale Dash</h1>Даёт <b>прохождение сквозь юнитов</b> и увеличивает скорость передвижения на <b>+%active_movespeed_pct%%%</b> на %active_duration% сек.<br><br>Если во время действия владелец <font color='#9acd32'>уклоняется</font> от атаки вражеского героя, длительность ускорения продлевается на %evade_extend_duration% сек. <font color='#7d7d7d'>(макс. 1 раз за применение)</font>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Обычное</span>",
+    "en": "<h1>Active: Gale Dash</h1>Grants <b>phased movement</b> and <b>+%active_movespeed_pct%%%</b> movement speed for %active_duration% seconds.<br><br>If the wearer <font color='#9acd32'>evades</font> an enemy hero attack while active, the buff duration is extended by %evade_extend_duration% second <font color='#7d7d7d'>(max once per cast)</font>.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_item_evo_qanaghat_Note0": {
+    "ru": "Плоский бонус к скорости передвижения складывается с сапогами и предметами на базе Yasha.",
+    "en": "The flat movement speed bonus stacks with Boots and Yasha-based items."
+  },
+  "DOTA_Tooltip_ability_item_evo_qanaghat_bonus_agility": {
+    "ru": "+$agi",
+    "en": "+$agi"
+  },
+  "DOTA_Tooltip_ability_item_evo_qanaghat_bonus_all_stats": {
+    "ru": "+$all",
+    "en": "+$all"
+  },
+  "DOTA_Tooltip_ability_item_evo_qanaghat_bonus_evasion": {
+    "ru": "%+К УКЛОНЕНИЮ:",
+    "en": "%+EVASION:"
+  },
+  "DOTA_Tooltip_ability_item_evo_qanaghat_bonus_move_speed": {
+    "ru": "+$move_speed",
+    "en": "+$move_speed"
+  },
+  "DOTA_Tooltip_modifier_evo_qanaghat_active": {
+    "ru": "Gale Dash",
+    "en": "Gale Dash"
+  },
+  "DOTA_Tooltip_modifier_evo_qanaghat_active_Description": {
+    "ru": "<b>Прохождение сквозь юнитов</b> и +%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%% к скорости передвижения.",
+    "en": "<b>Phased movement</b> and +%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%% movement speed."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_bijou": {
+    "ru": "Рецепт: Bijou",
+    "en": "Recipe: Bijou"
+  },
+  "DOTA_Tooltip_ability_item_evo_bijou": {
+    "ru": "Bijou",
+    "en": "Bijou"
+  },
+  "DOTA_Tooltip_ability_item_evo_bijou_Description": {
+    "ru": "<h1>Пассивно: Overflow Barrier</h1>Атаки восстанавливают здоровье в размере <font color='#9acd32'>%lifesteal_pct%%%</font> от нанесённого урона <font color='#7d7d7d'>(%lifesteal_creeps_pct%%% эффективности по крипам)</font>.<br><br>Избыточное <font color='#9acd32'>лечение</font> сверх <font color='#e03e2e'>макс. здоровья</font> преобразуется в <font color='#d8ae53'>универсальный защитный барьер</font> прочностью до <b>%max_barrier_pct%%%</b> от <font color='#e03e2e'>макс. здоровья</font> владельца на %barrier_duration% сек.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Обычное</span>",
+    "en": "<h1>Passive: Overflow Barrier</h1>Attacks restore health equal to <font color='#9acd32'>%lifesteal_pct%%%</font> of damage dealt <font color='#7d7d7d'>(%lifesteal_creeps_pct%%% effectiveness vs creeps)</font>.<br><br>Overheal beyond <font color='#e03e2e'>Max Health</font> is converted into a <font color='#d8ae53'>universal barrier</font> absorbing up to <b>%max_barrier_pct%%%</b> of the wearer's <font color='#e03e2e'>Max Health</font> for %barrier_duration% seconds.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_item_evo_bijou_Note0": {
+    "ru": "Каждое пополнение обновляет длительность барьера. Иллюзии не получают <font color='#9acd32'>вампиризм</font>.",
+    "en": "Each refill refreshes the barrier duration. Illusions do not benefit from <font color='#9acd32'>lifesteal</font>."
+  },
+  "DOTA_Tooltip_ability_item_evo_bijou_bonus_health": {
+    "ru": "+$health",
+    "en": "+$health"
+  },
+  "DOTA_Tooltip_ability_item_evo_bijou_bonus_all_stats": {
+    "ru": "+$all",
+    "en": "+$all"
+  },
+  "DOTA_Tooltip_ability_item_evo_bijou_lifesteal_pct": {
+    "ru": "%+$lifesteal",
+    "en": "%+$lifesteal"
+  },
+  "DOTA_Tooltip_modifier_evo_bijou_barrier": {
+    "ru": "Overflow Barrier",
+    "en": "Overflow Barrier"
+  },
+  "DOTA_Tooltip_modifier_evo_bijou_barrier_Description": {
+    "ru": "<font color='#d8ae53'>Универсальный барьер</font>, поглощающий до %dMODIFIER_PROPERTY_INCOMING_DAMAGE_CONSTANT% любого урона.",
+    "en": "<font color='#d8ae53'>Universal barrier</font> absorbing up to %dMODIFIER_PROPERTY_INCOMING_DAMAGE_CONSTANT% damage of any type."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_arc_wand": {
+    "ru": "Рецепт: Arc Wand",
+    "en": "Recipe: Arc Wand"
+  },
+  "DOTA_Tooltip_ability_item_evo_arc_wand": {
+    "ru": "Arc Wand",
+    "en": "Arc Wand"
+  },
+  "DOTA_Tooltip_ability_item_evo_arc_wand_Description": {
+    "ru": "<h1>Пассивно: Crimson Feast</h1>Даёт <font color='#9acd32'>%lifesteal_pct%%%</font> <font color='#9acd32'>вампиризма</font> от атак <font color='#7d7d7d'>(%lifesteal_creeps_pct%%% по крипам)</font> и <font color='#9acd32'>%spell_lifesteal_pct%%%</font> <font color='#9acd32'>вампиризма</font> от заклинаний.<br><br>Против вражеских героев с менее чем <b>%crimson_hp_threshold%%%</b> здоровья весь ваш <font color='#9acd32'>вампиризм</font> усиливается на <b>+%crimson_lifesteal_amp_pct%%%</b> <font color='#7d7d7d'>(с %lifesteal_pct%%% до %crimson_effective_pct%%%)</font>.",
+    "en": "<h1>Passive: Crimson Feast</h1>Grants <font color='#9acd32'>%lifesteal_pct%%%</font> attack <font color='#9acd32'>lifesteal</font> <font color='#7d7d7d'>(%lifesteal_creeps_pct%%% vs creeps)</font> and <font color='#9acd32'>%spell_lifesteal_pct%%%</font> spell <font color='#9acd32'>lifesteal</font>.<br><br>Against enemy heroes below <b>%crimson_hp_threshold%%%</b> health, all <font color='#9acd32'>lifesteal</font> is amplified by <b>+%crimson_lifesteal_amp_pct%%%</b> <font color='#7d7d7d'>(from %lifesteal_pct%%% to %crimson_effective_pct%%%)</font>."
+  },
+  "DOTA_Tooltip_ability_item_evo_arc_wand_Note0": {
+    "ru": "Иллюзии не получают <font color='#9acd32'>вампиризм</font>. Не срабатывает от отражённого урона и урона по постройкам.",
+    "en": "Illusions do not benefit from <font color='#9acd32'>lifesteal</font>. Does not trigger on reflected damage or buildings."
+  },
+  "DOTA_Tooltip_ability_item_evo_arc_wand_bonus_all_stats": {
+    "ru": "+$all",
+    "en": "+$all"
+  },
+  "DOTA_Tooltip_ability_item_evo_arc_wand_lifesteal_pct": {
+    "ru": "%+$lifesteal",
+    "en": "%+$lifesteal"
+  },
+  "DOTA_Tooltip_ability_item_evo_arc_wand_spell_lifesteal_pct": {
+    "ru": "%+К ВАМПИРИЗМУ ОТ ЗАКЛИНАНИЙ:",
+    "en": "%+SPELL LIFESTEAL:"
+  }
+}

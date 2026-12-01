@@ -52,6 +52,46 @@ interface EvoDuelResultNetPayload {
     expires_at?: number;
 }
 
+interface EvoDetectionSlotPayload {
+    item_type?: string;
+    charges?: number;
+    cooldown_end?: number;
+    cooldown_duration?: number;
+}
+
+interface EvoGemCandidateEntry {
+    entindex: number;
+    item_name: string;
+    slot: number;
+}
+
+interface EvoGemConflictOptionEntry {
+    entindex: number;
+    item_name: string;
+    gem_item: string;
+    gem_name: string;
+    bonuses: Record<string, number>;
+}
+
+interface EvoGemSlotBadge {
+    gem_item: string;
+    gem_name: string;
+}
+
+interface EvoGemUiNetPayload {
+    mode: "none" | "socket" | "conflict";
+    socket_data?: {
+        gem_item: string;
+        gem_name: string;
+        candidates: Record<string, EvoGemCandidateEntry>;
+    };
+    conflict_data?: {
+        result_item: string;
+        options: Record<string, EvoGemConflictOptionEntry>;
+    };
+    fortified_slots: Record<string, EvoGemSlotBadge>;
+}
+
 interface CustomNetTableDeclarations {
     match_state: {
         state: EvoMatchStateNetPayload;
@@ -66,4 +106,6 @@ interface CustomNetTableDeclarations {
         last_result: EvoDuelResultNetPayload;
     };
     enemy_dossier: Record<string, Record<string, unknown>>;
+    detection_slot: Record<string, EvoDetectionSlotPayload>;
+    gem_ui: Record<string, EvoGemUiNetPayload>;
 }

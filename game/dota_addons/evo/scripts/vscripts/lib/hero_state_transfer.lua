@@ -2,8 +2,10 @@ local ____lualib = require("lualib_bundle")
 local __TS__ArraySome = ____lualib.__TS__ArraySome
 local __TS__ArraySort = ____lualib.__TS__ArraySort
 local __TS__SourceMapTraceBack = ____lualib.__TS__SourceMapTraceBack
-__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["7"] = 161,["8"] = 166,["9"] = 167,["10"] = 167,["11"] = 167,["12"] = 167,["13"] = 168,["14"] = 168,["15"] = 168,["16"] = 168,["17"] = 169,["18"] = 169,["19"] = 169,["20"] = 169,["21"] = 169,["22"] = 169,["23"] = 169,["24"] = 170,["25"] = 170,["26"] = 170,["27"] = 170,["28"] = 170,["29"] = 170,["30"] = 170,["31"] = 161,["32"] = 31,["33"] = 31,["34"] = 31,["35"] = 31,["36"] = 31,["37"] = 31,["38"] = 31,["39"] = 31,["40"] = 31,["41"] = 31,["42"] = 31,["43"] = 31,["44"] = 44,["45"] = 45,["46"] = 45,["48"] = 46,["49"] = 46,["51"] = 47,["52"] = 47,["54"] = 48,["55"] = 44,["56"] = 51,["57"] = 56,["59"] = 57,["60"] = 57,["62"] = 58,["63"] = 59,["64"] = 59,["66"] = 60,["67"] = 60,["68"] = 60,["69"] = 60,["70"] = 60,["71"] = 60,["72"] = 60,["73"] = 60,["74"] = 60,["75"] = 69,["76"] = 70,["79"] = 57,["82"] = 73,["83"] = 74,["85"] = 75,["86"] = 76,["87"] = 76,["89"] = 77,["90"] = 78,["91"] = 79,["96"] = 83,["97"] = 84,["98"] = 86,["99"] = 86,["100"] = 86,["101"] = 86,["102"] = 86,["103"] = 86,["104"] = 86,["105"] = 86,["106"] = 94,["107"] = 94,["108"] = 94,["109"] = 94,["110"] = 94,["111"] = 94,["112"] = 86,["113"] = 95,["114"] = 95,["115"] = 95,["116"] = 95,["117"] = 95,["118"] = 95,["119"] = 86,["120"] = 86,["121"] = 86,["122"] = 86,["123"] = 86,["124"] = 51,["125"] = 102,["126"] = 107,["127"] = 108,["128"] = 110,["129"] = 110,["130"] = 110,["131"] = 110,["132"] = 111,["133"] = 112,["134"] = 113,["135"] = 114,["136"] = 115,["139"] = 119,["140"] = 119,["141"] = 119,["142"] = 119,["143"] = 123,["145"] = 124,["146"] = 125,["147"] = 126,["148"] = 127,["149"] = 128,["151"] = 130,["152"] = 131,["154"] = 133,["155"] = 133,["157"] = 135,["158"] = 136,["159"] = 137,["161"] = 139,["162"] = 140,["164"] = 142,["165"] = 143,["166"] = 144,["167"] = 145,["172"] = 149,["173"] = 150,["175"] = 152,["176"] = 153,["178"] = 156,["179"] = 157,["180"] = 158,["181"] = 102});
+__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["7"] = 1,["8"] = 1,["9"] = 177,["10"] = 182,["11"] = 183,["12"] = 183,["13"] = 183,["14"] = 183,["15"] = 184,["16"] = 184,["17"] = 184,["18"] = 184,["19"] = 185,["20"] = 185,["21"] = 185,["22"] = 185,["23"] = 185,["24"] = 185,["25"] = 185,["26"] = 186,["27"] = 186,["28"] = 186,["29"] = 186,["30"] = 186,["31"] = 186,["32"] = 186,["33"] = 177,["34"] = 34,["35"] = 34,["36"] = 34,["37"] = 34,["38"] = 34,["39"] = 34,["40"] = 34,["41"] = 34,["42"] = 34,["43"] = 34,["44"] = 34,["45"] = 34,["46"] = 47,["47"] = 48,["48"] = 48,["50"] = 49,["51"] = 49,["53"] = 50,["54"] = 50,["56"] = 51,["57"] = 47,["58"] = 54,["59"] = 60,["61"] = 61,["62"] = 61,["64"] = 62,["65"] = 63,["66"] = 63,["68"] = 64,["69"] = 64,["70"] = 64,["71"] = 64,["72"] = 64,["73"] = 64,["74"] = 64,["75"] = 64,["76"] = 64,["77"] = 64,["78"] = 74,["79"] = 75,["82"] = 61,["85"] = 78,["86"] = 79,["88"] = 80,["89"] = 81,["90"] = 81,["92"] = 82,["93"] = 83,["94"] = 84,["99"] = 88,["100"] = 89,["101"] = 90,["102"] = 90,["103"] = 90,["104"] = 90,["105"] = 91,["106"] = 91,["107"] = 91,["108"] = 91,["109"] = 93,["110"] = 93,["111"] = 93,["112"] = 93,["113"] = 93,["114"] = 93,["115"] = 93,["116"] = 93,["117"] = 101,["118"] = 101,["119"] = 101,["120"] = 101,["121"] = 101,["122"] = 101,["123"] = 93,["124"] = 102,["125"] = 102,["126"] = 102,["127"] = 102,["128"] = 102,["129"] = 102,["130"] = 93,["131"] = 93,["132"] = 93,["133"] = 93,["134"] = 93,["135"] = 54,["136"] = 109,["137"] = 114,["138"] = 115,["139"] = 117,["140"] = 117,["141"] = 117,["142"] = 117,["143"] = 118,["144"] = 119,["145"] = 120,["146"] = 121,["147"] = 122,["150"] = 126,["151"] = 126,["152"] = 126,["153"] = 126,["154"] = 130,["156"] = 131,["157"] = 132,["158"] = 133,["159"] = 134,["160"] = 135,["162"] = 137,["163"] = 138,["165"] = 140,["166"] = 140,["168"] = 143,["169"] = 146,["170"] = 147,["171"] = 148,["173"] = 151,["174"] = 152,["175"] = 153,["177"] = 155,["178"] = 156,["180"] = 158,["181"] = 159,["182"] = 160,["183"] = 161,["188"] = 165,["189"] = 166,["191"] = 168,["192"] = 169,["194"] = 172,["195"] = 173,["196"] = 174,["197"] = 109});
 local ____exports = {}
+local ____item_helpers = require("items.item_helpers")
+local EvoItemStateStore = ____item_helpers.EvoItemStateStore
 function ____exports.applyHeroResourceRatios(self, hero, hpPct, mpPct)
     hero:CalculateStatBonus(true)
     local maxHp = math.max(
@@ -53,7 +55,7 @@ local function getRestoreOrderPriority(self, slot)
     end
     return 3
 end
-function ____exports.captureHeroTransferState(self, playerId, oldHero, resetHeroLevel)
+function ____exports.captureHeroTransferState(self, playerId, oldHero, targetLevel, targetXp)
     local items = {}
     do
         local slot = 0
@@ -66,6 +68,7 @@ function ____exports.captureHeroTransferState(self, playerId, oldHero, resetHero
                 local snapshot = {
                     slot = slot,
                     item = item,
+                    oldEntIndex = item:entindex(),
                     name = item:GetAbilityName(),
                     charges = item:GetCurrentCharges(),
                     cooldown = item:GetCooldownTimeRemaining(),
@@ -95,11 +98,19 @@ function ____exports.captureHeroTransferState(self, playerId, oldHero, resetHero
     end
     local reliableGold = PlayerResource:GetReliableGold(playerId)
     local unreliableGold = PlayerResource:GetUnreliableGold(playerId)
+    local resolvedLevel = math.max(
+        1,
+        targetLevel or oldHero:GetLevel()
+    )
+    local resolvedXp = math.max(
+        0,
+        targetXp or oldHero:GetCurrentXP()
+    )
     return {
         position = oldHero:GetAbsOrigin(),
         forward = oldHero:GetForwardVector(),
-        level = resetHeroLevel and 1 or oldHero:GetLevel(),
-        xp = resetHeroLevel and 0 or oldHero:GetCurrentXP(),
+        level = resolvedLevel,
+        xp = resolvedXp,
         reliableGold = reliableGold,
         unreliableGold = unreliableGold,
         totalGold = reliableGold + unreliableGold,
@@ -153,6 +164,11 @@ function ____exports.restoreHeroTransferState(self, playerId, newHero, snapshot)
             end
             if not restored or restored:IsNull() or not IsValidEntity(restored) then
                 goto __continue18
+            end
+            if restored:entindex() ~= saved.oldEntIndex and EvoItemStateStore:getFortifiedRecordByIndex(saved.oldEntIndex) then
+                EvoItemStateStore:transferFortification(saved.oldEntIndex, restored)
+                restored:SetSellable(false)
+                restored:SetDroppable(false)
             end
             local currentSlot = restored:GetItemSlot()
             if currentSlot >= 0 and currentSlot ~= saved.slot then

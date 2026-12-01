@@ -3,7 +3,7 @@ local Set = ____lualib.Set
 local __TS__New = ____lualib.__TS__New
 local __TS__ObjectAssign = ____lualib.__TS__ObjectAssign
 local __TS__SourceMapTraceBack = ____lualib.__TS__SourceMapTraceBack
-__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["8"] = 1,["9"] = 1,["10"] = 2,["11"] = 2,["12"] = 3,["13"] = 3,["14"] = 4,["15"] = 4,["16"] = 5,["17"] = 5,["18"] = 14,["19"] = 14,["20"] = 14,["21"] = 14,["22"] = 14,["23"] = 14,["24"] = 14,["25"] = 14,["26"] = 23,["27"] = 24,["28"] = 25,["29"] = 26,["31"] = 23,["32"] = 30,["33"] = 35,["36"] = 36,["37"] = 37,["38"] = 30,["39"] = 40,["40"] = 46,["43"] = 47,["44"] = 48,["47"] = 49,["49"] = 50,["50"] = 51,["51"] = 51,["53"] = 52,["55"] = 53,["56"] = 53,["58"] = 54,["59"] = 55,["66"] = 40,["67"] = 60,["68"] = 61,["69"] = 62,["70"] = 64,["71"] = 65,["72"] = 66,["73"] = 68,["74"] = 69,["75"] = 70,["76"] = 71,["77"] = 73,["78"] = 76,["79"] = 77,["81"] = 80,["82"] = 80,["83"] = 80,["84"] = 80,["85"] = 80,["86"] = 80,["87"] = 80,["88"] = 80,["89"] = 80,["90"] = 80,["91"] = 80,["92"] = 80,["93"] = 80,["94"] = 80,["95"] = 80,["96"] = 80,["97"] = 80,["98"] = 80,["99"] = 80,["100"] = 80,["101"] = 80,["102"] = 80,["103"] = 80,["104"] = 80,["105"] = 80,["106"] = 80,["107"] = 80,["108"] = 80,["109"] = 80,["110"] = 80,["111"] = 80,["112"] = 80,["113"] = 80,["114"] = 80,["115"] = 114,["116"] = 115,["117"] = 116,["118"] = 117,["121"] = 120,["122"] = 121,["123"] = 122,["124"] = 123,["125"] = 124,["126"] = 125,["127"] = 126,["128"] = 127,["129"] = 128,["130"] = 129,["131"] = 131,["132"] = 132,["134"] = 135,["135"] = 136,["136"] = 137,["137"] = 137,["138"] = 137,["139"] = 137,["140"] = 137,["141"] = 137,["142"] = 137,["144"] = 140,["145"] = 141,["146"] = 142,["147"] = 143,["148"] = 144,["150"] = 146,["151"] = 147,["152"] = 147,["153"] = 147,["154"] = 147,["155"] = 147,["156"] = 147,["157"] = 147,["159"] = 60,["160"] = 151,["161"] = 152,["162"] = 153,["163"] = 151,["164"] = 156,["165"] = 156,["166"] = 156,["167"] = 156});
+__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["8"] = 1,["9"] = 1,["10"] = 2,["11"] = 2,["12"] = 3,["13"] = 3,["14"] = 4,["15"] = 4,["16"] = 5,["17"] = 5,["18"] = 14,["19"] = 14,["20"] = 14,["21"] = 14,["22"] = 14,["23"] = 14,["24"] = 14,["25"] = 14,["26"] = 23,["27"] = 24,["28"] = 25,["29"] = 26,["31"] = 23,["32"] = 30,["33"] = 35,["36"] = 36,["37"] = 37,["38"] = 30,["39"] = 40,["40"] = 46,["43"] = 47,["44"] = 48,["47"] = 49,["49"] = 50,["50"] = 51,["51"] = 51,["53"] = 52,["55"] = 53,["56"] = 53,["58"] = 54,["59"] = 55,["66"] = 40,["67"] = 60,["68"] = 61,["69"] = 62,["70"] = 64,["71"] = 65,["72"] = 66,["73"] = 68,["74"] = 69,["75"] = 70,["76"] = 71,["77"] = 73,["78"] = 76,["79"] = 77,["81"] = 80,["82"] = 80,["83"] = 80,["84"] = 80,["85"] = 80,["86"] = 80,["87"] = 80,["88"] = 80,["89"] = 80,["90"] = 80,["91"] = 80,["92"] = 80,["93"] = 80,["94"] = 80,["95"] = 80,["96"] = 80,["97"] = 80,["98"] = 80,["99"] = 80,["100"] = 80,["101"] = 80,["102"] = 80,["103"] = 80,["104"] = 80,["105"] = 80,["106"] = 80,["107"] = 80,["108"] = 80,["109"] = 80,["110"] = 80,["111"] = 80,["112"] = 80,["113"] = 80,["114"] = 80,["115"] = 80,["116"] = 80,["117"] = 80,["118"] = 80,["119"] = 80,["120"] = 80,["121"] = 80,["122"] = 80,["123"] = 80,["124"] = 80,["125"] = 80,["126"] = 80,["127"] = 80,["128"] = 80,["129"] = 80,["130"] = 80,["131"] = 80,["132"] = 80,["133"] = 80,["134"] = 80,["135"] = 80,["136"] = 80,["137"] = 80,["138"] = 80,["139"] = 80,["140"] = 80,["141"] = 80,["142"] = 141,["143"] = 142,["144"] = 143,["145"] = 144,["148"] = 147,["149"] = 148,["150"] = 149,["151"] = 150,["152"] = 151,["153"] = 152,["154"] = 153,["155"] = 154,["156"] = 155,["157"] = 156,["158"] = 158,["159"] = 159,["161"] = 162,["162"] = 163,["163"] = 164,["164"] = 164,["165"] = 164,["166"] = 164,["167"] = 164,["168"] = 164,["169"] = 164,["171"] = 167,["172"] = 168,["173"] = 169,["174"] = 170,["175"] = 171,["177"] = 173,["178"] = 174,["179"] = 174,["180"] = 174,["181"] = 174,["182"] = 174,["183"] = 174,["184"] = 174,["186"] = 60,["187"] = 178,["188"] = 179,["189"] = 180,["190"] = 178,["191"] = 183,["192"] = 183,["193"] = 183,["194"] = 183});
 local ____exports = {}
 local ____GameMode = require("GameMode")
 local EvoGameMode = ____GameMode.EvoGameMode
@@ -79,8 +79,32 @@ local function Precache(context)
         precacheUniqueModel(nil, modelPath, seenModels, context)
     end
     local extraParticles = {
+        "particles/base_attacks/ranged_goodguy.vpcf",
+        "particles/generic_gameplay/dropped_item.vpcf",
+        "particles/generic_gameplay/generic_stunned.vpcf",
+        "particles/items_fx/battlefury_cleave.vpcf",
+        "particles/items_fx/black_king_bar_avatar.vpcf",
+        "particles/items_fx/blademail.vpcf",
         "particles/items_fx/blink_dagger_start.vpcf",
         "particles/items_fx/blink_dagger_end.vpcf",
+        "particles/items_fx/dagon.vpcf",
+        "particles/items_fx/healing_clarity.vpcf",
+        "particles/items_fx/healing_flask.vpcf",
+        "particles/items2_fx/blood_grenade_debuff.vpcf",
+        "particles/items2_fx/hand_of_midas.vpcf",
+        "particles/items2_fx/khanda_break_projectileshot_projectile.vpcf",
+        "particles/items2_fx/rod_of_atos_attack.vpcf",
+        "particles/items2_fx/rod_of_atos_debuff.vpcf",
+        "particles/items2_fx/rod_of_atos_debuff_sticky.vpcf",
+        "particles/items2_fx/sange_maim.vpcf",
+        "particles/items2_fx/veil_of_discord.vpcf",
+        "particles/items3_fx/glimmer_cape_initial.vpcf",
+        "particles/items3_fx/glimmer_cape_mainglow.vpcf",
+        "particles/items3_fx/witch_blade_debuff.vpcf",
+        "particles/items5_fx/havoc_hammer.vpcf",
+        "particles/items5_fx/javelin_tgt.vpcf",
+        "particles/status_fx/status_effect_avatar.vpcf",
+        "particles/status_fx/status_effect_blademail.vpcf",
         "particles/units/heroes/hero_abaddon/abaddon_aphotic_shield.vpcf",
         "particles/units/heroes/hero_abaddon/abaddon_aphotic_shield_explosion.vpcf",
         "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit.vpcf",
@@ -110,7 +134,10 @@ local function Precache(context)
         "particles/units/heroes/hero_mars/mars_shield_of_mars.vpcf",
         "particles/units/heroes/hero_mars/mars_shield_of_mars_small.vpcf",
         "particles/units/heroes/hero_omniknight/omniknight_guardian_angel_aura.vpcf",
-        "particles/units/heroes/hero_arc_warden/arc_warden_magnetic.vpcf"
+        "particles/units/heroes/hero_arc_warden/arc_warden_magnetic.vpcf",
+        "particles/items_fx/dust_of_appearance.vpcf",
+        "particles/items_fx/dust_of_appearance_debuff.vpcf",
+        "particles/items_fx/gem_truesight_aura.vpcf"
     }
     for ____, vpcf in ipairs(extraParticles) do
         if not seenParticles:has(vpcf) then

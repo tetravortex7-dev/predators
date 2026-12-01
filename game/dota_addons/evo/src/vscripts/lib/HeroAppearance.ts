@@ -26,7 +26,9 @@ export interface ReplaceHeroOptions {
     readonly stripDefaultAbilities?: boolean;
     readonly preserveAbilities?: readonly string[];
     readonly appearance?: HeroAppearancePreset;
-    readonly resetHeroLevel?: boolean;
+    readonly forceReplace?: boolean;
+    readonly targetLevel?: number;
+    readonly targetXp?: number;
 }
 
 interface SavedAbilityState {
@@ -271,14 +273,14 @@ export class HeroAppearance {
         const oldHero = PlayerResource.GetSelectedHeroEntity(playerId);
         if (!oldHero || oldHero.IsNull() || !IsValidEntity(oldHero)) return undefined;
 
-        if (oldHero.GetUnitName() === newHeroClass && !options.resetHeroLevel) {
+        const forceReplace = options.forceReplace === true;
+
+        if (oldHero.GetUnitName() === newHeroClass && !forceReplace) {
             if (options.appearance) {
                 this.applyPreset(oldHero, options.appearance);
             }
             return oldHero;
         }
-
-        const resetHeroLevel = options.resetHeroLevel === true;
 
         const savedAbilities: SavedAbilityState[] = [];
         if (options.preserveAbilities) {
@@ -293,7 +295,12 @@ export class HeroAppearance {
             }
         }
 
-        const transferSnapshot = captureHeroTransferState(playerId, oldHero, resetHeroLevel);
+        const transferSnapshot = captureHeroTransferState(
+            playerId,
+            oldHero,
+            options.targetLevel,
+            options.targetXp
+        );
 
         this.clearCustomWearables(oldHero);
         this.stateByHero.delete(oldHero.entindex());
@@ -302,7 +309,7 @@ export class HeroAppearance {
             playerId,
             newHeroClass,
             transferSnapshot.totalGold,
-            transferSnapshot.xp
+            0
         );
         const newHero = PlayerResource.GetSelectedHeroEntity(playerId);
         if (!newHero || newHero.IsNull() || !IsValidEntity(newHero)) {
@@ -322,12 +329,11 @@ export class HeroAppearance {
             );
         }
 
-        if (resetHeroLevel) {
-            newHero.SetAbilityPoints(1);
-        } else {
-            while (newHero.GetLevel() < transferSnapshot.level) {
-                newHero.HeroLevelUp(false);
-            }
+        if (transferSnapshot.xp > 0) {
+            newHero.AddExperience(transferSnapshot.xp, ModifyXpReason.UNSPECIFIED, false, false, 0);
+        }
+        while (newHero.GetLevel() < transferSnapshot.level) {
+            newHero.HeroLevelUp(false);
         }
 
         if (options.stripDefaultAbilities === true) {

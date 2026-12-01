@@ -1,0 +1,118 @@
+{
+  "DOTA_Tooltip_ability_item_recipe_evo_ironclad_blink": {
+    "ru": "Рецепт: Ironclad Blink",
+    "en": "Recipe: Ironclad Blink"
+  },
+  "DOTA_Tooltip_ability_item_evo_ironclad_blink": {
+    "ru": "Ironclad Blink",
+    "en": "Ironclad Blink"
+  },
+  "DOTA_Tooltip_ability_item_evo_ironclad_blink_Description": {
+    "ru": "<h1>Активно: Combat Blink</h1> Телепортирует владельца в указанную точку на расстояние до <b>%blink_range%</b> и накладывает <font color='#d8ae53'>универсальный барьер</font> прочностью <b>%barrier_amount%</b> здоровья на %barrier_duration% сек.<br><br>Получение урона от вражеских героев или боссов не уводит предмет в перезарядку, а на %penalty_duration% сек. снижает максимальную дальность телепортации до <b>%penalty_blink_range%</b>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Обычное</span>",
+    "en": "<h1>Active: Combat Blink</h1> Teleports the wearer to a target point up to <b>%blink_range%</b> units away and grants a <font color='#d8ae53'>universal barrier</font> absorbing <b>%barrier_amount%</b> damage for %barrier_duration% seconds.<br><br>Taking damage from enemy heroes or bosses does not put the item on cooldown, instead reducing maximum blink distance to <b>%penalty_blink_range%</b> for %penalty_duration% seconds.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_item_evo_ironclad_blink_Note0": {
+    "ru": "Имеет общую перезарядку с Blink Dagger и его улучшениями. Штраф к дальности телепортации не развеивается.",
+    "en": "Shares cooldown with Blink Dagger and its upgrades. The blink range penalty cannot be dispelled."
+  },
+  "DOTA_Tooltip_ability_item_evo_ironclad_blink_bonus_strength": {
+    "ru": "+$str",
+    "en": "+$str"
+  },
+  "DOTA_Tooltip_ability_item_evo_ironclad_blink_bonus_armor": {
+    "ru": "+$armor",
+    "en": "+$armor"
+  },
+  "DOTA_Tooltip_modifier_evo_ironclad_blink_barrier": {
+    "ru": "Ironclad Blink",
+    "en": "Ironclad Blink"
+  },
+  "DOTA_Tooltip_modifier_evo_ironclad_blink_barrier_Description": {
+    "ru": "<font color='#d8ae53'>Универсальный барьер</font>, поглощающий до %dMODIFIER_PROPERTY_INCOMING_DAMAGE_CONSTANT% любого урона.",
+    "en": "<font color='#d8ae53'>Universal barrier</font> absorbing up to %dMODIFIER_PROPERTY_INCOMING_DAMAGE_CONSTANT% damage of any type."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_phantom_blink": {
+    "ru": "Рецепт: Phantom Blink",
+    "en": "Recipe: Phantom Blink"
+  },
+  "DOTA_Tooltip_ability_item_evo_phantom_blink": {
+    "ru": "Phantom Blink",
+    "en": "Phantom Blink"
+  },
+  "DOTA_Tooltip_ability_item_evo_phantom_blink_Description": {
+    "ru": "<h1>Активно: Combat Blink</h1> Телепортирует владельца в указанную точку на расстояние до <b>%blink_range%</b> и даёт <font color='#9acd32'>+%active_movespeed_pct%%%</font> к скорости передвижения и <b>прохождение сквозь юнитов</b> на %active_duration% сек.<br><br>Получение урона от вражеских героев или боссов не уводит предмет в перезарядку, а на %penalty_duration% сек. снижает максимальную дальность телепортации до <b>%penalty_blink_range%</b>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Обычное</span>",
+    "en": "<h1>Active: Combat Blink</h1> Teleports the wearer to a target point up to <b>%blink_range%</b> units away and grants <font color='#9acd32'>+%active_movespeed_pct%%%</font> movement speed and <b>phased movement</b> for %active_duration% seconds.<br><br>Taking damage from enemy heroes or bosses does not put the item on cooldown, instead reducing maximum blink distance to <b>%penalty_blink_range%</b> for %penalty_duration% seconds.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_item_evo_phantom_blink_Note0": {
+    "ru": "Имеет общую перезарядку с Blink Dagger и его улучшениями. Штраф к дальности телепортации не развеивается.",
+    "en": "Shares cooldown with Blink Dagger and its upgrades. The blink range penalty cannot be dispelled."
+  },
+  "DOTA_Tooltip_ability_item_evo_phantom_blink_bonus_agility": {
+    "ru": "+$agi",
+    "en": "+$agi"
+  },
+  "DOTA_Tooltip_ability_item_evo_phantom_blink_bonus_evasion": {
+    "ru": "%+К УКЛОНЕНИЮ:",
+    "en": "%+EVASION:"
+  },
+  "DOTA_Tooltip_modifier_evo_phantom_blink_buff": {
+    "ru": "Phantom Blink",
+    "en": "Phantom Blink"
+  },
+  "DOTA_Tooltip_modifier_evo_phantom_blink_buff_Description": {
+    "ru": "Скорость передвижения увеличена на <font color='#9acd32'>+%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font> и даёт <b>прохождение сквозь юнитов</b>.",
+    "en": "Movement speed increased by <font color='#9acd32'>+%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font> with <b>phased movement</b>."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_aether_blink": {
+    "ru": "Рецепт: Aether Blink",
+    "en": "Recipe: Aether Blink"
+  },
+  "DOTA_Tooltip_ability_item_evo_aether_blink": {
+    "ru": "Aether Blink",
+    "en": "Aether Blink"
+  },
+  "DOTA_Tooltip_ability_item_evo_aether_blink_Description": {
+    "ru": "<h1>Активно: Combat Blink</h1> Телепортирует владельца в указанную точку на расстояние до <b>%blink_range%</b>, накладывает <font color='#87ceeb'>магический барьер</font> прочностью <b>%barrier_amount%</b> здоровья и даёт <b>+%cast_range_bonus%</b> к дальности применения заклинаний на %buff_duration% сек.<br><br>Получение урона от вражеских героев или боссов не уводит предмет в перезарядку, а на %penalty_duration% сек. снижает максимальную дальность телепортации до <b>%penalty_blink_range%</b>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Обычное</span>",
+    "en": "<h1>Active: Combat Blink</h1> Teleports the wearer to a target point up to <b>%blink_range%</b> units away, granting a <font color='#87ceeb'>magic barrier</font> absorbing <b>%barrier_amount%</b> <font color='#87ceeb'>magical damage</font> and <b>+%cast_range_bonus%</b> cast range for %buff_duration% seconds.<br><br>Taking damage from enemy heroes or bosses does not put the item on cooldown, instead reducing maximum blink distance to <b>%penalty_blink_range%</b> for %penalty_duration% seconds.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_item_evo_aether_blink_Note0": {
+    "ru": "Имеет общую перезарядку с Blink Dagger и его улучшениями. Штраф к дальности телепортации не развеивается.",
+    "en": "Shares cooldown with Blink Dagger and its upgrades. The blink range penalty cannot be dispelled."
+  },
+  "DOTA_Tooltip_ability_item_evo_aether_blink_bonus_intellect": {
+    "ru": "+$int",
+    "en": "+$int"
+  },
+  "DOTA_Tooltip_ability_item_evo_aether_blink_bonus_hp_regen": {
+    "ru": "+$hp_regen",
+    "en": "+$hp_regen"
+  },
+  "DOTA_Tooltip_ability_item_evo_aether_blink_bonus_mana_regen": {
+    "ru": "+$mana_regen",
+    "en": "+$mana_regen"
+  },
+  "DOTA_Tooltip_modifier_evo_aether_blink_barrier": {
+    "ru": "Aether Blink: Барьер",
+    "en": "Aether Blink: Barrier"
+  },
+  "DOTA_Tooltip_modifier_evo_aether_blink_barrier_Description": {
+    "ru": "Поглощает до %dMODIFIER_PROPERTY_INCOMING_SPELL_DAMAGE_CONSTANT% <font color='#87ceeb'>магического урона</font>.",
+    "en": "Absorbs up to %dMODIFIER_PROPERTY_INCOMING_SPELL_DAMAGE_CONSTANT% <font color='#87ceeb'>magical damage</font>."
+  },
+  "DOTA_Tooltip_modifier_evo_aether_blink_range": {
+    "ru": "Aether Blink: Дальность",
+    "en": "Aether Blink: Cast Range"
+  },
+  "DOTA_Tooltip_modifier_evo_aether_blink_range_Description": {
+    "ru": "Дальность применения заклинаний увеличена на <b>+%dMODIFIER_PROPERTY_TOOLTIP%</b>.",
+    "en": "Cast range increased by <b>+%dMODIFIER_PROPERTY_TOOLTIP%</b>."
+  },
+  "DOTA_Tooltip_modifier_evo_combat_blink_penalty": {
+    "ru": "Combat Blink: Боевой штраф",
+    "en": "Combat Blink Penalty"
+  },
+  "DOTA_Tooltip_modifier_evo_combat_blink_penalty_Description": {
+    "ru": "Максимальная дальность телепортации снижена до <b>%dMODIFIER_PROPERTY_TOOLTIP%</b>.",
+    "en": "Maximum blink distance reduced to <b>%dMODIFIER_PROPERTY_TOOLTIP%</b>."
+  }
+}

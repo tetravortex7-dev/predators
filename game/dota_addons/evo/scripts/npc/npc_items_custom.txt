@@ -1,24 +1,17 @@
 #base items/evo_boss_core.txt
-#base items/boss/awful_mask.txt
-#base items/boss/ring_of_the_void.txt
 #base items/boss/demons_claw.txt
-#base items/spellshop_sell.txt
-#base items/leaf_buckler.txt
-#base items/slice_of_static.txt
-#base items/polar_spear.txt
-#base items/amulet_of_chronos.txt
-#base items/fireblend.txt
-#base items/blaze_lance.txt
-#base items/pavise_cape.txt
-#base items/mantlet.txt
-#base items/mask_of_rage.txt
-#base items/potions/potions.txt
-#base items/kabbalah.txt
-#base items/sunshine_blade.txt
-#base items/experience_tome.txt
-#base items/solomon_books.txt
-#base items/stalker_coat.txt
-#base items/manteau_of_life.txt
+#base items/evo_consumables.txt
+#base items/evo_boss_relics.txt
+#base items/evo_t1_t2_basics.txt
+#base items/evo_t2_magic.txt
+#base items/evo_t3_combat.txt
+#base items/evo_t3_utility.txt
+#base items/evo_t4_t5_magic.txt
+#base items/evo_t4_weapons.txt
+#base items/evo_combat_blinks.txt
+#base items/evo_simple_weapons.txt
+#base items/evo_t5_signature_def.txt
+#base items/evo_t5_signature_off.txt
 
 "DOTAAbilities"
 {
@@ -78,8 +71,6 @@
 		"AbilityTextureName"			"override/blighted_spirit"
 	}
 
-
-
 	"item_faerie_fire"
 	{"ItemPurchasable"				"0"}
 
@@ -89,10 +80,114 @@
 	"item_enchanted_mango"
 	{"ItemPurchasable"				"0"}
 
+	"item_clarity"
+	{"ItemPurchasable"				"0"}
+
+	"item_flask"
+	{"ItemPurchasable"				"0"}
+
 	"item_bottle"
 	{"ItemCost"						"300"}
 
-	"item_hand_of_midas"
+	"item_ultimate_scepter"
+	{"ItemPurchasable"				"0"}
+	"item_recipe_ultimate_scepter"
+	{"ItemPurchasable"				"0"
+	 "ItemRecipe"					"0"}
+
+	"item_ultimate_scepter_2"
+	{"ItemPurchasable"				"0"}
+	"item_recipe_ultimate_scepter_2"
+	{"ItemPurchasable"				"0"
+	 "ItemRecipe"					"0"}
+
+	"item_ultimate_scepter_roshan"
 	{"ItemPurchasable"				"0"}
 
+	"item_aghanims_shard_roshan"
+	{"ItemPurchasable"				"0"}
+
+	"item_octarine_core"
+	{"ItemPurchasable"				"0"}
+	"item_recipe_octarine_core"
+	{"ItemPurchasable"				"0"
+	 "ItemRecipe"					"0"}
+
+	"item_tome_of_knowledge"
+	{"ItemPurchasable"				"0"}
+
+	"item_vladmir"
+	{"ItemPurchasable"				"0"}
+	"item_recipe_vladmir"
+	{"ItemPurchasable"				"0"
+	 "ItemRecipe"					"0"}
+
+	"item_ristuls_devotion"
+	{"ItemPurchasable"				"0"}
+	"item_recipe_ristuls_devotion"
+	{"ItemPurchasable"				"0"
+	 "ItemRecipe"					"0"}
+
+	"item_wraith_pact"
+	{"ItemPurchasable"				"0"}
+	"item_recipe_wraith_pact"
+	{"ItemPurchasable"				"0"
+	 "ItemRecipe"					"0"}
+
+	"item_mekansm"
+	{"ItemPurchasable"				"0"}
+	"item_recipe_mekansm"
+	{"ItemPurchasable"				"0"
+	 "ItemRecipe"					"0"}
+
+	"item_guardian_greaves"
+	{"ItemPurchasable"				"0"}
+	"item_recipe_guardian_greaves"
+	{"ItemPurchasable"				"0"
+	 "ItemRecipe"					"0"}
+
+	"item_pipe"
+	{"ItemPurchasable"				"0"}
+	"item_recipe_pipe"
+	{"ItemPurchasable"				"0"
+	 "ItemRecipe"					"0"}
+
+	"item_crimson_guard"
+	{"ItemPurchasable"				"0"}
+	"item_recipe_crimson_guard"
+	{"ItemPurchasable"				"0"
+	 "ItemRecipe"					"0"}
+
+	"item_ancient_janggo"
+	{"ItemPurchasable"				"0"}
+	"item_recipe_ancient_janggo"
+	{"ItemPurchasable"				"0"
+	 "ItemRecipe"					"0"}
+
+	"item_boots_of_bearing"
+	{"ItemPurchasable"				"0"}
+	"item_recipe_boots_of_bearing"
+	{"ItemPurchasable"				"0"
+	 "ItemRecipe"					"0"}
+
+	"item_headdress"
+	{"ItemPurchasable"				"0"}
+	"item_recipe_headdress"
+	{"ItemPurchasable"				"0"
+	 "ItemRecipe"					"0"}
+
+	"item_smoke_of_deceit"
+	{"ItemPurchasable"				"0"}
+
+	"item_spirit_vessel"
+	{"ItemPurchasable"				"0"}
+	"item_recipe_spirit_vessel"
+	{"ItemPurchasable"				"0"
+	 "ItemRecipe"					"0"}
+
+	"item_rapier"
+	{"ItemPurchasable"				"0"}
+	"item_recipe_rapier"
+	{"ItemPurchasable"				"0"
+	 "ItemRecipe"					"0"}
 }

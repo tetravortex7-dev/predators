@@ -1,0 +1,214 @@
+{
+  "DOTA_Tooltip_ability_item_recipe_evo_grand_cross": {
+    "ru": "Рецепт: Grand Cross",
+    "en": "Recipe: Grand Cross"
+  },
+  "DOTA_Tooltip_ability_item_evo_grand_cross": {
+    "ru": "Grand Cross",
+    "en": "Grand Cross"
+  },
+  "DOTA_Tooltip_ability_item_evo_grand_cross_Description": {
+    "ru": "<h1>Активно: Sacred Avatar</h1> Имеет <b>%max_charges% заряда</b> <font color='#7d7d7d'>(восстановление заряда: %charge_restore_time% сек.; интервал между нажатиями: %internal_cooldown% сек.)</font>.<br><br>При наличии полного заряда применяет <b>базовое развеивание</b> и дарует полную <b>невосприимчивость к негативным эффектам</b>, <font color='#87ceeb'>+%active_magic_resist%%% к сопротивлению магии</font>, а также невосприимчивость к <font color='#d8ae53'>чистому</font> и отражённому урону на %active_duration% сек.<br><br>Второе нажатие подряд <font color='#7d7d7d'>(пока первый заряд восстанавливается)</font> повторно применяет <b>базовое развеивание</b> и даёт только <b>невосприимчивость к негативным эффектам</b> на %active_duration% сек.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Не развеивается</span>",
+    "en": "<h1>Active: Sacred Avatar</h1> Holds <b>%max_charges% charges</b> <font color='#7d7d7d'>(%charge_restore_time%s recharge; %internal_cooldown%s interval between casts)</font>.<br><br>When a full charge is ready, applies a <b>Basic Dispel</b> and grants <b>Debuff Immunity</b>, <font color='#87ceeb'>+%active_magic_resist%%% Magic Resistance</font>, and immunity to <font color='#d8ae53'>Pure</font> and reflected damage for %active_duration% seconds.<br><br>A consecutive second cast <font color='#7d7d7d'>(while the first charge is recharging)</font> applies a <b>Basic Dispel</b> and grants <b>Debuff Immunity</b> only for %active_duration% seconds.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Not Dispellable</span>"
+  },
+  "DOTA_Tooltip_ability_item_evo_grand_cross_Note0": {
+    "ru": "Длительность %active_duration% сек. не уменьшается при повторных применениях. Заряды и перезарядка не сбрасываются предметом Refresher Orb.",
+    "en": "The %active_duration%s duration never shrinks on repeated uses. Charges and cooldown cannot be refreshed by Refresher Orb."
+  },
+  "DOTA_Tooltip_ability_item_evo_grand_cross_bonus_strength": {
+    "ru": "+$str",
+    "en": "+$str"
+  },
+  "DOTA_Tooltip_ability_item_evo_grand_cross_bonus_agility": {
+    "ru": "+$agi",
+    "en": "+$agi"
+  },
+  "DOTA_Tooltip_ability_item_evo_grand_cross_bonus_intellect": {
+    "ru": "+$int",
+    "en": "+$int"
+  },
+  "DOTA_Tooltip_ability_item_evo_grand_cross_bonus_damage": {
+    "ru": "+$damage",
+    "en": "+$damage"
+  },
+  "DOTA_Tooltip_ability_item_evo_grand_cross_bonus_health": {
+    "ru": "+$health",
+    "en": "+$health"
+  },
+  "DOTA_Tooltip_ability_item_evo_grand_cross_slow_resistance": {
+    "ru": "%+К СОПРОТИВЛЕНИЮ ЗАМЕДЛЕНИЯМ:",
+    "en": "%+SLOW RESISTANCE:"
+  },
+  "DOTA_Tooltip_modifier_evo_grand_cross_recharge": {
+    "ru": "Sacred Avatar: Заряды",
+    "en": "Sacred Avatar: Recharge"
+  },
+  "DOTA_Tooltip_modifier_evo_grand_cross_recharge_Description": {
+    "ru": "Восстанавливается заряд Sacred Avatar. Доступно зарядов: %dMODIFIER_PROPERTY_TOOLTIP%.",
+    "en": "Recharging a Sacred Avatar charge. Charges available: %dMODIFIER_PROPERTY_TOOLTIP%."
+  },
+  "DOTA_Tooltip_modifier_evo_grand_cross_avatar": {
+    "ru": "Sacred Avatar",
+    "en": "Sacred Avatar"
+  },
+  "DOTA_Tooltip_modifier_evo_grand_cross_avatar_Description": {
+    "ru": "Невосприимчивость к негативным эффектам, <font color='#87ceeb'>+%dMODIFIER_PROPERTY_MAGICAL_RESISTANCE_BONUS%%% к сопротивлению магии</font> и защита от <font color='#d8ae53'>чистого</font> и отражённого урона.",
+    "en": "Debuff immune, <font color='#87ceeb'>+%dMODIFIER_PROPERTY_MAGICAL_RESISTANCE_BONUS%%% Magic Resistance</font>, and immune to <font color='#d8ae53'>Pure</font> and reflected damage."
+  },
+  "DOTA_Tooltip_modifier_evo_grand_cross_residual": {
+    "ru": "Sacred Avatar (Остаточный)",
+    "en": "Sacred Avatar (Residual)"
+  },
+  "DOTA_Tooltip_modifier_evo_grand_cross_residual_Description": {
+    "ru": "Невосприимчивость к негативным эффектам без дополнительного <font color='#87ceeb'>сопротивления магии</font> и защиты от <font color='#d8ae53'>чистого</font> или отражённого урона.",
+    "en": "Debuff immune without bonus <font color='#87ceeb'>Magic Resistance</font> or <font color='#d8ae53'>Pure</font> and reflected damage immunity."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_cat_figure_of_resistance": {
+    "ru": "Рецепт: Cat Figure of Resistance",
+    "en": "Recipe: Cat Figure of Resistance"
+  },
+  "DOTA_Tooltip_ability_item_evo_cat_figure_of_resistance": {
+    "ru": "Cat Figure of Resistance",
+    "en": "Cat Figure of Resistance"
+  },
+  "DOTA_Tooltip_ability_item_evo_cat_figure_of_resistance_Description": {
+    "ru": "<h1>Пассивно: 9 Half-Lives</h1> Имеет <b>%max_charges% заряда</b> на героя за матч. При получении смертельного урона предотвращает смерть, применяет <b>базовое развеивание</b> и мгновенно телепортирует владельца на свой фонтан, расходуя 1 заряд.<br><br>После исчерпания всех зарядов эффект спасения перестаёт срабатывать, но характеристики сохраняются.",
+    "en": "<h1>Passive: 9 Half-Lives</h1> Holds <b>%max_charges% match-wide charges</b> per hero. Upon taking lethal damage, prevents death, applies a <b>Basic Dispel</b>, and instantly teleports the wearer to their fountain, consuming 1 charge.<br><br>Once all charges are spent, the rescue effect ceases while passive stats remain."
+  },
+  "DOTA_Tooltip_ability_item_evo_cat_figure_of_resistance_Note0": {
+    "ru": "Не срабатывает из рюкзака. Заряды не восполняются покупкой нового предмета, а перезарядка (%save_cooldown% сек.) не сбрасывается Refresher Orb.",
+    "en": "Does not trigger from the Backpack. Buying a new item does not restore charges, and the %save_cooldown%s cooldown cannot be refreshed by Refresher Orb."
+  },
+  "DOTA_Tooltip_ability_item_evo_cat_figure_of_resistance_bonus_strength": {
+    "ru": "+$str",
+    "en": "+$str"
+  },
+  "DOTA_Tooltip_ability_item_evo_cat_figure_of_resistance_bonus_armor": {
+    "ru": "+$armor",
+    "en": "+$armor"
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_reflect_shield": {
+    "ru": "Рецепт: Reflect Shield",
+    "en": "Recipe: Reflect Shield"
+  },
+  "DOTA_Tooltip_ability_item_evo_reflect_shield": {
+    "ru": "Reflect Shield",
+    "en": "Reflect Shield"
+  },
+  "DOTA_Tooltip_ability_item_evo_reflect_shield_Description": {
+    "ru": "<h1>Пассивно: Mirror Fortress</h1> Даёт <b>%block_chance%%%</b> шанс заблокировать <font color='#e03e2e'>%block_damage_melee%</font> <font color='#e03e2e'>физического урона</font> от атак в ближнем бою <font color='#7d7d7d'>(%block_damage_ranged% в дальнем)</font>, отключает <b>критические удары</b> по владельцу и возвращает атакующим <b>%passive_reflect_flat% + %passive_reflect_pct%%%</b> урона от атак <font color='#7d7d7d'>(до снижения, как отражённый урон)</font>.<br><br><h1>Активно: Absolute Return</h1> На %active_duration% сек. возвращает <b>%active_reflect_pct%%%</b> всего входящего урона обратно атакующим <font color='#7d7d7d'>(урон того же типа, до снижения)</font>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Не развеивается</span>",
+    "en": "<h1>Passive: Mirror Fortress</h1> Grants a <b>%block_chance%%%</b> chance to block <font color='#e03e2e'>%block_damage_melee%</font> <font color='#e03e2e'>physical damage</font> on melee heroes <font color='#7d7d7d'>(%block_damage_ranged% on ranged)</font>, disables <b>critical strikes</b> against the wearer, and returns <b>%passive_reflect_flat% + %passive_reflect_pct%%%</b> of incoming attack damage <font color='#7d7d7d'>(before reductions, as reflected damage)</font>.<br><br><h1>Active: Absolute Return</h1> For %active_duration% seconds, returns <b>%active_reflect_pct%%%</b> of all incoming damage back to attackers <font color='#7d7d7d'>(same damage type, before reductions)</font>.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Not Dispellable</span>"
+  },
+  "DOTA_Tooltip_ability_item_evo_reflect_shield_Note0": {
+    "ru": "Активный эффект не складывается с Blade Mail и имеет с ним общую перезарядку.",
+    "en": "The active effect does not stack with Blade Mail and shares its cooldown."
+  },
+  "DOTA_Tooltip_ability_item_evo_reflect_shield_bonus_health": {
+    "ru": "+$health",
+    "en": "+$health"
+  },
+  "DOTA_Tooltip_ability_item_evo_reflect_shield_bonus_health_regen": {
+    "ru": "+$hp_regen",
+    "en": "+$hp_regen"
+  },
+  "DOTA_Tooltip_ability_item_evo_reflect_shield_bonus_armor": {
+    "ru": "+$armor",
+    "en": "+$armor"
+  },
+  "DOTA_Tooltip_ability_item_evo_reflect_shield_bonus_damage": {
+    "ru": "+$damage",
+    "en": "+$damage"
+  },
+  "DOTA_Tooltip_modifier_evo_reflect_shield_active": {
+    "ru": "Absolute Return",
+    "en": "Absolute Return"
+  },
+  "DOTA_Tooltip_modifier_evo_reflect_shield_active_Description": {
+    "ru": "Возвращает атакующим <b>100%%</b> всего входящего урона до снижения.",
+    "en": "Returns <b>100%%</b> of all incoming damage back to attackers before reductions."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_codex_of_evolution": {
+    "ru": "Рецепт: Codex of Evolution",
+    "en": "Recipe: Codex of Evolution"
+  },
+  "DOTA_Tooltip_ability_item_evo_codex_of_evolution": {
+    "ru": "Codex of Evolution",
+    "en": "Codex of Evolution"
+  },
+  "DOTA_Tooltip_ability_item_evo_codex_of_evolution_Description": {
+    "ru": "<h1>Пассивно: Apex Wisdom</h1> Увеличивает получаемый опыт на <b>+%xp_bonus_pct%%%</b>. Добивание любого существа восстанавливает <font color='#87ceeb'>%mana_per_kill% маны</font>, а убийство вражеского героя — <font color='#87ceeb'>%mana_per_hero_kill% маны</font>.<br><br>При повышении уровня мгновенно восстанавливает <b>%levelup_heal_flat% + %levelup_heal_pct%%%</b> от <font color='#e03e2e'>макс. здоровья</font> и <b>%levelup_mana_flat% + %levelup_mana_pct%%%</b> от <font color='#87ceeb'>макс. маны</font>.<br><br>Даёт <b>+1</b> ко <font color='#d8ae53'>всем атрибутам</font> за каждые %levels_per_stat% уровня героя <font color='#7d7d7d'>(до +%max_level_stats% на 35-м уровне)</font>.",
+    "en": "<h1>Passive: Apex Wisdom</h1> Increases experience gained by <b>+%xp_bonus_pct%%%</b>. Last-hitting any unit restores <font color='#87ceeb'>%mana_per_kill% mana</font>, and killing an enemy hero restores <font color='#87ceeb'>%mana_per_hero_kill% mana</font>.<br><br>Upon leveling up, instantly restores <b>%levelup_heal_flat% + %levelup_heal_pct%%%</b> <font color='#e03e2e'>Max Health</font> and <b>%levelup_mana_flat% + %levelup_mana_pct%%%</b> <font color='#87ceeb'>Max Mana</font>.<br><br>Grants <b>+1</b> to <font color='#d8ae53'>All Attributes</font> per %levels_per_stat% hero levels <font color='#7d7d7d'>(up to +%max_level_stats% at level 35)</font>."
+  },
+  "DOTA_Tooltip_ability_item_evo_codex_of_evolution_Note0": {
+    "ru": "Не умножает опыт от Transmute и Golden Transmute предметов Hand of Midas, Hand of Midas 2 и Midas Blade.",
+    "en": "Does not multiply experience from Transmute or Golden Transmute on Hand of Midas, Hand of Midas 2, and Midas Blade."
+  },
+  "DOTA_Tooltip_ability_item_evo_codex_of_evolution_bonus_all_stats": {
+    "ru": "+$all",
+    "en": "+$all"
+  },
+  "DOTA_Tooltip_ability_item_evo_codex_of_evolution_bonus_health": {
+    "ru": "+$health",
+    "en": "+$health"
+  },
+  "DOTA_Tooltip_ability_item_evo_codex_of_evolution_bonus_mana": {
+    "ru": "+$mana",
+    "en": "+$mana"
+  },
+  "DOTA_Tooltip_ability_item_evo_codex_of_evolution_bonus_mana_regen": {
+    "ru": "+$mana_regen",
+    "en": "+$mana_regen"
+  },
+  "DOTA_Tooltip_modifier_evo_codex_of_evolution_passive": {
+    "ru": "Apex Wisdom",
+    "en": "Apex Wisdom"
+  },
+  "DOTA_Tooltip_modifier_evo_codex_of_evolution_passive_Description": {
+    "ru": "Даёт дополнительно +%dMODIFIER_PROPERTY_TOOLTIP% ко <font color='#d8ae53'>всем атрибутам</font> за уровень героя.",
+    "en": "Grants +%dMODIFIER_PROPERTY_TOOLTIP% bonus <font color='#d8ae53'>All Attributes</font> from hero level."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_tetragrammaton": {
+    "ru": "Рецепт: Tetragrammaton",
+    "en": "Recipe: Tetragrammaton"
+  },
+  "DOTA_Tooltip_ability_item_evo_tetragrammaton": {
+    "ru": "Tetragrammaton",
+    "en": "Tetragrammaton"
+  },
+  "DOTA_Tooltip_ability_item_evo_tetragrammaton_Description": {
+    "ru": "<h1>Пассивно: Crown of Sovereignty</h1> Сохраняет накопленные заряды Champion Mentality и увеличивает лимит до <b>%max_stacks% зарядов</b> <font color='#7d7d7d'>(убийство героя +%kill_stacks%, ассист +%assist_stacks%; смерть сбрасывает половину с округлением вниз)</font>. Каждый заряд даёт <b>+%stats_per_stack%</b> ко <font color='#d8ae53'>всем атрибутам</font>.<br><br>Дополнительно увеличивает основной атрибут владельца на <b>+%primary_attr_pct%%%</b> <font color='#7d7d7d'>(для </font><font color='#d8ae53'>универсальных</font><font color='#7d7d7d'> героев — +%universal_attr_pct%%% ко всем трём атрибутам)</font>.",
+    "en": "<h1>Passive: Crown of Sovereignty</h1> Preserves Champion Mentality charges and expands the cap to <b>%max_stacks% charges</b> <font color='#7d7d7d'>(hero kill +%kill_stacks%, assist +%assist_stacks%; dying halves charges rounded down)</font>. Each charge grants <b>+%stats_per_stack%</b> to <font color='#d8ae53'>All Attributes</font>.<br><br>Additionally increases the wearer's primary attribute by <b>+%primary_attr_pct%%%</b> <font color='#7d7d7d'>(for </font><font color='#d8ae53'>Universal</font><font color='#7d7d7d'> heroes: +%universal_attr_pct%%% to all three attributes)</font>."
+  },
+  "DOTA_Tooltip_ability_item_evo_tetragrammaton_Note0": {
+    "ru": "Заряды сохраняются при переключении тела.",
+    "en": "Charges persist through body morphs."
+  },
+  "DOTA_Tooltip_ability_item_evo_tetragrammaton_bonus_all_stats": {
+    "ru": "+$all",
+    "en": "+$all"
+  },
+  "DOTA_Tooltip_ability_item_evo_tetragrammaton_bonus_health": {
+    "ru": "+$health",
+    "en": "+$health"
+  },
+  "DOTA_Tooltip_ability_item_evo_tetragrammaton_bonus_mana": {
+    "ru": "+$mana",
+    "en": "+$mana"
+  },
+  "DOTA_Tooltip_ability_item_evo_tetragrammaton_bonus_hp_regen": {
+    "ru": "+$hp_regen",
+    "en": "+$hp_regen"
+  },
+  "DOTA_Tooltip_ability_item_evo_tetragrammaton_bonus_mana_regen": {
+    "ru": "+$mana_regen",
+    "en": "+$mana_regen"
+  },
+  "DOTA_Tooltip_modifier_evo_tetragrammaton_crown": {
+    "ru": "Crown of Sovereignty",
+    "en": "Crown of Sovereignty"
+  },
+  "DOTA_Tooltip_modifier_evo_tetragrammaton_crown_Description": {
+    "ru": "Даёт +%dMODIFIER_PROPERTY_TOOLTIP% ко <font color='#d8ae53'>всем атрибутам</font> за заряды и +%dMODIFIER_PROPERTY_TOOLTIP2% к характеристикам от основного атрибута.",
+    "en": "Grants +%dMODIFIER_PROPERTY_TOOLTIP% <font color='#d8ae53'>All Attributes</font> from charges and +%dMODIFIER_PROPERTY_TOOLTIP2% bonus attributes from primary attribute scaling."
+  }
+}

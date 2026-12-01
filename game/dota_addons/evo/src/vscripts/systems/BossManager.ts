@@ -409,8 +409,6 @@ export class BossManager {
                 ? deadUnit.GetAbsOrigin()
                 : Vector(0, 0, 128);
 
-        dropBossCore(runtime.definition, dropOrigin);
-
         let killerTeam: DotaTeam | undefined;
         let killerPlayerId: PlayerID | undefined;
         if (killerIndex !== undefined) {
@@ -424,6 +422,8 @@ export class BossManager {
             }
         }
 
+        dropBossCore(runtime.definition, dropOrigin, killerPlayerId);
+
         if (!deadUnit || deadUnit.IsNull() || !IsValidEntity(deadUnit) || !deadUnit.IsBaseNPC() || !deadUnit.IsHero()) {
             runtime.unit = undefined;
         }
@@ -435,7 +435,7 @@ export class BossManager {
         this.emitBossAnnouncement(runtime, "killed", killerTeam, killerPlayerId);
         if (IsInToolsMode()) {
             GameRules.SendCustomMessage(
-                `[Evo] Boss ${runtime.definition.id} slain! Aghanim's Shard dropped!`,
+                `[Evo] Boss ${runtime.definition.id} slain! Aghanim's Shard & Boss Reward Chest dropped!`,
                 0,
                 0
             );

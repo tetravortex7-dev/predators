@@ -1,0 +1,270 @@
+{
+  "DOTA_Tooltip_ability_item_recipe_evo_echo_axe": {
+    "ru": "Рецепт: Echo Axe",
+    "en": "Recipe: Echo Axe"
+  },
+  "DOTA_Tooltip_ability_item_evo_echo_axe": {
+    "ru": "Echo Axe",
+    "en": "Echo Axe"
+  },
+  "DOTA_Tooltip_ability_item_evo_echo_axe_Description": {
+    "ru": "<h1>Пассивно: Demonic Echo</h1>Атаки в ближнем бою совершают двойной удар, <font color='#7998b5'>замедляя</font> цель на <b>%slow_pct%%%</b> на %slow_duration% сек. при первом ударе.<br><br>Второй удар наносит дополнительно <font color='#e03e2e'>%second_hit_base_dmg% + %second_hit_str_pct%%%</font> от <font color='#e03e2e'>силы</font> владельца <font color='#e03e2e'>физического урона</font>.",
+    "en": "<h1>Passive: Demonic Echo</h1>Melee attacks strike twice, <font color='#7998b5'>slowing</font> the target by <b>%slow_pct%%%</b> for %slow_duration% seconds on the first hit.<br><br>The second strike deals <font color='#e03e2e'>%second_hit_base_dmg% + %second_hit_str_pct%%%</font> of the wearer's <font color='#e03e2e'>Strength</font> as bonus <font color='#e03e2e'>physical damage</font>."
+  },
+  "DOTA_Tooltip_ability_item_evo_echo_axe_Note0": {
+    "ru": "Действует только в ближнем бою и не срабатывает от иллюзий или по постройкам.",
+    "en": "Works on melee attacks only and does not trigger from illusions or on buildings."
+  },
+  "DOTA_Tooltip_ability_item_evo_echo_axe_bonus_strength": {
+    "ru": "+$str",
+    "en": "+$str"
+  },
+  "DOTA_Tooltip_ability_item_evo_echo_axe_bonus_damage": {
+    "ru": "+$damage",
+    "en": "+$damage"
+  },
+  "DOTA_Tooltip_ability_item_evo_echo_axe_bonus_mana_regen": {
+    "ru": "+$mana_regen",
+    "en": "+$mana_regen"
+  },
+  "DOTA_Tooltip_modifier_evo_echo_axe_slow": {
+    "ru": "Demonic Echo",
+    "en": "Demonic Echo"
+  },
+  "DOTA_Tooltip_modifier_evo_echo_axe_slow_Description": {
+    "ru": "Скорость передвижения <font color='#7998b5'>снижена</font> на %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%.",
+    "en": "Movement speed <font color='#7998b5'>slowed</font> by %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_sovereign_lance": {
+    "ru": "Рецепт: Sovereign Lance",
+    "en": "Recipe: Sovereign Lance"
+  },
+  "DOTA_Tooltip_ability_item_evo_sovereign_lance": {
+    "ru": "Sovereign Lance",
+    "en": "Sovereign Lance"
+  },
+  "DOTA_Tooltip_ability_item_evo_sovereign_lance_Description": {
+    "ru": "<h1>Активно: Relentless Impale</h1>На %active_duration% сек. <font color='#7d7d7d'>(или на %active_attacks% атаки)</font> владелец получает <b>True Strike</b> и <b>+%active_bonus_damage%</b> <font color='#87ceeb'>магического урона</font> при атаке.<br><br>Каждая из %active_attacks% усиленных атак <font color='#7998b5'>оглушает</font> цель с убывающей длительностью: <b>%stun_1% → %stun_2% → %stun_3% → %stun_4%</b> сек.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Обычное</span><br><br><h1>Пассивно: Pierce</h1>Атаки с шансом <b>%pierce_chance%%%</b> пробивают <font color='#9acd32'>уклонение</font> <font color='#7d7d7d'>(<b>True Strike</b>)</font> и наносят <font color='#87ceeb'>%pierce_damage%</font> <font color='#87ceeb'>магического урона</font>.",
+    "en": "<h1>Active: Relentless Impale</h1>For %active_duration% seconds <font color='#7d7d7d'>(or %active_attacks% attacks)</font>, grants <b>True Strike</b> and <b>+%active_bonus_damage%</b> bonus <font color='#87ceeb'>magical damage</font> on attacks.<br><br>Each empowered hit <font color='#7998b5'>stuns</font> the target with diminishing duration: <b>%stun_1% → %stun_2% → %stun_3% → %stun_4%</b> seconds.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span><br><br><h1>Passive: Pierce</h1>Attacks have a <b>%pierce_chance%%%</b> chance to gain <b>True Strike</b> and deal <font color='#87ceeb'>%pierce_damage%</font> bonus <font color='#87ceeb'>magical damage</font>."
+  },
+  "DOTA_Tooltip_ability_item_evo_sovereign_lance_Note0": {
+    "ru": "Бонус к дальности атаки работает только в ближнем бою. Эффекты не срабатывают от иллюзий и по постройкам.",
+    "en": "Attack range bonus applies to melee heroes only. Does not trigger from illusions or on buildings."
+  },
+  "DOTA_Tooltip_ability_item_evo_sovereign_lance_bonus_agility": {
+    "ru": "+$agi",
+    "en": "+$agi"
+  },
+  "DOTA_Tooltip_ability_item_evo_sovereign_lance_bonus_damage": {
+    "ru": "+$damage",
+    "en": "+$damage"
+  },
+  "DOTA_Tooltip_ability_item_evo_sovereign_lance_melee_attack_range": {
+    "ru": "+К ДАЛЬНОСТИ АТАКИ (БЛИЖНИЙ БОЙ):",
+    "en": "+ATTACK RANGE (MELEE):"
+  },
+  "DOTA_Tooltip_modifier_evo_sovereign_lance_active": {
+    "ru": "Relentless Impale",
+    "en": "Relentless Impale"
+  },
+  "DOTA_Tooltip_modifier_evo_sovereign_lance_active_Description": {
+    "ru": "Атаки не промахиваются <font color='#7d7d7d'>(<b>True Strike</b>)</font>, наносят дополнительный <font color='#87ceeb'>магический урон</font> и <font color='#7998b5'>оглушают</font> цель.",
+    "en": "Attacks gain <b>True Strike</b>, deal bonus <font color='#87ceeb'>magical damage</font>, and <font color='#7998b5'>stun</font> the target."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_bazerald": {
+    "ru": "Рецепт: Bazerald",
+    "en": "Recipe: Bazerald"
+  },
+  "DOTA_Tooltip_ability_item_evo_bazerald": {
+    "ru": "Bazerald",
+    "en": "Bazerald"
+  },
+  "DOTA_Tooltip_ability_item_evo_bazerald_Description": {
+    "ru": "<h1>Пассивно: Witch Blade</h1>Следующая атака обладает <b>True Strike</b>, <font color='#7998b5'>замедляет</font> цель на <b>%slow_pct%%%</b> и наносит <font color='#87ceeb'>1.0×</font> от <font color='#87ceeb'>интеллекта</font> владельца <font color='#87ceeb'>магического урона</font> в секунду в течение %poison_duration% сек.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Обычное</span>",
+    "en": "<h1>Passive: Witch Blade</h1>Causes your next attack to gain <b>True Strike</b>, <font color='#7998b5'>slow</font> the target by <b>%slow_pct%%%</b>, and deal <font color='#87ceeb'>1.0×</font> the wearer's <font color='#87ceeb'>Intelligence</font> as <font color='#87ceeb'>magical damage</font> per second for %poison_duration% seconds.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_item_evo_bazerald_Note0": {
+    "ru": "Не срабатывает от иллюзий и по постройкам.",
+    "en": "Does not trigger from illusions or on buildings."
+  },
+  "DOTA_Tooltip_ability_item_evo_bazerald_bonus_intellect": {
+    "ru": "+$int",
+    "en": "+$int"
+  },
+  "DOTA_Tooltip_ability_item_evo_bazerald_bonus_attack_speed": {
+    "ru": "+$attack",
+    "en": "+$attack"
+  },
+  "DOTA_Tooltip_ability_item_evo_bazerald_bonus_armor": {
+    "ru": "+$armor",
+    "en": "+$armor"
+  },
+  "DOTA_Tooltip_ability_item_evo_bazerald_bonus_mana_regen": {
+    "ru": "+$mana_regen",
+    "en": "+$mana_regen"
+  },
+  "DOTA_Tooltip_ability_item_evo_bazerald_mana_regen_amp": {
+    "ru": "%+К УСИЛЕНИЮ РЕГЕНЕРАЦИИ МАНЫ:",
+    "en": "%+MANA REGEN AMPLIFICATION:"
+  },
+  "DOTA_Tooltip_ability_item_evo_bazerald_spell_amp": {
+    "ru": "%+К УРОНУ ОТ ЗАКЛИНАНИЙ:",
+    "en": "%+SPELL DAMAGE:"
+  },
+  "DOTA_Tooltip_ability_item_evo_bazerald_bonus_projectile_speed": {
+    "ru": "+К СКОРОСТИ СНАРЯДОВ:",
+    "en": "+PROJECTILE SPEED:"
+  },
+  "DOTA_Tooltip_modifier_evo_bazerald_poison": {
+    "ru": "Bazerald Poison",
+    "en": "Bazerald Poison"
+  },
+  "DOTA_Tooltip_modifier_evo_bazerald_poison_Description": {
+    "ru": "Скорость передвижения <font color='#7998b5'>снижена</font> на %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%% и получает %dMODIFIER_PROPERTY_TOOLTIP% <font color='#87ceeb'>магического урона</font> в секунду.",
+    "en": "Movement speed <font color='#7998b5'>slowed</font> by %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%% and taking %dMODIFIER_PROPERTY_TOOLTIP% <font color='#87ceeb'>magical damage</font> per second."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_stalkers_coat": {
+    "ru": "Рецепт: Stalker's Coat",
+    "en": "Recipe: Stalker's Coat"
+  },
+  "DOTA_Tooltip_ability_item_evo_stalkers_coat": {
+    "ru": "Stalker's Coat",
+    "en": "Stalker's Coat"
+  },
+  "DOTA_Tooltip_ability_item_evo_stalkers_coat_Description": {
+    "ru": "<h1>Активно: Shadow Veil</h1>После задержки в %fade_delay% сек. дарует выбранному союзнику <b>невидимость</b>, <b>+%active_movement_speed%</b> к скорости передвижения и <font color='#d8ae53'>универсальный</font> барьер прочностью <b>%barrier_block%</b> здоровья на %active_duration% сек.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Обычное</span><br><br><h1>Пассивно: Survivor's Instinct</h1>Убийство вражеского героя мгновенно сбрасывает перезарядку Shadow Veil, восстанавливает <b>%kill_restore_pct%%%</b> <font color='#e03e2e'>макс. здоровья</font> и <font color='#87ceeb'>макс. маны</font> и даёт <b>+%kill_ms_pct%%%</b> к скорости передвижения на %kill_ms_duration% сек.",
+    "en": "<h1>Active: Shadow Veil</h1>After a %fade_delay% second fade delay, grants the target ally <b>invisibility</b>, <b>+%active_movement_speed%</b> movement speed, and a <b>%barrier_block%</b> health <font color='#d8ae53'>universal</font> barrier for %active_duration% seconds.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span><br><br><h1>Passive: Survivor's Instinct</h1>Killing an enemy hero instantly resets Shadow Veil's cooldown, restores <b>%kill_restore_pct%%%</b> <font color='#e03e2e'>Max Health</font> and <font color='#87ceeb'>Max Mana</font>, and grants <b>+%kill_ms_pct%%%</b> movement speed for %kill_ms_duration% seconds."
+  },
+  "DOTA_Tooltip_ability_item_evo_stalkers_coat_Note0": {
+    "ru": "Shadow Veil можно применять во время прерываемых способностей. Атака или применение способностей раскрывает героя на %fade_delay% сек.",
+    "en": "Shadow Veil can be cast while channeling. Attacking or casting abilities briefly reveals the target for %fade_delay% seconds."
+  },
+  "DOTA_Tooltip_ability_item_evo_stalkers_coat_bonus_magic_resist": {
+    "ru": "%+$spell_resist",
+    "en": "%+$spell_resist"
+  },
+  "DOTA_Tooltip_ability_item_evo_stalkers_coat_bonus_evasion": {
+    "ru": "%+К УКЛОНЕНИЮ:",
+    "en": "%+EVASION:"
+  },
+  "DOTA_Tooltip_ability_item_evo_stalkers_coat_bonus_movement_speed": {
+    "ru": "+$move_speed",
+    "en": "+$move_speed"
+  },
+  "DOTA_Tooltip_modifier_evo_stalkers_coat_veil": {
+    "ru": "Shadow Veil",
+    "en": "Shadow Veil"
+  },
+  "DOTA_Tooltip_modifier_evo_stalkers_coat_veil_Description": {
+    "ru": "Даёт невидимость, +%dMODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT% к скорости передвижения и <font color='#d8ae53'>универсальный</font> барьер на %dMODIFIER_PROPERTY_INCOMING_DAMAGE_CONSTANT% урона.",
+    "en": "Invisible with +%dMODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT% movement speed and a %dMODIFIER_PROPERTY_INCOMING_DAMAGE_CONSTANT% <font color='#d8ae53'>universal</font> damage barrier."
+  },
+  "DOTA_Tooltip_modifier_evo_stalkers_coat_instinct": {
+    "ru": "Survivor's Instinct",
+    "en": "Survivor's Instinct"
+  },
+  "DOTA_Tooltip_modifier_evo_stalkers_coat_instinct_Description": {
+    "ru": "Скорость передвижения увеличена на +%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%.",
+    "en": "Movement speed increased by +%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_renegra": {
+    "ru": "Рецепт: Renegra",
+    "en": "Recipe: Renegra"
+  },
+  "DOTA_Tooltip_ability_item_evo_renegra": {
+    "ru": "Renegra",
+    "en": "Renegra"
+  },
+  "DOTA_Tooltip_ability_item_evo_renegra_Description": {
+    "ru": "<h1>Активно: Abyssal Tether</h1>Выпускает снаряд в выбранного врага: <font color='#7998b5'>обездвиживает</font> цель на %root_duration% сек. и накладывает <b>привязку</b> на %leash_duration% сек., запрещая любые телепортации, блинки, порталы и рывки.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Сильное</span> <font color='#7d7d7d'>(для привязки)</font>",
+    "en": "<h1>Active: Abyssal Tether</h1>Fires a projectile at an enemy unit, <font color='#7998b5'>rooting</font> it for %root_duration% seconds and applying a <b>leash</b> for %leash_duration% seconds that prevents all teleports, blinks, portals, and dashes.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Strong Dispel</span> <font color='#7d7d7d'>(for leash)</font>"
+  },
+  "DOTA_Tooltip_ability_item_evo_renegra_Note0": {
+    "ru": "<font color='#7998b5'>Обездвиживание</font> снимается обычным развеиванием, а привязка — только <b>сильным развеиванием</b> или невосприимчивостью к эффектам.",
+    "en": "The <font color='#7998b5'>root</font> is removed by a <b>Basic Dispel</b>, while the leash is only removed by a <b>Strong Dispel</b> or Debuff Immunity."
+  },
+  "DOTA_Tooltip_ability_item_evo_renegra_bonus_health": {
+    "ru": "+$health",
+    "en": "+$health"
+  },
+  "DOTA_Tooltip_ability_item_evo_renegra_bonus_mana": {
+    "ru": "+$mana",
+    "en": "+$mana"
+  },
+  "DOTA_Tooltip_ability_item_evo_renegra_bonus_intellect": {
+    "ru": "+$int",
+    "en": "+$int"
+  },
+  "DOTA_Tooltip_ability_item_evo_renegra_bonus_strength": {
+    "ru": "+$str",
+    "en": "+$str"
+  },
+  "DOTA_Tooltip_ability_item_evo_renegra_bonus_agility": {
+    "ru": "+$agi",
+    "en": "+$agi"
+  },
+  "DOTA_Tooltip_modifier_evo_renegra_root": {
+    "ru": "Abyssal Root",
+    "en": "Abyssal Root"
+  },
+  "DOTA_Tooltip_modifier_evo_renegra_root_Description": {
+    "ru": "<font color='#7998b5'>Обездвижен</font> и не может передвигаться.",
+    "en": "<font color='#7998b5'>Rooted</font> and unable to move."
+  },
+  "DOTA_Tooltip_modifier_evo_renegra_leash": {
+    "ru": "Abyssal Tether",
+    "en": "Abyssal Tether"
+  },
+  "DOTA_Tooltip_modifier_evo_renegra_leash_Description": {
+    "ru": "<font color='#7998b5'>Привязан</font>: запрещено использовать телепортацию, блинки и способности перемещения.",
+    "en": "<font color='#7998b5'>Leashed</font>: unable to use teleportation, blink, or mobility abilities."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_bladedancer": {
+    "ru": "Рецепт: Bladedancer",
+    "en": "Recipe: Bladedancer"
+  },
+  "DOTA_Tooltip_ability_item_evo_bladedancer": {
+    "ru": "Bladedancer",
+    "en": "Bladedancer"
+  },
+  "DOTA_Tooltip_ability_item_evo_bladedancer_Description": {
+    "ru": "<h1>Пассивно: Bloodletting</h1>Атаки в ближнем бою накладывают <b>Кровотечение</b> на %bleed_duration% сек. <font color='#7d7d7d'>(макс. %bleed_max_stacks% стака, таймер обновляется)</font>.<br><br>Каждый стак наносит <font color='#e03e2e'>%bleed_base_dps% + %bleed_max_hp_pct%%%</font> от <font color='#e03e2e'>макс. здоровья</font> цели <font color='#e03e2e'>физического урона</font> в секунду.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Обычное</span>",
+    "en": "<h1>Passive: Bloodletting</h1>Melee attacks apply <b>Bleed</b> for %bleed_duration% seconds <font color='#7d7d7d'>(max %bleed_max_stacks% stacks, duration refreshes)</font>.<br><br>Each stack deals <font color='#e03e2e'>%bleed_base_dps% + %bleed_max_hp_pct%%%</font> of the target's <font color='#e03e2e'>Max Health</font> as <font color='#e03e2e'>physical damage</font> per second.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_item_evo_bladedancer_Note0": {
+    "ru": "Кровотечение срабатывает только в ближнем бою и не накладывается иллюзиями или на постройки.",
+    "en": "Bleed triggers on melee attacks only and does not apply from illusions or to buildings."
+  },
+  "DOTA_Tooltip_ability_item_evo_bladedancer_bonus_strength": {
+    "ru": "+$str",
+    "en": "+$str"
+  },
+  "DOTA_Tooltip_ability_item_evo_bladedancer_bonus_attack_speed": {
+    "ru": "+$attack",
+    "en": "+$attack"
+  },
+  "DOTA_Tooltip_ability_item_evo_bladedancer_bonus_damage": {
+    "ru": "+$damage",
+    "en": "+$damage"
+  },
+  "DOTA_Tooltip_ability_item_evo_bladedancer_status_resistance": {
+    "ru": "%+К СОПРОТИВЛЕНИЮ ЭФФЕКТАМ:",
+    "en": "%+STATUS RESISTANCE:"
+  },
+  "DOTA_Tooltip_ability_item_evo_bladedancer_slow_resistance": {
+    "ru": "%+К СОПРОТИВЛЕНИЮ ЗАМЕДЛЕНИЯМ:",
+    "en": "%+SLOW RESISTANCE:"
+  },
+  "DOTA_Tooltip_ability_item_evo_bladedancer_hp_regen_amp": {
+    "ru": "%+К УСИЛЕНИЮ РЕГЕНЕРАЦИИ И ВАМПИРИЗМА:",
+    "en": "%+HP REGEN & LIFESTEAL AMP:"
+  },
+  "DOTA_Tooltip_modifier_evo_bladedancer_bleed": {
+    "ru": "Bloodletting",
+    "en": "Bloodletting"
+  },
+  "DOTA_Tooltip_modifier_evo_bladedancer_bleed_Description": {
+    "ru": "Получает %dMODIFIER_PROPERTY_TOOLTIP% <font color='#e03e2e'>физического урона</font> в секунду от кровотечения.",
+    "en": "Taking %dMODIFIER_PROPERTY_TOOLTIP% <font color='#e03e2e'>physical damage</font> per second from bleeding."
+  }
+}

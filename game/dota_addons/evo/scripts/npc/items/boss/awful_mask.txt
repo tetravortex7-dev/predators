@@ -10,7 +10,7 @@
 		"ItemQuality"					"component"
 		"ItemAliases"					"awful mask"
 		"ItemCost"						"7500"
-		"ShouldBeSuggested"				"1"
+		"ShouldBeSuggested"				"0"
 		"ItemPurchasable"				"0"
 		"AbilityTextureName"			"item_awful_mask"
 		"AbilityValues"

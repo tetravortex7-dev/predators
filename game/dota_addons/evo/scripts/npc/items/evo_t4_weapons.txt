@@ -1,0 +1,282 @@
+"DOTAAbilities"
+{
+	"item_recipe_evo_echo_axe"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"200"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_echo_axe"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_echo_sabre;item_ogre_axe;item_blades_of_attack"
+		}
+	}
+	"item_evo_echo_axe"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t4/evo_t4_weapons"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"Effect"						"particles/generic_gameplay/dropped_item.vpcf"
+		"ItemShopTags"					"str;damage;regen_mana;attack_speed;slow"
+		"ItemQuality"					"artifact"
+		"ItemAliases"					"echo axe;demonic axe;echo sabre;double strike"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"4350"
+		"AbilityCooldown"				"4.5"
+		"AbilitySharedCooldown"			"echo_axe"
+		"AbilityTextureName"			"item_demonic_axe"
+		"AbilityValues"
+		{
+			"bonus_strength"			"26"
+			"bonus_damage"				"32"
+			"bonus_mana_regen"			"2.25"
+			"slow_pct"					"100"
+			"slow_duration"				"0.8"
+			"double_attack_speed"		"500"
+			"second_hit_base_dmg"		"45"
+			"second_hit_str_pct"		"65"
+		}
+	}
+
+	"item_recipe_evo_sovereign_lance"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"700"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_sovereign_lance"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_eagle;item_javelin"
+		}
+	}
+	"item_evo_sovereign_lance"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t4/evo_t4_weapons"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"Effect"						"particles/generic_gameplay/dropped_item.vpcf"
+		"ItemShopTags"					"agi;damage;attack_range;true_strike;stun"
+		"ItemQuality"					"artifact"
+		"ItemAliases"					"sovereign lance;greater javelin;pierce;relentless impale"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"4400"
+		"AbilityCooldown"				"60"
+		"AbilityManaCost"				"75"
+		"AbilityTextureName"			"item_greater_javelin"
+		"AbilityValues"
+		{
+			"bonus_agility"				"26"
+			"bonus_damage"				"15"
+			"melee_attack_range"		"45"
+			"pierce_chance"				"25"
+			"pierce_damage"				"60"
+			"active_duration"			"9"
+			"active_attacks"			"4"
+			"active_bonus_damage"		"65"
+			"stun_1"					"0.7"
+			"stun_2"					"0.5"
+			"stun_3"					"0.3"
+			"stun_4"					"0.1"
+		}
+	}
+
+	"item_recipe_evo_bazerald"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"0"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_bazerald"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_witch_blade;item_kaya"
+		}
+	}
+	"item_evo_bazerald"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t4/evo_t4_weapons"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"Effect"						"particles/generic_gameplay/dropped_item.vpcf"
+		"ItemShopTags"					"int;attack_speed;armor;regen_mana;spell_amp;witch_blade"
+		"ItemQuality"					"artifact"
+		"ItemAliases"					"bazerald;witch blade;kaya;true strike"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"4775"
+		"AbilityCooldown"				"9"
+		"AbilitySharedCooldown"			"witch_blade"
+		"AbilityTextureName"			"item_bazerald"
+		"AbilityValues"
+		{
+			"bonus_intellect"			"28"
+			"bonus_attack_speed"		"35"
+			"bonus_armor"				"6"
+			"bonus_mana_regen"			"1.5"
+			"mana_regen_amp"			"50"
+			"spell_amp"					"10"
+			"bonus_projectile_speed"	"300"
+			"slow_pct"					"25"
+			"poison_duration"			"4"
+			"int_damage_mult"			"1.0"
+			"tick_interval"				"0.5"
+		}
+	}
+
+	"item_recipe_evo_stalkers_coat"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"1000"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_stalkers_coat"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_glimmer_cape;item_talisman_of_evasion"
+		}
+	}
+	"item_evo_stalkers_coat"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t4/evo_t4_weapons"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_ATTACK"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"Effect"						"particles/generic_gameplay/dropped_item.vpcf"
+		"ItemShopTags"					"magic_resist;evasion;move_speed;invis;barrier"
+		"ItemQuality"					"artifact"
+		"ItemAliases"					"stalker coat;shadow veil;glimmer cape;invis;barrier"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"4450"
+		"AbilityCooldown"				"15"
+		"AbilityManaCost"				"90"
+		"AbilityCastRange"				"600"
+		"AbilityTextureName"			"item_stalker_coat"
+		"AbilityValues"
+		{
+			"bonus_magic_resist"		"22"
+			"bonus_evasion"				"20"
+			"bonus_movement_speed"		"15"
+			"fade_delay"				"0.4"
+			"active_duration"			"5"
+			"active_movement_speed"		"30"
+			"barrier_block"				"400"
+			"kill_restore_pct"			"12"
+			"kill_ms_pct"				"20"
+			"kill_ms_duration"			"3"
+		}
+	}
+
+	"item_recipe_evo_renegra"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"1150"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_renegra"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_rod_of_atos;item_point_booster"
+		}
+	}
+	"item_evo_renegra"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t4/evo_t4_weapons"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"Effect"						"particles/generic_gameplay/dropped_item.vpcf"
+		"ItemShopTags"					"health;mana;int;str;agi;root;leash"
+		"ItemQuality"					"artifact"
+		"ItemAliases"					"renegra;abyssal tether;atos;root;leash"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES_STRONG"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"4600"
+		"AbilityCooldown"				"18"
+		"AbilityManaCost"				"100"
+		"AbilityCastRange"				"1050"
+		"AbilityTextureName"			"item_renegra"
+		"AbilityValues"
+		{
+			"bonus_health"				"475"
+			"bonus_mana"				"225"
+			"bonus_intellect"			"18"
+			"bonus_strength"			"6"
+			"bonus_agility"				"6"
+			"root_duration"				"2.0"
+			"leash_duration"			"3.5"
+			"projectile_speed"			"1750"
+		}
+	}
+
+	"item_recipe_evo_bladedancer"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"800"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_bladedancer"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_sange;item_hyperstone;item_claymore"
+		}
+	}
+	"item_evo_bladedancer"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t4/evo_t4_weapons"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"Effect"						"particles/generic_gameplay/dropped_item.vpcf"
+		"ItemShopTags"					"str;attack_speed;damage;status_resistance;bleed"
+		"ItemQuality"					"artifact"
+		"ItemAliases"					"bladedancer;blaze lance;sange;bleed;dot"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"6150"
+		"AbilityTextureName"			"item_blaze_lance"
+		"AbilityValues"
+		{
+			"bonus_strength"			"16"
+			"bonus_attack_speed"		"65"
+			"bonus_damage"				"24"
+			"status_resistance"			"15"
+			"slow_resistance"			"15"
+			"hp_regen_amp"				"20"
+			"bleed_duration"			"4"
+			"bleed_max_stacks"			"4"
+			"bleed_base_dps"			"20"
+			"bleed_max_hp_pct"			"0.5"
+			"bleed_tick_interval"		"0.5"
+		}
+	}
+}

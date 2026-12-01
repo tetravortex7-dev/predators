@@ -87,6 +87,21 @@ export class TalentTreeManager {
         this.eventBus.on("spell_purchased", ({ playerId }) => {
             this.syncPlayer(playerId);
         });
+
+        this.eventBus.on("hero_leveled_up", ({ playerId }) => {
+            this.syncPlayer(playerId);
+        });
+    }
+
+    public getLearnedTalentCount(playerId: PlayerID): number {
+        const picks = this.picksByPlayer.get(playerId);
+        if (!picks) return 0;
+        let count = 0;
+        for (const row of picks) {
+            if (row.left) count += 1;
+            if (row.right) count += 1;
+        }
+        return count;
     }
 
     private getOrCreatePicks(playerId: PlayerID): RowPickState[] {
@@ -161,7 +176,7 @@ export class TalentTreeManager {
         hero.CalculateStatBonus(true);
     }
 
-    private syncPlayer(playerId: PlayerID): void {
+    public syncPlayer(playerId: PlayerID): void {
         const hero = PlayerResource.GetSelectedHeroEntity(playerId);
         const level = hero && !hero.IsNull() && IsValidEntity(hero) ? hero.GetLevel() : 1;
         const points = hero && !hero.IsNull() && IsValidEntity(hero) ? hero.GetAbilityPoints() : 0;

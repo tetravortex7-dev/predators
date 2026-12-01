@@ -78,8 +78,32 @@ function Precache(this: void, context: CScriptPrecacheContext): void {
     }
 
     const extraParticles = [
+        "particles/base_attacks/ranged_goodguy.vpcf",
+        "particles/generic_gameplay/dropped_item.vpcf",
+        "particles/generic_gameplay/generic_stunned.vpcf",
+        "particles/items_fx/battlefury_cleave.vpcf",
+        "particles/items_fx/black_king_bar_avatar.vpcf",
+        "particles/items_fx/blademail.vpcf",
         "particles/items_fx/blink_dagger_start.vpcf",
         "particles/items_fx/blink_dagger_end.vpcf",
+        "particles/items_fx/dagon.vpcf",
+        "particles/items_fx/healing_clarity.vpcf",
+        "particles/items_fx/healing_flask.vpcf",
+        "particles/items2_fx/blood_grenade_debuff.vpcf",
+        "particles/items2_fx/hand_of_midas.vpcf",
+        "particles/items2_fx/khanda_break_projectileshot_projectile.vpcf",
+        "particles/items2_fx/rod_of_atos_attack.vpcf",
+        "particles/items2_fx/rod_of_atos_debuff.vpcf",
+        "particles/items2_fx/rod_of_atos_debuff_sticky.vpcf",
+        "particles/items2_fx/sange_maim.vpcf",
+        "particles/items2_fx/veil_of_discord.vpcf",
+        "particles/items3_fx/glimmer_cape_initial.vpcf",
+        "particles/items3_fx/glimmer_cape_mainglow.vpcf",
+        "particles/items3_fx/witch_blade_debuff.vpcf",
+        "particles/items5_fx/havoc_hammer.vpcf",
+        "particles/items5_fx/javelin_tgt.vpcf",
+        "particles/status_fx/status_effect_avatar.vpcf",
+        "particles/status_fx/status_effect_blademail.vpcf",
         "particles/units/heroes/hero_abaddon/abaddon_aphotic_shield.vpcf",
         "particles/units/heroes/hero_abaddon/abaddon_aphotic_shield_explosion.vpcf",
         "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit.vpcf",
@@ -110,6 +134,9 @@ function Precache(this: void, context: CScriptPrecacheContext): void {
         "particles/units/heroes/hero_mars/mars_shield_of_mars_small.vpcf",
         "particles/units/heroes/hero_omniknight/omniknight_guardian_angel_aura.vpcf",
         "particles/units/heroes/hero_arc_warden/arc_warden_magnetic.vpcf",
+        "particles/items_fx/dust_of_appearance.vpcf",
+        "particles/items_fx/dust_of_appearance_debuff.vpcf",
+        "particles/items_fx/gem_truesight_aura.vpcf",
     ];
     for (const vpcf of extraParticles) {
         if (!seenParticles.has(vpcf)) {

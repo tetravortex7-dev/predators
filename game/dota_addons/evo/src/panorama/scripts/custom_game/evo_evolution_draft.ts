@@ -23,6 +23,8 @@
     const reopenBtn = $("#EvoDraftReopenBtn");
     const reopenLabel = $("#EvoDraftReopenLabel") as LabelPanel | null;
     const titleLabel = $("#EvoDraftTitle") as LabelPanel | null;
+    const noticeRow = $("#EvoDraftNoticeRow");
+    const noticeLabel = $("#EvoDraftNoticeLabel") as LabelPanel | null;
     const cardsContainer = $("#EvoDraftCards");
     const minimizeBtn = $("#EvoDraftMinimizeBtn");
     const rerollRow = $("#EvoDraftRerollRow");
@@ -116,6 +118,9 @@
 
         if (!hasActiveDraft(currentState) || !currentState || !currentState.pending_draft_type) {
             minimized = false;
+            if (noticeRow) {
+                noticeRow.SetHasClass("Visible", false);
+            }
             refreshVisibility();
             return;
         }
@@ -127,6 +132,25 @@
         }
         if (reopenLabel) {
             reopenLabel.text = $.Localize(headerToken);
+        }
+
+        const rawOptions = currentState.draft_options ?? {};
+        const metaMap = currentState.draft_meta ?? {};
+        const sortedKeys = Object.keys(rawOptions).sort((a, b) => Number(a) - Number(b));
+
+        if (noticeRow) {
+            if (draftType === "BODY") {
+                const firstId = sortedKeys.length > 0 ? rawOptions[sortedKeys[0]] : "";
+                const firstTier = firstId ? metaMap[firstId]?.tier_index : undefined;
+                if (noticeLabel) {
+                    const noticeToken =
+                        (firstTier ?? 2) <= 1 ? "#evo_draft_body_t1_notice" : "#evo_draft_body_cost_notice";
+                    noticeLabel.text = $.Localize(noticeToken);
+                }
+                noticeRow.SetHasClass("Visible", true);
+            } else {
+                noticeRow.SetHasClass("Visible", false);
+            }
         }
 
         const isMutationDraft = draftType === "MUTATION";
@@ -142,9 +166,6 @@
             rerollLabel.text = $.Localize("#evo_draft_reroll_btn").replace("{count}", String(rerollsLeft));
         }
 
-        const rawOptions = currentState.draft_options ?? {};
-        const metaMap = currentState.draft_meta ?? {};
-        const sortedKeys = Object.keys(rawOptions).sort((a, b) => Number(a) - Number(b));
         const selectText = $.Localize("#DOTA_Hero_Selection_Select") !== "#DOTA_Hero_Selection_Select"
             ? $.Localize("#DOTA_Hero_Selection_Select")
             : "ВЫБРАТЬ";

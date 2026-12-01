@@ -1,0 +1,150 @@
+{
+  "DOTA_Tooltip_ability_item_evo_mana_amulet": {
+    "ru": "Mana Amulet",
+    "en": "Mana Amulet"
+  },
+  "DOTA_Tooltip_ability_item_evo_mana_amulet_Description": {
+    "ru": "<h1>Пассивно: Магический поток</h1>Увеличивает <font color='#87ceeb'>урон от заклинаний</font> на <font color='#87ceeb'>%spell_amp%%%</font>.",
+    "en": "<h1>Passive: Arcane Flow</h1>Increases <font color='#87ceeb'>spell amplification</font> by <font color='#87ceeb'>%spell_amp%%%</font>."
+  },
+  "DOTA_Tooltip_ability_item_evo_mana_amulet_bonus_intellect": {
+    "ru": "+$int",
+    "en": "+$int"
+  },
+  "DOTA_Tooltip_ability_item_evo_mana_amulet_bonus_mana": {
+    "ru": "+$mana",
+    "en": "+$mana"
+  },
+  "DOTA_Tooltip_ability_item_evo_mana_amulet_bonus_mana_regen": {
+    "ru": "+$mana_regen",
+    "en": "+$mana_regen"
+  },
+  "DOTA_Tooltip_ability_item_evo_mana_amulet_spell_amp": {
+    "ru": "%+К УРОНУ ОТ ЗАКЛИНАНИЙ:",
+    "en": "%+SPELL AMPLIFICATION:"
+  },
+  "DOTA_Tooltip_ability_item_evo_leaf_buckler": {
+    "ru": "Leaf Buckler",
+    "en": "Leaf Buckler"
+  },
+  "DOTA_Tooltip_ability_item_evo_leaf_buckler_Description": {
+    "ru": "<h1>Пассивно: Bark Guard</h1>Даёт <font color='#d8ae53'>%block_chance%%%</font> шанс заблокировать <font color='#e03e2e'>%block_damage_melee%</font> <font color='#e03e2e'>физического урона</font> в ближнем бою <font color='#7d7d7d'>(%block_damage_ranged% в дальнем)</font>.",
+    "en": "<h1>Passive: Bark Guard</h1>Grants a <font color='#d8ae53'>%block_chance%%%</font> chance to block <font color='#e03e2e'>%block_damage_melee%</font> <font color='#e03e2e'>physical damage</font> for melee heroes <font color='#7d7d7d'>(%block_damage_ranged% for ranged)</font>."
+  },
+  "DOTA_Tooltip_ability_item_evo_leaf_buckler_Note0": {
+    "ru": "Не складывается с Vanguard и другими источниками блока <font color='#e03e2e'>физического урона</font>.",
+    "en": "Does not stack with Vanguard or other <font color='#e03e2e'>physical damage</font> block sources."
+  },
+  "DOTA_Tooltip_ability_item_evo_leaf_buckler_bonus_armor": {
+    "ru": "+$armor",
+    "en": "+$armor"
+  },
+  "DOTA_Tooltip_ability_item_evo_leaf_buckler_bonus_health": {
+    "ru": "+$health",
+    "en": "+$health"
+  },
+  "DOTA_Tooltip_ability_item_evo_power_band": {
+    "ru": "Power Band",
+    "en": "Power Band"
+  },
+  "DOTA_Tooltip_ability_item_evo_power_band_Description": {
+    "ru": "<h1>Пассивно: Гармония</h1>Усиливает все <font color='#d8ae53'>атрибуты</font>, запас и восстановление <font color='#9acd32'>здоровья</font> и <font color='#87ceeb'>маны</font>.",
+    "en": "<h1>Passive: Harmony</h1>Enhances all <font color='#d8ae53'>attributes</font>, <font color='#9acd32'>health</font> and <font color='#87ceeb'>mana</font> pools and regeneration."
+  },
+  "DOTA_Tooltip_ability_item_evo_power_band_bonus_all_stats": {
+    "ru": "+$all",
+    "en": "+$all"
+  },
+  "DOTA_Tooltip_ability_item_evo_power_band_bonus_health": {
+    "ru": "+$health",
+    "en": "+$health"
+  },
+  "DOTA_Tooltip_ability_item_evo_power_band_bonus_mana": {
+    "ru": "+$mana",
+    "en": "+$mana"
+  },
+  "DOTA_Tooltip_ability_item_evo_power_band_bonus_health_regen": {
+    "ru": "+$hp_regen",
+    "en": "+$hp_regen"
+  },
+  "DOTA_Tooltip_ability_item_evo_power_band_bonus_mana_regen": {
+    "ru": "+$mana_regen",
+    "en": "+$mana_regen"
+  },
+  "DOTA_Tooltip_ability_item_evo_foliant_of_knowledge": {
+    "ru": "Foliant of Knowledge",
+    "en": "Foliant of Knowledge"
+  },
+  "DOTA_Tooltip_ability_item_evo_foliant_of_knowledge_Description": {
+    "ru": "<h1>Пассивно: Жажда знаний</h1>Добивание любого существа восстанавливает <font color='#87ceeb'>%mana_per_kill%</font> <font color='#87ceeb'>маны</font>.<br><br>Убийство вражеского героя восстанавливает <font color='#87ceeb'>%mana_per_hero_kill%</font> <font color='#87ceeb'>маны</font>.",
+    "en": "<h1>Passive: Thirst for Knowledge</h1>Last-hitting any unit restores <font color='#87ceeb'>%mana_per_kill%</font> <font color='#87ceeb'>mana</font>.<br><br>Killing an enemy hero restores <font color='#87ceeb'>%mana_per_hero_kill%</font> <font color='#87ceeb'>mana</font>."
+  },
+  "DOTA_Tooltip_ability_item_evo_foliant_of_knowledge_bonus_health": {
+    "ru": "+$health",
+    "en": "+$health"
+  },
+  "DOTA_Tooltip_ability_item_evo_foliant_of_knowledge_bonus_mana": {
+    "ru": "+$mana",
+    "en": "+$mana"
+  },
+  "DOTA_Tooltip_ability_item_evo_foliant_of_knowledge_bonus_mana_regen": {
+    "ru": "+$mana_regen",
+    "en": "+$mana_regen"
+  },
+  "DOTA_Tooltip_ability_item_evo_half_octarine_amulet": {
+    "ru": "Half-octarine amulet",
+    "en": "Half-octarine amulet"
+  },
+  "DOTA_Tooltip_ability_item_evo_half_octarine_amulet_Description": {
+    "ru": "<h1>Пассивно: Ускорение времени</h1>Снижает перезарядку всех способностей и предметов на <font color='#87ceeb'>%cooldown_reduction%%%</font>.",
+    "en": "<h1>Passive: Time Acceleration</h1>Reduces the cooldown of all abilities and items by <font color='#87ceeb'>%cooldown_reduction%%%</font>."
+  },
+  "DOTA_Tooltip_ability_item_evo_half_octarine_amulet_Note0": {
+    "ru": "Не складывается с Octarine Core и Tome of Gaben Newell — действует только сильнейший эффект.",
+    "en": "Does not stack with Octarine Core or Tome of Gaben Newell — only the strongest effect applies."
+  },
+  "DOTA_Tooltip_ability_item_evo_half_octarine_amulet_bonus_intellect": {
+    "ru": "+$int",
+    "en": "+$int"
+  },
+  "DOTA_Tooltip_ability_item_evo_half_octarine_amulet_bonus_mana_regen": {
+    "ru": "+$mana_regen",
+    "en": "+$mana_regen"
+  },
+  "DOTA_Tooltip_ability_item_evo_half_octarine_amulet_cooldown_reduction": {
+    "ru": "%+К СНИЖЕНИЮ ПЕРЕЗАРЯДОК:",
+    "en": "%+COOLDOWN REDUCTION:"
+  },
+  "DOTA_Tooltip_ability_item_evo_tome_of_gaben_newell": {
+    "ru": "Tome of Gaben Newell",
+    "en": "Tome of Gaben Newell"
+  },
+  "DOTA_Tooltip_ability_item_evo_tome_of_gaben_newell_Description": {
+    "ru": "<h1>Пассивно: Благословение Гейба</h1>Снижает перезарядку всех способностей и предметов на <font color='#87ceeb'>%cooldown_reduction%%%</font>.",
+    "en": "<h1>Passive: Gaben's Blessing</h1>Reduces the cooldown of all abilities and items by <font color='#87ceeb'>%cooldown_reduction%%%</font>."
+  },
+  "DOTA_Tooltip_ability_item_evo_tome_of_gaben_newell_Note0": {
+    "ru": "Не складывается с Octarine Core и Half-octarine amulet — действует только сильнейший эффект.",
+    "en": "Does not stack with Octarine Core or Half-octarine amulet — only the strongest effect applies."
+  },
+  "DOTA_Tooltip_ability_item_evo_tome_of_gaben_newell_bonus_health": {
+    "ru": "+$health",
+    "en": "+$health"
+  },
+  "DOTA_Tooltip_ability_item_evo_tome_of_gaben_newell_bonus_mana": {
+    "ru": "+$mana",
+    "en": "+$mana"
+  },
+  "DOTA_Tooltip_ability_item_evo_tome_of_gaben_newell_bonus_intellect": {
+    "ru": "+$int",
+    "en": "+$int"
+  },
+  "DOTA_Tooltip_ability_item_evo_tome_of_gaben_newell_bonus_mana_regen": {
+    "ru": "+$mana_regen",
+    "en": "+$mana_regen"
+  },
+  "DOTA_Tooltip_ability_item_evo_tome_of_gaben_newell_cooldown_reduction": {
+    "ru": "%+К СНИЖЕНИЮ ПЕРЕЗАРЯДОК:",
+    "en": "%+COOLDOWN REDUCTION:"
+  }
+}

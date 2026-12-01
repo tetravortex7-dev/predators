@@ -21,6 +21,61 @@ export function stripDefaultHeroAbilities(hero: CDOTA_BaseNPC_Hero): void {
     }
 }
 
+export function normalizeTieredAbilityKey(name: string): string {
+    if (name.endsWith("_t3") || name.endsWith("_t4")) {
+        return name.slice(0, -3);
+    }
+    return name;
+}
+
+export function isLearnableAbility(ability: CDOTABaseAbility): boolean {
+    return bit.band(ability.GetBehaviorInt(), AbilityBehavior.NOT_LEARNABLE) === 0;
+}
+
+export function captureKitAbilityLevels(
+    hero: CDOTA_BaseNPC_Hero,
+    state: PlayerEvolutionState
+): Map<string, number> {
+    const result = new Map<string, number>();
+    const names = new Set<string>(state.kitAbilityNames);
+    if (state.signatureAbilityName) {
+        names.add(state.signatureAbilityName);
+    }
+    for (const abName of names) {
+        if (abName === state.innateAbilityName) continue;
+        const ab = hero.FindAbilityByName(abName);
+        if (!ab || ab.IsNull()) continue;
+        const level = ab.GetLevel();
+        if (level > 0) {
+            result.set(normalizeTieredAbilityKey(abName), level);
+        }
+    }
+    return result;
+}
+
+export function countSpentAbilityLevels(
+    hero: CDOTA_BaseNPC_Hero,
+    innateAbilityName?: string
+): number {
+    let spent = 0;
+    for (let i = 0; i < hero.GetAbilityCount(); i++) {
+        const ab = hero.GetAbilityByIndex(i);
+        if (!ab || ab.IsNull() || ab.IsHidden()) continue;
+        const name = ab.GetAbilityName();
+        if (
+            name.startsWith("special_bonus_") ||
+            name.startsWith("evo_empty_slot_") ||
+            name === "generic_hidden" ||
+            name === innateAbilityName
+        ) {
+            continue;
+        }
+        if (!isLearnableAbility(ab)) continue;
+        spent += ab.GetLevel();
+    }
+    return spent;
+}
+
 export function collectPurchasedAbilities(
     hero: CDOTA_BaseNPC_Hero,
     state: PlayerEvolutionState
@@ -71,7 +126,8 @@ function placeAbilityInSlot(
 export function applyBodyToHero(
     hero: CDOTA_BaseNPC_Hero,
     state: PlayerEvolutionState,
-    body: BodyDefinition
+    body: BodyDefinition,
+    preservedKitLevels?: Map<string, number>
 ): void {
     const tierConfig = getTierConfig(body.tierIndex);
     const mult = tierConfig.statMultiplier;
@@ -125,7 +181,6 @@ export function applyBodyToHero(
             }
 
             const granted: string[] = [];
-            const targetKitLevel = body.kitAbilityLevel ?? 1;
             let activeSlot = 0;
             for (const abName of body.kitAbilities) {
                 const ab = hero.FindAbilityByName(abName) ?? hero.AddAbility(abName);
@@ -140,7 +195,15 @@ export function applyBodyToHero(
                         }
                     }
                     ab.SetHidden(false);
-                    const desiredLevel = isInnate ? 1 : 0;
+                    let desiredLevel = 0;
+                    if (isInnate) {
+                        desiredLevel = 1;
+                    } else if (preservedKitLevels) {
+                        const saved = preservedKitLevels.get(normalizeTieredAbilityKey(abName)) ?? 0;
+                        if (saved > 0) {
+                            desiredLevel = Math.min(ab.GetMaxLevel(), saved);
+                        }
+                    }
                     if (ab.GetLevel() !== desiredLevel) {
                         ab.SetLevel(desiredLevel);
                     }

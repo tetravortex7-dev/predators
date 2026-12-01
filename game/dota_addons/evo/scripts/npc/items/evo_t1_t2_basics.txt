@@ -1,0 +1,224 @@
+"DOTAAbilities"
+{
+	"item_recipe_evo_mana_amulet"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"285"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_mana_amulet"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_wizard_hat;item_sobi_mask;item_mantle"
+		}
+	}
+
+	"item_evo_mana_amulet"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t1_t2/evo_t1_t2_basics"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"ItemCost"						"850"
+		"ItemShopTags"					"int;mana_pool;regen_mana"
+		"ItemQuality"					"common"
+		"ItemAliases"					"mana amulet;int;spell amp"
+		"ShouldBeSuggested"				"1"
+		"AbilityTextureName"			"item_mana_amulet"
+		"AbilityValues"
+		{
+			"bonus_intellect"			"5"
+			"bonus_mana"				"150"
+			"bonus_mana_regen"			"1.25"
+			"spell_amp"					"4"
+		}
+	}
+
+	"item_recipe_evo_leaf_buckler"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"150"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_leaf_buckler"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_chainmail;item_fluffy_hat"
+		}
+	}
+
+	"item_evo_leaf_buckler"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t1_t2/evo_t1_t2_basics"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"ItemCost"						"900"
+		"ItemShopTags"					"armor;health_pool;block"
+		"ItemQuality"					"common"
+		"ItemAliases"					"leaf buckler;bark guard;block;armor"
+		"ShouldBeSuggested"				"1"
+		"AbilityTextureName"			"item_leaf_buckler"
+		"AbilityValues"
+		{
+			"bonus_armor"				"5"
+			"bonus_health"				"150"
+			"block_chance"				"50"
+			"block_damage_melee"		"25"
+			"block_damage_ranged"		"12"
+		}
+	}
+
+	"item_recipe_evo_power_band"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"95"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_power_band"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_crown;item_bracer"
+			"02"						"item_crown;item_wraith_band"
+			"03"						"item_crown;item_null_talisman"
+		}
+	}
+
+	"item_evo_power_band"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t1_t2/evo_t1_t2_basics"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"ItemCost"						"1050"
+		"ItemShopTags"					"str;agi;int;regen_health;regen_mana"
+		"ItemQuality"					"common"
+		"ItemAliases"					"power band;stats;all stats"
+		"ShouldBeSuggested"				"1"
+		"AbilityTextureName"			"item_power_band"
+		"AbilityValues"
+		{
+			"bonus_all_stats"			"8"
+			"bonus_health"				"75"
+			"bonus_mana"				"75"
+			"bonus_health_regen"		"1"
+			"bonus_mana_regen"			"1"
+		}
+	}
+
+	"item_recipe_evo_foliant_of_knowledge"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"250"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_foliant_of_knowledge"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_point_booster;item_void_stone"
+		}
+	}
+
+	"item_evo_foliant_of_knowledge"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t1_t2/evo_t1_t2_basics"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"ItemCost"						"2150"
+		"ItemShopTags"					"health_pool;mana_pool;regen_mana"
+		"ItemQuality"					"rare"
+		"ItemAliases"					"foliant of knowledge;mana;book"
+		"ShouldBeSuggested"				"1"
+		"AbilityTextureName"			"item_beauty_book"
+		"AbilityValues"
+		{
+			"bonus_health"				"200"
+			"bonus_mana"				"200"
+			"bonus_mana_regen"			"2.5"
+			"mana_per_kill"				"4"
+			"mana_per_hero_kill"		"100"
+		}
+	}
+
+	"item_recipe_evo_half_octarine_amulet"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"700"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_half_octarine_amulet"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_staff_of_wizardry;item_void_stone"
+		}
+	}
+
+	"item_evo_half_octarine_amulet"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t1_t2/evo_t1_t2_basics"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"ItemCost"						"2400"
+		"ItemShopTags"					"int;regen_mana;cooldown"
+		"ItemQuality"					"rare"
+		"ItemAliases"					"half octarine;cdr;cooldown;amulet"
+		"ShouldBeSuggested"				"1"
+		"AbilityTextureName"			"item_amulet_of_chronos"
+		"AbilityValues"
+		{
+			"bonus_intellect"			"12"
+			"bonus_mana_regen"			"2"
+			"cooldown_reduction"		"12"
+		}
+	}
+
+	"item_recipe_evo_tome_of_gaben_newell"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"1000"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_tome_of_gaben_newell"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_evo_half_octarine_amulet;item_soul_booster"
+		}
+	}
+
+	"item_evo_tome_of_gaben_newell"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t1_t2/evo_t1_t2_basics"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"ItemCost"						"6400"
+		"ItemShopTags"					"int;health_pool;mana_pool;regen_mana;cooldown"
+		"ItemQuality"					"artifact"
+		"ItemAliases"					"tome of gaben newell;gaben;octarine;cdr;cooldown"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_TO_SPECTATORS"
+		"ShouldBeSuggested"				"1"
+		"AbilityTextureName"			"item_holy_bible"
+		"AbilityValues"
+		{
+			"bonus_health"				"425"
+			"bonus_mana"				"425"
+			"bonus_intellect"			"12"
+			"bonus_mana_regen"			"2.5"
+			"cooldown_reduction"		"25"
+		}
+	}
+}

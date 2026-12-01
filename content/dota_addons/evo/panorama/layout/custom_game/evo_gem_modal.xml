@@ -1,0 +1,42 @@
+<root>
+    <styles>
+        <include src="s2r://panorama/styles/dotastyles.vcss" />
+        <include src="file://{resources}/styles/custom_game/evo_gem_modal.css" />
+    </styles>
+    <scripts>
+        <include src="file://{resources}/scripts/custom_game/evo_gem_modal.js" />
+    </scripts>
+    <Panel id="EvoGemModalRoot" class="EvoGemModalRoot" hittest="false">
+        <Panel id="EvoGemBackdrop" class="EvoGemBackdrop" hittest="true">
+            <Panel id="EvoGemWindow" class="EvoGemWindow">
+                <Panel class="EvoGemHeader">
+                    <Label id="EvoGemHeaderTitle" class="EvoGemHeaderTitle" text="" />
+                </Panel>
+                <Panel class="EvoGemBody">
+                    <Label id="EvoGemSubtitle" class="EvoGemSubtitle" text="" />
+
+                    <Panel id="EvoGemSocketSection" class="EvoGemSocketSection">
+                        <Panel class="EvoGemActiveGemBanner">
+                            <DOTAItemImage id="EvoGemSocketIcon" class="EvoGemBannerIcon" />
+                            <Label id="EvoGemSocketName" class="EvoGemBannerName" text="" />
+                        </Panel>
+                        <Panel id="EvoGemCandidateGrid" class="EvoGemCandidateGrid" />
+                        <Panel class="EvoGemFooterRow">
+                            <Button id="EvoGemCancelBtn" class="EvoGemCancelBtn">
+                                <Label class="EvoGemCancelLabel" text="#evo_gem_cancel" />
+                            </Button>
+                        </Panel>
+                    </Panel>
+
+                    <Panel id="EvoGemConflictSection" class="EvoGemConflictSection">
+                        <Panel class="EvoGemResultBanner">
+                            <DOTAItemImage id="EvoGemResultIcon" class="EvoGemBannerIcon" />
+                            <Label id="EvoGemResultName" class="EvoGemBannerName" text="" />
+                        </Panel>
+                        <Panel id="EvoGemConflictCards" class="EvoGemConflictCards" />
+                    </Panel>
+                </Panel>
+            </Panel>
+        </Panel>
+    </Panel>
+</root>

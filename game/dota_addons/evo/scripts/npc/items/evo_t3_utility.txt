@@ -1,0 +1,246 @@
+"DOTAAbilities"
+{
+	"item_recipe_evo_brawlers_gauntlets"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"175"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_brawlers_gauntlets"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_mithril_hammer;item_helm_of_iron_will"
+		}
+	}
+	"item_evo_brawlers_gauntlets"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t3/evo_t3_utility"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"ItemShopTags"					"damage;armor;regen_health"
+		"ItemQuality"					"rare"
+		"ItemAliases"					"brawlers gauntlets;relentless grind;gloves;damage;armor"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"2750"
+		"ItemDisplayCharges"			"1"
+		"AbilityTextureName"			"item_glovs"
+		"AbilityValues"
+		{
+			"bonus_damage"				"26"
+			"bonus_armor"				"5"
+			"bonus_hp_regen"			"5"
+			"creeps_per_charge"			"33"
+			"max_charges"				"20"
+			"damage_per_charge"			"2"
+		}
+	}
+
+	"item_recipe_evo_fireblend"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"350"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_fireblend"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_mithril_hammer;item_vitality_booster"
+		}
+	}
+	"item_evo_fireblend"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t3/evo_t3_utility"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"ItemShopTags"					"damage;health_pool;anti_heal"
+		"ItemQuality"					"artifact"
+		"ItemAliases"					"fireblend;cauterize;antiheal;burn;dps"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"2950"
+		"AbilityTextureName"			"item_fireblend"
+		"AbilityValues"
+		{
+			"bonus_damage"				"26"
+			"bonus_health"				"250"
+			"debuff_duration"			"3.5"
+			"heal_reduction"			"33"
+			"dps"						"25"
+			"tick_interval"				"0.5"
+		}
+	}
+
+	"item_recipe_evo_greater_treads"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"600"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_greater_treads"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_power_treads;item_diadem"
+		}
+	}
+	"item_evo_greater_treads"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t3/evo_t3_utility"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"ItemShopTags"					"move_speed;attack_speed;str;agi;int"
+		"ItemQuality"					"artifact"
+		"ItemAliases"					"greater treads;power treads;boots;switch attribute"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"3000"
+		"AbilityCooldown"				"0"
+		"AbilityManaCost"				"0"
+		"AbilityTextureName"			"item_bootz_str"
+		"AbilityValues"
+		{
+			"bonus_ms_melee"			"60"
+			"bonus_ms_ranged"			"50"
+			"bonus_attack_speed"		"30"
+			"bonus_all_stats"			"6"
+			"bonus_selected_stat"		"14"
+		}
+	}
+
+	"item_recipe_evo_cute_broonch"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"500"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_cute_broonch"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_veil_of_discord;item_staff_of_wizardry"
+		}
+	}
+	"item_evo_cute_broonch"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t3/evo_t3_utility"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"ItemShopTags"					"int;health_pool;spell_lifesteal;magic_amp"
+		"ItemQuality"					"artifact"
+		"ItemAliases"					"cute broonch;arcane flare;veil;spell lifesteal"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"3200"
+		"AbilityCooldown"				"16"
+		"AbilityManaCost"				"60"
+		"AbilityCastRange"				"900"
+		"AbilityTextureName"			"item_broonch"
+		"AbilityValues"
+		{
+			"bonus_intellect"			"22"
+			"bonus_health"				"200"
+			"spell_lifesteal"			"20"
+			"radius"					"900"
+			"active_damage"				"120"
+			"debuff_duration"			"12"
+			"spell_amp_debuff"			"12"
+		}
+	}
+
+	"item_recipe_evo_helm_of_the_martyr"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"600"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_helm_of_the_martyr"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_vitality_booster;item_soul_ring;item_helm_of_iron_will"
+		}
+	}
+	"item_evo_helm_of_the_martyr"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t3/evo_t3_utility"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"ItemShopTags"					"health_pool;str;armor;regen_health;dispel"
+		"ItemQuality"					"artifact"
+		"ItemAliases"					"helm of the martyr;sacrifice;dispel;burst"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"3380"
+		"AbilityCooldown"				"35"
+		"AbilityManaCost"				"0"
+		"AbilityCastRange"				"275"
+		"AbilityTextureName"			"item_helm_of_strength"
+		"AbilityValues"
+		{
+			"bonus_health"				"250"
+			"bonus_strength"			"6"
+			"bonus_armor"				"6"
+			"bonus_hp_regen"			"4"
+			"hp_cost_pct"				"15"
+			"max_hp_cost"				"450"
+			"radius"					"275"
+		}
+	}
+
+	"item_recipe_evo_sleipnir_boots"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"500"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_sleipnir_boots"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_arcane_boots;item_aether_lens"
+		}
+	}
+	"item_evo_sleipnir_boots"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t3/evo_t3_utility"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"ItemShopTags"					"move_speed;mana_pool;regen_mana;cast_range"
+		"ItemQuality"					"epic"
+		"ItemAliases"					"sleipnir boots;arcane stride;aether lens;arcane boots;cast range"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"4100"
+		"AbilityCooldown"				"28"
+		"AbilityManaCost"				"0"
+		"AbilityTextureName"			"item_sleipnir"
+		"AbilityValues"
+		{
+			"bonus_movement_speed"		"65"
+			"bonus_mana"				"450"
+			"bonus_mana_regen"			"3.5"
+			"cast_range_bonus"			"225"
+			"restore_mana"				"250"
+			"active_ms_pct"				"25"
+			"active_duration"			"3"
+		}
+	}
+}

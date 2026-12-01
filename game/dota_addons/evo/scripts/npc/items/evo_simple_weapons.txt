@@ -1,0 +1,227 @@
+"DOTAAbilities"
+{
+	"item_recipe_evo_armor_plate"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"600"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_armor_plate"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_vanguard;item_splintmail"
+		}
+	}
+	"item_evo_armor_plate"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/weapons/evo_simple_weapons"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"Effect"						"particles/generic_gameplay/dropped_item.vpcf"
+		"ItemShopTags"					"armor;health_pool;regen_health;block"
+		"ItemQuality"					"epic"
+		"ItemAliases"					"armor plate;ap"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"ShouldBeSuggested"				"1"
+		"AbilityTextureName"			"item_armor_plate"
+		"AbilityValues"
+		{
+			"bonus_health"				"250"
+			"bonus_health_regen"		"5"
+			"bonus_armor"				"8"
+			"block_chance"				"60"
+			"block_damage_melee"		"60"
+			"block_damage_ranged"		"30"
+		}
+	}
+	"item_recipe_evo_advanced_armor_plate"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"450"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_advanced_armor_plate"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_evo_armor_plate;item_chainmail"
+		}
+	}
+	"item_evo_advanced_armor_plate"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/weapons/evo_simple_weapons"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"Effect"						"particles/generic_gameplay/dropped_item.vpcf"
+		"ItemShopTags"					"armor;health_pool;regen_health;block"
+		"ItemQuality"					"artifact"
+		"ItemAliases"					"advanced armor plate;titan plate;aap"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"ShouldBeSuggested"				"1"
+		"AbilityTextureName"			"item_armor_plate_2"
+		"AbilityValues"
+		{
+			"bonus_health"				"300"
+			"bonus_health_regen"		"7"
+			"bonus_armor"				"14"
+			"block_chance"				"70"
+			"block_damage_melee"		"80"
+			"block_damage_ranged"		"40"
+		}
+	}
+	"item_recipe_evo_blood_scythe"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"400"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_blood_scythe"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_lifesteal;item_lesser_crit"
+		}
+	}
+	"item_evo_blood_scythe"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/weapons/evo_simple_weapons"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"Effect"						"particles/generic_gameplay/dropped_item.vpcf"
+		"ItemShopTags"					"damage;crit;lifesteal;dps"
+		"ItemQuality"					"epic"
+		"ItemAliases"					"blood scythe;bs"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"ShouldBeSuggested"				"1"
+		"AbilityTextureName"			"item_blood_blade"
+		"AbilityValues"
+		{
+			"bonus_damage"				"36"
+			"lifesteal_pct"				"18"
+			"lifesteal_creeps_pct"		"50"
+			"crit_chance"				"30"
+			"crit_damage"				"160"
+		}
+	}
+	"item_recipe_evo_bloodsucker"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"400"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_bloodsucker"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_evo_blood_scythe;item_demon_edge"
+		}
+	}
+	"item_evo_bloodsucker"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/weapons/evo_simple_weapons"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"Effect"						"particles/generic_gameplay/dropped_item.vpcf"
+		"ItemShopTags"					"damage;crit;lifesteal;dps"
+		"ItemQuality"					"artifact"
+		"ItemAliases"					"bloodsucker"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"ShouldBeSuggested"				"1"
+		"AbilityTextureName"			"item_bloodsucker"
+		"AbilityValues"
+		{
+			"bonus_damage"				"80"
+			"lifesteal_pct"				"22"
+			"lifesteal_creeps_pct"		"50"
+			"crit_chance"				"30"
+			"crit_damage"				"200"
+		}
+	}
+	"item_recipe_evo_armorbreaker"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"450"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_armorbreaker"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_yasha;item_claymore;item_blight_stone"
+		}
+	}
+	"item_evo_armorbreaker"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/weapons/evo_simple_weapons"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"Effect"						"particles/generic_gameplay/dropped_item.vpcf"
+		"ItemShopTags"					"agi;damage;attack_speed;move_speed;armor"
+		"ItemQuality"					"artifact"
+		"ItemAliases"					"armorbreaker;ab;rend"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"ShouldBeSuggested"				"1"
+		"AbilityTextureName"			"item_armorbraker"
+		"AbilityValues"
+		{
+			"bonus_agility"				"16"
+			"bonus_damage"				"22"
+			"bonus_attack_speed"		"15"
+			"bonus_movement_speed_pct"	"8"
+			"rend_armor"				"5"
+			"rend_duration"				"5"
+		}
+	}
+	"item_recipe_evo_battle_wrath"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"0"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_battle_wrath"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_bfury;item_ultimate_orb"
+		}
+	}
+	"item_evo_battle_wrath"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/weapons/evo_simple_weapons"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"Effect"						"particles/generic_gameplay/dropped_item.vpcf"
+		"ItemShopTags"					"damage;str;agi;int;regen_health;regen_mana;cleave;farming"
+		"ItemQuality"					"artifact"
+		"ItemAliases"					"battle wrath;bw;cleave"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"ShouldBeSuggested"				"1"
+		"AbilityTextureName"			"item_big_axe"
+		"AbilityValues"
+		{
+			"bonus_damage"				"75"
+			"bonus_all_stats"			"15"
+			"bonus_health_regen"		"9"
+			"bonus_mana_regen"			"4"
+			"quelling_bonus"			"12"
+			"quelling_bonus_ranged"		"4"
+			"cleave_damage_percent"		"70"
+			"cleave_starting_width"		"150"
+			"cleave_ending_width"		"360"
+			"cleave_distance"			"650"
+		}
+	}
+}

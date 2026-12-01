@@ -4,6 +4,8 @@
     const reopenBtn = $("#EvoDraftReopenBtn");
     const reopenLabel = $("#EvoDraftReopenLabel");
     const titleLabel = $("#EvoDraftTitle");
+    const noticeRow = $("#EvoDraftNoticeRow");
+    const noticeLabel = $("#EvoDraftNoticeLabel");
     const cardsContainer = $("#EvoDraftCards");
     const minimizeBtn = $("#EvoDraftMinimizeBtn");
     const rerollRow = $("#EvoDraftRerollRow");
@@ -85,13 +87,16 @@
         return "#evo_draft_mutation_title";
     }
     function renderDraft(data) {
-        var _a, _b, _c, _d, _e, _f, _g;
+        var _a, _b, _c, _d, _e, _f, _g, _h;
         currentState = data !== null && data !== void 0 ? data : null;
         if (!cardsContainer)
             return;
         cardsContainer.RemoveAndDeleteChildren();
         if (!hasActiveDraft(currentState) || !currentState || !currentState.pending_draft_type) {
             minimized = false;
+            if (noticeRow) {
+                noticeRow.SetHasClass("Visible", false);
+            }
             refreshVisibility();
             return;
         }
@@ -103,8 +108,25 @@
         if (reopenLabel) {
             reopenLabel.text = $.Localize(headerToken);
         }
+        const rawOptions = (_a = currentState.draft_options) !== null && _a !== void 0 ? _a : {};
+        const metaMap = (_b = currentState.draft_meta) !== null && _b !== void 0 ? _b : {};
+        const sortedKeys = Object.keys(rawOptions).sort((a, b) => Number(a) - Number(b));
+        if (noticeRow) {
+            if (draftType === "BODY") {
+                const firstId = sortedKeys.length > 0 ? rawOptions[sortedKeys[0]] : "";
+                const firstTier = firstId ? (_c = metaMap[firstId]) === null || _c === void 0 ? void 0 : _c.tier_index : undefined;
+                if (noticeLabel) {
+                    const noticeToken = (firstTier !== null && firstTier !== void 0 ? firstTier : 2) <= 1 ? "#evo_draft_body_t1_notice" : "#evo_draft_body_cost_notice";
+                    noticeLabel.text = $.Localize(noticeToken);
+                }
+                noticeRow.SetHasClass("Visible", true);
+            }
+            else {
+                noticeRow.SetHasClass("Visible", false);
+            }
+        }
         const isMutationDraft = draftType === "MUTATION";
-        const rerollsLeft = Math.max(0, (_a = currentState.mutation_rerolls) !== null && _a !== void 0 ? _a : 0);
+        const rerollsLeft = Math.max(0, (_d = currentState.mutation_rerolls) !== null && _d !== void 0 ? _d : 0);
         if (rerollRow) {
             rerollRow.SetHasClass("Visible", isMutationDraft);
         }
@@ -115,9 +137,6 @@
         if (rerollLabel) {
             rerollLabel.text = $.Localize("#evo_draft_reroll_btn").replace("{count}", String(rerollsLeft));
         }
-        const rawOptions = (_b = currentState.draft_options) !== null && _b !== void 0 ? _b : {};
-        const metaMap = (_c = currentState.draft_meta) !== null && _c !== void 0 ? _c : {};
-        const sortedKeys = Object.keys(rawOptions).sort((a, b) => Number(a) - Number(b));
         const selectText = $.Localize("#DOTA_Hero_Selection_Select") !== "#DOTA_Hero_Selection_Select"
             ? $.Localize("#DOTA_Hero_Selection_Select")
             : "ВЫБРАТЬ";
@@ -165,7 +184,7 @@
                     if (meta.ms !== undefined) {
                         const msLbl = $.CreatePanel("Label", roleStrip, "");
                         msLbl.AddClass("EvoDraftRoleStats");
-                        msLbl.text = `${(_d = meta.str) !== null && _d !== void 0 ? _d : 0} / ${(_e = meta.agi) !== null && _e !== void 0 ? _e : 0} / ${(_f = meta.int) !== null && _f !== void 0 ? _f : 0} · ${meta.ms} MS`;
+                        msLbl.text = `${(_e = meta.str) !== null && _e !== void 0 ? _e : 0} / ${(_f = meta.agi) !== null && _f !== void 0 ? _f : 0} / ${(_g = meta.int) !== null && _g !== void 0 ? _g : 0} · ${meta.ms} MS`;
                     }
                 }
                 if (meta.abilities) {
@@ -255,7 +274,7 @@
                 selectLbl.AddClass("EvoDraftSelectLabel");
                 selectLbl.text = selectText;
             }
-            const mutationSlot = (_g = currentState.pending_mutation_slot) !== null && _g !== void 0 ? _g : 0;
+            const mutationSlot = (_h = currentState.pending_mutation_slot) !== null && _h !== void 0 ? _h : 0;
             card.SetPanelEvent("onactivate", () => {
                 $.DispatchEvent("DOTAHideAbilityTooltip", card);
                 if (draftType === "BODY") {

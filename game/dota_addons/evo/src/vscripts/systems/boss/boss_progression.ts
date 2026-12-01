@@ -11,6 +11,8 @@ import {
     getBossRequiredXp,
 } from "./boss_types";
 
+const bossShardKillers: Map<EntityIndex, PlayerID> = new Map();
+
 function canUpgradeBossAbility(
     hero: CDOTA_BaseNPC_Hero,
     ability: CDOTABaseAbility | undefined,
@@ -174,18 +176,61 @@ export function grantBossProgress(runtime: ActiveBossRuntime, xpDelta: number, g
     }
 }
 
-export function dropBossCore(_definition: BossDefinition, origin: Vector): void {
-    const item = CreateItem("item_aghanims_shard_roshan", undefined, undefined);
-    if (!item) return;
+export function dropBossCore(_definition: BossDefinition, origin: Vector, killerPlayerId?: PlayerID): void {
+    const shard = CreateItem("item_aghanims_shard_roshan", undefined, undefined);
+    if (shard && !shard.IsNull()) {
+        shard.SetPurchaseTime(0);
+        CreateItemOnPositionSync(origin, shard);
+        const shardDestination = Vector(
+            origin.x + RandomFloat(-140, -40),
+            origin.y + RandomFloat(-140, 140),
+            origin.z
+        );
+        shard.LaunchLoot(false, 280, 0.7, shardDestination, undefined);
+        if (killerPlayerId !== undefined && PlayerResource.IsValidPlayerID(killerPlayerId)) {
+            bossShardKillers.set(shard.entindex(), killerPlayerId);
+        }
+    }
 
-    item.SetPurchaseTime(0);
-    CreateItemOnPositionSync(origin, item);
-    const destination = Vector(
-        origin.x + RandomFloat(-140, 140),
-        origin.y + RandomFloat(-140, 140),
-        origin.z
-    );
-    item.LaunchLoot(false, 280, 0.7, destination, undefined);
+    const chest = CreateItem("item_evo_boss_reward_chest", undefined, undefined);
+    if (chest && !chest.IsNull()) {
+        chest.SetPurchaseTime(0);
+        CreateItemOnPositionSync(origin, chest);
+        const chestDestination = Vector(
+            origin.x + RandomFloat(40, 140),
+            origin.y + RandomFloat(-140, 140),
+            origin.z
+        );
+        chest.LaunchLoot(false, 280, 0.7, chestDestination, undefined);
+    }
+}
+
+export function filterBossShardOrder(event: ExecuteOrderFilterEvent): boolean {
+    if (event.order_type !== UnitOrder.ATTACK_TARGET) return true;
+
+    const target = EntIndexToHScript(event.entindex_target);
+    if (target && !target.IsNull() && IsValidEntity(target) && target.GetClassname() === "dota_item_drop") {
+        const contained = (target as CDOTA_Item_Physical).GetContainedItem();
+        if (
+            contained &&
+            !contained.IsNull() &&
+            IsValidEntity(contained) &&
+            contained.GetAbilityName() === "item_aghanims_shard_roshan"
+        ) {
+            const killerPid = bossShardKillers.get(contained.entindex());
+            if (killerPid !== undefined && event.issuer_player_id_const !== killerPid) {
+                if (PlayerResource.IsValidPlayerID(event.issuer_player_id_const)) {
+                    const player = PlayerResource.GetPlayer(event.issuer_player_id_const);
+                    if (player && !player.IsNull()) {
+                        EmitSoundOnClient("General.CastFail_InvalidTarget_Hero", player);
+                    }
+                }
+                return false;
+            }
+        }
+    }
+
+    return true;
 }
 
 function hasFreeInventorySlot(unit: CDOTA_BaseNPC): boolean {

@@ -9,5 +9,7 @@
 		"duel_state",
 		"enemy_dossier",
 		"player_talents",
+		"detection_slot",
+		"gem_ui",
 	]
 }

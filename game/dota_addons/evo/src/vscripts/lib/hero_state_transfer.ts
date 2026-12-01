@@ -1,6 +1,9 @@
+import { EvoItemStateStore } from "../items/item_helpers";
+
 interface SavedItemSnapshot {
     readonly slot: number;
     readonly item: CDOTA_Item;
+    readonly oldEntIndex: EntityIndex;
     readonly name: string;
     readonly charges: number;
     readonly cooldown: number;
@@ -51,7 +54,8 @@ function getRestoreOrderPriority(slot: number): number {
 export function captureHeroTransferState(
     playerId: PlayerID,
     oldHero: CDOTA_BaseNPC_Hero,
-    resetHeroLevel: boolean
+    targetLevel?: number,
+    targetXp?: number
 ): HeroTransferSnapshot {
     const items: SavedItemSnapshot[] = [];
     for (let slot = 0; slot <= 16; slot++) {
@@ -60,6 +64,7 @@ export function captureHeroTransferState(
         const snapshot: SavedItemSnapshot = {
             slot,
             item,
+            oldEntIndex: item.entindex(),
             name: item.GetAbilityName(),
             charges: item.GetCurrentCharges(),
             cooldown: item.GetCooldownTimeRemaining(),
@@ -82,12 +87,14 @@ export function captureHeroTransferState(
 
     const reliableGold = PlayerResource.GetReliableGold(playerId);
     const unreliableGold = PlayerResource.GetUnreliableGold(playerId);
+    const resolvedLevel = Math.max(1, targetLevel ?? oldHero.GetLevel());
+    const resolvedXp = Math.max(0, targetXp ?? oldHero.GetCurrentXP());
 
     return {
         position: oldHero.GetAbsOrigin(),
         forward: oldHero.GetForwardVector(),
-        level: resetHeroLevel ? 1 : oldHero.GetLevel(),
-        xp: resetHeroLevel ? 0 : oldHero.GetCurrentXP(),
+        level: resolvedLevel,
+        xp: resolvedXp,
         reliableGold,
         unreliableGold,
         totalGold: reliableGold + unreliableGold,
@@ -131,6 +138,15 @@ export function restoreHeroTransferState(
             restored = newHero.AddItemByName(saved.name);
         }
         if (!restored || restored.IsNull() || !IsValidEntity(restored)) continue;
+
+        if (
+            restored.entindex() !== saved.oldEntIndex &&
+            EvoItemStateStore.getFortifiedRecordByIndex(saved.oldEntIndex)
+        ) {
+            EvoItemStateStore.transferFortification(saved.oldEntIndex, restored);
+            restored.SetSellable(false);
+            restored.SetDroppable(false);
+        }
 
         const currentSlot = restored.GetItemSlot();
         if (currentSlot >= 0 && currentSlot !== saved.slot) {

@@ -1,0 +1,142 @@
+"DOTAAbilities"
+{
+	"item_recipe_evo_ironclad_blink"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"1300"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_ironclad_blink"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_blink;item_ogre_axe;item_platemail"
+		}
+	}
+	"item_evo_ironclad_blink"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t5/evo_combat_blinks"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_DIRECTIONAL | DOTA_ABILITY_BEHAVIOR_ROOT_DISABLES | DOTA_ABILITY_BEHAVIOR_OVERSHOOT"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"Effect"						"particles/generic_gameplay/dropped_item.vpcf"
+		"ItemShopTags"					"str;armor;mobility;blink;barrier;defense"
+		"ItemQuality"					"epic"
+		"ItemAliases"					"ironclad blink;combat blink;blink dagger;barrier;str;armor"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"5950"
+		"AbilityCooldown"				"15"
+		"AbilityManaCost"				"0"
+		"AbilityCastPoint"				"0.0"
+		"AbilityCastRange"				"1200"
+		"AbilitySharedCooldown"			"blink"
+		"AbilityTextureName"			"item_great_shield_str"
+		"AbilityValues"
+		{
+			"bonus_strength"			"14"
+			"bonus_armor"				"12"
+			"blink_range"				"1200"
+			"penalty_blink_range"		"650"
+			"penalty_duration"			"3.0"
+			"barrier_amount"			"350"
+			"barrier_duration"			"4.0"
+		}
+	}
+
+	"item_recipe_evo_phantom_blink"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"1400"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_phantom_blink"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_blink;item_blade_of_alacrity;item_talisman_of_evasion"
+		}
+	}
+	"item_evo_phantom_blink"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t5/evo_combat_blinks"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_DIRECTIONAL | DOTA_ABILITY_BEHAVIOR_ROOT_DISABLES | DOTA_ABILITY_BEHAVIOR_OVERSHOOT"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"Effect"						"particles/generic_gameplay/dropped_item.vpcf"
+		"ItemShopTags"					"agi;evasion;mobility;blink;move_speed"
+		"ItemQuality"					"epic"
+		"ItemAliases"					"phantom blink;combat blink;blink dagger;evasion;phase;agi"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"5950"
+		"AbilityCooldown"				"15"
+		"AbilityManaCost"				"0"
+		"AbilityCastPoint"				"0.0"
+		"AbilityCastRange"				"1200"
+		"AbilitySharedCooldown"			"blink"
+		"AbilityTextureName"			"item_great_shield_agi"
+		"AbilityValues"
+		{
+			"bonus_agility"				"14"
+			"bonus_evasion"				"20"
+			"blink_range"				"1200"
+			"penalty_blink_range"		"650"
+			"penalty_duration"			"3.0"
+			"active_movespeed_pct"		"20"
+			"active_duration"			"3.5"
+		}
+	}
+
+	"item_recipe_evo_aether_blink"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"1300"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_aether_blink"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_blink;item_staff_of_wizardry;item_pers"
+		}
+	}
+	"item_evo_aether_blink"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t5/evo_combat_blinks"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_DIRECTIONAL | DOTA_ABILITY_BEHAVIOR_ROOT_DISABLES | DOTA_ABILITY_BEHAVIOR_OVERSHOOT"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"Effect"						"particles/generic_gameplay/dropped_item.vpcf"
+		"ItemShopTags"					"int;regen_health;regen_mana;mobility;blink;cast_range;barrier"
+		"ItemQuality"					"epic"
+		"ItemAliases"					"aether blink;combat blink;blink dagger;cast range;barrier;int"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"5950"
+		"AbilityCooldown"				"15"
+		"AbilityManaCost"				"0"
+		"AbilityCastPoint"				"0.0"
+		"AbilityCastRange"				"1200"
+		"AbilitySharedCooldown"			"blink"
+		"AbilityTextureName"			"item_great_shield_int"
+		"AbilityValues"
+		{
+			"bonus_intellect"			"14"
+			"bonus_hp_regen"			"6"
+			"bonus_mana_regen"			"2.5"
+			"blink_range"				"1200"
+			"penalty_blink_range"		"650"
+			"penalty_duration"			"3.0"
+			"barrier_amount"			"400"
+			"cast_range_bonus"			"150"
+			"buff_duration"				"4.0"
+		}
+	}
+}

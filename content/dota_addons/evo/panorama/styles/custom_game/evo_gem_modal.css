@@ -1,0 +1,357 @@
+.EvoGemModalRoot
+{
+    width: 100%;
+    height: 100%;
+}
+
+.EvoGemBackdrop
+{
+    visibility: collapse;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(4, 7, 11, 0.72);
+}
+
+.EvoGemBackdrop.Visible
+{
+    visibility: visible;
+}
+
+.EvoGemWindow
+{
+    horizontal-align: center;
+    vertical-align: center;
+    width: 660px;
+    flow-children: down;
+    background-color: rgba(8, 12, 18, 0.94);
+    border: 1px solid #48566a;
+    border-top: 2px solid #c5a45f;
+    box-shadow: #000000ee 0px 12px 40px 0px;
+}
+
+.EvoGemHeader
+{
+    width: 100%;
+    height: 44px;
+    padding: 0px 20px;
+    background-image: url("s2r://panorama/images/hud/reborn/bg_timer_psd.vtex");
+    background-size: cover;
+    background-color: #101722f2;
+    border-bottom: 1px solid #2b3544;
+    vertical-align: center;
+}
+
+.EvoGemHeaderTitle
+{
+    width: 100%;
+    vertical-align: center;
+    font-family: titleFont;
+    font-size: 16px;
+    font-weight: semi-bold;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    color: #e6cb86;
+    text-shadow: 0px 1px 3px #000000ee;
+}
+
+.EvoGemBody
+{
+    width: 100%;
+    padding: 18px 22px 22px 22px;
+    flow-children: down;
+}
+
+.EvoGemSubtitle
+{
+    width: 100%;
+    font-size: 14px;
+    line-height: 19px;
+    color: #b4c2d0;
+    margin-bottom: 14px;
+}
+
+.EvoGemSocketSection
+{
+    visibility: collapse;
+    width: 100%;
+    flow-children: down;
+}
+
+.EvoGemBackdrop.ModeSocket .EvoGemSocketSection
+{
+    visibility: visible;
+}
+
+.EvoGemConflictSection
+{
+    visibility: collapse;
+    width: 100%;
+    flow-children: down;
+}
+
+.EvoGemBackdrop.ModeConflict .EvoGemConflictSection
+{
+    visibility: visible;
+}
+
+.EvoGemActiveGemBanner,
+.EvoGemResultBanner
+{
+    width: 100%;
+    padding: 10px 14px;
+    margin-bottom: 14px;
+    flow-children: right;
+    vertical-align: center;
+    background-color: #111924e6;
+    border: 1px solid #6b5832aa;
+}
+
+.EvoGemBannerIcon
+{
+    width: 52px;
+    height: 38px;
+    border: 1px solid #b5944ecc;
+    vertical-align: center;
+}
+
+.EvoGemBannerName
+{
+    margin-left: 14px;
+    vertical-align: center;
+    font-family: titleFont;
+    font-size: 16px;
+    font-weight: semi-bold;
+    color: #f0dfb0;
+    text-shadow: 0px 1px 2px #000000cc;
+}
+
+.EvoGemCandidateGrid
+{
+    width: 100%;
+    flow-children: right-wrap;
+    margin-bottom: 16px;
+}
+
+.EvoGemCandidateBtn
+{
+    width: 194px;
+    margin: 4px;
+    padding: 10px;
+    flow-children: right;
+    vertical-align: center;
+    background-color: #141d29e8;
+    border: 1px solid #354457;
+    transition-property: background-color, border-color, brightness;
+    transition-duration: 0.14s;
+}
+
+.EvoGemCandidateBtn:hover
+{
+    background-color: #1b2838f5;
+    border-color: #d4b063;
+    brightness: 1.15;
+}
+
+.EvoGemCandidateBtn:active
+{
+    brightness: 0.92;
+}
+
+.EvoGemCandidateIcon
+{
+    width: 56px;
+    height: 40px;
+    border: 1px solid #2b3847;
+    vertical-align: center;
+}
+
+.EvoGemCandidateName
+{
+    width: fill-parent-flow(1.0);
+    margin-left: 10px;
+    vertical-align: center;
+    font-size: 13px;
+    font-weight: semi-bold;
+    color: #dce6f2;
+    max-height: 38px;
+    text-overflow: shrink;
+}
+
+.EvoGemFooterRow
+{
+    width: 100%;
+    flow-children: right;
+    horizontal-align: right;
+}
+
+.EvoGemCancelBtn
+{
+    min-width: 124px;
+    height: 34px;
+    padding: 0px 18px;
+    horizontal-align: right;
+    background-color: #1b2430;
+    border: 1px solid #49576a;
+    transition-property: background-color, border-color, brightness;
+    transition-duration: 0.14s;
+}
+
+.EvoGemCancelBtn:hover
+{
+    background-color: #273342;
+    border-color: #8b9db3;
+    brightness: 1.12;
+}
+
+.EvoGemCancelLabel
+{
+    horizontal-align: center;
+    vertical-align: center;
+    font-family: titleFont;
+    font-size: 13px;
+    font-weight: semi-bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #d6e1ed;
+}
+
+.EvoGemConflictCards
+{
+    width: 100%;
+    flow-children: right;
+}
+
+.EvoGemConflictCard
+{
+    width: fill-parent-flow(1.0);
+    margin: 0px 6px;
+    padding: 14px;
+    flow-children: down;
+    background-color: #111924eb;
+    border: 1px solid #3c4b5f;
+    transition-property: background-color, border-color, brightness;
+    transition-duration: 0.14s;
+}
+
+.EvoGemConflictCard:hover
+{
+    background-color: #172333f5;
+    border-color: #d4b063;
+}
+
+.EvoGemConflictItemRow
+{
+    width: 100%;
+    flow-children: right;
+    vertical-align: center;
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #263140;
+}
+
+.EvoGemConflictCompIcon
+{
+    width: 48px;
+    height: 35px;
+    border: 1px solid #2c3848;
+    vertical-align: center;
+}
+
+.EvoGemConflictCompName
+{
+    width: fill-parent-flow(1.0);
+    margin-left: 10px;
+    vertical-align: center;
+    font-size: 13px;
+    color: #a9b8c9;
+    text-overflow: shrink;
+}
+
+.EvoGemConflictGemRow
+{
+    width: 100%;
+    flow-children: right;
+    vertical-align: center;
+    margin-bottom: 10px;
+}
+
+.EvoGemConflictGemIcon
+{
+    width: 44px;
+    height: 32px;
+    border: 1px solid #c5a45fcc;
+    vertical-align: center;
+}
+
+.EvoGemConflictGemName
+{
+    width: fill-parent-flow(1.0);
+    margin-left: 10px;
+    vertical-align: center;
+    font-family: titleFont;
+    font-size: 14px;
+    font-weight: semi-bold;
+    color: #e8cf91;
+    text-overflow: shrink;
+}
+
+.EvoGemStatList
+{
+    width: 100%;
+    min-height: 92px;
+    flow-children: down;
+    margin-bottom: 12px;
+    padding: 8px 10px;
+    background-color: #0b1017cc;
+    border: 1px solid #222c3a;
+}
+
+.EvoGemStatRow
+{
+    width: 100%;
+    flow-children: right;
+    margin-bottom: 3px;
+}
+
+.EvoGemStatValue
+{
+    font-size: 13px;
+    font-weight: bold;
+    color: #9acd32;
+    margin-right: 6px;
+}
+
+.EvoGemStatLabel
+{
+    font-size: 13px;
+    color: #d6e0ec;
+}
+
+.EvoGemKeepBtn
+{
+    width: 100%;
+    height: 34px;
+    background-color: #2c2414;
+    border: 1px solid #b59148;
+    transition-property: background-color, border-color, brightness;
+    transition-duration: 0.14s;
+}
+
+.EvoGemKeepBtn:hover
+{
+    background-color: #3d311a;
+    border-color: #edd087;
+    brightness: 1.15;
+}
+
+.EvoGemKeepBtnLabel
+{
+    horizontal-align: center;
+    vertical-align: center;
+    font-family: titleFont;
+    font-size: 13px;
+    font-weight: semi-bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #f3dfb0;
+}

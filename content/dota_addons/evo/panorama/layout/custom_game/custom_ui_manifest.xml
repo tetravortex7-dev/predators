@@ -10,5 +10,7 @@
         <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/evo_fountain_teleport.xml" />
         <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/evo_talent_tree.xml" />
         <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/evo_boss_killfeed.xml" />
+        <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/evo_detection_slot.xml" />
+        <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/evo_gem_modal.xml" />
     </Panel>
 </root>

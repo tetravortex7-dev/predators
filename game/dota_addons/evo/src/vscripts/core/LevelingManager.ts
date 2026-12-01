@@ -1,13 +1,18 @@
 import { EventBus } from "./EventBus";
 import { EVO_CONSTANTS, EVO_XP_PER_LEVEL_TABLE } from "../data/game_constants";
+import { EvoItemStateStore, isMidasXpBypassActive } from "../items/item_helpers";
 
 interface PlayerLevelState {
+    highestLevelReached: number;
+    lastObservedLevel: number;
     highestRewardedLevel: number;
     fortificationCharges: number;
 }
 
 export class LevelingManager {
     private readonly playerStates: Map<PlayerID, PlayerLevelState> = new Map();
+    private readonly morphInProgress: Set<PlayerID> = new Set();
+    private readonly vanillaMidasState: Map<EntityIndex, { charges: number; cdEnd: number }> = new Map();
 
     constructor(private readonly eventBus: EventBus) {}
 
@@ -17,12 +22,30 @@ export class LevelingManager {
         gameMode.SetCustomHeroMaxLevel(EVO_CONSTANTS.MAX_HERO_LEVEL);
         gameMode.SetCustomXPRequiredToReachNextLevel(EVO_XP_PER_LEVEL_TABLE);
 
-        if (IsInToolsMode()) {
-            gameMode.SetModifyExperienceFilter((event) => this.onModifyExperience(event), this);
-        }
+        gameMode.SetModifyExperienceFilter((event) => this.onModifyExperience(event), this);
 
         ListenToGameEvent("dota_player_gained_level", (event) => this.onPlayerGainedLevel(event), undefined);
         ListenToGameEvent("dota_player_learned_ability", (event) => this.onAbilityLearned(event), undefined);
+    }
+
+    public getHighestLevelReached(playerId: PlayerID): number {
+        return this.getOrCreateState(playerId).highestLevelReached;
+    }
+
+    public recordLevelReached(playerId: PlayerID, level: number): void {
+        const state = this.getOrCreateState(playerId);
+        state.highestLevelReached = Math.max(state.highestLevelReached, level);
+    }
+
+    public beginHeroMorph(playerId: PlayerID, currentLevel: number): void {
+        this.recordLevelReached(playerId, currentLevel);
+        this.morphInProgress.add(playerId);
+    }
+
+    public endHeroMorph(playerId: PlayerID, newLevel: number): void {
+        const state = this.getOrCreateState(playerId);
+        state.lastObservedLevel = Math.max(1, newLevel);
+        this.morphInProgress.delete(playerId);
     }
 
     private onAbilityLearned(event: GameEventProvidedProperties & DotaPlayerLearnedAbilityEvent): void {
@@ -41,9 +64,62 @@ export class LevelingManager {
         }
     }
 
+    private hasActiveInventoryItem(hero: CDOTA_BaseNPC_Hero, itemName: string): boolean {
+        for (let slot = 0; slot <= 5; slot++) {
+            const item = hero.GetItemInSlot(slot);
+            if (item && !item.IsNull() && IsValidEntity(item) && item.GetAbilityName() === itemName) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    private checkVanillaMidasJustUsed(hero: CDOTA_BaseNPC_Hero, playerId: PlayerID): boolean {
+        const now = GameRules.GetDOTATime(false, true);
+        let used = false;
+        for (let slot = 0; slot <= 5; slot++) {
+            const item = hero.GetItemInSlot(slot);
+            if (!item || item.IsNull() || !IsValidEntity(item)) continue;
+            if (item.GetAbilityName() !== "item_hand_of_midas") continue;
+            const idx = item.entindex();
+            const charges = item.GetCurrentCharges();
+            const rem = item.GetCooldownTimeRemaining();
+            const cdEnd = rem > 0 ? now + rem : 0;
+            const prev = this.vanillaMidasState.get(idx);
+            if (
+                prev &&
+                (charges < prev.charges ||
+                    (rem > 0 && cdEnd > prev.cdEnd + 1.0 && prev.cdEnd <= now + 0.05))
+            ) {
+                used = true;
+            }
+            this.vanillaMidasState.set(idx, { charges, cdEnd });
+            EvoItemStateStore.setSavedMidasCharges(playerId, charges);
+        }
+        return used;
+    }
+
     private onModifyExperience(event: ModifyExperienceFilterEvent): boolean {
+        if (this.morphInProgress.has(event.player_id_const)) {
+            return true;
+        }
         if (event.experience > 0) {
-            event.experience = Math.floor(event.experience * EVO_CONSTANTS.DEV_XP_MULTIPLIER);
+            if (IsInToolsMode()) {
+                event.experience = Math.floor(event.experience * EVO_CONSTANTS.DEV_XP_MULTIPLIER);
+            }
+            if (PlayerResource.IsValidPlayerID(event.player_id_const)) {
+                const hero = PlayerResource.GetSelectedHeroEntity(event.player_id_const);
+                if (hero && !hero.IsNull() && IsValidEntity(hero)) {
+                    const midasJustUsed = this.checkVanillaMidasJustUsed(hero, event.player_id_const);
+                    if (!isMidasXpBypassActive(event.player_id_const) && !midasJustUsed) {
+                        if (this.hasActiveInventoryItem(hero, "item_evo_codex_of_evolution")) {
+                            event.experience = Math.floor(event.experience * 1.30);
+                        } else if (this.hasActiveInventoryItem(hero, "item_evo_almas_grimoire")) {
+                            event.experience = Math.floor(event.experience * 1.25);
+                        }
+                    }
+                }
+            }
         }
         return true;
     }
@@ -78,17 +154,31 @@ export class LevelingManager {
     private onPlayerGainedLevel(event: GameEventProvidedProperties & DotaPlayerGainedLevelEvent): void {
         const playerId = event.player_id as PlayerID | undefined;
         if (playerId === undefined || !PlayerResource.IsValidPlayerID(playerId)) return;
+        if (this.morphInProgress.has(playerId)) return;
 
         const hero = PlayerResource.GetSelectedHeroEntity(playerId);
         if (!hero || hero.IsNull() || !IsValidEntity(hero)) return;
 
         const newLevel = hero.GetLevel();
         const state = this.getOrCreateState(playerId);
+        if (newLevel <= state.lastObservedLevel) return;
+
+        const gainedLevels = newLevel - state.lastObservedLevel;
+        const newUniqueLevels = Math.max(0, newLevel - state.highestLevelReached);
+        const dupedLevels = gainedLevels - newUniqueLevels;
+        if (dupedLevels > 0) {
+            hero.SetAbilityPoints(Math.max(0, hero.GetAbilityPoints() - dupedLevels));
+        }
+        if (newLevel > state.highestLevelReached) {
+            state.highestLevelReached = newLevel;
+        }
+        state.lastObservedLevel = newLevel;
 
         this.eventBus.emit("hero_leveled_up", {
             playerId,
             hero,
             newLevel,
+            newUniqueLevels,
         });
 
         for (const milestone of EVO_CONSTANTS.FORTIFICATION_LEVELS) {
@@ -103,6 +193,8 @@ export class LevelingManager {
         let state = this.playerStates.get(playerId);
         if (!state) {
             state = {
+                highestLevelReached: 1,
+                lastObservedLevel: 1,
                 highestRewardedLevel: 1,
                 fortificationCharges: 0,
             };

@@ -1,0 +1,272 @@
+"DOTAAbilities"
+{
+	"item_recipe_evo_ahura_mazdah"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"600"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_ahura_mazdah"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_ultimate_orb;item_vitality_booster"
+		}
+	}
+	"item_evo_ahura_mazdah"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t4_t5/evo_t4_t5_magic"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"ItemShopTags"					"str;agi;int;health;barrier;defense"
+		"ItemQuality"					"epic"
+		"ItemAliases"					"ahura mazdah;sacred aegis;barrier;dispel"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"4400"
+		"AbilityCooldown"				"55"
+		"AbilityTextureName"			"item_ahura_mazdah"
+		"AbilityValues"
+		{
+			"bonus_all_stats"			"16"
+			"bonus_health"				"300"
+			"hp_threshold_pct"			"30"
+			"barrier_flat"				"250"
+			"barrier_max_hp_pct"		"15"
+			"barrier_duration"			"4.5"
+			"aegis_cooldown"			"55"
+		}
+	}
+
+	"item_recipe_evo_bounty_katana"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"375"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_bounty_katana"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_falcon_blade;item_yasha;item_broadsword"
+		}
+	}
+	"item_evo_bounty_katana"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t4_t5/evo_t4_t5_magic"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"ItemShopTags"					"agi;damage;health;regen_mana;attack_speed;move_speed"
+		"ItemQuality"					"artifact"
+		"ItemAliases"					"bounty katana;giant slayer;gold;katana"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"4500"
+		"AbilityTextureName"			"item_katana"
+		"AbilityValues"
+		{
+			"bonus_agility"				"16"
+			"bonus_damage"				"32"
+			"bonus_health"				"250"
+			"bonus_mana_regen"			"2"
+			"bonus_attack_speed"		"15"
+			"bonus_movement_speed_pct"	"8"
+			"giant_slayer_dmg_pct"		"12"
+			"giant_slayer_streak"		"3"
+			"bonus_gold_base"			"150"
+			"bonus_gold_per_lvl"		"25"
+			"bonus_dmg_per_kill"		"3"
+			"max_bonus_dmg"				"30"
+		}
+	}
+
+	"item_recipe_evo_solomons_grimoire"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"550"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_solomons_grimoire"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_evo_pyrexia;item_chasm_stone;item_evo_mana_amulet"
+		}
+	}
+	"item_evo_solomons_grimoire"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t4_t5/evo_t4_t5_magic"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"ItemShopTags"					"health;int;mana;regen_mana;spell_amp;aoe;poison"
+		"ItemQuality"					"artifact"
+		"ItemAliases"					"solomons grimoire;plague;aoe;pyrexia;chasm"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"4600"
+		"AbilityTextureName"			"item_solomon_book"
+		"AbilityValues"
+		{
+			"bonus_health"				"325"
+			"bonus_intellect"			"22"
+			"bonus_mana"				"200"
+			"bonus_mana_regen"			"1.5"
+			"spell_amp"					"6"
+			"aoe_bonus"					"60"
+			"duration"					"4"
+			"slow_pct"					"20"
+			"heal_reduction_pct"		"40"
+			"base_dps"					"35"
+			"int_dps_pct"				"15"
+			"tick_interval"				"0.5"
+			"creep_damage_pct"			"50"
+		}
+	}
+
+	"item_recipe_evo_aegis_cloak"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"700"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_aegis_cloak"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_evo_hood_of_defiance;item_pavise;item_evo_leaf_buckler"
+		}
+	}
+	"item_evo_aegis_cloak"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t4_t5/evo_t4_t5_magic"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_MOVEMENT"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"ItemShopTags"					"health;mana;armor;magic_resist;regen_health;barrier"
+		"ItemQuality"					"epic"
+		"ItemAliases"					"aegis cloak;bulwark ward;pavise;barrier;status resistance"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"5000"
+		"AbilityCooldown"				"20"
+		"AbilityManaCost"				"75"
+		"AbilityCastRange"				"700"
+		"AbilityTextureName"			"item_pavise_cape"
+		"AbilityValues"
+		{
+			"bonus_health"				"500"
+			"bonus_mana"				"200"
+			"bonus_armor"				"9"
+			"bonus_magic_resist"		"22"
+			"bonus_hp_regen"			"7"
+			"barrier_flat"				"400"
+			"barrier_max_hp_pct"		"10"
+			"barrier_duration"			"8"
+			"status_resistance"			"15"
+		}
+	}
+
+	"item_recipe_evo_archmages_staff"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"300"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_archmages_staff"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_evo_cute_broonch;item_mystic_staff"
+		}
+	}
+	"item_evo_archmages_staff"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t4_t5/evo_t4_t5_magic"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"ItemShopTags"					"int;health;spell_amp;spell_lifesteal;barrier"
+		"ItemQuality"					"epic"
+		"ItemAliases"					"archmages staff;astral nova;arcane piercing;veil"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"6300"
+		"AbilityCooldown"				"16"
+		"AbilityManaCost"				"85"
+		"AbilityCastRange"				"900"
+		"AbilityTextureName"			"item_magical_staff"
+		"AbilityValues"
+		{
+			"bonus_intellect"			"48"
+			"bonus_health"				"250"
+			"spell_lifesteal"			"22"
+			"spell_amp"					"12"
+			"barrier_bonus_pct"			"40"
+			"nova_radius"				"900"
+			"nova_base_damage"			"150"
+			"nova_int_pct"				"60"
+			"nova_duration"				"10"
+			"magic_resist_reduction"	"15"
+			"spell_amp_taken"			"14"
+		}
+	}
+
+	"item_recipe_evo_soul_shard"
+	{
+		"BaseClass"						"item_datadriven"
+		"Model"							"models/props_gameplay/recipe.vmdl"
+		"ItemCost"						"300"
+		"ItemShopTags"					""
+		"ItemRecipe"					"1"
+		"ItemResult"					"item_evo_soul_shard"
+		"AbilityTextureName"			"item_recipe"
+		"ItemRequirements"
+		{
+			"01"						"item_evo_cursed_gloves;item_mage_slayer"
+		}
+	}
+	"item_evo_soul_shard"
+	{
+		"BaseClass"						"item_lua"
+		"ScriptFile"					"items/t4_t5/evo_t4_t5_magic"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"Model"							"models/props_gameplay/red_box.vmdl"
+		"ItemShopTags"					"attack_speed;damage;int;magic_resist;regen_health;regen_mana"
+		"ItemQuality"					"artifact"
+		"ItemAliases"					"soul shard;silence of the soul;mage slayer;cursed gloves"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"ShouldBeSuggested"				"1"
+		"ItemCost"						"6825"
+		"AbilityTextureName"			"item_soul_shard"
+		"AbilityValues"
+		{
+			"bonus_attack_speed"		"55"
+			"bonus_damage"				"32"
+			"bonus_intellect"			"14"
+			"bonus_magic_resist"		"20"
+			"bonus_hp_regen"			"6"
+			"bonus_mana_regen"			"4.5"
+			"debuff_duration"			"4"
+			"spell_dmg_reduction_pct"	"40"
+			"manacost_increase_pct"		"30"
+			"cast_speed_reduction_pct"	"30"
+			"dps"						"45"
+			"tick_interval"				"0.5"
+		}
+	}
+}

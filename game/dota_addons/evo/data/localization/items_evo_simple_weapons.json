@@ -1,0 +1,178 @@
+{
+  "DOTA_Tooltip_ability_item_recipe_evo_armor_plate": {
+    "ru": "Рецепт: Armor Plate",
+    "en": "Recipe: Armor Plate"
+  },
+  "DOTA_Tooltip_ability_item_evo_armor_plate": {
+    "ru": "Armor Plate",
+    "en": "Armor Plate"
+  },
+  "DOTA_Tooltip_ability_item_evo_armor_plate_Description": {
+    "ru": "<h1>Пассивно: Reinforced Plate</h1>Даёт %block_chance%%% шанс заблокировать <font color='#e03e2e'>%block_damage_melee%</font> <font color='#e03e2e'>физического урона</font> от атак в ближнем бою <font color='#7d7d7d'>(%block_damage_ranged% в дальнем)</font>.<br><br>Отключает <b>критические удары</b> по владельцу: вражеские криты наносят обычный урон.",
+    "en": "<h1>Passive: Reinforced Plate</h1>Grants a %block_chance%%% chance to block <font color='#e03e2e'>%block_damage_melee%</font> physical attack damage on melee heroes <font color='#7d7d7d'>(%block_damage_ranged% on ranged)</font>.<br><br>Disables <b>critical strikes</b> against the wearer: enemy crits deal normal damage."
+  },
+  "DOTA_Tooltip_ability_item_evo_armor_plate_Note0": {
+    "ru": "Не работает против отражённого урона. Несколько источников блока урона не складываются.",
+    "en": "Does not block reflected damage. Multiple sources of damage block do not stack."
+  },
+  "DOTA_Tooltip_ability_item_evo_armor_plate_bonus_health": {
+    "ru": "+$health",
+    "en": "+$health"
+  },
+  "DOTA_Tooltip_ability_item_evo_armor_plate_bonus_health_regen": {
+    "ru": "+$hp_regen",
+    "en": "+$hp_regen"
+  },
+  "DOTA_Tooltip_ability_item_evo_armor_plate_bonus_armor": {
+    "ru": "+$armor",
+    "en": "+$armor"
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_advanced_armor_plate": {
+    "ru": "Рецепт: Advanced Armor Plate",
+    "en": "Recipe: Advanced Armor Plate"
+  },
+  "DOTA_Tooltip_ability_item_evo_advanced_armor_plate": {
+    "ru": "Advanced Armor Plate",
+    "en": "Advanced Armor Plate"
+  },
+  "DOTA_Tooltip_ability_item_evo_advanced_armor_plate_Description": {
+    "ru": "<h1>Пассивно: Titan Plate</h1>Даёт %block_chance%%% шанс заблокировать <font color='#e03e2e'>%block_damage_melee%</font> <font color='#e03e2e'>физического урона</font> от атак в ближнем бою <font color='#7d7d7d'>(%block_damage_ranged% в дальнем)</font>.<br><br>Отключает <b>критические удары</b> по владельцу: вражеские криты наносят обычный урон.",
+    "en": "<h1>Passive: Titan Plate</h1>Grants a %block_chance%%% chance to block <font color='#e03e2e'>%block_damage_melee%</font> physical attack damage on melee heroes <font color='#7d7d7d'>(%block_damage_ranged% on ranged)</font>.<br><br>Disables <b>critical strikes</b> against the wearer: enemy crits deal normal damage."
+  },
+  "DOTA_Tooltip_ability_item_evo_advanced_armor_plate_Note0": {
+    "ru": "Не работает против отражённого урона. Несколько источников блока урона не складываются.",
+    "en": "Does not block reflected damage. Multiple sources of damage block do not stack."
+  },
+  "DOTA_Tooltip_ability_item_evo_advanced_armor_plate_bonus_health": {
+    "ru": "+$health",
+    "en": "+$health"
+  },
+  "DOTA_Tooltip_ability_item_evo_advanced_armor_plate_bonus_health_regen": {
+    "ru": "+$hp_regen",
+    "en": "+$hp_regen"
+  },
+  "DOTA_Tooltip_ability_item_evo_advanced_armor_plate_bonus_armor": {
+    "ru": "+$armor",
+    "en": "+$armor"
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_blood_scythe": {
+    "ru": "Рецепт: Blood Scythe",
+    "en": "Recipe: Blood Scythe"
+  },
+  "DOTA_Tooltip_ability_item_evo_blood_scythe": {
+    "ru": "Blood Scythe",
+    "en": "Blood Scythe"
+  },
+  "DOTA_Tooltip_ability_item_evo_blood_scythe_Description": {
+    "ru": "<h1>Пассивно: Critical Strike</h1>Каждая атака с шансом %crit_chance%%% нанесёт <font color='#e03e2e'>%crit_damage%%%</font> критического урона.<br><br><h1>Пассивно: Lifesteal</h1>Восстанавливает здоровье в размере <font color='#9acd32'>%lifesteal_pct%%%</font> от урона атак <font color='#7d7d7d'>(%lifesteal_creeps_pct%%% эффективности против крипов)</font>.",
+    "en": "<h1>Passive: Critical Strike</h1>Each attack has a %crit_chance%%% chance to deal <font color='#e03e2e'>%crit_damage%%%</font> critical damage.<br><br><h1>Passive: Lifesteal</h1>Restores health equal to <font color='#9acd32'>%lifesteal_pct%%%</font> of attack damage dealt <font color='#7d7d7d'>(%lifesteal_creeps_pct%%% effectiveness against creeps)</font>."
+  },
+  "DOTA_Tooltip_ability_item_evo_blood_scythe_Note0": {
+    "ru": "<font color='#9acd32'>Вампиризм</font> и криты не срабатывают по постройкам.",
+    "en": "<font color='#9acd32'>Lifesteal</font> and critical strikes do not trigger on buildings."
+  },
+  "DOTA_Tooltip_ability_item_evo_blood_scythe_bonus_damage": {
+    "ru": "+$damage",
+    "en": "+$damage"
+  },
+  "DOTA_Tooltip_ability_item_evo_blood_scythe_lifesteal_pct": {
+    "ru": "%+$lifesteal",
+    "en": "%+$lifesteal"
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_bloodsucker": {
+    "ru": "Рецепт: Bloodsucker",
+    "en": "Recipe: Bloodsucker"
+  },
+  "DOTA_Tooltip_ability_item_evo_bloodsucker": {
+    "ru": "Bloodsucker",
+    "en": "Bloodsucker"
+  },
+  "DOTA_Tooltip_ability_item_evo_bloodsucker_Description": {
+    "ru": "<h1>Пассивно: Critical Strike</h1>Каждая атака с шансом %crit_chance%%% нанесёт <font color='#e03e2e'>%crit_damage%%%</font> критического урона.<br><br><h1>Пассивно: Lifesteal</h1>Восстанавливает здоровье в размере <font color='#9acd32'>%lifesteal_pct%%%</font> от урона атак <font color='#7d7d7d'>(%lifesteal_creeps_pct%%% эффективности против крипов)</font>.",
+    "en": "<h1>Passive: Critical Strike</h1>Each attack has a %crit_chance%%% chance to deal <font color='#e03e2e'>%crit_damage%%%</font> critical damage.<br><br><h1>Passive: Lifesteal</h1>Restores health equal to <font color='#9acd32'>%lifesteal_pct%%%</font> of attack damage dealt <font color='#7d7d7d'>(%lifesteal_creeps_pct%%% effectiveness against creeps)</font>."
+  },
+  "DOTA_Tooltip_ability_item_evo_bloodsucker_Note0": {
+    "ru": "<font color='#9acd32'>Вампиризм</font> и криты не срабатывают по постройкам.",
+    "en": "<font color='#9acd32'>Lifesteal</font> and critical strikes do not trigger on buildings."
+  },
+  "DOTA_Tooltip_ability_item_evo_bloodsucker_bonus_damage": {
+    "ru": "+$damage",
+    "en": "+$damage"
+  },
+  "DOTA_Tooltip_ability_item_evo_bloodsucker_lifesteal_pct": {
+    "ru": "%+$lifesteal",
+    "en": "%+$lifesteal"
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_armorbreaker": {
+    "ru": "Рецепт: Armorbreaker",
+    "en": "Recipe: Armorbreaker"
+  },
+  "DOTA_Tooltip_ability_item_evo_armorbreaker": {
+    "ru": "Armorbreaker",
+    "en": "Armorbreaker"
+  },
+  "DOTA_Tooltip_ability_item_evo_armorbreaker_Description": {
+    "ru": "<h1>Пассивно: Rend</h1>Атаки снижают броню цели на <font color='#e03e2e'>%rend_armor%</font> на %rend_duration% сек.",
+    "en": "<h1>Passive: Rend</h1>Attacks reduce the target's armor by <font color='#e03e2e'>%rend_armor%</font> for %rend_duration% seconds."
+  },
+  "DOTA_Tooltip_ability_item_evo_armorbreaker_Note0": {
+    "ru": "Не складывается с Blight Stone и Desolator — действует сильнейший эффект. Не действует на постройки.",
+    "en": "Does not stack with Blight Stone or Desolator — the strongest effect applies. Does not affect buildings."
+  },
+  "DOTA_Tooltip_ability_item_evo_armorbreaker_bonus_agility": {
+    "ru": "+$agi",
+    "en": "+$agi"
+  },
+  "DOTA_Tooltip_ability_item_evo_armorbreaker_bonus_damage": {
+    "ru": "+$damage",
+    "en": "+$damage"
+  },
+  "DOTA_Tooltip_ability_item_evo_armorbreaker_bonus_attack_speed": {
+    "ru": "+$attack",
+    "en": "+$attack"
+  },
+  "DOTA_Tooltip_ability_item_evo_armorbreaker_bonus_movement_speed_pct": {
+    "ru": "%+$move_speed",
+    "en": "%+$move_speed"
+  },
+  "DOTA_Tooltip_modifier_evo_armorbreaker_rend": {
+    "ru": "Rend",
+    "en": "Rend"
+  },
+  "DOTA_Tooltip_modifier_evo_armorbreaker_rend_Description": {
+    "ru": "Броня снижена на %dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%.",
+    "en": "Armor reduced by %dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_battle_wrath": {
+    "ru": "Рецепт: Battle Wrath",
+    "en": "Recipe: Battle Wrath"
+  },
+  "DOTA_Tooltip_ability_item_evo_battle_wrath": {
+    "ru": "Battle Wrath",
+    "en": "Battle Wrath"
+  },
+  "DOTA_Tooltip_ability_item_evo_battle_wrath_Description": {
+    "ru": "<h1>Пассивно: Cleave</h1>Атаки в ближнем бою прорубают врагов в конусе, нанося <font color='#e03e2e'>%cleave_damage_percent%%%</font> урона.<br><br>Дальность прорубания: %cleave_distance%<br><br><h1>Пассивно: Quell</h1>Увеличивает урон атак <font color='#9acd32'>по крипам</font> на <font color='#e03e2e'>%quelling_bonus%</font> в ближнем бою <font color='#7d7d7d'>(%quelling_bonus_ranged% в дальнем)</font>.",
+    "en": "<h1>Passive: Cleave</h1>Melee attacks cleave enemies in a cone for <font color='#e03e2e'>%cleave_damage_percent%%%</font> damage.<br><br>Cleave distance: %cleave_distance%<br><br><h1>Passive: Quell</h1>Increases attack damage against creeps by <font color='#e03e2e'>%quelling_bonus%</font> for melee <font color='#7d7d7d'>(%quelling_bonus_ranged% for ranged)</font>."
+  },
+  "DOTA_Tooltip_ability_item_evo_battle_wrath_Note0": {
+    "ru": "Иллюзии не получают бонус к урону <font color='#9acd32'>по крипам</font> и не наносят урон прорубанием.",
+    "en": "Illusions do not gain bonus creep damage and do not cleave."
+  },
+  "DOTA_Tooltip_ability_item_evo_battle_wrath_bonus_damage": {
+    "ru": "+$damage",
+    "en": "+$damage"
+  },
+  "DOTA_Tooltip_ability_item_evo_battle_wrath_bonus_all_stats": {
+    "ru": "+$all",
+    "en": "+$all"
+  },
+  "DOTA_Tooltip_ability_item_evo_battle_wrath_bonus_health_regen": {
+    "ru": "+$hp_regen",
+    "en": "+$hp_regen"
+  },
+  "DOTA_Tooltip_ability_item_evo_battle_wrath_bonus_mana_regen": {
+    "ru": "+$mana_regen",
+    "en": "+$mana_regen"
+  }
+}

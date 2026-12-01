@@ -1,0 +1,206 @@
+{
+  "DOTA_Tooltip_ability_item_recipe_evo_brawlers_gauntlets": {
+    "ru": "Рецепт: Brawler's Gauntlets",
+    "en": "Recipe: Brawler's Gauntlets"
+  },
+  "DOTA_Tooltip_ability_item_evo_brawlers_gauntlets": {
+    "ru": "Brawler's Gauntlets",
+    "en": "Brawler's Gauntlets"
+  },
+  "DOTA_Tooltip_ability_item_evo_brawlers_gauntlets_Description": {
+    "ru": "<h1>Пассивная: Relentless Grind</h1> За каждые <b>%creeps_per_charge%</b> добитых крипов предмет получает <b>1</b> заряд <font color='#7d7d7d'>(макс. %max_charges% зарядов)</font>.<br><br>Каждый заряд навсегда даёт <b>+%damage_per_charge%</b> к урону от атак. Заряды сохраняются при смерти.",
+    "en": "<h1>Passive: Relentless Grind</h1> Every <b>%creeps_per_charge%</b> creep kills grant <b>1</b> charge <font color='#7d7d7d'>(max %max_charges% charges)</font>.<br><br>Each charge permanently grants <b>+%damage_per_charge%</b> bonus attack damage. Charges persist through death."
+  },
+  "DOTA_Tooltip_ability_item_evo_brawlers_gauntlets_Note0": {
+    "ru": "Не срабатывает от иллюзий и при добивании героев.",
+    "en": "Does not trigger from illusions or hero kills."
+  },
+  "DOTA_Tooltip_ability_item_evo_brawlers_gauntlets_bonus_damage": {
+    "ru": "+$damage",
+    "en": "+$damage"
+  },
+  "DOTA_Tooltip_ability_item_evo_brawlers_gauntlets_bonus_armor": {
+    "ru": "+$armor",
+    "en": "+$armor"
+  },
+  "DOTA_Tooltip_ability_item_evo_brawlers_gauntlets_bonus_hp_regen": {
+    "ru": "+$hp_regen",
+    "en": "+$hp_regen"
+  },
+  "DOTA_Tooltip_modifier_evo_brawlers_gauntlets": {
+    "ru": "Relentless Grind",
+    "en": "Relentless Grind"
+  },
+  "DOTA_Tooltip_modifier_evo_brawlers_gauntlets_Description": {
+    "ru": "Даёт +%dMODIFIER_PROPERTY_TOOLTIP% дополнительного урона от накопленных зарядов.",
+    "en": "Grants +%dMODIFIER_PROPERTY_TOOLTIP% bonus attack damage from accumulated charges."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_fireblend": {
+    "ru": "Рецепт: Fireblend",
+    "en": "Recipe: Fireblend"
+  },
+  "DOTA_Tooltip_ability_item_evo_fireblend": {
+    "ru": "Fireblend",
+    "en": "Fireblend"
+  },
+  "DOTA_Tooltip_ability_item_evo_fireblend_Description": {
+    "ru": "<h1>Пассивная: Cauterize</h1> Атаки опаляют цель на %debuff_duration% сек., снижая её входящее <font color='#9acd32'>лечение</font>, регенерацию здоровья и <font color='#9acd32'>вампиризм</font> на <b>-%heal_reduction%%%</b> и нанося <b>%dps%</b> <font color='#87ceeb'>магического урона</font> в секунду.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Обычное</span>",
+    "en": "<h1>Passive: Cauterize</h1> Attacks sear the target for %debuff_duration% seconds, reducing incoming <font color='#9acd32'>healing</font>, health regeneration, and <font color='#9acd32'>lifesteal</font> by <b>-%heal_reduction%%%</b> and dealing <b>%dps%</b> <font color='#87ceeb'>magical damage</font> per second.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_item_evo_fireblend_Note0": {
+    "ru": "Эффект не складывается, а обновляется при атаке. Не срабатывает от иллюзий.",
+    "en": "Does not stack; refreshes duration on attack. Does not trigger from illusions."
+  },
+  "DOTA_Tooltip_ability_item_evo_fireblend_bonus_damage": {
+    "ru": "+$damage",
+    "en": "+$damage"
+  },
+  "DOTA_Tooltip_ability_item_evo_fireblend_bonus_health": {
+    "ru": "+$health",
+    "en": "+$health"
+  },
+  "DOTA_Tooltip_modifier_evo_fireblend_cauterize": {
+    "ru": "Cauterize",
+    "en": "Cauterize"
+  },
+  "DOTA_Tooltip_modifier_evo_fireblend_cauterize_Description": {
+    "ru": "Снижает входящее <font color='#9acd32'>лечение</font>, регенерацию и <font color='#9acd32'>вампиризм</font> на %dMODIFIER_PROPERTY_HP_REGEN_AMPLIFY_PERCENTAGE%%% и наносит %dMODIFIER_PROPERTY_TOOLTIP% <font color='#87ceeb'>магического урона</font> в секунду.",
+    "en": "Incoming <font color='#9acd32'>healing</font>, regeneration, and <font color='#9acd32'>lifesteal</font> reduced by %dMODIFIER_PROPERTY_HP_REGEN_AMPLIFY_PERCENTAGE%%% while taking %dMODIFIER_PROPERTY_TOOLTIP% <font color='#87ceeb'>magical damage</font> per second."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_greater_treads": {
+    "ru": "Рецепт: Greater Treads",
+    "en": "Recipe: Greater Treads"
+  },
+  "DOTA_Tooltip_ability_item_evo_greater_treads": {
+    "ru": "Greater Treads",
+    "en": "Greater Treads"
+  },
+  "DOTA_Tooltip_ability_item_evo_greater_treads_Description": {
+    "ru": "<h1>Активная: Switch Attribute</h1> Переключает выбранный атрибут <font color='#7d7d7d'>(Сила / Ловкость / Интеллект)</font>, давая <b>+%bonus_selected_stat%</b> к активному атрибуту.",
+    "en": "<h1>Active: Switch Attribute</h1> Cycles the selected attribute <font color='#7d7d7d'>(Strength / Agility / Intelligence)</font>, granting <b>+%bonus_selected_stat%</b> to the active attribute."
+  },
+  "DOTA_Tooltip_ability_item_evo_greater_treads_Note0": {
+    "ru": "Бонус к скорости передвижения не складывается с другими сапогами <font color='#7d7d7d'>(+%bonus_ms_ranged% для дальнего боя)</font>.",
+    "en": "Flat movement speed bonus does not stack with other boots <font color='#7d7d7d'>(+%bonus_ms_ranged% for ranged heroes)</font>."
+  },
+  "DOTA_Tooltip_ability_item_evo_greater_treads_bonus_ms_melee": {
+    "ru": "+$move_speed",
+    "en": "+$move_speed"
+  },
+  "DOTA_Tooltip_ability_item_evo_greater_treads_bonus_attack_speed": {
+    "ru": "+$attack",
+    "en": "+$attack"
+  },
+  "DOTA_Tooltip_ability_item_evo_greater_treads_bonus_all_stats": {
+    "ru": "+$all",
+    "en": "+$all"
+  },
+  "DOTA_Tooltip_ability_item_evo_greater_treads_bonus_selected_stat": {
+    "ru": "+К ВЫБРАННОМУ АТРИБУТУ:",
+    "en": "+SELECTED ATTRIBUTE:"
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_cute_broonch": {
+    "ru": "Рецепт: Cute Broonch",
+    "en": "Recipe: Cute Broonch"
+  },
+  "DOTA_Tooltip_ability_item_evo_cute_broonch": {
+    "ru": "Cute Broonch",
+    "en": "Cute Broonch"
+  },
+  "DOTA_Tooltip_ability_item_evo_cute_broonch_Description": {
+    "ru": "<h1>Активная: Arcane Flare</h1> Испускает волну энергии в радиусе <b>%radius%</b> <font color='#7d7d7d'>(можно применять во время прерываемых способностей)</font>, нанося врагам <b>%active_damage%</b> <font color='#87ceeb'>магического урона</font> и увеличивая получаемый ими урон от заклинаний на <b>+%spell_amp_debuff%%%</b> на %debuff_duration% сек.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Обычное</span>",
+    "en": "<h1>Active: Arcane Flare</h1> Emits an arcane wave in a <b>%radius%</b> radius <font color='#7d7d7d'>(usable during channeled abilities)</font>, dealing <b>%active_damage%</b> <font color='#87ceeb'>magical damage</font> to enemies and increasing their incoming spell damage by <b>+%spell_amp_debuff%%%</b> for %debuff_duration% seconds.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_item_evo_cute_broonch_Note0": {
+    "ru": "Увеличение урона от заклинаний не складывается с Veil of Discord, Bloodstone и Astral Nova.",
+    "en": "Incoming spell damage amplification does not stack with Veil of Discord, Bloodstone, or Astral Nova."
+  },
+  "DOTA_Tooltip_ability_item_evo_cute_broonch_bonus_intellect": {
+    "ru": "+$int",
+    "en": "+$int"
+  },
+  "DOTA_Tooltip_ability_item_evo_cute_broonch_bonus_health": {
+    "ru": "+$health",
+    "en": "+$health"
+  },
+  "DOTA_Tooltip_ability_item_evo_cute_broonch_spell_lifesteal": {
+    "ru": "%+К ВАМПИРИЗМУ ОТ ЗАКЛИНАНИЙ:",
+    "en": "%+SPELL LIFESTEAL:"
+  },
+  "DOTA_Tooltip_modifier_evo_cute_broonch_debuff": {
+    "ru": "Arcane Flare",
+    "en": "Arcane Flare"
+  },
+  "DOTA_Tooltip_modifier_evo_cute_broonch_debuff_Description": {
+    "ru": "Получаемый урон от заклинаний увеличен на +%dMODIFIER_PROPERTY_TOOLTIP%%%.",
+    "en": "Incoming spell damage increased by +%dMODIFIER_PROPERTY_TOOLTIP%%%."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_helm_of_the_martyr": {
+    "ru": "Рецепт: Helm of the Martyr",
+    "en": "Recipe: Helm of the Martyr"
+  },
+  "DOTA_Tooltip_ability_item_evo_helm_of_the_martyr": {
+    "ru": "Helm of the Martyr",
+    "en": "Helm of the Martyr"
+  },
+  "DOTA_Tooltip_ability_item_evo_helm_of_the_martyr_Description": {
+    "ru": "<h1>Активная: Sacrifice</h1> Тратит <b>%hp_cost_pct%%%</b> от текущего здоровья владельца <font color='#7d7d7d'>(макс. %max_hp_cost%; не может убить)</font>, применяет <b>базовое развеивание</b> на владельца и наносит врагам в радиусе <b>%radius%</b> <font color='#87ceeb'>магический урон</font>, равный потраченному здоровью.",
+    "en": "<h1>Active: Sacrifice</h1> Spends <b>%hp_cost_pct%%%</b> of current health <font color='#7d7d7d'>(max %max_hp_cost%; non-lethal)</font>, applies a <b>Basic Dispel</b> to the wearer, and deals <font color='#87ceeb'>magical damage</font> equal to the health spent to enemies within <b>%radius%</b> radius."
+  },
+  "DOTA_Tooltip_ability_item_evo_helm_of_the_martyr_bonus_health": {
+    "ru": "+$health",
+    "en": "+$health"
+  },
+  "DOTA_Tooltip_ability_item_evo_helm_of_the_martyr_bonus_strength": {
+    "ru": "+$str",
+    "en": "+$str"
+  },
+  "DOTA_Tooltip_ability_item_evo_helm_of_the_martyr_bonus_armor": {
+    "ru": "+$armor",
+    "en": "+$armor"
+  },
+  "DOTA_Tooltip_ability_item_evo_helm_of_the_martyr_bonus_hp_regen": {
+    "ru": "+$hp_regen",
+    "en": "+$hp_regen"
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_sleipnir_boots": {
+    "ru": "Рецепт: Sleipnir Boots",
+    "en": "Recipe: Sleipnir Boots"
+  },
+  "DOTA_Tooltip_ability_item_evo_sleipnir_boots": {
+    "ru": "Sleipnir Boots",
+    "en": "Sleipnir Boots"
+  },
+  "DOTA_Tooltip_ability_item_evo_sleipnir_boots_Description": {
+    "ru": "<h1>Активная: Arcane Stride</h1> Восстанавливает владельцу <b>%restore_mana%</b> <font color='#87ceeb'>маны</font>, снимает <font color='#7998b5'>замедления</font> базовым развеиванием и даёт <b>+%active_ms_pct%%%</b> к скорости передвижения и <b>прохождение сквозь юнитов</b> на %active_duration% сек.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Обычное</span>",
+    "en": "<h1>Active: Arcane Stride</h1> Restores <b>%restore_mana%</b> <font color='#87ceeb'>mana</font> to the wearer, removes <font color='#7998b5'>slows</font> with a <b>Basic Dispel</b>, and grants <b>+%active_ms_pct%%%</b> movement speed and <b>phased movement</b> for %active_duration% seconds.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_item_evo_sleipnir_boots_Note0": {
+    "ru": "Скорость передвижения не складывается с другими сапогами. Дальность применения заклинаний не складывается с Aether Lens и Durandal.",
+    "en": "Movement speed bonus does not stack with other boots. Cast range bonus does not stack with Aether Lens or Durandal."
+  },
+  "DOTA_Tooltip_ability_item_evo_sleipnir_boots_bonus_movement_speed": {
+    "ru": "+$move_speed",
+    "en": "+$move_speed"
+  },
+  "DOTA_Tooltip_ability_item_evo_sleipnir_boots_bonus_mana": {
+    "ru": "+$mana",
+    "en": "+$mana"
+  },
+  "DOTA_Tooltip_ability_item_evo_sleipnir_boots_bonus_mana_regen": {
+    "ru": "+$mana_regen",
+    "en": "+$mana_regen"
+  },
+  "DOTA_Tooltip_ability_item_evo_sleipnir_boots_cast_range_bonus": {
+    "ru": "+К ДАЛЬНОСТИ ПРИМЕНЕНИЯ:",
+    "en": "+CAST RANGE:"
+  },
+  "DOTA_Tooltip_modifier_evo_sleipnir_boots_active": {
+    "ru": "Arcane Stride",
+    "en": "Arcane Stride"
+  },
+  "DOTA_Tooltip_modifier_evo_sleipnir_boots_active_Description": {
+    "ru": "Скорость передвижения увеличена на +%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%, даёт <b>прохождение сквозь юнитов</b>.",
+    "en": "Movement speed increased by +%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%% with <b>phased movement</b>."
+  }
+}

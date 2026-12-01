@@ -5,11 +5,16 @@ import { getInitialStartBody } from "./data/start_body_override";
 import { EVO_CONSTANTS, EVO_PLAYABLE_TEAMS } from "./data/game_constants";
 import { DevCheats } from "./dev/DevCheats";
 import { linkMutationModifiers } from "./modifiers/modifier_evo_mutation_runtime";
+import { linkDetectionSlotModifiers } from "./modifiers/modifier_evo_detection_slot";
 import { BossManager } from "./systems/BossManager";
+import { filterBossShardOrder } from "./systems/boss/boss_progression";
 import { DamageFilterManager } from "./systems/DamageFilterManager";
+import { DetectionSlotManager } from "./systems/DetectionSlotManager";
 import { DuelManager } from "./systems/DuelManager";
 import { EvolutionManager } from "./systems/EvolutionManager";
 import { FountainManager } from "./systems/FountainManager";
+import { GemFortificationManager } from "./systems/GemFortificationManager";
+import { ItemSystemManager } from "./systems/ItemSystemManager";
 import { MatchScoreManager } from "./systems/MatchScoreManager";
 import { NeutralCampsManager } from "./systems/NeutralCampsManager";
 import { OrderFilterManager } from "./systems/OrderFilterManager";
@@ -38,17 +43,23 @@ export class EvoGameMode {
     public readonly fountainManager: FountainManager;
     public readonly sharedTeamIntel: SharedTeamIntel;
     public readonly talentTreeManager: TalentTreeManager;
+    public readonly detectionSlotManager: DetectionSlotManager;
+    public readonly itemSystemManager: ItemSystemManager;
+    public readonly gemFortificationManager: GemFortificationManager;
     public readonly devCheats: DevCheats;
 
     constructor() {
         this.eventBus = new EventBus();
         this.lazyPrecacheManager = new LazyPrecacheManager();
         this.levelingManager = new LevelingManager(this.eventBus);
+        this.talentTreeManager = new TalentTreeManager(this.eventBus);
         this.spellShopManager = new SpellShopManager(this.eventBus);
         this.evolutionManager = new EvolutionManager(
             this.eventBus,
             this.spellShopManager,
-            this.lazyPrecacheManager
+            this.lazyPrecacheManager,
+            this.levelingManager,
+            this.talentTreeManager
         );
         this.damageFilterManager = new DamageFilterManager();
         this.orderFilterManager = new OrderFilterManager();
@@ -63,7 +74,13 @@ export class EvoGameMode {
             this.duelManager.isActiveDuelist(unit)
         );
         this.sharedTeamIntel = new SharedTeamIntel(this.evolutionManager);
-        this.talentTreeManager = new TalentTreeManager(this.eventBus);
+        this.detectionSlotManager = new DetectionSlotManager(this.eventBus);
+        this.itemSystemManager = new ItemSystemManager(
+            this.eventBus,
+            this.damageFilterManager,
+            this.orderFilterManager
+        );
+        this.gemFortificationManager = new GemFortificationManager(this.eventBus);
         this.devCheats = new DevCheats(this.eventBus, this.levelingManager);
 
         this.configureGameRules();
@@ -99,9 +116,9 @@ export class EvoGameMode {
         GameRules.SetStartingGold(EVO_CONSTANTS.STARTING_GOLD);
         GameRules.SetUseUniversalShopMode(false);
         gameMode.SetFreeCourierModeEnabled(false);
-        gameMode.SetNeutralStashEnabled(false);
+        gameMode.SetNeutralStashEnabled(true);
         gameMode.SetNeutralItemHideUndiscoveredEnabled(true);
-        gameMode.SetAllowNeutralItemDrops(false);
+        gameMode.SetAllowNeutralItemDrops(true);
         gameMode.SetUseDefaultDOTARuneSpawnLogic(false);
         gameMode.SetRuneEnabled(RuneType.DOUBLEDAMAGE, true);
         gameMode.SetRuneEnabled(RuneType.HASTE, true);
@@ -136,6 +153,7 @@ export class EvoGameMode {
             LuaModifierMotionType.NONE
         );
         linkMutationModifiers();
+        linkDetectionSlotModifiers();
         LinkLuaModifier(
             "modifier_evo_boss_courage",
             "modifiers/modifier_evo_boss_courage",
@@ -168,6 +186,7 @@ export class EvoGameMode {
         this.evolutionManager.init();
         this.damageFilterManager.init();
         this.orderFilterManager.init();
+        this.orderFilterManager.registerGuard((event) => filterBossShardOrder(event));
         this.passiveGoldManager.init();
         this.phaseManager.init();
         this.damageFilterManager.registerGuard((event) => this.phaseManager.filterDamage(event));
@@ -179,6 +198,9 @@ export class EvoGameMode {
         this.fountainManager.init();
         this.sharedTeamIntel.init();
         this.talentTreeManager.init();
+        this.detectionSlotManager.init();
+        this.itemSystemManager.init();
+        this.gemFortificationManager.init();
         this.devCheats.init();
     }
 }

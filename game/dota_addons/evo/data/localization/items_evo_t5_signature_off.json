@@ -1,0 +1,270 @@
+{
+  "DOTA_Tooltip_ability_item_recipe_evo_boomerang_of_luck": {
+    "ru": "Рецепт: Boomerang of Luck",
+    "en": "Recipe: Boomerang of Luck"
+  },
+  "DOTA_Tooltip_ability_item_evo_boomerang_of_luck": {
+    "ru": "Boomerang of Luck",
+    "en": "Boomerang of Luck"
+  },
+  "DOTA_Tooltip_ability_item_evo_boomerang_of_luck_Description": {
+    "ru": "<h1>Пассивно: Lucky Ricochet</h1> Действует только в дальнем бою: увеличивает действенность предметов на <b>+%item_potency_pct%%%</b> <font color='#7d7d7d'>(усиливает урон, щиты, лечение и статовые эффекты предметов)</font>.<br><br>Атака по вражескому герою отталкивает его на <b>%knockback_distance%</b> ед. <font color='#7d7d7d'>(не сбивает применение способностей)</font> и ускоряет владельца на <b>+%ms_buff_pct%%%</b> на %ms_buff_duration% сек. <font color='#7d7d7d'>(перезарядка на цель: %knockback_icd% сек.)</font>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Обычное</span>",
+    "en": "<h1>Passive: Lucky Ricochet</h1> Ranged only: increases Item Potency by <b>+%item_potency_pct%%%</b> <font color='#7d7d7d'>(amplifies item damage, shields, healing, and stat effects)</font>.<br><br>Attacks against enemy heroes knock them back <b>%knockback_distance%</b> units <font color='#7d7d7d'>(without interrupting casts)</font> and grant the wearer <b>+%ms_buff_pct%%%</b> movement speed for %ms_buff_duration% seconds <font color='#7d7d7d'>(%knockback_icd%s per-target cooldown)</font>.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_item_evo_boomerang_of_luck_Note0": {
+    "ru": "Не срабатывает от иллюзий и не продлевает длительность <font color='#7998b5'>оглушений</font> или привязки.",
+    "en": "Does not trigger from illusions and does not extend <font color='#7998b5'>stun</font> or leash durations."
+  },
+  "DOTA_Tooltip_ability_item_evo_boomerang_of_luck_bonus_agility": {
+    "ru": "+$agi",
+    "en": "+$agi"
+  },
+  "DOTA_Tooltip_ability_item_evo_boomerang_of_luck_bonus_damage": {
+    "ru": "+$damage",
+    "en": "+$damage"
+  },
+  "DOTA_Tooltip_ability_item_evo_boomerang_of_luck_bonus_attack_speed": {
+    "ru": "+$attack",
+    "en": "+$attack"
+  },
+  "DOTA_Tooltip_ability_item_evo_boomerang_of_luck_bonus_move_speed_pct": {
+    "ru": "%+$move_speed",
+    "en": "%+$move_speed"
+  },
+  "DOTA_Tooltip_ability_item_evo_boomerang_of_luck_item_potency_pct": {
+    "ru": "%+К ДЕЙСТВЕННОСТИ ПРЕДМЕТОВ (ДАЛЬНИЙ БОЙ):",
+    "en": "%+ITEM POTENCY (RANGED):"
+  },
+  "DOTA_Tooltip_modifier_evo_boomerang_of_luck_speed": {
+    "ru": "Lucky Ricochet",
+    "en": "Lucky Ricochet"
+  },
+  "DOTA_Tooltip_modifier_evo_boomerang_of_luck_speed_Description": {
+    "ru": "Скорость передвижения увеличена на <b>+%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</b>.",
+    "en": "Movement speed increased by <b>+%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</b>."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_hand_of_midas_2": {
+    "ru": "Рецепт: Hand of Midas 2",
+    "en": "Recipe: Hand of Midas 2"
+  },
+  "DOTA_Tooltip_ability_item_evo_hand_of_midas_2": {
+    "ru": "Hand of Midas 2",
+    "en": "Hand of Midas 2"
+  },
+  "DOTA_Tooltip_ability_item_evo_hand_of_midas_2_Description": {
+    "ru": "<h1>Активно: Transmute</h1> Мгновенно убивает выбранного не-древнего крипа за <font color='#d8ae53'>%bonus_gold% золота</font> и <b>%xp_multiplier%×</b> опыта <font color='#7d7d7d'>(с нейтральных крипов дополнительно выпадает Madstone Bundle)</font>.<br><br>Максимум зарядов: <b>%max_charges%</b> <font color='#7d7d7d'>(восстановление заряда: %charge_restore_time% сек.)</font>. При покупке получает <b>1</b> заряд и сохраняет оставшиеся заряды Hand of Midas.",
+    "en": "<h1>Active: Transmute</h1> Instantly kills a non-ancient creep for <font color='#d8ae53'>%bonus_gold% gold</font> and <b>%xp_multiplier%×</b> experience <font color='#7d7d7d'>(neutral creeps also drop a Madstone Bundle)</font>.<br><br>Max charges: <b>%max_charges%</b> <font color='#7d7d7d'>(%charge_restore_time%s charge restore)</font>. Starts with <b>1</b> charge plus remaining charges from Hand of Midas."
+  },
+  "DOTA_Tooltip_ability_item_evo_hand_of_midas_2_Note0": {
+    "ru": "Опыт от Transmute не умножается бонусами опыта от Almas' Grimoire и Codex of Evolution.",
+    "en": "Experience from Transmute is not multiplied by Almas' Grimoire or Codex of Evolution."
+  },
+  "DOTA_Tooltip_ability_item_evo_hand_of_midas_2_bonus_attack_speed": {
+    "ru": "+$attack",
+    "en": "+$attack"
+  },
+  "DOTA_Tooltip_modifier_evo_midas_recharge": {
+    "ru": "Восстановление Transmute",
+    "en": "Transmute Recharge"
+  },
+  "DOTA_Tooltip_modifier_evo_midas_recharge_Description": {
+    "ru": "До восстановления следующего заряда осталось <b>%dMODIFIER_PROPERTY_TOOLTIP%</b> сек.",
+    "en": "<b>%dMODIFIER_PROPERTY_TOOLTIP%</b> seconds until next charge is restored."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_durandal": {
+    "ru": "Рецепт: Durandal",
+    "en": "Recipe: Durandal"
+  },
+  "DOTA_Tooltip_ability_item_evo_durandal": {
+    "ru": "Durandal",
+    "en": "Durandal"
+  },
+  "DOTA_Tooltip_ability_item_evo_durandal_Description": {
+    "ru": "<h1>Активно: Energy Burst</h1> Выпускает разряд на <font color='#87ceeb'>%burst_damage% магического урона</font> по выбранному врагу <font color='#7d7d7d'>(мгновенно уничтожает иллюзии)</font> и сразу заряжает Spellweave с усилением бонусного урона на <b>+%burst_spellweave_bonus_pct%%%</b>.<br><br><h1>Пассивно: Arcane Siphon</h1> Восстанавливает <font color='#87ceeb'>ману</font> в размере <b>%arcane_siphon_pct%%%</b> от всего нанесённого <font color='#87ceeb'>магического урона</font> от способностей и предметов <font color='#7d7d7d'>(%arcane_siphon_creep_pct%%% по крипам)</font>.<br><br><h1>Пассивно: Spellweave</h1> Применение способности <font color='#7d7d7d'>(перезарядка %spellweave_cooldown% сек.)</font> заряжает клинок на %spellweave_duration% сек.: следующая атака получает <b>True Strike</b> и наносит <font color='#87ceeb'>%spellweave_base_damage% + %spellweave_int_pct%%%</font> от <font color='#87ceeb'>интеллекта</font> <font color='#87ceeb'>магического урона</font>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Обычное</span>",
+    "en": "<h1>Active: Energy Burst</h1> Blasts the target enemy for <font color='#87ceeb'>%burst_damage% magical damage</font> <font color='#7d7d7d'>(instantly destroys illusions)</font> and immediately charges Spellweave with <b>+%burst_spellweave_bonus_pct%%%</b> bonus damage.<br><br><h1>Passive: Arcane Siphon</h1> Restores <font color='#87ceeb'>mana</font> equal to <b>%arcane_siphon_pct%%%</b> of all <font color='#87ceeb'>magical damage</font> dealt by abilities and items <font color='#7d7d7d'>(%arcane_siphon_creep_pct%%% vs creeps)</font>.<br><br><h1>Passive: Spellweave</h1> Casting any ability <font color='#7d7d7d'>(%spellweave_cooldown%s cooldown)</font> charges the blade for %spellweave_duration% seconds: your next attack gains <b>True Strike</b> and deals <font color='#87ceeb'>%spellweave_base_damage% + %spellweave_int_pct%%%</font> <font color='#87ceeb'>Intelligence</font> as <font color='#87ceeb'>magical damage</font>.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_item_evo_durandal_Note0": {
+    "ru": "Не срабатывает от иллюзий. Бонус к дальности применения заклинаний не складывается с Aether Lens и Sleipnir Boots.",
+    "en": "Passives do not trigger from illusions. Cast range bonus does not stack with Aether Lens or Sleipnir Boots."
+  },
+  "DOTA_Tooltip_ability_item_evo_durandal_bonus_all_stats": {
+    "ru": "+$all",
+    "en": "+$all"
+  },
+  "DOTA_Tooltip_ability_item_evo_durandal_bonus_health": {
+    "ru": "+$health",
+    "en": "+$health"
+  },
+  "DOTA_Tooltip_ability_item_evo_durandal_bonus_mana": {
+    "ru": "+$mana",
+    "en": "+$mana"
+  },
+  "DOTA_Tooltip_ability_item_evo_durandal_bonus_hp_regen": {
+    "ru": "+$hp_regen",
+    "en": "+$hp_regen"
+  },
+  "DOTA_Tooltip_ability_item_evo_durandal_bonus_mana_regen": {
+    "ru": "+$mana_regen",
+    "en": "+$mana_regen"
+  },
+  "DOTA_Tooltip_ability_item_evo_durandal_cast_range_bonus": {
+    "ru": "+К ДАЛЬНОСТИ ПРИМЕНЕНИЯ ЗАКЛИНАНИЙ:",
+    "en": "+CAST RANGE:"
+  },
+  "DOTA_Tooltip_modifier_evo_durandal_spellweave": {
+    "ru": "Spellweave",
+    "en": "Spellweave"
+  },
+  "DOTA_Tooltip_modifier_evo_durandal_spellweave_Description": {
+    "ru": "Следующая атака обладает <b>True Strike</b> и наносит <b>%dMODIFIER_PROPERTY_TOOLTIP%</b> дополнительного <font color='#87ceeb'>магического урона</font>.",
+    "en": "Next attack has <b>True Strike</b> and deals <b>%dMODIFIER_PROPERTY_TOOLTIP%</b> bonus <font color='#87ceeb'>magical damage</font>."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_midas_blade": {
+    "ru": "Рецепт: Midas Blade",
+    "en": "Recipe: Midas Blade"
+  },
+  "DOTA_Tooltip_ability_item_evo_midas_blade": {
+    "ru": "Midas Blade",
+    "en": "Midas Blade"
+  },
+  "DOTA_Tooltip_ability_item_evo_midas_blade_Description": {
+    "ru": "<h1>Активно: Golden Transmute</h1> По не-древним крипам работает как Hand of Midas 2: убивает за <font color='#d8ae53'>%bonus_gold% золота</font> и <b>%xp_multiplier%×</b> опыта <font color='#7d7d7d'>(+ Madstone Bundle с нейтралов)</font>.<br><br>При применении на вражеского героя наносит <font color='#e03e2e'>%hero_base_damage% + %hero_current_hp_pct%%%</font> от текущего здоровья <font color='#e03e2e'>физического урона</font> и приносит <font color='#d8ae53'>+%hero_hit_gold% золота</font> при попадании <font color='#7d7d7d'>(+%hero_kill_gold% золота, если цель погибнет в течение %hero_debuff_duration% сек.)</font>.<br><br>Максимум зарядов: <b>%max_charges%</b> <font color='#7d7d7d'>(восстановление заряда: %charge_restore_time% сек.; сохраняет заряды Hand of Midas 2)</font>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Обычное</span>",
+    "en": "<h1>Active: Golden Transmute</h1> Against non-ancient creeps, acts like Hand of Midas 2: kills for <font color='#d8ae53'>%bonus_gold% gold</font> and <b>%xp_multiplier%×</b> experience <font color='#7d7d7d'>(+ Madstone Bundle from neutrals)</font>.<br><br>When cast on an enemy hero, deals <font color='#e03e2e'>%hero_base_damage% + %hero_current_hp_pct%%%</font> target current health as <font color='#e03e2e'>physical damage</font> and grants <font color='#d8ae53'>+%hero_hit_gold% gold</font> on hit <font color='#7d7d7d'>(+%hero_kill_gold% bonus gold if the target dies within %hero_debuff_duration%s)</font>.<br><br>Max charges: <b>%max_charges%</b> <font color='#7d7d7d'>(%charge_restore_time%s charge restore; preserves charges from Hand of Midas 2)</font>.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_item_evo_midas_blade_Note0": {
+    "ru": "Опыт от Golden Transmute не умножается бонусами опыта от Almas' Grimoire и Codex of Evolution.",
+    "en": "Experience from Golden Transmute is not multiplied by Almas' Grimoire or Codex of Evolution."
+  },
+  "DOTA_Tooltip_ability_item_evo_midas_blade_bonus_attack_speed": {
+    "ru": "+$attack",
+    "en": "+$attack"
+  },
+  "DOTA_Tooltip_ability_item_evo_midas_blade_bonus_damage": {
+    "ru": "+$damage",
+    "en": "+$damage"
+  },
+  "DOTA_Tooltip_modifier_evo_midas_blade_debuff": {
+    "ru": "Golden Mark",
+    "en": "Golden Mark"
+  },
+  "DOTA_Tooltip_modifier_evo_midas_blade_debuff_Description": {
+    "ru": "При смерти принесёт убийце дополнительно <font color='#d8ae53'>+%dMODIFIER_PROPERTY_TOOLTIP% золота</font>.",
+    "en": "Grants <font color='#d8ae53'>+%dMODIFIER_PROPERTY_TOOLTIP% bonus gold</font> to the caster on death."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_scarlet_edge": {
+    "ru": "Рецепт: Scarlet Edge",
+    "en": "Recipe: Scarlet Edge"
+  },
+  "DOTA_Tooltip_ability_item_evo_scarlet_edge": {
+    "ru": "Scarlet Edge",
+    "en": "Scarlet Edge"
+  },
+  "DOTA_Tooltip_ability_item_evo_scarlet_edge_Description": {
+    "ru": "<h1>Пассивно: Searing Rend</h1> Атаки опаляют цель на %debuff_duration% сек. <font color='#7d7d7d'>(обновляется при ударе; не срабатывает от иллюзий)</font>: снижают входящее <font color='#9acd32'>лечение</font>, регенерацию здоровья и <font color='#9acd32'>вампиризм</font> на <b>-%heal_reduction%%%</b>, <font color='#7998b5'>замедляют</font> передвижение на <b>-%slow_melee%%%</b> <font color='#7d7d7d'>(-%slow_ranged%%% для дальнего боя)</font> и наносят <font color='#87ceeb'>%dps% магического урона</font> в секунду.<br><br>Атаки по опалённой цели игнорируют <b>%armor_ignore_pct%%%</b> её текущей брони <font color='#7d7d7d'>(не опускает эффективную броню ниже 0)</font>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Обычное</span>",
+    "en": "<h1>Passive: Searing Rend</h1> Attacks sear the target for %debuff_duration% seconds <font color='#7d7d7d'>(refreshes on hit; does not trigger from illusions)</font>: reduces incoming <font color='#9acd32'>healing</font>, health regeneration, and <font color='#9acd32'>lifesteal</font> by <b>-%heal_reduction%%%</b>, <font color='#7998b5'>slows</font> movement speed by <b>-%slow_melee%%%</b> <font color='#7d7d7d'>(-%slow_ranged%%% for ranged)</font>, and deals <font color='#87ceeb'>%dps% magical damage</font> per second.<br><br>Attacks against seared targets ignore <b>%armor_ignore_pct%%%</b> of their current armor <font color='#7d7d7d'>(cannot reduce effective armor below 0)</font>.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_item_evo_scarlet_edge_Note0": {
+    "ru": "Эффект не складывается и не действует на постройки.",
+    "en": "Does not stack and does not affect buildings."
+  },
+  "DOTA_Tooltip_ability_item_evo_scarlet_edge_bonus_damage": {
+    "ru": "+$damage",
+    "en": "+$damage"
+  },
+  "DOTA_Tooltip_ability_item_evo_scarlet_edge_bonus_health": {
+    "ru": "+$health",
+    "en": "+$health"
+  },
+  "DOTA_Tooltip_ability_item_evo_scarlet_edge_bonus_agility": {
+    "ru": "+$agi",
+    "en": "+$agi"
+  },
+  "DOTA_Tooltip_modifier_evo_scarlet_edge_debuff": {
+    "ru": "Searing Rend",
+    "en": "Searing Rend"
+  },
+  "DOTA_Tooltip_modifier_evo_scarlet_edge_debuff_Description": {
+    "ru": "Скорость передвижения <font color='#7998b5'>снижена</font> на %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%, входящее <font color='#9acd32'>лечение</font>, регенерация и <font color='#9acd32'>вампиризм</font> снижены на %dMODIFIER_PROPERTY_HP_REGEN_AMPLIFY_PERCENTAGE%%%, броня ослаблена на 30%%, получает %dMODIFIER_PROPERTY_TOOLTIP% <font color='#87ceeb'>магического урона</font> в секунду.",
+    "en": "Movement speed <font color='#7998b5'>slowed</font> by %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%, incoming <font color='#9acd32'>healing</font>, regen, and <font color='#9acd32'>lifesteal</font> reduced by %dMODIFIER_PROPERTY_HP_REGEN_AMPLIFY_PERCENTAGE%%%, 30%% armor ignored, and taking %dMODIFIER_PROPERTY_TOOLTIP% <font color='#87ceeb'>magical damage</font> per second."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_thors_hammer": {
+    "ru": "Рецепт: Thor's Hammer",
+    "en": "Recipe: Thor's Hammer"
+  },
+  "DOTA_Tooltip_ability_item_evo_thors_hammer": {
+    "ru": "Thor's Hammer",
+    "en": "Thor's Hammer"
+  },
+  "DOTA_Tooltip_ability_item_evo_thors_hammer_Description": {
+    "ru": "<h1>Активно: Sundering Strike</h1> Метает молот в выбранного врага: наносит <font color='#e03e2e'>%active_base_damage% + %active_str_pct%%%</font> от <font color='#e03e2e'>силы</font> владельца <font color='#e03e2e'>физического урона</font>, мгновенно разрушает до <b>%active_barrier_destroy%</b> ед. <font color='#d8ae53'>барьеров и щитов</font> цели и накладывает <b>Break</b> <font color='#7d7d7d'>(отключение пассивных способностей)</font> на %break_duration% сек.<br><br><h1>Пассивно: Worldbreaker</h1> Атаки наносят дополнительный <font color='#e03e2e'>физический урон</font> в размере <b>%shatter_melee_pct%%%</b> <font color='#7d7d7d'>(%shatter_ranged_pct%%% в дальнем бою)</font> от текущего здоровья цели <font color='#7d7d7d'>(макс. %shatter_creep_cap% по крипам и боссам)</font> и <b>+%barrier_bonus_pct%%%</b> бонусного урона по любым <font color='#d8ae53'>барьерам и щитам</font>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Не развеивается</span>",
+    "en": "<h1>Active: Sundering Strike</h1> Hurls the hammer at an enemy target, dealing <font color='#e03e2e'>%active_base_damage% + %active_str_pct%%%</font> of the wearer's <font color='#e03e2e'>Strength</font> as <font color='#e03e2e'>physical damage</font>, instantly destroying up to <b>%active_barrier_destroy%</b> <font color='#d8ae53'>barriers and shields</font>, and applying <b>Break</b> for %break_duration% seconds.<br><br><h1>Passive: Worldbreaker</h1> Attacks deal bonus <font color='#e03e2e'>physical damage</font> equal to <b>%shatter_melee_pct%%%</b> <font color='#7d7d7d'>(%shatter_ranged_pct%%% for ranged)</font> of the target's current health <font color='#7d7d7d'>(capped at %shatter_creep_cap% against creeps and bosses)</font> and <b>+%barrier_bonus_pct%%%</b> bonus damage to all <font color='#d8ae53'>barriers and shields</font>.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Undispellable</span>"
+  },
+  "DOTA_Tooltip_ability_item_evo_thors_hammer_Note0": {
+    "ru": "Worldbreaker не срабатывает от иллюзий и не действует на постройки.",
+    "en": "Worldbreaker does not trigger from illusions or affect buildings."
+  },
+  "DOTA_Tooltip_ability_item_evo_thors_hammer_bonus_damage": {
+    "ru": "+$damage",
+    "en": "+$damage"
+  },
+  "DOTA_Tooltip_ability_item_evo_thors_hammer_bonus_strength": {
+    "ru": "+$str",
+    "en": "+$str"
+  },
+  "DOTA_Tooltip_modifier_evo_thors_hammer_break": {
+    "ru": "Sundering Strike",
+    "en": "Sundering Strike"
+  },
+  "DOTA_Tooltip_modifier_evo_thors_hammer_break_Description": {
+    "ru": "Пассивные способности отключены (<b>Break</b>).",
+    "en": "Passive abilities are disabled (<b>Break</b>)."
+  },
+  "DOTA_Tooltip_ability_item_recipe_evo_polar_spear": {
+    "ru": "Рецепт: Polar Spear",
+    "en": "Recipe: Polar Spear"
+  },
+  "DOTA_Tooltip_ability_item_evo_polar_spear": {
+    "ru": "Polar Spear",
+    "en": "Polar Spear"
+  },
+  "DOTA_Tooltip_ability_item_evo_polar_spear_Description": {
+    "ru": "<h1>Пассивно: Glacial Volley</h1> Действует только в дальнем бою: увеличивает действенность предметов на <b>+%item_potency_pct%%%</b> <font color='#7d7d7d'>(усиливает урон, щиты, лечение и статовые эффекты предметов)</font>.<br><br>Атаки дальнего боя с шансом <b>%volley_chance%%%</b> выпускают дополнительные копья в <b>%volley_count%</b> ближайших врагов <font color='#7d7d7d'>(+%volley_range_bonus% дальности, конус %volley_angle%°)</font>, наносящие <b>%volley_bonus_damage% + %volley_damage_pct%%%</b> урона атаки без модификаторов <font color='#7d7d7d'>(основная атака получает +%volley_bonus_damage% урона)</font>.<br><br>Попадание по вражескому герою отталкивает его на <b>%knockback_distance%</b> ед. <font color='#7d7d7d'>(не сбивает касты)</font> и даёт владельцу <b>+%ms_buff_pct%%%</b> к скорости передвижения на %ms_buff_duration% сек. <font color='#7d7d7d'>(перезарядка на цель: %knockback_icd% сек.)</font>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">Обычное</span>",
+    "en": "<h1>Passive: Glacial Volley</h1> Ranged only: increases Item Potency by <b>+%item_potency_pct%%%</b> <font color='#7d7d7d'>(amplifies item damage, shields, healing, and stat effects)</font>.<br><br>Ranged attacks have a <b>%volley_chance%%%</b> chance to launch extra spears at up to <b>%volley_count%</b> nearby enemies <font color='#7d7d7d'>(+%volley_range_bonus% range, %volley_angle%° cone)</font> dealing <b>%volley_bonus_damage% + %volley_damage_pct%%%</b> attack damage without modifiers <font color='#7d7d7d'>(main hit gains +%volley_bonus_damage% damage)</font>.<br><br>Hitting an enemy hero knocks them back <b>%knockback_distance%</b> units <font color='#7d7d7d'>(without interrupting casts)</font> and grants <b>+%ms_buff_pct%%%</b> movement speed for %ms_buff_duration% seconds <font color='#7d7d7d'>(%knockback_icd%s per-target cooldown)</font>.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>"
+  },
+  "DOTA_Tooltip_ability_item_evo_polar_spear_Note0": {
+    "ru": "Бонус к дальности атаки и Glacial Volley работают только в дальнем бою. Не срабатывает от иллюзий и не продлевает длительность <font color='#7998b5'>оглушений</font> или привязки.",
+    "en": "Attack range bonus and Glacial Volley apply to ranged heroes only. Does not trigger from illusions and does not extend <font color='#7998b5'>stun</font> or leash durations."
+  },
+  "DOTA_Tooltip_ability_item_evo_polar_spear_bonus_agility": {
+    "ru": "+$agi",
+    "en": "+$agi"
+  },
+  "DOTA_Tooltip_ability_item_evo_polar_spear_bonus_damage": {
+    "ru": "+$damage",
+    "en": "+$damage"
+  },
+  "DOTA_Tooltip_ability_item_evo_polar_spear_bonus_attack_speed": {
+    "ru": "+$attack",
+    "en": "+$attack"
+  },
+  "DOTA_Tooltip_ability_item_evo_polar_spear_bonus_move_speed_pct": {
+    "ru": "%+$move_speed",
+    "en": "%+$move_speed"
+  },
+  "DOTA_Tooltip_ability_item_evo_polar_spear_ranged_attack_range": {
+    "ru": "+К ДАЛЬНОСТИ АТАКИ (ДАЛЬНИЙ БОЙ):",
+    "en": "+ATTACK RANGE (RANGED):"
+  },
+  "DOTA_Tooltip_ability_item_evo_polar_spear_item_potency_pct": {
+    "ru": "%+К ДЕЙСТВЕННОСТИ ПРЕДМЕТОВ (ДАЛЬНИЙ БОЙ):",
+    "en": "%+ITEM POTENCY (RANGED):"
+  },
+  "DOTA_Tooltip_modifier_evo_polar_spear_speed": {
+    "ru": "Glacial Volley",
+    "en": "Glacial Volley"
+  },
+  "DOTA_Tooltip_modifier_evo_polar_spear_speed_Description": {
+    "ru": "Скорость передвижения увеличена на <b>+%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</b>.",
+    "en": "Movement speed increased by <b>+%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</b>."
+  }
+}

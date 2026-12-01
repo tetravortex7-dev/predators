@@ -54,7 +54,6 @@
 
 		"#DOTA_Item_Build_Boss"
 		{
-			"item"		"item_awful_mask_lua"
 			"item"		"item_demons_claw_lua"
 			"item"		"item_ring_of_the_void_lua"
 			"item"		"item_evo_boss_core_alpha"

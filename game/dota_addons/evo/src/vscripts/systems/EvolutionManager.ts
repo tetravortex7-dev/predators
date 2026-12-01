@@ -1,5 +1,6 @@
 import { EventBus } from "../core/EventBus";
 import { LazyPrecacheManager } from "../core/LazyPrecacheManager";
+import { LevelingManager } from "../core/LevelingManager";
 import {
     EVO_DEFAULT_START_BODY_ID,
     getBodiesForTier,
@@ -10,14 +11,18 @@ import { BodyDefinition } from "../data/data_schemas";
 import {
     EVO_CONSTANTS,
     EVO_TIERS,
+    EVO_XP_PER_LEVEL_TABLE,
     getNextTierConfig,
 } from "../data/game_constants";
 import { HeroAppearance } from "../lib/HeroAppearance";
 import { applyHeroResourceRatios } from "../lib/hero_state_transfer";
 import { SpellShopManager } from "./SpellShopManager";
+import { TalentTreeManager } from "./TalentTreeManager";
 import {
     applyBodyToHero,
+    captureKitAbilityLevels,
     collectPurchasedAbilities,
+    countSpentAbilityLevels,
     stripDefaultHeroAbilities,
 } from "./evolution/evolution_hero_kit";
 import {
@@ -43,7 +48,9 @@ export class EvolutionManager {
     constructor(
         private readonly eventBus: EventBus,
         private readonly spellShopManager: SpellShopManager,
-        private readonly lazyPrecacheManager: LazyPrecacheManager
+        private readonly lazyPrecacheManager: LazyPrecacheManager,
+        private readonly levelingManager: LevelingManager,
+        private readonly talentTreeManager: TalentTreeManager
     ) {}
 
     public init(): void {
@@ -160,42 +167,74 @@ export class EvolutionManager {
 
         const targetHeroClass =
             body.heroClass && body.heroClass.length > 0 ? body.heroClass : hero.GetUnitName();
-        const resetHeroLevel = previousBodyId !== body.id || state.tierIndex !== body.tierIndex;
+        const isTierOrBodyChange = previousBodyId !== body.id || state.tierIndex !== body.tierIndex;
+        const currentLevel = hero.GetLevel();
+        const currentXp = hero.GetCurrentXP();
+        const isStarterToT1 = state.tierIndex === 0 && body.tierIndex === 1;
+        const targetLevel =
+            !isTierOrBodyChange || isStarterToT1
+                ? currentLevel
+                : Math.max(1, currentLevel - EVO_CONSTANTS.EVOLUTION_LEVEL_ROLLBACK);
+        const targetXp =
+            !isTierOrBodyChange || isStarterToT1
+                ? currentXp
+                : (EVO_XP_PER_LEVEL_TABLE[targetLevel] ?? 0);
+        const preservedKitLevels = isTierOrBodyChange
+            ? captureKitAbilityLevels(hero, state)
+            : undefined;
         const preMorphHpPct = Math.max(0.01, Math.min(1, hero.GetHealthPercent() / 100));
         const preMorphMpPct = Math.max(0, Math.min(1, hero.GetManaPercent() / 100));
-        if (hero.GetUnitName() !== targetHeroClass || resetHeroLevel) {
-            const preservedAbilities = collectPurchasedAbilities(hero, state);
-            const replaced = HeroAppearance.replaceHeroPreservingState(playerId, targetHeroClass, {
-                stripDefaultAbilities: body.keepDefaultHeroAbilities !== true,
-                preserveAbilities: preservedAbilities,
-                resetHeroLevel,
+
+        this.levelingManager.beginHeroMorph(playerId, currentLevel);
+        try {
+            if (hero.GetUnitName() !== targetHeroClass || isTierOrBodyChange) {
+                const preservedAbilities = collectPurchasedAbilities(hero, state);
+                const replaced = HeroAppearance.replaceHeroPreservingState(playerId, targetHeroClass, {
+                    stripDefaultAbilities: body.keepDefaultHeroAbilities !== true,
+                    preserveAbilities: preservedAbilities,
+                    forceReplace: isTierOrBodyChange,
+                    targetLevel,
+                    targetXp,
+                });
+                if (!replaced) return false;
+                hero = replaced;
+                reapplyMutationsToHero(hero, state);
+            }
+
+            applyBodyToHero(hero, state, body, preservedKitLevels);
+
+            if (body.appearance) {
+                HeroAppearance.applyPreset(hero, body.appearance);
+            }
+
+            state.bodyId = body.id;
+            state.tierIndex = body.tierIndex;
+            if (body.tierIndex > state.highestTierUnlocked) {
+                state.highestTierUnlocked = body.tierIndex;
+            }
+            state.pendingDraftType = "NONE";
+            state.draftOptions = [];
+
+            this.eventBus.emit("body_morphed", {
+                playerId,
+                previousBodyId,
+                newBodyId: body.id,
+                tierIndex: body.tierIndex,
             });
-            if (!replaced) return false;
-            hero = replaced;
-            reapplyMutationsToHero(hero, state);
+
+            if (isTierOrBodyChange) {
+                const pointBudget = this.levelingManager.getHighestLevelReached(playerId);
+                const spentAbilities = countSpentAbilityLevels(hero, body.innateAbility);
+                const spentTalents = this.talentTreeManager.getLearnedTalentCount(playerId);
+                hero.SetAbilityPoints(Math.max(0, pointBudget - spentAbilities - spentTalents));
+            }
+        } finally {
+            const finalLevel =
+                hero && !hero.IsNull() && IsValidEntity(hero) ? hero.GetLevel() : currentLevel;
+            this.levelingManager.endHeroMorph(playerId, finalLevel);
         }
 
-        applyBodyToHero(hero, state, body);
-
-        if (body.appearance) {
-            HeroAppearance.applyPreset(hero, body.appearance);
-        }
-
-        state.bodyId = body.id;
-        state.tierIndex = body.tierIndex;
-        if (body.tierIndex > state.highestTierUnlocked) {
-            state.highestTierUnlocked = body.tierIndex;
-        }
-        state.pendingDraftType = "NONE";
-        state.draftOptions = [];
-
-        this.eventBus.emit("body_morphed", {
-            playerId,
-            previousBodyId,
-            newBodyId: body.id,
-            tierIndex: body.tierIndex,
-        });
-
+        this.talentTreeManager.syncPlayer(playerId);
         applyHeroResourceRatios(hero, preMorphHpPct, preMorphMpPct);
 
         this.checkEvolutionProgress(playerId);
