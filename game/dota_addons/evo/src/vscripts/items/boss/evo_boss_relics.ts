@@ -144,10 +144,10 @@ export const GEM_CONFIG_BY_NAME: Record<string, GemConfig> = {
 };
 
 export type GemSocketOpener = (caster: CDOTA_BaseNPC, gemItem: CDOTA_Item, config: GemConfig) => void;
-let gemSocketOpener: GemSocketOpener | undefined;
+const openerHost = globalThis as unknown as { __evoGemSocketOpener?: GemSocketOpener };
 
 export function registerGemSocketOpener(opener: GemSocketOpener): void {
-    gemSocketOpener = opener;
+    openerHost.__evoGemSocketOpener = opener;
 }
 
 function readSpecialValue(ability: CDOTABaseAbility | undefined, key: string, fallback: number): number {
@@ -156,12 +156,9 @@ function readSpecialValue(ability: CDOTABaseAbility | undefined, key: string, fa
     return val !== 0 ? val : fallback;
 }
 
-function consumeSingleItemUse(caster: CDOTA_BaseNPC, item: CDOTA_Item): void {
-    if (item.GetCurrentCharges() > 1) {
-        item.SpendCharge(0.01);
-    } else {
-        caster.RemoveItem(item);
-    }
+function consumeSingleItemUse(_caster: CDOTA_BaseNPC, item: CDOTA_Item): void {
+    if (!item || item.IsNull() || !IsValidEntity(item)) return;
+    item.SpendCharge(0.01);
 }
 
 export function isFortifiableCandidate(item: CDOTA_Item | undefined, selfItem?: CDOTA_Item): item is CDOTA_Item {
@@ -169,7 +166,7 @@ export function isFortifiableCandidate(item: CDOTA_Item | undefined, selfItem?: 
     if (selfItem !== undefined && item === selfItem) return false;
     if (EvoItemStateStore.isItemFortified(item)) return false;
     if (!item.IsPermanent() || item.IsStackable()) return false;
-    if (item.IsRecipe() || item.IsRecipeGenerated()) return false;
+    if (item.IsRecipe()) return false;
     if (item.IsActiveNeutral()) return false;
 
     const name = item.GetAbilityName();
@@ -379,8 +376,9 @@ class EvoFortificationGemBase extends BaseItem {
         const caster = this.GetCaster();
         if (!isValidUnit(caster) || caster.IsIllusion() || !caster.IsAlive() || !caster.HasInventory()) return;
         const config = this.getGemConfig();
-        if (gemSocketOpener) {
-            gemSocketOpener(caster, this, config);
+        const opener = openerHost.__evoGemSocketOpener;
+        if (opener) {
+            opener(caster, this, config);
         } else {
             applyFortificationGem(caster, this, config);
         }
@@ -440,9 +438,25 @@ export class item_evo_boss_reward_chest extends BaseItem {
 
         const reward = rollChestReward();
         consumeSingleItemUse(caster, this);
-        grantChestReward(caster, reward.itemName, ownerPlayer, purchaser, origin);
 
         caster.EmitSound(reward.isElite ? "DOTA_Item.Refresher.Activate" : "General.RunePickUp");
         GameRules.SendCustomMessage(`[Evo] Boss Reward Chest opened: received ${reward.displayName}!`, 0, 0);
+
+        GameRules.GetGameModeEntity().SetContextThink(
+            DoUniqueString("EvoBossChestGrant"),
+            () => {
+                if (isValidUnit(caster) && caster.HasInventory()) {
+                    grantChestReward(caster, reward.itemName, ownerPlayer, purchaser, caster.GetAbsOrigin());
+                } else {
+                    const created = CreateItem(reward.itemName, ownerPlayer, purchaser);
+                    if (created && !created.IsNull() && IsValidEntity(created)) {
+                        created.SetPurchaseTime(0);
+                        CreateItemOnPositionSync(origin, created);
+                    }
+                }
+                return undefined;
+            },
+            0.03
+        );
     }
 }

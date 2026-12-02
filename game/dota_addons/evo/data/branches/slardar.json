@@ -5,8 +5,16 @@
   "diet": "CARNIVORE",
   "attr": "STR",
   "keep_default_abilities": false,
-  "tags": ["slardar", "aquatic", "strength"],
-  "spell_pool_tags": ["aquatic", "stun", "armor"],
+  "tags": [
+    "slardar",
+    "aquatic",
+    "strength"
+  ],
+  "spell_pool_tags": [
+    "aquatic",
+    "stun",
+    "armor"
+  ],
   "innate": "evo_slardar_innate",
   "signature": "evo_slardar_t1_w",
   "stages": [
@@ -21,17 +29,31 @@
       "scale": 0.65,
       "ability_level": 1,
       "innate": "evo_slardar_innate",
-      "abilities": ["evo_slardar_t1_q", "evo_slardar_t1_w", "evo_slardar_t1_e", "evo_slardar_t1_d", "evo_slardar_innate"],
-      "next_body_ids": ["evo_body_t2_slardar_slug", "evo_body_t2_slardar_tide", "evo_body_t2_slardar_exec", "evo_body_t2_slardar_paragon"],
-      "color": [255, 255, 255],
+      "abilities": [
+        "evo_slardar_t1_q",
+        "evo_slardar_t1_w",
+        "evo_slardar_t1_e",
+        "evo_slardar_t1_d",
+        "evo_slardar_innate"
+      ],
+      "next_body_ids": [
+        "evo_body_t2_slardar_slug",
+        "evo_body_t2_slardar_tide",
+        "evo_body_t2_slardar_exec",
+        "evo_body_t2_slardar_paragon"
+      ],
+      "color": [
+        255,
+        255,
+        255
+      ],
       "alpha": 255,
-      "label_color": [125, 210, 235],
-      "wearables": [],
-      "stats": {
-        "str": 21, "agi": 17, "int": 15,
-        "str_gain": 2.4, "agi_gain": 2.2, "int_gain": 1.8,
-        "move_speed": 300, "dmg_min": 30, "dmg_max": 38, "attack_range": 150, "armor": 2
-      }
+      "label_color": [
+        125,
+        210,
+        235
+      ],
+      "wearables": []
     },
     {
       "id": "evo_body_t2_slardar_slug",
@@ -41,16 +63,33 @@
       "name_en": "Shoal Slug",
       "desc_ru": "Глубинный Слизень (STR / вязкий танк-контроллер): процентный реген и Status Resistance в слизи [Innate], Скольжение [Q], Вязкий Плюх со стягивающей лужей [W], парализующая слизь на 4-й атаке [E] и срез -9 брони [D].",
       "desc_en": "Abyssal Slug (STR / viscous tank-controller): % HP regen & Status Resistance in slime [Innate], Slug Glide [Q], Viscous Splash with pulling puddle [W], paralyzing 4th-hit slime [E], and -9 armor mark [D].",
-      "scale": 0.80,
+      "scale": 0.8,
       "ability_level": 1,
       "innate": "evo_slardar_slug_innate",
-      "abilities": ["evo_slardar_slug_q", "evo_slardar_slug_w", "evo_slardar_slug_e", "evo_slardar_slug_d", "evo_slardar_slug_innate"],
-      "next_body_ids": ["evo_body_t3_slardar_slug"],
-      "color": [55, 215, 190],
+      "abilities": [
+        "evo_slardar_slug_q",
+        "evo_slardar_slug_w",
+        "evo_slardar_slug_e",
+        "evo_slardar_slug_d",
+        "evo_slardar_slug_innate"
+      ],
+      "next_body_ids": [
+        "evo_body_t3_slardar_slug"
+      ],
+      "color": [
+        55,
+        215,
+        190
+      ],
       "alpha": 155,
-      "label_color": [75, 230, 205],
-      "wearables": ["Stonefish Renegade Armor"],
-      "stats": { "str_gain": 3.4, "agi_gain": 1.8, "int_gain": 1.7 }
+      "label_color": [
+        75,
+        230,
+        205
+      ],
+      "wearables": [
+        "Stonefish Renegade Armor"
+      ]
     },
     {
       "id": "evo_body_t3_slardar_slug",
@@ -63,13 +102,32 @@
       "scale": 0.95,
       "ability_level": 1,
       "innate": "evo_slardar_slug_innate_t3",
-      "abilities": ["evo_slardar_slug_q_t3", "evo_slardar_slug_w_t3", "evo_slardar_slug_e_t3", "evo_slardar_slug_d", "evo_slardar_slug_innate_t3"],
-      "next_body_ids": ["evo_body_t4_slardar_slug"],
-      "color": [55, 215, 190],
+      "abilities": [
+        "evo_slardar_slug_q_t3",
+        "evo_slardar_slug_w_t3",
+        "evo_slardar_slug_e_t3",
+        "evo_slardar_slug_d",
+        "evo_slardar_slug_innate_t3"
+      ],
+      "next_body_ids": [
+        "evo_body_t4_slardar_slug"
+      ],
+      "color": [
+        55,
+        215,
+        190
+      ],
       "alpha": 140,
-      "label_color": [75, 230, 205],
-      "wearables": ["Stonefish Renegade Armor", "Stonefish Renegade Bracers", "Stonefish Renegade Crown"],
-      "stats": { "str_gain": 3.4, "agi_gain": 1.8, "int_gain": 1.7 }
+      "label_color": [
+        75,
+        230,
+        205
+      ],
+      "wearables": [
+        "Stonefish Renegade Armor",
+        "Stonefish Renegade Bracers",
+        "Stonefish Renegade Crown"
+      ]
     },
     {
       "id": "evo_body_t4_slardar_slug",
@@ -79,16 +137,35 @@
       "name_en": "Abyssal Slug",
       "desc_ru": "Открывает пассивный ультимейт Абиссальная Вязкость [R]: расширяет лужу [W] до 475 на 8.0 сек., усиливает Status Resistance в слизи и повышает весь физический урон способностей.",
       "desc_en": "Unlocks passive ultimate Abyssal Viscosity [R]: expands [W] puddle to 475 radius for 8.0s, boosts slime Status Resistance, and amplifies all physical ability damage.",
-      "scale": 1.10,
+      "scale": 1.1,
       "ability_level": 1,
       "innate": "evo_slardar_slug_innate_t3",
-      "abilities": ["evo_slardar_slug_q_t3", "evo_slardar_slug_w_t3", "evo_slardar_slug_e_t3", "evo_slardar_slug_d", "evo_slardar_slug_r", "evo_slardar_slug_innate_t3"],
+      "abilities": [
+        "evo_slardar_slug_q_t3",
+        "evo_slardar_slug_w_t3",
+        "evo_slardar_slug_e_t3",
+        "evo_slardar_slug_d",
+        "evo_slardar_slug_r",
+        "evo_slardar_slug_innate_t3"
+      ],
       "next_body_ids": [],
-      "color": [55, 215, 190],
+      "color": [
+        55,
+        215,
+        190
+      ],
       "alpha": 125,
-      "label_color": [75, 230, 205],
-      "wearables": ["Stonefish Renegade Armor", "Stonefish Renegade Bracers", "Stonefish Renegade Crown", "Stonefish Renegade Pike"],
-      "stats": { "str_gain": 3.4, "agi_gain": 1.8, "int_gain": 1.7 }
+      "label_color": [
+        75,
+        230,
+        205
+      ],
+      "wearables": [
+        "Stonefish Renegade Armor",
+        "Stonefish Renegade Bracers",
+        "Stonefish Renegade Crown",
+        "Stonefish Renegade Pike"
+      ]
     },
     {
       "id": "evo_body_t2_slardar_tide",
@@ -98,16 +175,33 @@
       "name_en": "Surf Runner",
       "desc_ru": "Волнорез Бездны (AGI / гипермобильный темпо-керри): лимит скорости 650 и конвертация MS в AS/уклонение в воде [Innate], иммунитет к замедлениям [Q], каст на бегу с прудом и 1.5x крипам [W], AoE-волна на 4-й атаке [E].",
       "desc_en": "Tide-Carver (AGI / hyper-mobile tempo carry): 650 water MS cap & MS-to-AS/evasion [Innate], slow immunity [Q], cast-on-the-move puddle with 1.5x creep damage [W], and 4th-hit AoE wave [E].",
-      "scale": 0.80,
+      "scale": 0.8,
       "ability_level": 1,
       "innate": "evo_slardar_tide_innate",
-      "abilities": ["evo_slardar_tide_q", "evo_slardar_tide_w", "evo_slardar_tide_e", "evo_slardar_tide_d", "evo_slardar_tide_innate"],
-      "next_body_ids": ["evo_body_t3_slardar_tide"],
-      "color": [30, 210, 235],
+      "abilities": [
+        "evo_slardar_tide_q",
+        "evo_slardar_tide_w",
+        "evo_slardar_tide_e",
+        "evo_slardar_tide_d",
+        "evo_slardar_tide_innate"
+      ],
+      "next_body_ids": [
+        "evo_body_t3_slardar_tide"
+      ],
+      "color": [
+        30,
+        210,
+        235
+      ],
       "alpha": 255,
-      "label_color": [60, 225, 245],
-      "wearables": ["Razor Spines of the Sunken Gaoler"],
-      "stats": { "str_gain": 2.2, "agi_gain": 3.5, "int_gain": 1.7 }
+      "label_color": [
+        60,
+        225,
+        245
+      ],
+      "wearables": [
+        "Razor Spines of the Sunken Gaoler"
+      ]
     },
     {
       "id": "evo_body_t3_slardar_tide",
@@ -120,13 +214,32 @@
       "scale": 0.95,
       "ability_level": 1,
       "innate": "evo_slardar_tide_innate_t3",
-      "abilities": ["evo_slardar_tide_q_t3", "evo_slardar_tide_w_t3", "evo_slardar_tide_e_t3", "evo_slardar_tide_d_t3", "evo_slardar_tide_innate_t3"],
-      "next_body_ids": ["evo_body_t4_slardar_tide"],
-      "color": [30, 210, 235],
+      "abilities": [
+        "evo_slardar_tide_q_t3",
+        "evo_slardar_tide_w_t3",
+        "evo_slardar_tide_e_t3",
+        "evo_slardar_tide_d_t3",
+        "evo_slardar_tide_innate_t3"
+      ],
+      "next_body_ids": [
+        "evo_body_t4_slardar_tide"
+      ],
+      "color": [
+        30,
+        210,
+        235
+      ],
       "alpha": 255,
-      "label_color": [60, 225, 245],
-      "wearables": ["Razor Spines of the Sunken Gaoler", "Bracers of the Sunken Gaoler", "Plates of the Sunken Gaoler"],
-      "stats": { "str_gain": 2.2, "agi_gain": 3.5, "int_gain": 1.7 }
+      "label_color": [
+        60,
+        225,
+        245
+      ],
+      "wearables": [
+        "Razor Spines of the Sunken Gaoler",
+        "Bracers of the Sunken Gaoler",
+        "Plates of the Sunken Gaoler"
+      ]
     },
     {
       "id": "evo_body_t4_slardar_tide",
@@ -136,16 +249,35 @@
       "name_en": "Tide-Carver",
       "desc_ru": "Открывает Неудержимый Прилив [R]: на 25.0 сек. держит воду под ногами, ускоряет атаки и выпускает фантомные водные удары, заряжающие [E].",
       "desc_en": "Unlocks Unstoppable Tide [R]: grants permanent water for 25.0s, bonus attack speed, and phantom water strikes that charge [E].",
-      "scale": 1.10,
+      "scale": 1.1,
       "ability_level": 1,
       "innate": "evo_slardar_tide_innate_t3",
-      "abilities": ["evo_slardar_tide_q_t3", "evo_slardar_tide_w_t3", "evo_slardar_tide_e_t3", "evo_slardar_tide_d_t3", "evo_slardar_tide_r", "evo_slardar_tide_innate_t3"],
+      "abilities": [
+        "evo_slardar_tide_q_t3",
+        "evo_slardar_tide_w_t3",
+        "evo_slardar_tide_e_t3",
+        "evo_slardar_tide_d_t3",
+        "evo_slardar_tide_r",
+        "evo_slardar_tide_innate_t3"
+      ],
       "next_body_ids": [],
-      "color": [30, 210, 235],
+      "color": [
+        30,
+        210,
+        235
+      ],
       "alpha": 255,
-      "label_color": [60, 225, 245],
-      "wearables": ["First of the Flood", "Bracers of the Sunken Gaoler", "Fin of the First Spear", "Pike of the Sunken Gaoler"],
-      "stats": { "str_gain": 2.2, "agi_gain": 3.5, "int_gain": 1.7 }
+      "label_color": [
+        60,
+        225,
+        245
+      ],
+      "wearables": [
+        "First of the Flood",
+        "Bracers of the Sunken Gaoler",
+        "Fin of the First Spear",
+        "Pike of the Sunken Gaoler"
+      ]
     },
     {
       "id": "evo_body_t2_slardar_exec",
@@ -155,16 +287,33 @@
       "name_en": "Abyssal Herald",
       "desc_ru": "Палач Бездны (INT / маг-брузер): реген маны и Spell Amp в воде [Innate], 100% Status Resistance на 2.5 сек. [Q], маг. сокрушение с баффом атак [W], авто-сферы Water Ball [E] и AoE-метка усиления урона + анти-инвиз [D].",
       "desc_en": "Abyssal Executioner (INT / arcane bruiser): mana regen & Spell Amp in water [Innate], 2.5s of 100% Status Resistance [Q], magical crush + attack buff [W], auto-casting Water Ball [E], and AoE anti-invis Death Mark [D].",
-      "scale": 0.80,
+      "scale": 0.8,
       "ability_level": 1,
       "innate": "evo_slardar_exec_innate",
-      "abilities": ["evo_slardar_exec_q", "evo_slardar_exec_w", "evo_slardar_exec_e", "evo_slardar_exec_d", "evo_slardar_exec_innate"],
-      "next_body_ids": ["evo_body_t3_slardar_exec"],
-      "color": [115, 75, 235],
+      "abilities": [
+        "evo_slardar_exec_q",
+        "evo_slardar_exec_w",
+        "evo_slardar_exec_e",
+        "evo_slardar_exec_d",
+        "evo_slardar_exec_innate"
+      ],
+      "next_body_ids": [
+        "evo_body_t3_slardar_exec"
+      ],
+      "color": [
+        115,
+        75,
+        235
+      ],
       "alpha": 255,
-      "label_color": [145, 110, 250],
-      "wearables": ["Mantle of the Andestian Sentinel"],
-      "stats": { "str_gain": 2.4, "agi_gain": 1.8, "int_gain": 3.6 }
+      "label_color": [
+        145,
+        110,
+        250
+      ],
+      "wearables": [
+        "Mantle of the Andestian Sentinel"
+      ]
     },
     {
       "id": "evo_body_t3_slardar_exec",
@@ -177,13 +326,32 @@
       "scale": 0.95,
       "ability_level": 1,
       "innate": "evo_slardar_exec_innate_t3",
-      "abilities": ["evo_slardar_exec_q_t3", "evo_slardar_exec_w_t3", "evo_slardar_exec_e_t3", "evo_slardar_exec_d_t3", "evo_slardar_exec_innate_t3"],
-      "next_body_ids": ["evo_body_t4_slardar_exec"],
-      "color": [115, 75, 235],
+      "abilities": [
+        "evo_slardar_exec_q_t3",
+        "evo_slardar_exec_w_t3",
+        "evo_slardar_exec_e_t3",
+        "evo_slardar_exec_d_t3",
+        "evo_slardar_exec_innate_t3"
+      ],
+      "next_body_ids": [
+        "evo_body_t4_slardar_exec"
+      ],
+      "color": [
+        115,
+        75,
+        235
+      ],
       "alpha": 255,
-      "label_color": [145, 110, 250],
-      "wearables": ["Mantle of the Andestian Sentinel", "Bracers of the Andestian Sentinel", "Headpiece of the Andestian Sentinel"],
-      "stats": { "str_gain": 2.4, "agi_gain": 1.8, "int_gain": 3.6 }
+      "label_color": [
+        145,
+        110,
+        250
+      ],
+      "wearables": [
+        "Mantle of the Andestian Sentinel",
+        "Bracers of the Andestian Sentinel",
+        "Headpiece of the Andestian Sentinel"
+      ]
     },
     {
       "id": "evo_body_t4_slardar_exec",
@@ -193,16 +361,35 @@
       "name_en": "Abyssal Executioner",
       "desc_ru": "Усиливает Метку Смерти [D] до +15% урона и открывает Перегрузку Глубин [R]: постоянная вода на 18.0 сек., бонус INT, Spell Lifesteal и двойные шары [E] в радиусе 425.",
       "desc_en": "Upgrades Death Mark [D] to +15% damage amp and unlocks Abyssal Overload [R]: 18.0s permanent water, bonus INT, Spell Lifesteal, and twin Water Balls [E] in 425 radius.",
-      "scale": 1.10,
+      "scale": 1.1,
       "ability_level": 1,
       "innate": "evo_slardar_exec_innate_t3",
-      "abilities": ["evo_slardar_exec_q_t3", "evo_slardar_exec_w_t3", "evo_slardar_exec_e_t3", "evo_slardar_exec_d_t4", "evo_slardar_exec_r", "evo_slardar_exec_innate_t3"],
+      "abilities": [
+        "evo_slardar_exec_q_t3",
+        "evo_slardar_exec_w_t3",
+        "evo_slardar_exec_e_t3",
+        "evo_slardar_exec_d_t4",
+        "evo_slardar_exec_r",
+        "evo_slardar_exec_innate_t3"
+      ],
       "next_body_ids": [],
-      "color": [115, 75, 235],
+      "color": [
+        115,
+        75,
+        235
+      ],
       "alpha": 255,
-      "label_color": [145, 110, 250],
-      "wearables": ["Crimson First of the Flood", "Bracers of the Andestian Sentinel", "Headpiece of the Andestian Sentinel", "Voulge of the Andestian Sentinel"],
-      "stats": { "str_gain": 2.4, "agi_gain": 1.8, "int_gain": 3.6 }
+      "label_color": [
+        145,
+        110,
+        250
+      ],
+      "wearables": [
+        "Crimson First of the Flood",
+        "Bracers of the Andestian Sentinel",
+        "Headpiece of the Andestian Sentinel",
+        "Voulge of the Andestian Sentinel"
+      ]
     },
     {
       "id": "evo_body_t2_slardar_paragon",
@@ -212,16 +399,33 @@
       "name_en": "Elemental Adept",
       "desc_ru": "Абиссальный Архонт (Universal / гибридный джаггернаут): 50% сопротивления замедлениям и отталкиваниям [Innate], кража статов и гибридный урон [Q], скейлинг от суммы атрибутов [W]/[E] и пассивная метка с конвертацией статов в защиту [D].",
       "desc_en": "Abyssal Paragon (Universal / hybrid juggernaut): 50% slow/knockback resistance [Innate], stat-stealing hybrid attacks [Q], all-stats scaling [W]/[E], and passive mark + stat-to-defense conversion [D].",
-      "scale": 0.80,
+      "scale": 0.8,
       "ability_level": 1,
       "innate": "evo_slardar_paragon_innate",
-      "abilities": ["evo_slardar_paragon_q", "evo_slardar_paragon_w", "evo_slardar_paragon_e", "evo_slardar_paragon_d", "evo_slardar_paragon_innate"],
-      "next_body_ids": ["evo_body_t3_slardar_paragon"],
-      "color": [165, 195, 255],
+      "abilities": [
+        "evo_slardar_paragon_q",
+        "evo_slardar_paragon_w",
+        "evo_slardar_paragon_e",
+        "evo_slardar_paragon_d",
+        "evo_slardar_paragon_innate"
+      ],
+      "next_body_ids": [
+        "evo_body_t3_slardar_paragon"
+      ],
+      "color": [
+        165,
+        195,
+        255
+      ],
       "alpha": 255,
-      "label_color": [185, 210, 255],
-      "wearables": ["Scales of Elasmyr"],
-      "stats": { "str_gain": 2.7, "agi_gain": 2.7, "int_gain": 2.7 }
+      "label_color": [
+        185,
+        210,
+        255
+      ],
+      "wearables": [
+        "Scales of Elasmyr"
+      ]
     },
     {
       "id": "evo_body_t3_slardar_paragon",
@@ -234,13 +438,32 @@
       "scale": 0.95,
       "ability_level": 1,
       "innate": "evo_slardar_paragon_innate_t3",
-      "abilities": ["evo_slardar_paragon_q_t3", "evo_slardar_paragon_w_t3", "evo_slardar_paragon_e_t3", "evo_slardar_paragon_d_t3", "evo_slardar_paragon_innate_t3"],
-      "next_body_ids": ["evo_body_t4_slardar_paragon"],
-      "color": [165, 195, 255],
+      "abilities": [
+        "evo_slardar_paragon_q_t3",
+        "evo_slardar_paragon_w_t3",
+        "evo_slardar_paragon_e_t3",
+        "evo_slardar_paragon_d_t3",
+        "evo_slardar_paragon_innate_t3"
+      ],
+      "next_body_ids": [
+        "evo_body_t4_slardar_paragon"
+      ],
+      "color": [
+        165,
+        195,
+        255
+      ],
       "alpha": 255,
-      "label_color": [185, 210, 255],
-      "wearables": ["Scales of Elasmyr", "Arms of Elasmyr", "Crown of Elasmyr"],
-      "stats": { "str_gain": 2.7, "agi_gain": 2.7, "int_gain": 2.7 }
+      "label_color": [
+        185,
+        210,
+        255
+      ],
+      "wearables": [
+        "Scales of Elasmyr",
+        "Arms of Elasmyr",
+        "Crown of Elasmyr"
+      ]
     },
     {
       "id": "evo_body_t4_slardar_paragon",
@@ -250,16 +473,35 @@
       "name_en": "Abyssal Paragon",
       "desc_ru": "Открывает Апофеоз Глубин [R]: на 25.0 сек. даёт +45 AS, 45% замедление от атак, превращает доп. урон [E] в чистый (Pure) и повышает сопротивление замедлениям/отталкиваниям до 100%.",
       "desc_en": "Unlocks Abyssal Apotheosis [R]: grants +45 AS, 45% attack slow, converts [E] bonus damage to Pure, and raises slow/knockback resistance to 100% for 25.0s.",
-      "scale": 1.10,
+      "scale": 1.1,
       "ability_level": 1,
       "innate": "evo_slardar_paragon_innate_t3",
-      "abilities": ["evo_slardar_paragon_q_t3", "evo_slardar_paragon_w_t3", "evo_slardar_paragon_e_t3", "evo_slardar_paragon_d_t3", "evo_slardar_paragon_r", "evo_slardar_paragon_innate_t3"],
+      "abilities": [
+        "evo_slardar_paragon_q_t3",
+        "evo_slardar_paragon_w_t3",
+        "evo_slardar_paragon_e_t3",
+        "evo_slardar_paragon_d_t3",
+        "evo_slardar_paragon_r",
+        "evo_slardar_paragon_innate_t3"
+      ],
       "next_body_ids": [],
-      "color": [165, 195, 255],
+      "color": [
+        165,
+        195,
+        255
+      ],
       "alpha": 255,
-      "label_color": [185, 210, 255],
-      "wearables": ["Scales of Elasmyr", "Arms of Elasmyr", "Golden Fin of the First Spear", "Pike of Elasmyr"],
-      "stats": { "str_gain": 2.7, "agi_gain": 2.7, "int_gain": 2.7 }
+      "label_color": [
+        185,
+        210,
+        255
+      ],
+      "wearables": [
+        "Scales of Elasmyr",
+        "Arms of Elasmyr",
+        "Golden Fin of the First Spear",
+        "Pike of Elasmyr"
+      ]
     }
   ]
 }

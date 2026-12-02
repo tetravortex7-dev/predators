@@ -2,7 +2,7 @@ local ____lualib = require("lualib_bundle")
 local __TS__Class = ____lualib.__TS__Class
 local __TS__New = ____lualib.__TS__New
 local __TS__SourceMapTraceBack = ____lualib.__TS__SourceMapTraceBack
-__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["7"] = 1,["8"] = 1,["9"] = 2,["10"] = 2,["11"] = 3,["12"] = 3,["13"] = 4,["14"] = 4,["15"] = 5,["16"] = 5,["17"] = 5,["18"] = 6,["19"] = 6,["20"] = 7,["21"] = 7,["22"] = 8,["23"] = 8,["24"] = 9,["25"] = 9,["26"] = 10,["27"] = 10,["28"] = 11,["29"] = 11,["30"] = 12,["31"] = 12,["32"] = 13,["33"] = 13,["34"] = 14,["35"] = 14,["36"] = 15,["37"] = 15,["38"] = 16,["39"] = 16,["40"] = 17,["41"] = 17,["42"] = 18,["43"] = 18,["44"] = 19,["45"] = 19,["46"] = 20,["47"] = 20,["48"] = 21,["49"] = 21,["50"] = 22,["51"] = 22,["52"] = 23,["53"] = 23,["54"] = 24,["55"] = 24,["56"] = 25,["57"] = 25,["58"] = 26,["59"] = 26,["60"] = 28,["61"] = 28,["62"] = 28,["64"] = 52,["65"] = 53,["66"] = 54,["67"] = 55,["68"] = 56,["69"] = 57,["70"] = 57,["71"] = 57,["72"] = 57,["73"] = 57,["74"] = 57,["75"] = 57,["76"] = 57,["77"] = 64,["78"] = 65,["79"] = 66,["80"] = 67,["81"] = 68,["82"] = 69,["83"] = 70,["84"] = 71,["85"] = 72,["86"] = 73,["87"] = 73,["88"] = 73,["89"] = 73,["90"] = 73,["91"] = 76,["92"] = 77,["93"] = 78,["94"] = 83,["95"] = 84,["96"] = 86,["97"] = 87,["98"] = 88,["99"] = 90,["100"] = 51,["101"] = 93,["102"] = 94,["103"] = 96,["104"] = 97,["105"] = 98,["106"] = 99,["107"] = 102,["108"] = 107,["109"] = 108,["110"] = 112,["111"] = 114,["112"] = 115,["113"] = 116,["114"] = 117,["115"] = 118,["116"] = 119,["117"] = 120,["118"] = 121,["119"] = 122,["120"] = 123,["121"] = 124,["122"] = 125,["123"] = 126,["124"] = 127,["125"] = 128,["126"] = 129,["127"] = 130,["128"] = 131,["129"] = 132,["130"] = 134,["131"] = 135,["132"] = 136,["133"] = 93,["134"] = 139,["135"] = 140,["136"] = 141,["138"] = 143,["139"] = 143,["140"] = 144,["141"] = 145,["142"] = 143,["145"] = 139,["146"] = 149,["147"] = 150,["148"] = 155,["149"] = 156,["150"] = 157,["151"] = 162,["152"] = 167,["153"] = 172,["154"] = 177,["155"] = 183,["156"] = 184,["157"] = 185,["158"] = 186,["159"] = 187,["160"] = 188,["161"] = 189,["162"] = 190,["163"] = 191,["164"] = 192,["165"] = 193,["166"] = 194,["167"] = 195,["168"] = 196,["169"] = 197,["170"] = 198,["171"] = 199,["172"] = 200,["173"] = 201,["174"] = 202,["175"] = 203,["176"] = 204,["177"] = 149});
+__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["7"] = 1,["8"] = 1,["9"] = 2,["10"] = 2,["11"] = 3,["12"] = 3,["13"] = 4,["14"] = 4,["15"] = 5,["16"] = 5,["17"] = 5,["18"] = 6,["19"] = 6,["20"] = 7,["21"] = 7,["22"] = 8,["23"] = 8,["24"] = 9,["25"] = 9,["26"] = 10,["27"] = 10,["28"] = 11,["29"] = 11,["30"] = 12,["31"] = 12,["32"] = 13,["33"] = 13,["34"] = 14,["35"] = 14,["36"] = 15,["37"] = 15,["38"] = 16,["39"] = 16,["40"] = 17,["41"] = 17,["42"] = 18,["43"] = 18,["44"] = 19,["45"] = 19,["46"] = 20,["47"] = 20,["48"] = 21,["49"] = 21,["50"] = 22,["51"] = 22,["52"] = 23,["53"] = 23,["54"] = 24,["55"] = 24,["56"] = 25,["57"] = 25,["58"] = 26,["59"] = 26,["60"] = 27,["61"] = 27,["62"] = 29,["63"] = 29,["64"] = 29,["66"] = 53,["67"] = 54,["68"] = 55,["69"] = 56,["70"] = 57,["71"] = 58,["72"] = 58,["73"] = 58,["74"] = 58,["75"] = 58,["76"] = 58,["77"] = 58,["78"] = 58,["79"] = 65,["80"] = 66,["81"] = 67,["82"] = 68,["83"] = 69,["84"] = 70,["85"] = 71,["86"] = 72,["87"] = 73,["88"] = 74,["89"] = 74,["90"] = 74,["91"] = 74,["92"] = 74,["93"] = 77,["94"] = 78,["95"] = 79,["96"] = 84,["97"] = 85,["98"] = 87,["99"] = 88,["100"] = 89,["101"] = 91,["102"] = 52,["103"] = 94,["104"] = 95,["105"] = 97,["106"] = 98,["107"] = 99,["108"] = 100,["109"] = 103,["110"] = 108,["111"] = 109,["112"] = 113,["113"] = 115,["114"] = 116,["115"] = 117,["116"] = 118,["117"] = 119,["118"] = 120,["119"] = 121,["120"] = 122,["121"] = 123,["122"] = 124,["123"] = 125,["124"] = 126,["125"] = 127,["126"] = 128,["127"] = 129,["128"] = 130,["129"] = 131,["130"] = 132,["131"] = 133,["132"] = 135,["133"] = 136,["134"] = 137,["135"] = 94,["136"] = 140,["137"] = 141,["138"] = 142,["140"] = 144,["141"] = 144,["142"] = 145,["143"] = 146,["144"] = 144,["147"] = 140,["148"] = 150,["149"] = 151,["150"] = 156,["151"] = 157,["152"] = 158,["153"] = 163,["154"] = 168,["155"] = 173,["156"] = 178,["157"] = 184,["158"] = 185,["159"] = 186,["160"] = 187,["161"] = 188,["162"] = 189,["163"] = 190,["164"] = 191,["165"] = 192,["166"] = 193,["167"] = 194,["168"] = 197,["169"] = 198,["170"] = 199,["171"] = 200,["172"] = 201,["173"] = 202,["174"] = 203,["175"] = 204,["176"] = 205,["177"] = 206,["178"] = 207,["179"] = 208,["180"] = 150});
 local ____exports = {}
 local ____EventBus = require("core.EventBus")
 local EventBus = ____EventBus.EventBus
@@ -19,6 +19,8 @@ local ____DevCheats = require("dev.DevCheats")
 local DevCheats = ____DevCheats.DevCheats
 local ____modifier_evo_mutation_runtime = require("modifiers.modifier_evo_mutation_runtime")
 local linkMutationModifiers = ____modifier_evo_mutation_runtime.linkMutationModifiers
+local ____mutation_damage_hooks = require("modifiers.mutations.mutation_damage_hooks")
+local registerMutationDamageHooks = ____mutation_damage_hooks.registerMutationDamageHooks
 local ____modifier_evo_detection_slot = require("modifiers.modifier_evo_detection_slot")
 local linkDetectionSlotModifiers = ____modifier_evo_detection_slot.linkDetectionSlotModifiers
 local ____BossManager = require("systems.BossManager")
@@ -111,7 +113,7 @@ function EvoGameMode.prototype.configureGameRules(self)
     GameRules:SetGoldPerTick(0)
     GameRules:SetGoldTickTime(EVO_CONSTANTS.GOLD_TICK_TIME)
     GameRules:SetStartingGold(EVO_CONSTANTS.STARTING_GOLD)
-    GameRules:SetUseUniversalShopMode(false)
+    GameRules:SetUseUniversalShopMode(true)
     gameMode:SetFreeCourierModeEnabled(false)
     gameMode:SetNeutralStashEnabled(true)
     gameMode:SetNeutralItemHideUndiscoveredEnabled(true)
@@ -157,11 +159,12 @@ function EvoGameMode.prototype.initManagers(self)
     self.spellShopManager:init()
     self.evolutionManager:init()
     self.damageFilterManager:init()
+    registerMutationDamageHooks(nil, self.damageFilterManager)
     self.orderFilterManager:init()
     self.orderFilterManager:registerGuard(function(____, event) return filterBossShardOrder(nil, event) end)
     self.passiveGoldManager:init()
     self.phaseManager:init()
-    self.damageFilterManager:registerGuard(function(____, event) return self.phaseManager:filterDamage(event) end)
+    self.damageFilterManager:registerGuard(function(____, event, attacker, victim) return self.phaseManager:filterDamage(event, attacker, victim) end)
     self.neutralCampsManager:init()
     self.runeManager:init()
     self.bossManager:init()

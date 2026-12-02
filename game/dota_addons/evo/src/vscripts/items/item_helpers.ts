@@ -22,7 +22,9 @@ const STAT_POTION_MODIFIERS: readonly string[] = [
 ];
 
 export function isValidUnit(unit: CBaseEntity | undefined): unit is CDOTA_BaseNPC {
-    return unit !== undefined && !unit.IsNull() && IsValidEntity(unit) && unit.IsBaseNPC();
+    if (unit === undefined || unit.IsNull()) return false;
+    if (!IsServer()) return true;
+    return IsValidEntity(unit) && unit.IsBaseNPC();
 }
 
 export function isHeroOrBoss(unit: CDOTA_BaseNPC): boolean {

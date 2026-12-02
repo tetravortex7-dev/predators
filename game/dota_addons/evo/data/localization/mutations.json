@@ -1,162 +1,346 @@
 {
-  "evo_mut_stat_atk_5": {
-    "ru": "+5 Атака",
-    "en": "+5 Attack Damage"
+  "evo_mut_blood_metabolism": {
+    "ru": "Кровавый метаболизм",
+    "en": "Blood Metabolism"
   },
-  "evo_mut_stat_atk_5_desc": {
-    "ru": "+5 к урону от атак.",
-    "en": "+5 attack damage."
+  "evo_mut_blood_metabolism_desc": {
+    "ru": "Мана обнуляется: способности тратят <font color='#e03e2e'>здоровье</font> вместо маны. Даёт <font color='#9acd32'>+25%</font> вампиризма способностями и <font color='#87ceeb'>-20%</font> к перезарядкам.",
+    "en": "Mana becomes 0: abilities spend <font color='#e03e2e'>Health</font> instead of Mana. Grants <font color='#9acd32'>+25%</font> Spell Lifesteal and <font color='#87ceeb'>-20%</font> Cooldown Reduction."
   },
-  "evo_mut_stat_ms_5": {
-    "ru": "+5 Скорость бега",
-    "en": "+5 Move Speed"
+  "evo_mut_glass_predator": {
+    "ru": "Хрупкий хищник",
+    "en": "Glass Predator"
   },
-  "evo_mut_stat_ms_5_desc": {
-    "ru": "+5 к скорости передвижения.",
-    "en": "+5 movement speed."
+  "evo_mut_glass_predator_desc": {
+    "ru": "Максимальное здоровье снижено на <font color='#e03e2e'>40%</font>, но весь исходящий урон увеличен на <font color='#d8ae53'>+45%</font>, а перезарядки снижены на <font color='#87ceeb'>15%</font>.",
+    "en": "Max Health reduced by <font color='#e03e2e'>40%</font>, but all outgoing damage is increased by <font color='#d8ae53'>+45%</font> and cooldowns are reduced by <font color='#87ceeb'>15%</font>."
   },
-  "evo_mut_stat_mana_regen": {
-    "ru": "+1 Мана-реген",
-    "en": "+1 Mana Regen"
+  "evo_mut_colossus": {
+    "ru": "Колосс",
+    "en": "Colossus"
   },
-  "evo_mut_stat_mana_regen_desc": {
-    "ru": "+1 к восстановлению маны в секунду.",
-    "en": "+1 mana regeneration per second."
+  "evo_mut_colossus_desc": {
+    "ru": "Модель <font color='#d8ae53'>+35%</font>, макс. здоровье <font color='#9acd32'>+35%</font>, скорость бега <font color='#7998b5'>-10%</font>. Способности наносят доп. урон в размере <font color='#e03e2e'>4%</font> от макс. здоровья.",
+    "en": "Model size <font color='#d8ae53'>+35%</font>, Max Health <font color='#9acd32'>+35%</font>, Move Speed <font color='#7998b5'>-10%</font>. Abilities deal bonus damage equal to <font color='#e03e2e'>4%</font> of Max Health."
   },
-  "evo_mut_stat_hp_regen": {
-    "ru": "+2.5 ХП-реген",
-    "en": "+2.5 HP Regen"
+  "evo_mut_feral_grip": {
+    "ru": "Звериная хватка",
+    "en": "Feral Grip"
   },
-  "evo_mut_stat_hp_regen_desc": {
-    "ru": "+2.5 к восстановлению здоровья в секунду.",
-    "en": "+2.5 health regeneration per second."
+  "evo_mut_feral_grip_desc": {
+    "ru": "<b>Дальний бой:</b> дальность атаки снижается до <font color='#e03e2e'>175</font>, но даёт <font color='#e03e2e'>+40%</font> урона атак, <font color='#9acd32'>+35%</font> ХП, <font color='#9acd32'>+30</font> МС и <font color='#9acd32'>20%</font> вампиризма.<br><b>Ближний бой:</b> <font color='#9acd32'>+140</font> дальности атаки и <font color='#e03e2e'>35%</font> прорубающего урона.",
+    "en": "<b>Ranged:</b> Attack range drops to <font color='#e03e2e'>175</font>, granting <font color='#e03e2e'>+40%</font> attack damage, <font color='#9acd32'>+35%</font> Max Health, <font color='#9acd32'>+30</font> Move Speed, and <font color='#9acd32'>20%</font> Lifesteal.<br><b>Melee:</b> <font color='#9acd32'>+140</font> attack range and <font color='#e03e2e'>35%</font> Cleave."
   },
-  "evo_mut_stat_str_1": {
-    "ru": "+1 Сила",
-    "en": "+1 Strength"
+  "DOTA_Tooltip_modifier_evo_mutation_runtime": {
+    "ru": "Мутация",
+    "en": "Mutation"
   },
-  "evo_mut_stat_str_1_desc": {
-    "ru": "+1 к силе.",
-    "en": "+1 strength."
+  "DOTA_Tooltip_modifier_evo_mutation_runtime_Description": {
+    "ru": "Активная эволюционная мутация.",
+    "en": "Active evolution mutation."
   },
-  "evo_mut_stat_agi_1": {
-    "ru": "+1 Ловкость",
-    "en": "+1 Agility"
+  "DOTA_Tooltip_modifier_evo_mut_blood_metabolism": {
+    "ru": "Мутация: Кровавый метаболизм",
+    "en": "Mutation: Blood Metabolism"
   },
-  "evo_mut_stat_agi_1_desc": {
-    "ru": "+1 к ловкости.",
-    "en": "+1 agility."
+  "DOTA_Tooltip_modifier_evo_mut_blood_metabolism_Description": {
+    "ru": "Мана обнулена: способности расходуют <font color='#e03e2e'>здоровье</font> вместо маны. Даёт <font color='#9acd32'>+25%</font> вампиризма способностями и <font color='#87ceeb'>-20%</font> перезарядки.",
+    "en": "Mana is 0: abilities spend <font color='#e03e2e'>Health</font> instead of Mana. Grants <font color='#9acd32'>+25%</font> Spell Lifesteal and <font color='#87ceeb'>-20%</font> Cooldown Reduction."
   },
-  "evo_mut_stat_int_1": {
-    "ru": "+1 Интеллект",
-    "en": "+1 Intelligence"
+  "DOTA_Tooltip_modifier_evo_mut_glass_predator": {
+    "ru": "Мутация: Хрупкий хищник",
+    "en": "Mutation: Glass Predator"
   },
-  "evo_mut_stat_int_1_desc": {
-    "ru": "+1 к интеллекту.",
-    "en": "+1 intelligence."
+  "DOTA_Tooltip_modifier_evo_mut_glass_predator_Description": {
+    "ru": "Макс. здоровье <font color='#e03e2e'>-40%</font>, весь исходящий урон <font color='#d8ae53'>+45%</font>, перезарядки <font color='#87ceeb'>-15%</font>.",
+    "en": "Max Health <font color='#e03e2e'>-40%</font>, all outgoing damage <font color='#d8ae53'>+45%</font>, cooldowns <font color='#87ceeb'>-15%</font>."
   },
-  "evo_mut_stat_armor_1": {
-    "ru": "+1 Броня",
-    "en": "+1 Armor"
+  "DOTA_Tooltip_modifier_evo_mut_colossus": {
+    "ru": "Мутация: Колосс",
+    "en": "Mutation: Colossus"
   },
-  "evo_mut_stat_armor_1_desc": {
-    "ru": "+1 к броне.",
-    "en": "+1 armor."
+  "DOTA_Tooltip_modifier_evo_mut_colossus_Description": {
+    "ru": "Модель <font color='#d8ae53'>+35%</font>, макс. здоровье <font color='#9acd32'>+35%</font>, скорость бега <font color='#7998b5'>-10%</font>. Способности наносят доп. урон в размере <font color='#e03e2e'>4%</font> макс. здоровья.",
+    "en": "Model size <font color='#d8ae53'>+35%</font>, Max Health <font color='#9acd32'>+35%</font>, Move Speed <font color='#7998b5'>-10%</font>. Abilities deal bonus damage equal to <font color='#e03e2e'>4%</font> of Max Health."
   },
-  "evo_mut_stat_as_5": {
-    "ru": "+5 Скорость атаки",
-    "en": "+5 Attack Speed"
+  "DOTA_Tooltip_modifier_evo_mut_feral_grip": {
+    "ru": "Мутация: Звериная хватка",
+    "en": "Mutation: Feral Grip"
   },
-  "evo_mut_stat_as_5_desc": {
-    "ru": "+5 к скорости атаки.",
-    "en": "+5 attack speed."
+  "DOTA_Tooltip_modifier_evo_mut_feral_grip_Description": {
+    "ru": "<b>Дальний бой:</b> дальность <font color='#e03e2e'>175</font>, <font color='#e03e2e'>+40%</font> урона атак, <font color='#9acd32'>+35%</font> ХП, <font color='#9acd32'>+30</font> МС, <font color='#9acd32'>20%</font> вампиризма.<br><b>Ближний бой:</b> <font color='#9acd32'>+140</font> дальности атаки и <font color='#e03e2e'>35%</font> прорубания.",
+    "en": "<b>Ranged:</b> Attack range <font color='#e03e2e'>175</font>, <font color='#e03e2e'>+40%</font> attack damage, <font color='#9acd32'>+35%</font> Max Health, <font color='#9acd32'>+30</font> Move Speed, <font color='#9acd32'>20%</font> Lifesteal.<br><b>Melee:</b> <font color='#9acd32'>+140</font> attack range and <font color='#e03e2e'>35%</font> Cleave."
   },
-  "evo_mut_stat_hp_40": {
-    "ru": "+40 Здоровье",
-    "en": "+40 Max Health"
+  "evo_mut_mystic_pulse": {
+    "ru": "Мистический импульс",
+    "en": "Mystic Pulse"
   },
-  "evo_mut_stat_hp_40_desc": {
-    "ru": "+40 к максимальному здоровью.",
-    "en": "+40 maximum health."
+  "evo_mut_mystic_pulse_desc": {
+    "ru": "Каждая автоатака по врагу сокращает текущие перезарядки обычных способностей на <font color='#87ceeb'>0.45с</font>, а ультимейта — на <font color='#87ceeb'>0.25с</font>.",
+    "en": "Each basic attack against an enemy reduces remaining cooldowns of basic abilities by <font color='#87ceeb'>0.45s</font> and ultimates by <font color='#87ceeb'>0.25s</font>."
   },
-  "DOTA_Tooltip_modifier_evo_mut_stat_atk_5": {
-    "ru": "Мутация: +5 к урону",
-    "en": "Mutation: +5 Attack Damage"
+  "evo_mut_chitin_crit": {
+    "ru": "Хитиновый крит",
+    "en": "Chitin Crit"
   },
-  "DOTA_Tooltip_modifier_evo_mut_stat_atk_5_Description": {
-    "ru": "Увеличивает урон от атак на <font color='#e03e2e'>5</font>.",
-    "en": "Increases attack damage by <font color='#e03e2e'>5</font>."
+  "evo_mut_chitin_crit_desc": {
+    "ru": "Способности могут нанести критический урон <font color='#d8ae53'>x1.65</font> с базовым шансом <font color='#87ceeb'>25%</font> <font color='#7d7d7d'>(+0.1% за единицу интеллекта, до 45%)</font>.",
+    "en": "Abilities can critically strike for <font color='#d8ae53'>1.65x</font> damage with <font color='#87ceeb'>25%</font> base chance <font color='#7d7d7d'>(+0.1% per Intelligence, up to 45%)</font>."
   },
-  "DOTA_Tooltip_modifier_evo_mut_stat_ms_5": {
-    "ru": "Мутация: +5 к скорости бега",
-    "en": "Mutation: +5 Move Speed"
+  "evo_mut_blade_resonance": {
+    "ru": "Резонанс клинка",
+    "en": "Blade Resonance"
   },
-  "DOTA_Tooltip_modifier_evo_mut_stat_ms_5_Description": {
-    "ru": "Увеличивает скорость передвижения на <font color='#9acd32'>5</font>.",
-    "en": "Increases movement speed by <font color='#9acd32'>5</font>."
+  "evo_mut_blade_resonance_desc": {
+    "ru": "После применения способности следующая атака за <font color='#87ceeb'>4с</font> получает <font color='#9acd32'>+100</font> дальности и бьёт по области на <font color='#87ceeb'>100%</font> главного атрибута магическим уроном.",
+    "en": "After casting an ability, your next attack within <font color='#87ceeb'>4s</font> gains <font color='#9acd32'>+100</font> range and deals <font color='#87ceeb'>100%</font> of your primary attribute as magical AoE damage."
   },
-  "DOTA_Tooltip_modifier_evo_mut_stat_mana_regen": {
-    "ru": "Мутация: +1 к регену маны",
-    "en": "Mutation: +1 Mana Regen"
+  "evo_mut_double_helix": {
+    "ru": "Двойная спираль",
+    "en": "Double Helix"
   },
-  "DOTA_Tooltip_modifier_evo_mut_stat_mana_regen_Description": {
-    "ru": "Увеличивает восстановление маны на <font color='#87ceeb'>1</font> в секунду.",
-    "en": "Increases mana regeneration by <font color='#87ceeb'>1</font> per second."
+  "evo_mut_double_helix_desc": {
+    "ru": "Раз в <font color='#87ceeb'>10с</font> следующая обычная способность создаёт эхо-повтор через <font color='#87ceeb'>0.35с</font>, нанося <font color='#d8ae53'>60%</font> урона повторно.",
+    "en": "Every <font color='#87ceeb'>10s</font>, your next non-ultimate ability echoes <font color='#87ceeb'>0.35s</font> later, dealing <font color='#d8ae53'>60%</font> of its damage again."
   },
-  "DOTA_Tooltip_modifier_evo_mut_stat_hp_regen": {
-    "ru": "Мутация: +2.5 к регену ХП",
-    "en": "Mutation: +2.5 HP Regen"
+  "DOTA_Tooltip_modifier_evo_mut_mystic_pulse": {
+    "ru": "Мутация: Мистический импульс",
+    "en": "Mutation: Mystic Pulse"
   },
-  "DOTA_Tooltip_modifier_evo_mut_stat_hp_regen_Description": {
-    "ru": "Увеличивает восстановление здоровья на <font color='#9acd32'>2.5</font> в секунду.",
-    "en": "Increases health regeneration by <font color='#9acd32'>2.5</font> per second."
+  "DOTA_Tooltip_modifier_evo_mut_mystic_pulse_Description": {
+    "ru": "Автоатаки сокращают перезарядки способностей на <font color='#87ceeb'>0.45с</font> (ультимейта на <font color='#87ceeb'>0.25с</font>).",
+    "en": "Basic attacks reduce ability cooldowns by <font color='#87ceeb'>0.45s</font> (ultimates by <font color='#87ceeb'>0.25s</font>)."
   },
-  "DOTA_Tooltip_modifier_evo_mut_stat_str_1": {
-    "ru": "Мутация: +1 к силе",
-    "en": "Mutation: +1 Strength"
+  "DOTA_Tooltip_modifier_evo_mut_chitin_crit": {
+    "ru": "Мутация: Хитиновый крит",
+    "en": "Mutation: Chitin Crit"
   },
-  "DOTA_Tooltip_modifier_evo_mut_stat_str_1_Description": {
-    "ru": "Увеличивает <font color='#e03e2e'>силу</font> на 1.",
-    "en": "Increases <font color='#e03e2e'>Strength</font> by 1."
+  "DOTA_Tooltip_modifier_evo_mut_chitin_crit_Description": {
+    "ru": "Способности могут критовать на <font color='#d8ae53'>x1.65</font> (шанс <font color='#87ceeb'>25–45%</font> от интеллекта).",
+    "en": "Abilities can critically strike for <font color='#d8ae53'>1.65x</font> damage (<font color='#87ceeb'>25–45%</font> chance scaling with Intelligence)."
   },
-  "DOTA_Tooltip_modifier_evo_mut_stat_agi_1": {
-    "ru": "Мутация: +1 к ловкости",
-    "en": "Mutation: +1 Agility"
+  "DOTA_Tooltip_modifier_evo_mut_blade_resonance": {
+    "ru": "Мутация: Резонанс клинка",
+    "en": "Mutation: Blade Resonance"
   },
-  "DOTA_Tooltip_modifier_evo_mut_stat_agi_1_Description": {
-    "ru": "Увеличивает <font color='#9acd32'>ловкость</font> на 1.",
-    "en": "Increases <font color='#9acd32'>Agility</font> by 1."
+  "DOTA_Tooltip_modifier_evo_mut_blade_resonance_Description": {
+    "ru": "Применение способности заряжает следующую автоатаку на <font color='#9acd32'>+100</font> дальности и <font color='#87ceeb'>100%</font> главного атрибута магическим уроном по области.",
+    "en": "Casting an ability empowers your next attack with <font color='#9acd32'>+100</font> range and <font color='#87ceeb'>100%</font> primary attribute magical AoE damage."
   },
-  "DOTA_Tooltip_modifier_evo_mut_stat_int_1": {
-    "ru": "Мутация: +1 к интеллекту",
-    "en": "Mutation: +1 Intelligence"
+  "DOTA_Tooltip_modifier_evo_mut_blade_resonance_ready": {
+    "ru": "Резонанс клинка (Заряд)",
+    "en": "Blade Resonance (Charged)"
   },
-  "DOTA_Tooltip_modifier_evo_mut_stat_int_1_Description": {
-    "ru": "Увеличивает <font color='#87ceeb'>интеллект</font> на 1.",
-    "en": "Increases <font color='#87ceeb'>Intelligence</font> by 1."
+  "DOTA_Tooltip_modifier_evo_mut_blade_resonance_ready_Description": {
+    "ru": "Следующая атака получит <font color='#9acd32'>+100</font> дальности и нанесёт <font color='#87ceeb'>магический</font> урон по области.",
+    "en": "Your next attack gains <font color='#9acd32'>+100</font> range and deals <font color='#87ceeb'>magical</font> AoE damage."
   },
-  "DOTA_Tooltip_modifier_evo_mut_stat_armor_1": {
-    "ru": "Мутация: +1 к броне",
-    "en": "Mutation: +1 Armor"
+  "DOTA_Tooltip_modifier_evo_mut_double_helix": {
+    "ru": "Мутация: Двойная спираль",
+    "en": "Mutation: Double Helix"
   },
-  "DOTA_Tooltip_modifier_evo_mut_stat_armor_1_Description": {
-    "ru": "Увеличивает <font color='#e03e2e'>броню</font> на 1.",
-    "en": "Increases <font color='#e03e2e'>Armor</font> by 1."
+  "DOTA_Tooltip_modifier_evo_mut_double_helix_Description": {
+    "ru": "Раз в <font color='#87ceeb'>10с</font> следующая обычная способность повторно наносит <font color='#d8ae53'>60%</font> урона через <font color='#87ceeb'>0.35с</font>.",
+    "en": "Every <font color='#87ceeb'>10s</font>, your next non-ultimate ability echoes for <font color='#d8ae53'>60%</font> damage after <font color='#87ceeb'>0.35s</font>."
   },
-  "DOTA_Tooltip_modifier_evo_mut_stat_as_5": {
-    "ru": "Мутация: +5 к скорости атаки",
-    "en": "Mutation: +5 Attack Speed"
+  "evo_mut_acid_trail": {
+    "ru": "Кислотный след",
+    "en": "Acid Trail"
   },
-  "DOTA_Tooltip_modifier_evo_mut_stat_as_5_Description": {
-    "ru": "Увеличивает <font color='#9acd32'>скорость атаки</font> на 5.",
-    "en": "Increases <font color='#9acd32'>attack speed</font> by 5."
+  "evo_mut_acid_trail_desc": {
+    "ru": "При движении оставляет ядовитую тропу на <font color='#9acd32'>3с</font>, наносящую <font color='#87ceeb'>магический</font> периодический урон и замедляющую врагов на <font color='#7998b5'>20%</font>.",
+    "en": "Moving leaves an acidic trail for <font color='#9acd32'>3s</font> that deals <font color='#87ceeb'>magical</font> damage over time and slows enemies by <font color='#7998b5'>20%</font>."
   },
-  "DOTA_Tooltip_modifier_evo_mut_stat_hp_40": {
-    "ru": "Мутация: +40 к здоровью",
-    "en": "Mutation: +40 Max Health"
+  "evo_mut_kinetic_discharge": {
+    "ru": "Кинетический разряд",
+    "en": "Kinetic Discharge"
   },
-  "DOTA_Tooltip_modifier_evo_mut_stat_hp_40_Description": {
-    "ru": "Увеличивает <font color='#9acd32'>максимальное здоровье</font> на 40.",
-    "en": "Increases <font color='#9acd32'>maximum health</font> by 40."
+  "evo_mut_kinetic_discharge_desc": {
+    "ru": "Каждые <font color='#9acd32'>350</font> пройденного пути дают заряд. На <font color='#d8ae53'>3</font> зарядах следующая атака или каст выпускает цепную молнию по <font color='#87ceeb'>3</font> врагам.",
+    "en": "Every <font color='#9acd32'>350</font> distance moved grants a charge. At <font color='#d8ae53'>3</font> charges, your next attack or cast unleashes chain lightning across <font color='#87ceeb'>3</font> enemies."
+  },
+  "evo_mut_phase_shift": {
+    "ru": "Фазовый сдвиг",
+    "en": "Phase Shift"
+  },
+  "evo_mut_phase_shift_desc": {
+    "ru": "Раз в <font color='#87ceeb'>8с</font> при получении урона от героя даёт на <font color='#87ceeb'>1.2с</font> <b>прохождение сквозь существ</b>, <font color='#9acd32'>+40%</font> МС, <font color='#e03e2e'>-40%</font> физ. урона и фантом-взрыв.",
+    "en": "Every <font color='#87ceeb'>8s</font> upon taking hero damage, grants <b>phased movement</b>, <font color='#9acd32'>+40%</font> Move Speed, <font color='#e03e2e'>-40%</font> physical damage taken for <font color='#87ceeb'>1.2s</font>, and a phantom blast."
+  },
+  "DOTA_Tooltip_modifier_evo_mut_acid_trail": {
+    "ru": "Мутация: Кислотный след",
+    "en": "Mutation: Acid Trail"
+  },
+  "DOTA_Tooltip_modifier_evo_mut_acid_trail_Description": {
+    "ru": "При движении оставляет ядовитую тропу (<font color='#87ceeb'>магический</font> урон и <font color='#7998b5'>-20%</font> скорости бега).",
+    "en": "Leaves a toxic trail while moving (<font color='#87ceeb'>magical</font> damage and <font color='#7998b5'>-20%</font> slow)."
+  },
+  "DOTA_Tooltip_modifier_evo_mut_acid_trail_debuff": {
+    "ru": "Кислотный след",
+    "en": "Acid Trail"
+  },
+  "DOTA_Tooltip_modifier_evo_mut_acid_trail_debuff_Description": {
+    "ru": "Получает <font color='#87ceeb'>магический</font> урон и замедлен на <font color='#7998b5'>20%</font>.",
+    "en": "Taking <font color='#87ceeb'>magical</font> damage over time and slowed by <font color='#7998b5'>20%</font>."
+  },
+  "DOTA_Tooltip_modifier_evo_mut_kinetic_discharge": {
+    "ru": "Мутация: Кинетический разряд",
+    "en": "Mutation: Kinetic Discharge"
+  },
+  "DOTA_Tooltip_modifier_evo_mut_kinetic_discharge_Description": {
+    "ru": "Накапливает до <font color='#d8ae53'>3</font> зарядов при движении. На максимуме следующая атака или каст запускает цепную молнию.",
+    "en": "Builds up to <font color='#d8ae53'>3</font> charges while moving. At max charges, your next attack or cast fires chain lightning."
+  },
+  "DOTA_Tooltip_modifier_evo_mut_phase_shift": {
+    "ru": "Мутация: Фазовый сдвиг",
+    "en": "Mutation: Phase Shift"
+  },
+  "DOTA_Tooltip_modifier_evo_mut_phase_shift_Description": {
+    "ru": "Раз в <font color='#87ceeb'>8с</font> при уроне от героя активирует фазовый рывок и взрыв.",
+    "en": "Every <font color='#87ceeb'>8s</font> when hit by a hero, triggers phased burst and evasion."
+  },
+  "DOTA_Tooltip_modifier_evo_mut_phase_shift_active": {
+    "ru": "Фазовый сдвиг",
+    "en": "Phase Shift"
+  },
+  "DOTA_Tooltip_modifier_evo_mut_phase_shift_active_Description": {
+    "ru": "<b>Прохождение сквозь существ</b>, <font color='#9acd32'>+40%</font> к скорости бега и <font color='#e03e2e'>-40%</font> входящего физического урона.",
+    "en": "<b>Phased movement</b>, <font color='#9acd32'>+40%</font> Move Speed, and <font color='#e03e2e'>-40%</font> incoming physical damage."
+  },
+  "evo_mut_colossus_shield": {
+    "ru": "Щит Колосса",
+    "en": "Colossus Shield"
+  },
+  "evo_mut_colossus_shield_desc": {
+    "ru": "Наложение <font color='#7998b5'>стана, рута, таунта или безмолвия</font> на вражеского героя даёт барьер на <font color='#9acd32'>12%</font> макс. здоровья на <font color='#87ceeb'>4с</font> <font color='#7d7d7d'>(КД 5с)</font>.",
+    "en": "Applying <font color='#7998b5'>stun, root, taunt, or silence</font> to an enemy hero grants a <font color='#9acd32'>12%</font> Max Health barrier for <font color='#87ceeb'>4s</font> <font color='#7d7d7d'>(5s CD)</font>."
+  },
+  "evo_mut_adaptive_carapace": {
+    "ru": "Адаптивный панцирь",
+    "en": "Adaptive Carapace"
+  },
+  "evo_mut_adaptive_carapace_desc": {
+    "ru": "Получив <font color='#e03e2e'>25%</font> макс. здоровья урона одного типа за <font color='#87ceeb'>3с</font>, даёт <font color='#d8ae53'>+35%</font> сопротивления к этому типу урона на <font color='#87ceeb'>5с</font>.",
+    "en": "Taking <font color='#e03e2e'>25%</font> Max Health damage of one type within <font color='#87ceeb'>3s</font> grants <font color='#d8ae53'>+35%</font> resistance to that damage type for <font color='#87ceeb'>5s</font>."
+  },
+  "evo_mut_chain_detonation": {
+    "ru": "Цепная детонация",
+    "en": "Chain Detonation"
+  },
+  "evo_mut_chain_detonation_desc": {
+    "ru": "Убитый враг взрывается в радиусе <font color='#87ceeb'>350</font>, нанося <font color='#87ceeb'>18%</font> его макс. здоровья магическим уроном окружающим.",
+    "en": "Slain enemies explode in a <font color='#87ceeb'>350</font> radius, dealing <font color='#87ceeb'>18%</font> of their Max Health as magical damage."
+  },
+  "evo_mut_aftermath_burst": {
+    "ru": "Посмертный выброс",
+    "en": "Aftermath Burst"
+  },
+  "evo_mut_aftermath_burst_desc": {
+    "ru": "Через <font color='#87ceeb'>1с</font> после смерти тело взрывается на <font color='#d8ae53'>20%</font> макс. ХП врагов чистым уроном. Убийство героя этим взрывом сокращает время возрождения вдвое.",
+    "en": "<font color='#87ceeb'>1s</font> after dying, your corpse detonates for <font color='#d8ae53'>20%</font> of enemy Max Health as Pure damage. Killing a hero halves your respawn timer."
+  },
+  "DOTA_Tooltip_modifier_evo_mut_colossus_shield": {
+    "ru": "Мутация: Щит Колосса",
+    "en": "Mutation: Colossus Shield"
+  },
+  "DOTA_Tooltip_modifier_evo_mut_colossus_shield_Description": {
+    "ru": "Контроль вражеских героев даёт барьер на <font color='#9acd32'>12%</font> макс. здоровья <font color='#7d7d7d'>(КД 5с)</font>.",
+    "en": "Crowd-controlling enemy heroes grants a <font color='#9acd32'>12%</font> Max Health barrier <font color='#7d7d7d'>(5s CD)</font>."
+  },
+  "DOTA_Tooltip_modifier_evo_mut_colossus_barrier": {
+    "ru": "Барьер Колосса",
+    "en": "Colossus Barrier"
+  },
+  "DOTA_Tooltip_modifier_evo_mut_colossus_barrier_Description": {
+    "ru": "Поглощает входящий урон.",
+    "en": "Absorbs incoming damage."
+  },
+  "DOTA_Tooltip_modifier_evo_mut_adaptive_carapace": {
+    "ru": "Мутация: Адаптивный панцирь",
+    "en": "Mutation: Adaptive Carapace"
+  },
+  "DOTA_Tooltip_modifier_evo_mut_adaptive_carapace_Description": {
+    "ru": "При получении <font color='#e03e2e'>25%</font> ХП урона одного типа за 3с даёт <font color='#d8ae53'>+35%</font> резиста на 5с.",
+    "en": "Taking <font color='#e03e2e'>25%</font> Max HP of one damage type in 3s grants <font color='#d8ae53'>+35%</font> resistance for 5s."
+  },
+  "DOTA_Tooltip_modifier_evo_mut_adaptive_phys": {
+    "ru": "Адаптация: Физика",
+    "en": "Adaptation: Physical"
+  },
+  "DOTA_Tooltip_modifier_evo_mut_adaptive_phys_Description": {
+    "ru": "Снижает входящий <font color='#e03e2e'>физический</font> урон на <font color='#e03e2e'>35%</font>.",
+    "en": "Reduces incoming <font color='#e03e2e'>physical</font> damage by <font color='#e03e2e'>35%</font>."
+  },
+  "DOTA_Tooltip_modifier_evo_mut_adaptive_magic": {
+    "ru": "Адаптация: Магия",
+    "en": "Adaptation: Magic"
+  },
+  "DOTA_Tooltip_modifier_evo_mut_adaptive_magic_Description": {
+    "ru": "Увеличивает сопротивление <font color='#87ceeb'>магии</font> на <font color='#87ceeb'>35%</font>.",
+    "en": "Increases <font color='#87ceeb'>magic</font> resistance by <font color='#87ceeb'>35%</font>."
+  },
+  "DOTA_Tooltip_modifier_evo_mut_chain_detonation": {
+    "ru": "Мутация: Цепная детонация",
+    "en": "Mutation: Chain Detonation"
+  },
+  "DOTA_Tooltip_modifier_evo_mut_chain_detonation_Description": {
+    "ru": "Убитые враги взрываются на <font color='#87ceeb'>18%</font> своего макс. здоровья магией.",
+    "en": "Slain enemies explode for <font color='#87ceeb'>18%</font> of their Max Health as magical damage."
+  },
+  "DOTA_Tooltip_modifier_evo_mut_aftermath_burst": {
+    "ru": "Мутация: Посмертный выброс",
+    "en": "Mutation: Aftermath Burst"
+  },
+  "DOTA_Tooltip_modifier_evo_mut_aftermath_burst_Description": {
+    "ru": "Взрывается через 1с после смерти на <font color='#d8ae53'>20%</font> макс. ХП врагов чистым уроном.",
+    "en": "Detonates 1s after death for <font color='#d8ae53'>20%</font> of enemy Max Health as Pure damage."
+  },
+  "evo_mut_apex_hunger": {
+    "ru": "Апекс-голод",
+    "en": "Apex Hunger"
+  },
+  "evo_mut_apex_hunger_desc": {
+    "ru": "<font color='#d8ae53'>+15%</font> урона по героям выше уровнем или стадией. Убийство героя навсегда даёт <font color='#d8ae53'>+4</font> ко всем атрибутам и <font color='#d8ae53'>+3%</font> размера <font color='#7d7d7d'>(при смерти теряется половина зарядов)</font>.",
+    "en": "<font color='#d8ae53'>+15%</font> damage against higher-level or higher-stage heroes. Hero kills permanently grant <font color='#d8ae53'>+4</font> All Attributes and <font color='#d8ae53'>+3%</font> size <font color='#7d7d7d'>(half lost on death)</font>."
+  },
+  "evo_mut_gold_rush": {
+    "ru": "Золотая лихорадка",
+    "en": "Gold Rush"
+  },
+  "evo_mut_gold_rush_desc": {
+    "ru": "Увеличивает весь исходящий урон на <font color='#d8ae53'>+1%</font> за каждые <font color='#d8ae53'>300</font> золота в кармане <font color='#7d7d7d'>(до +35%)</font>.",
+    "en": "Increases all outgoing damage by <font color='#d8ae53'>+1%</font> per <font color='#d8ae53'>300</font> unspent gold <font color='#7d7d7d'>(up to +35%)</font>."
+  },
+  "evo_mut_parasitic_hive": {
+    "ru": "Паразитический улей",
+    "en": "Parasitic Hive"
+  },
+  "evo_mut_parasitic_hive_desc": {
+    "ru": "Каждые <font color='#87ceeb'>3</font> применения способностей или при убийстве врага призывает био-миньона на <font color='#9acd32'>10с</font> с <font color='#9acd32'>20%</font> твоих статов <font color='#7d7d7d'>(до 4 шт.)</font>.",
+    "en": "Every <font color='#87ceeb'>3</font> ability casts or on enemy kill, spawns a bio-minion for <font color='#9acd32'>10s</font> with <font color='#9acd32'>20%</font> of your stats <font color='#7d7d7d'>(max 4)</font>."
+  },
+  "DOTA_Tooltip_modifier_evo_mut_apex_hunger": {
+    "ru": "Мутация: Апекс-голод",
+    "en": "Mutation: Apex Hunger"
+  },
+  "DOTA_Tooltip_modifier_evo_mut_apex_hunger_Description": {
+    "ru": "<font color='#d8ae53'>+15%</font> урона по более сильным героям и <font color='#d8ae53'>+4</font> ко всем атрибутам за каждый заряд.",
+    "en": "<font color='#d8ae53'>+15%</font> damage against stronger heroes and <font color='#d8ae53'>+4</font> All Attributes per stack."
+  },
+  "DOTA_Tooltip_modifier_evo_mut_gold_rush": {
+    "ru": "Мутация: Золотая лихорадка",
+    "en": "Mutation: Gold Rush"
+  },
+  "DOTA_Tooltip_modifier_evo_mut_gold_rush_Description": {
+    "ru": "Увеличивает весь исходящий урон на <font color='#d8ae53'>+1%</font> за каждые <font color='#d8ae53'>300</font> накопленного золота (до <font color='#d8ae53'>+35%</font>).",
+    "en": "Increases all outgoing damage by <font color='#d8ae53'>+1%</font> per <font color='#d8ae53'>300</font> unspent gold (up to <font color='#d8ae53'>+35%</font>)."
+  },
+  "DOTA_Tooltip_modifier_evo_mut_parasitic_hive": {
+    "ru": "Мутация: Паразитический улей",
+    "en": "Mutation: Parasitic Hive"
+  },
+  "DOTA_Tooltip_modifier_evo_mut_parasitic_hive_Description": {
+    "ru": "Каждые 3 каста или убийство врага призывает био-миньона с <font color='#9acd32'>20%</font> твоих статов (до 4 шт.).",
+    "en": "Every 3 casts or enemy kill spawns a bio-minion with <font color='#9acd32'>20%</font> of your stats (max 4)."
   }
 }

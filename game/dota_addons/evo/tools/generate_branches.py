@@ -13,20 +13,35 @@ EN_LOC_PATH = os.path.join(ROOT, "resource", "addon_english.txt")
 
 DEFAULT_STAGE_STATS = {
     1: {
-        "str": 20, "agi": 20, "int": 18,
-        "str_gain": 2.3, "agi_gain": 2.3, "int_gain": 1.9,
-        "move_speed": 305, "dmg_min": 28, "dmg_max": 34, "attack_range": 150, "armor": 2,
+        "str": 20, "agi": 20, "int": 19,
+        "str_gain": 2.3, "agi_gain": 2.3, "int_gain": 2.1,
+        "move_speed": 305, "dmg_min": 28, "dmg_max": 34, "attack_range": 150, "armor": 2.0,
     },
     2: {
-        "str": 26, "agi": 26, "int": 21,
-        "str_gain": 2.9, "agi_gain": 2.9, "int_gain": 2.2,
-        "move_speed": 315, "dmg_min": 36, "dmg_max": 44, "attack_range": 150, "armor": 3,
+        "str": 26, "agi": 26, "int": 24,
+        "str_gain": 2.9, "agi_gain": 2.9, "int_gain": 2.6,
+        "move_speed": 315, "dmg_min": 36, "dmg_max": 44, "attack_range": 150, "armor": 3.0,
     },
     3: {
-        "str": 34, "agi": 34, "int": 25,
-        "str_gain": 3.6, "agi_gain": 3.6, "int_gain": 2.6,
-        "move_speed": 325, "dmg_min": 46, "dmg_max": 56, "attack_range": 150, "armor": 5,
+        "str": 33, "agi": 33, "int": 30,
+        "str_gain": 3.5, "agi_gain": 3.5, "int_gain": 3.1,
+        "move_speed": 322, "dmg_min": 45, "dmg_max": 55, "attack_range": 150, "armor": 4.5,
     },
+    4: {
+        "str": 38, "agi": 38, "int": 34,
+        "str_gain": 3.9, "agi_gain": 3.9, "int_gain": 3.5,
+        "move_speed": 328, "dmg_min": 52, "dmg_max": 62, "attack_range": 150, "armor": 5.5,
+    },
+}
+
+HERO_STAT_OFFSETS = {
+    "bristle": {"str": 3, "str_gain": 0.25, "armor": 1.0, "move_speed": -5, "agi": -2, "agi_gain": -0.15},
+    "slardar": {"str": 2, "str_gain": 0.2, "armor": 0.5, "dmg_min": 2, "dmg_max": 2, "int": -2, "int_gain": -0.15},
+    "morph": {"agi": 2, "agi_gain": 0.2, "int": 1, "int_gain": 0.1, "str": -2, "str_gain": -0.15},
+    "slark": {"agi": 3, "agi_gain": 0.25, "move_speed": 5, "str": -2, "str_gain": -0.2, "armor": -0.5},
+    "nyx": {"int": 2, "int_gain": 0.15, "armor": 1.0, "move_speed": 3, "str": -1, "dmg_min": -2, "dmg_max": -2},
+    "spectre": {"str": 2, "agi": 1, "str_gain": 0.15, "agi_gain": 0.1, "int": -2, "int_gain": -0.15},
+    "venomancer": {"int": 2, "int_gain": 0.2, "str": -2, "str_gain": -0.2, "move_speed": -8, "armor": -0.5},
 }
 
 
@@ -78,24 +93,33 @@ def resolve_wearable(wearables_index, hero_name, ref):
     return spec
 
 
-def compute_stats(tier_index, attr, base_stats, stage_stats):
-    defaults = dict(DEFAULT_STAGE_STATS.get(tier_index, DEFAULT_STAGE_STATS[3]))
+def compute_stats(tier_index, attr, hero_key, base_stats, stage_stats):
+    defaults = dict(DEFAULT_STAGE_STATS.get(tier_index, DEFAULT_STAGE_STATS[4]))
     if attr == "STR":
         defaults["str"] += 4
         defaults["str_gain"] = round(defaults["str_gain"] + 0.5, 2)
+        defaults["armor"] = round(defaults["armor"] + 0.5, 2)
     elif attr == "AGI":
         defaults["agi"] += 4
         defaults["agi_gain"] = round(defaults["agi_gain"] + 0.5, 2)
+        defaults["move_speed"] += 5
     elif attr == "INT":
-        defaults["int"] += 4
-        defaults["int_gain"] = round(defaults["int_gain"] + 0.5, 2)
+        defaults["int"] += 6
+        defaults["int_gain"] = round(defaults["int_gain"] + 0.65, 2)
+        defaults["str"] -= 1
+        defaults["str_gain"] = round(defaults["str_gain"] - 0.1, 2)
     elif attr == "ALL":
-        defaults["str"] += 2
-        defaults["agi"] += 2
-        defaults["int"] += 2
-        defaults["str_gain"] = round(defaults["str_gain"] + 0.3, 2)
-        defaults["agi_gain"] = round(defaults["agi_gain"] + 0.3, 2)
-        defaults["int_gain"] = round(defaults["int_gain"] + 0.3, 2)
+        defaults["str"] += 1
+        defaults["agi"] += 1
+        defaults["int"] += 1
+        defaults["str_gain"] = round(defaults["str_gain"] + 0.18, 2)
+        defaults["agi_gain"] = round(defaults["agi_gain"] + 0.18, 2)
+        defaults["int_gain"] = round(defaults["int_gain"] + 0.18, 2)
+
+    offsets = HERO_STAT_OFFSETS.get(hero_key, {})
+    for k, delta in offsets.items():
+        if k in defaults:
+            defaults[k] = round(defaults[k] + delta, 2)
 
     merged = dict(defaults)
     if isinstance(base_stats, dict):
@@ -260,7 +284,7 @@ def main():
             attr = stage.get("attr") or branch.get("attr", "AGI")
             scale = stage.get("scale", 1.0)
             keep_default = stage.get("keep_default_abilities", branch.get("keep_default_abilities", True))
-            stats = compute_stats(tier_index, attr, branch.get("stats"), stage.get("stats"))
+            stats = compute_stats(tier_index, attr, key, branch.get("stats"), stage.get("stats"))
 
             resolved_wearables = [
                 resolve_wearable(wearables_index, hero_class, w)

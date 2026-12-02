@@ -84,6 +84,30 @@ export function computeModifiedDamage(
 
     let nextDamage = ctx.damage;
     const statVal = rule.stat ? readUnitStat(ctx.attacker, rule.stat) : 0;
+    let cachedSpellAmp: number | undefined;
+    let cachedResistFactor: number | undefined;
+
+    const getSpellAmp = (): number => {
+        if (cachedSpellAmp === undefined) {
+            cachedSpellAmp = computeSpellAmpMultiplier(
+                ctx.attacker,
+                ctx.inflictor,
+                rule.applySpellAmp !== false
+            );
+        }
+        return cachedSpellAmp;
+    };
+
+    const getResistFactor = (): number => {
+        if (cachedResistFactor === undefined) {
+            cachedResistFactor = computeResistanceMultiplier(
+                ctx.victim,
+                ctx.damageType,
+                ctx.inflictor
+            );
+        }
+        return cachedResistFactor;
+    };
 
     if (rule.mode === "STAT_PCT_MULT") {
         const pct = resolveLevelValue(rule.pctPerPoint, ctx.level, 0);
@@ -103,38 +127,19 @@ export function computeModifiedDamage(
                 : 0;
         const rawBonus = flat + statVal * ratio;
         if (rawBonus !== 0) {
-            const spellAmp = computeSpellAmpMultiplier(
-                ctx.attacker,
-                ctx.inflictor,
-                rule.applySpellAmp !== false
-            );
-            const resistFactor = computeResistanceMultiplier(
-                ctx.victim,
-                ctx.damageType,
-                ctx.inflictor
-            );
-            nextDamage += rawBonus * spellAmp * resistFactor;
+            nextDamage += rawBonus * getSpellAmp() * getResistFactor();
         }
     }
 
     if (rule.customModify) {
-        const custom = rule.customModify({ ...ctx, damage: nextDamage });
+        ctx.damage = nextDamage;
+        const custom = rule.customModify(ctx);
         if (custom) {
             if (custom.multiplier !== undefined) {
                 nextDamage *= Math.max(0, custom.multiplier);
             }
             if (custom.rawBonus !== undefined && custom.rawBonus !== 0) {
-                const spellAmp = computeSpellAmpMultiplier(
-                    ctx.attacker,
-                    ctx.inflictor,
-                    rule.applySpellAmp !== false
-                );
-                const resistFactor = computeResistanceMultiplier(
-                    ctx.victim,
-                    ctx.damageType,
-                    ctx.inflictor
-                );
-                nextDamage += custom.rawBonus * spellAmp * resistFactor;
+                nextDamage += custom.rawBonus * getSpellAmp() * getResistFactor();
             }
         }
     }

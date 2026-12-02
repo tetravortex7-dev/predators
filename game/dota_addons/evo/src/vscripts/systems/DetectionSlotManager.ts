@@ -10,6 +10,7 @@ interface PlayerDetectionSlotState {
     cooldownDuration: number;
     ejectIgnoreType?: "item_dust" | "item_gem";
     ejectIgnoreUntil: number;
+    ejectedItemIds: Set<EntityIndex>;
     gemPurchaserId?: PlayerID;
 }
 
@@ -39,6 +40,10 @@ export class DetectionSlotManager {
 
         ListenToGameEvent("dota_item_picked_up", (event) => {
             if (event.itemname === "item_dust" || event.itemname === "item_gem") {
+                const state = this.playerStates.get(event.PlayerID);
+                if (state) {
+                    state.ejectedItemIds.clear();
+                }
                 this.scheduleAbsorb(event.PlayerID);
             }
         }, undefined);
@@ -56,6 +61,20 @@ export class DetectionSlotManager {
         CustomGameEventManager.RegisterListener("evo_detection_slot_eject", (_, event) => {
             this.onEject(event as unknown as EjectDetectionPayload);
         });
+
+        GameRules.GetGameModeEntity().SetContextThink(
+            "EvoDetectionSlotSync",
+            () => {
+                for (let i = 0; i < DOTA_MAX_TEAM_PLAYERS; i++) {
+                    const pid = i as PlayerID;
+                    if (PlayerResource.IsValidPlayerID(pid)) {
+                        this.absorbDetectionItems(pid);
+                    }
+                }
+                return 0.35;
+            },
+            0.35
+        );
     }
 
     private getOrCreateState(playerId: PlayerID): PlayerDetectionSlotState {
@@ -67,6 +86,7 @@ export class DetectionSlotManager {
                 cooldownEndTime: 0,
                 cooldownDuration: 0,
                 ejectIgnoreUntil: 0,
+                ejectedItemIds: new Set(),
             };
             this.playerStates.set(playerId, state);
         }
@@ -100,11 +120,22 @@ export class DetectionSlotManager {
         const maxSlot = hero.IsInRangeOfShop(ShopType.HOME, true) ? 14 : 8;
         let changed = false;
 
+        for (const entIdx of state.ejectedItemIds) {
+            const ent = EntIndexToHScript(entIdx);
+            if (!ent || ent.IsNull() || !IsValidEntity(ent)) {
+                state.ejectedItemIds.delete(entIdx);
+            }
+        }
+
         for (let slot = 0; slot <= maxSlot; slot++) {
             const item = hero.GetItemInSlot(slot);
             if (!item || item.IsNull() || !IsValidEntity(item)) continue;
             const name = item.GetAbilityName();
             if (name !== "item_dust" && name !== "item_gem") continue;
+
+            if (state.ejectedItemIds.has(item.entindex())) {
+                continue;
+            }
 
             if (now < state.ejectIgnoreUntil && name === state.ejectIgnoreType) {
                 continue;
@@ -274,6 +305,7 @@ export class DetectionSlotManager {
 
         const item = CreateItem(ejectedType, ownerPlayer, ownerHero);
         if (item && !item.IsNull() && IsValidEntity(item)) {
+            state.ejectedItemIds.add(item.entindex());
             if (ejectedType === "item_dust") {
                 item.SetCurrentCharges(Math.max(1, ejectedCharges));
             }

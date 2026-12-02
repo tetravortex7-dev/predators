@@ -5,6 +5,7 @@ import {
     calculateComebackScoreMultiplier,
     calculateEscalationMultiplier,
     calculateTargetTeamScore,
+    getLobbyPlayerCount,
 } from "../data/game_constants";
 
 interface TeamScoreSnapshot {
@@ -115,7 +116,7 @@ export class MatchScoreManager {
 
         this.syncScoresNetTable();
 
-        const targetScore = calculateTargetTeamScore();
+        const targetScore = calculateTargetTeamScore(getLobbyPlayerCount());
         if (newTeamScore >= targetScore) {
             this.declareWinner(team, "score_limit");
         }
@@ -240,7 +241,7 @@ export class MatchScoreManager {
             "match_state" as never,
             "scores",
             {
-                target_score: calculateTargetTeamScore(),
+                target_score: calculateTargetTeamScore(getLobbyPlayerCount()),
                 escalation_mult: escalation,
                 teams: teamsPayload,
                 player_scores: playerScoresPayload,

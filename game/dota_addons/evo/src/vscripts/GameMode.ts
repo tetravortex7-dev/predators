@@ -5,6 +5,7 @@ import { getInitialStartBody } from "./data/start_body_override";
 import { EVO_CONSTANTS, EVO_PLAYABLE_TEAMS } from "./data/game_constants";
 import { DevCheats } from "./dev/DevCheats";
 import { linkMutationModifiers } from "./modifiers/modifier_evo_mutation_runtime";
+import { registerMutationDamageHooks } from "./modifiers/mutations/mutation_damage_hooks";
 import { linkDetectionSlotModifiers } from "./modifiers/modifier_evo_detection_slot";
 import { BossManager } from "./systems/BossManager";
 import { filterBossShardOrder } from "./systems/boss/boss_progression";
@@ -114,7 +115,7 @@ export class EvoGameMode {
         GameRules.SetGoldPerTick(0);
         GameRules.SetGoldTickTime(EVO_CONSTANTS.GOLD_TICK_TIME);
         GameRules.SetStartingGold(EVO_CONSTANTS.STARTING_GOLD);
-        GameRules.SetUseUniversalShopMode(false);
+        GameRules.SetUseUniversalShopMode(true);
         gameMode.SetFreeCourierModeEnabled(false);
         gameMode.SetNeutralStashEnabled(true);
         gameMode.SetNeutralItemHideUndiscoveredEnabled(true);
@@ -185,11 +186,14 @@ export class EvoGameMode {
         this.spellShopManager.init();
         this.evolutionManager.init();
         this.damageFilterManager.init();
+        registerMutationDamageHooks(this.damageFilterManager);
         this.orderFilterManager.init();
         this.orderFilterManager.registerGuard((event) => filterBossShardOrder(event));
         this.passiveGoldManager.init();
         this.phaseManager.init();
-        this.damageFilterManager.registerGuard((event) => this.phaseManager.filterDamage(event));
+        this.damageFilterManager.registerGuard((event, attacker, victim) =>
+            this.phaseManager.filterDamage(event, attacker, victim)
+        );
         this.neutralCampsManager.init();
         this.runeManager.init();
         this.bossManager.init();

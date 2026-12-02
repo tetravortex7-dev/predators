@@ -69,7 +69,7 @@ export const EVO_CONSTANTS = {
     DEFAULT_TEAM_COUNT: 8,
     DEFAULT_PLAYERS_PER_TEAM: 1,
     BASE_HERO_NAME: "npc_dota_hero_wisp",
-    DEV_START_BODY_ID: "",
+    DEV_START_BODY_ID: "evo_body_t1_slardar",
     PRE_GAME_TIME_DEV: 5,
     PRE_GAME_TIME_PROD: 30,
     CUSTOM_GAME_SETUP_DELAY_DEV: 20,
@@ -176,7 +176,7 @@ export const EVO_CONSTANTS = {
     DUEL_APPLY_WEIGHT_MULTIPLIER: 3.0,
     DUEL_BET_PAYOUT_MULTIPLIER: 1.5,
 
-    TARGET_TEAM_SCORE: 1200,
+    TARGET_TEAM_SCORE: 1500,
     SCORE_FARM_CREEP: 1,
     SCORE_GOLIATH_CREEP: 3,
     SCORE_HERO_KILL: 25,
@@ -191,10 +191,22 @@ export const EVO_CONSTANTS = {
     COMEBACK_SCORE_MULT_MAX: 3.0,
 } as const;
 
-export function calculateTargetTeamScore(playersPerTeam: number = EVO_CONSTANTS.DEFAULT_PLAYERS_PER_TEAM): number {
-    if (playersPerTeam <= 1) return 1200;
-    if (playersPerTeam === 2) return 1800;
-    return 2500;
+export function getLobbyPlayerCount(): number {
+    let count = 0;
+    for (let i = 0; i < DOTA_MAX_TEAM_PLAYERS; i++) {
+        const playerId = i as PlayerID;
+        if (!PlayerResource.IsValidPlayerID(playerId)) continue;
+        if (EVO_PLAYABLE_TEAMS.includes(PlayerResource.GetTeam(playerId))) {
+            count += 1;
+        }
+    }
+    return Math.max(1, count);
+}
+
+export function calculateTargetTeamScore(playerCount: number = EVO_CONSTANTS.MAX_PLAYERS): number {
+    const clamped = Math.min(EVO_CONSTANTS.MAX_PLAYERS, Math.max(1, Math.floor(playerCount)));
+    if (clamped <= 1) return 500;
+    return 300 + clamped * 150;
 }
 
 export function getTierConfig(tierIndex: number): EvolutionTierConfig {

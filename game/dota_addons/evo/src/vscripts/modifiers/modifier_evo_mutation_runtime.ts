@@ -1,35 +1,26 @@
 import { MutationDefinition } from "../data/data_schemas";
 import { getMutationDefinition } from "../data/mutations_catalog";
 import { BaseModifier, dotaModifierFunction, registerModifier } from "../lib/dota_ts_adapter";
+import { linkGroup1MutationModifiers } from "./mutations/mutation_group1_body";
+import { linkGroup2MutationModifiers } from "./mutations/mutation_group2_rhythm";
+import { linkGroup3MutationModifiers } from "./mutations/mutation_group3_movement";
+import { linkGroup4MutationModifiers } from "./mutations/mutation_group4_triggers";
+import { linkGroup5MutationModifiers } from "./mutations/mutation_group5_macro";
 
 const MUTATION_RUNTIME_SCRIPT = "modifiers/modifier_evo_mutation_runtime";
 
-export const EVO_MUTATION_MODIFIERS: readonly string[] = [
-    "modifier_evo_mutation_runtime",
-    "modifier_evo_mut_stat_atk_5",
-    "modifier_evo_mut_stat_ms_5",
-    "modifier_evo_mut_stat_mana_regen",
-    "modifier_evo_mut_stat_hp_regen",
-    "modifier_evo_mut_stat_str_1",
-    "modifier_evo_mut_stat_agi_1",
-    "modifier_evo_mut_stat_int_1",
-    "modifier_evo_mut_stat_armor_1",
-    "modifier_evo_mut_stat_as_5",
-    "modifier_evo_mut_stat_hp_40",
-];
-
 export function linkMutationModifiers(): void {
-    for (const modName of EVO_MUTATION_MODIFIERS) {
-        LinkLuaModifier(modName, MUTATION_RUNTIME_SCRIPT, LuaModifierMotionType.NONE);
-    }
+    LinkLuaModifier("modifier_evo_mutation_runtime", MUTATION_RUNTIME_SCRIPT, LuaModifierMotionType.NONE);
+    linkGroup1MutationModifiers();
+    linkGroup2MutationModifiers();
+    linkGroup3MutationModifiers();
+    linkGroup4MutationModifiers();
+    linkGroup5MutationModifiers();
 }
 
-class BaseMutationRuntimeModifier extends BaseModifier {
+@registerModifier("modifier_evo_mutation_runtime")
+export class modifier_evo_mutation_runtime extends BaseModifier {
     private mutationDef?: MutationDefinition;
-
-    protected getDefaultMutationId(): string | undefined {
-        return undefined;
-    }
 
     public IsHidden(): boolean {
         return false;
@@ -51,17 +42,19 @@ class BaseMutationRuntimeModifier extends BaseModifier {
         return ModifierAttribute.PERMANENT;
     }
 
+    public GetTexture(): string {
+        return "alchemist_chemical_rage";
+    }
+
     public OnCreated(params: { mutation_id?: string }): void {
-        const mutId = params?.mutation_id ?? this.getDefaultMutationId();
-        if (mutId) {
-            this.mutationDef = getMutationDefinition(mutId);
+        if (params?.mutation_id) {
+            this.mutationDef = getMutationDefinition(params.mutation_id);
         }
     }
 
     public OnRefresh(params: { mutation_id?: string }): void {
-        const mutId = params?.mutation_id ?? this.getDefaultMutationId();
-        if (mutId) {
-            this.mutationDef = getMutationDefinition(mutId);
+        if (params?.mutation_id) {
+            this.mutationDef = getMutationDefinition(params.mutation_id);
         }
     }
 
@@ -72,11 +65,6 @@ class BaseMutationRuntimeModifier extends BaseModifier {
             dotaModifierFunction("MODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT"),
             dotaModifierFunction("MODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT"),
             dotaModifierFunction("MODIFIER_PROPERTY_HEALTH_BONUS"),
-            dotaModifierFunction("MODIFIER_PROPERTY_MANA_REGEN_CONSTANT"),
-            dotaModifierFunction("MODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT"),
-            dotaModifierFunction("MODIFIER_PROPERTY_STATS_STRENGTH_BONUS"),
-            dotaModifierFunction("MODIFIER_PROPERTY_STATS_AGILITY_BONUS"),
-            dotaModifierFunction("MODIFIER_PROPERTY_STATS_INTELLECT_BONUS"),
         ];
     }
 
@@ -98,142 +86,5 @@ class BaseMutationRuntimeModifier extends BaseModifier {
 
     public GetModifierHealthBonus(): number {
         return this.mutationDef?.bonusHealth ?? 0;
-    }
-
-    public GetModifierConstantManaRegen(): number {
-        return this.mutationDef?.bonusManaRegen ?? 0;
-    }
-
-    public GetModifierConstantHealthRegen(): number {
-        return this.mutationDef?.bonusHealthRegen ?? 0;
-    }
-
-    public GetModifierBonusStats_Strength(): number {
-        return this.mutationDef?.bonusStrength ?? 0;
-    }
-
-    public GetModifierBonusStats_Agility(): number {
-        return this.mutationDef?.bonusAgility ?? 0;
-    }
-
-    public GetModifierBonusStats_Intellect(): number {
-        return this.mutationDef?.bonusIntellect ?? 0;
-    }
-}
-
-@registerModifier("modifier_evo_mutation_runtime")
-export class modifier_evo_mutation_runtime extends BaseMutationRuntimeModifier {
-    public GetTexture(): string {
-        return "alchemist_chemical_rage";
-    }
-}
-
-@registerModifier("modifier_evo_mut_stat_atk_5")
-export class modifier_evo_mut_stat_atk_5 extends BaseMutationRuntimeModifier {
-    protected getDefaultMutationId(): string {
-        return "evo_mut_stat_atk_5";
-    }
-
-    public GetTexture(): string {
-        return "sven_gods_strength";
-    }
-}
-
-@registerModifier("modifier_evo_mut_stat_ms_5")
-export class modifier_evo_mut_stat_ms_5 extends BaseMutationRuntimeModifier {
-    protected getDefaultMutationId(): string {
-        return "evo_mut_stat_ms_5";
-    }
-
-    public GetTexture(): string {
-        return "dark_seer_surge";
-    }
-}
-
-@registerModifier("modifier_evo_mut_stat_mana_regen")
-export class modifier_evo_mut_stat_mana_regen extends BaseMutationRuntimeModifier {
-    protected getDefaultMutationId(): string {
-        return "evo_mut_stat_mana_regen";
-    }
-
-    public GetTexture(): string {
-        return "keeper_of_the_light_chakra_magic";
-    }
-}
-
-@registerModifier("modifier_evo_mut_stat_hp_regen")
-export class modifier_evo_mut_stat_hp_regen extends BaseMutationRuntimeModifier {
-    protected getDefaultMutationId(): string {
-        return "evo_mut_stat_hp_regen";
-    }
-
-    public GetTexture(): string {
-        return "dragon_knight_dragon_blood";
-    }
-}
-
-@registerModifier("modifier_evo_mut_stat_str_1")
-export class modifier_evo_mut_stat_str_1 extends BaseMutationRuntimeModifier {
-    protected getDefaultMutationId(): string {
-        return "evo_mut_stat_str_1";
-    }
-
-    public GetTexture(): string {
-        return "centaur_return";
-    }
-}
-
-@registerModifier("modifier_evo_mut_stat_agi_1")
-export class modifier_evo_mut_stat_agi_1 extends BaseMutationRuntimeModifier {
-    protected getDefaultMutationId(): string {
-        return "evo_mut_stat_agi_1";
-    }
-
-    public GetTexture(): string {
-        return "drow_ranger_marksmanship";
-    }
-}
-
-@registerModifier("modifier_evo_mut_stat_int_1")
-export class modifier_evo_mut_stat_int_1 extends BaseMutationRuntimeModifier {
-    protected getDefaultMutationId(): string {
-        return "evo_mut_stat_int_1";
-    }
-
-    public GetTexture(): string {
-        return "crystal_maiden_brilliance_aura";
-    }
-}
-
-@registerModifier("modifier_evo_mut_stat_armor_1")
-export class modifier_evo_mut_stat_armor_1 extends BaseMutationRuntimeModifier {
-    protected getDefaultMutationId(): string {
-        return "evo_mut_stat_armor_1";
-    }
-
-    public GetTexture(): string {
-        return "sven_warcry";
-    }
-}
-
-@registerModifier("modifier_evo_mut_stat_as_5")
-export class modifier_evo_mut_stat_as_5 extends BaseMutationRuntimeModifier {
-    protected getDefaultMutationId(): string {
-        return "evo_mut_stat_as_5";
-    }
-
-    public GetTexture(): string {
-        return "ursa_overpower";
-    }
-}
-
-@registerModifier("modifier_evo_mut_stat_hp_40")
-export class modifier_evo_mut_stat_hp_40 extends BaseMutationRuntimeModifier {
-    protected getDefaultMutationId(): string {
-        return "evo_mut_stat_hp_40";
-    }
-
-    public GetTexture(): string {
-        return "undying_flesh_golem";
     }
 }

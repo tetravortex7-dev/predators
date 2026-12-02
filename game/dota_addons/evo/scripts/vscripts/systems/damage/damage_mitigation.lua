@@ -1,8 +1,7 @@
 local ____lualib = require("lualib_bundle")
 local __TS__ArrayIncludes = ____lualib.__TS__ArrayIncludes
-local __TS__ObjectAssign = ____lualib.__TS__ObjectAssign
 local __TS__SourceMapTraceBack = ____lualib.__TS__SourceMapTraceBack
-__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["7"] = 2,["8"] = 2,["9"] = 4,["10"] = 9,["11"] = 9,["13"] = 10,["14"] = 10,["16"] = 11,["17"] = 11,["19"] = 12,["20"] = 12,["21"] = 12,["22"] = 12,["23"] = 13,["24"] = 4,["25"] = 16,["26"] = 17,["27"] = 18,["29"] = 20,["30"] = 21,["31"] = 21,["32"] = 21,["33"] = 21,["35"] = 23,["36"] = 24,["38"] = 26,["39"] = 27,["40"] = 27,["42"] = 28,["43"] = 28,["45"] = 29,["46"] = 29,["48"] = 30,["49"] = 16,["50"] = 33,["51"] = 34,["52"] = 35,["53"] = 36,["54"] = 33,["55"] = 39,["56"] = 43,["57"] = 44,["58"] = 44,["59"] = 44,["60"] = 44,["61"] = 45,["62"] = 39,["63"] = 48,["64"] = 53,["65"] = 54,["66"] = 54,["67"] = 54,["68"] = 54,["70"] = 56,["71"] = 57,["73"] = 59,["74"] = 48,["75"] = 62,["76"] = 67,["77"] = 67,["79"] = 68,["80"] = 68,["81"] = 68,["82"] = 68,["83"] = 62,["84"] = 71,["85"] = 75,["86"] = 75,["87"] = 75,["89"] = 75,["90"] = 76,["92"] = 78,["93"] = 78,["94"] = 78,["96"] = 78,["97"] = 79,["99"] = 81,["100"] = 82,["102"] = 85,["103"] = 86,["104"] = 88,["105"] = 89,["106"] = 90,["107"] = 91,["108"] = 92,["109"] = 93,["110"] = 94,["112"] = 96,["113"] = 100,["114"] = 104,["115"] = 105,["116"] = 106,["117"] = 111,["118"] = 116,["121"] = 120,["122"] = 121,["123"] = 122,["124"] = 123,["125"] = 124,["127"] = 126,["128"] = 127,["129"] = 132,["130"] = 137,["134"] = 142,["135"] = 143,["137"] = 146,["138"] = 71});
+__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["6"] = 2,["7"] = 2,["8"] = 4,["9"] = 9,["10"] = 9,["12"] = 10,["13"] = 10,["15"] = 11,["16"] = 11,["18"] = 12,["19"] = 12,["20"] = 12,["21"] = 12,["22"] = 13,["23"] = 4,["24"] = 16,["25"] = 17,["26"] = 18,["28"] = 20,["29"] = 21,["30"] = 21,["31"] = 21,["32"] = 21,["34"] = 23,["35"] = 24,["37"] = 26,["38"] = 27,["39"] = 27,["41"] = 28,["42"] = 28,["44"] = 29,["45"] = 29,["47"] = 30,["48"] = 16,["49"] = 33,["50"] = 34,["51"] = 35,["52"] = 36,["53"] = 33,["54"] = 39,["55"] = 43,["56"] = 44,["57"] = 44,["58"] = 44,["59"] = 44,["60"] = 45,["61"] = 39,["62"] = 48,["63"] = 53,["64"] = 54,["65"] = 54,["66"] = 54,["67"] = 54,["69"] = 56,["70"] = 57,["72"] = 59,["73"] = 48,["74"] = 62,["75"] = 67,["76"] = 67,["78"] = 68,["79"] = 68,["80"] = 68,["81"] = 68,["82"] = 62,["83"] = 71,["84"] = 75,["85"] = 75,["86"] = 75,["88"] = 75,["89"] = 76,["91"] = 78,["92"] = 78,["93"] = 78,["95"] = 78,["96"] = 79,["98"] = 81,["99"] = 82,["101"] = 85,["102"] = 86,["103"] = 87,["104"] = 88,["105"] = 90,["106"] = 91,["107"] = 92,["109"] = 98,["110"] = 90,["111"] = 101,["112"] = 102,["113"] = 103,["115"] = 109,["116"] = 101,["117"] = 112,["118"] = 113,["119"] = 114,["120"] = 115,["121"] = 116,["122"] = 117,["123"] = 118,["125"] = 120,["126"] = 124,["127"] = 128,["128"] = 129,["129"] = 130,["132"] = 134,["133"] = 135,["134"] = 136,["135"] = 137,["136"] = 138,["137"] = 139,["139"] = 141,["140"] = 142,["144"] = 147,["145"] = 148,["147"] = 151,["148"] = 71});
 local ____exports = {}
 local ____unit_helpers = require("lib.unit_helpers")
 local isEvoCreepUnit = ____unit_helpers.isEvoCreepUnit
@@ -101,6 +100,20 @@ function ____exports.computeModifiedDamage(self, ctx, rule)
     end
     local nextDamage = ctx.damage
     local statVal = rule.stat and ____exports.readUnitStat(nil, ctx.attacker, rule.stat) or 0
+    local cachedSpellAmp
+    local cachedResistFactor
+    local function getSpellAmp()
+        if cachedSpellAmp == nil then
+            cachedSpellAmp = ____exports.computeSpellAmpMultiplier(nil, ctx.attacker, ctx.inflictor, rule.applySpellAmp ~= false)
+        end
+        return cachedSpellAmp
+    end
+    local function getResistFactor()
+        if cachedResistFactor == nil then
+            cachedResistFactor = ____exports.computeResistanceMultiplier(nil, ctx.victim, ctx.damageType, ctx.inflictor)
+        end
+        return cachedResistFactor
+    end
     if rule.mode == "STAT_PCT_MULT" then
         local pct = ____exports.resolveLevelValue(nil, rule.pctPerPoint, ctx.level, 0)
         local factor = math.max(0, 1 + statVal * pct / 100)
@@ -113,21 +126,18 @@ function ____exports.computeModifiedDamage(self, ctx, rule)
         local ratio = (rule.mode == "FLAT_STAT" or rule.mode == "HYBRID_STAT") and ____exports.resolveLevelValue(nil, rule.statRatio, ctx.level, 0) or 0
         local rawBonus = flat + statVal * ratio
         if rawBonus ~= 0 then
-            local spellAmp = ____exports.computeSpellAmpMultiplier(nil, ctx.attacker, ctx.inflictor, rule.applySpellAmp ~= false)
-            local resistFactor = ____exports.computeResistanceMultiplier(nil, ctx.victim, ctx.damageType, ctx.inflictor)
-            nextDamage = nextDamage + rawBonus * spellAmp * resistFactor
+            nextDamage = nextDamage + rawBonus * getSpellAmp(nil) * getResistFactor(nil)
         end
     end
     if rule.customModify then
-        local custom = rule:customModify(__TS__ObjectAssign({}, ctx, {damage = nextDamage}))
+        ctx.damage = nextDamage
+        local custom = rule:customModify(ctx)
         if custom then
             if custom.multiplier ~= nil then
                 nextDamage = nextDamage * math.max(0, custom.multiplier)
             end
             if custom.rawBonus ~= nil and custom.rawBonus ~= 0 then
-                local spellAmp = ____exports.computeSpellAmpMultiplier(nil, ctx.attacker, ctx.inflictor, rule.applySpellAmp ~= false)
-                local resistFactor = ____exports.computeResistanceMultiplier(nil, ctx.victim, ctx.damageType, ctx.inflictor)
-                nextDamage = nextDamage + custom.rawBonus * spellAmp * resistFactor
+                nextDamage = nextDamage + custom.rawBonus * getSpellAmp(nil) * getResistFactor(nil)
             end
         end
     end

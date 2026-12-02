@@ -195,8 +195,10 @@ export function applyBodyToHero(
                         }
                     }
                     ab.SetHidden(false);
+                    const isNotLearnable =
+                        bit.band(ab.GetBehaviorInt(), AbilityBehavior.NOT_LEARNABLE) !== 0;
                     let desiredLevel = 0;
-                    if (isInnate) {
+                    if (isInnate || isNotLearnable) {
                         desiredLevel = 1;
                     } else if (preservedKitLevels) {
                         const saved = preservedKitLevels.get(normalizeTieredAbilityKey(abName)) ?? 0;

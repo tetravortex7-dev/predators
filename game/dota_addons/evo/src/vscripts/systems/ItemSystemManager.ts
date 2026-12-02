@@ -50,6 +50,9 @@ export class ItemSystemManager {
         this.damageFilterManager.registerRawHook((event, attacker, victim, isItem, abilityName) =>
             this.onRawDamage(event, attacker, victim, isItem, abilityName)
         );
+        this.damageFilterManager.registerPostRuleHook((event, attacker, victim, isItem, abilityName) =>
+            this.onPostRuleDamage(event, attacker, victim, isItem, abilityName)
+        );
 
         this.eventBus.on("hero_leveled_up", ({ hero, newUniqueLevels }) => {
             this.onHeroLeveledUp(hero, newUniqueLevels);
@@ -176,7 +179,7 @@ export class ItemSystemManager {
         if (
             !abilityName &&
             event.damagetype_const === DamageTypes.PHYSICAL &&
-            damageFlags === 0 &&
+            (damageFlags & DamageFlag.REFLECTION) === 0 &&
             victim.HasModifier("modifier_evo_no_crit")
         ) {
             const armor = victim.GetPhysicalArmorValue(false);
@@ -195,10 +198,36 @@ export class ItemSystemManager {
         }
 
         if (
+            !abilityName &&
+            event.damagetype_const === DamageTypes.PHYSICAL &&
+            victim.HasModifier("modifier_evo_scarlet_edge_debuff")
+        ) {
+            const armor = victim.GetPhysicalArmorValue(false);
+            if (armor > 0) {
+                const origMult = 1 - (0.06 * armor) / (1 + 0.06 * armor);
+                const newArmor = armor * 0.7;
+                const newMult = 1 - (0.06 * newArmor) / (1 + 0.06 * newArmor);
+                event.damage *= newMult / Math.max(0.05, origMult);
+            }
+        }
+    }
+
+    private onPostRuleDamage(
+        event: DamageFilterEvent,
+        attacker: CDOTA_BaseNPC,
+        victim: CDOTA_BaseNPC,
+        isItem: boolean,
+        abilityName: string | undefined
+    ): void {
+        if (event.damage <= 0 || attacker === victim) return;
+        const damageFlags = (event as DamageFilterEvent & { damage_flags?: number }).damage_flags ?? 0;
+        if ((damageFlags & DamageFlag.REFLECTION) !== 0) return;
+
+        if (
             attacker.IsRealHero() &&
-            attacker.HasItemInInventory("item_evo_bounty_katana") &&
             victim.IsRealHero() &&
-            victim.GetTeamNumber() !== attacker.GetTeamNumber()
+            victim.GetTeamNumber() !== attacker.GetTeamNumber() &&
+            attacker.HasModifier("modifier_evo_bounty_katana_passive")
         ) {
             const victimPid = victim.GetPlayerOwnerID();
             if (
@@ -210,25 +239,10 @@ export class ItemSystemManager {
         }
 
         if (
-            victim.HasModifier("modifier_evo_scarlet_edge_debuff") &&
-            !abilityName &&
-            event.damagetype_const === DamageTypes.PHYSICAL
-        ) {
-            const armor = victim.GetPhysicalArmorValue(false);
-            if (armor > 0) {
-                const origMult = 1 - (0.06 * armor) / (1 + 0.06 * armor);
-                const newArmor = armor * 0.7;
-                const newMult = 1 - (0.06 * newArmor) / (1 + 0.06 * newArmor);
-                event.damage *= newMult / Math.max(0.05, origMult);
-            }
-        }
-
-        if (
             abilityName !== undefined &&
             !isItem &&
-            event.damage > 0 &&
             victim.GetTeamNumber() !== attacker.GetTeamNumber() &&
-            attacker.HasItemInInventory("item_evo_archmages_staff") &&
+            attacker.HasModifier("modifier_evo_archmages_staff_passive") &&
             getTotalBarrier(victim, "magic_or_universal") > 0
         ) {
             applyBonusBarrierDamage(victim, event.damage * 0.40, "magic_or_universal");

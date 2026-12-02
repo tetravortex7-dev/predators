@@ -189,8 +189,8 @@ export class item_evo_greater_treads extends BaseItem {
     GetAbilityTextureName(): string {
         const caster = this.GetCaster();
         let idx = 0;
-        if (isValidUnit(caster)) {
-            const ownMod = this.findOwnModifier();
+        if (caster && !caster.IsNull()) {
+            const ownMod = IsServer() ? this.findOwnModifier() : undefined;
             idx = ownMod ? ownMod.GetStackCount() : caster.GetModifierStackCount("modifier_evo_greater_treads", caster);
         }
         return idx === 1 ? "item_bootz_agi" : idx === 2 ? "item_bootz_int" : "item_bootz_str";

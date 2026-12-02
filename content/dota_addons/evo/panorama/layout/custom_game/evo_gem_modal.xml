@@ -6,7 +6,7 @@
     <scripts>
         <include src="file://{resources}/scripts/custom_game/evo_gem_modal.js" />
     </scripts>
-    <Panel id="EvoGemModalRoot" class="EvoGemModalRoot" hittest="false">
+    <Panel class="EvoGemModalRoot" hittest="false">
         <Panel id="EvoGemBackdrop" class="EvoGemBackdrop" hittest="true">
             <Panel id="EvoGemWindow" class="EvoGemWindow">
                 <Panel class="EvoGemHeader">

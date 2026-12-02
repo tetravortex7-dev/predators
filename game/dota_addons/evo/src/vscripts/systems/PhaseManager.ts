@@ -6,6 +6,7 @@ import {
     EVO_TIERS,
     calculateEscalationMultiplier,
     calculateTargetTeamScore,
+    getLobbyPlayerCount,
 } from "../data/game_constants";
 import { markFountainCombatLock } from "../lib/fountain_combat_guard";
 
@@ -184,20 +185,11 @@ export class PhaseManager {
         unit.AddNewModifier(unit, undefined, "modifier_evo_peace_time", { duration: remaining });
     }
 
-    public filterDamage(event: DamageFilterEvent): boolean {
-        if (event.entindex_attacker_const === undefined || event.entindex_victim_const === undefined) {
-            return true;
-        }
-
-        const attacker = EntIndexToHScript(event.entindex_attacker_const);
-        const victim = EntIndexToHScript(event.entindex_victim_const);
-        if (!attacker || attacker.IsNull() || !IsValidEntity(attacker) || !attacker.IsBaseNPC()) {
-            return true;
-        }
-        if (!victim || victim.IsNull() || !IsValidEntity(victim) || !victim.IsBaseNPC()) {
-            return true;
-        }
-
+    public filterDamage(
+        event: DamageFilterEvent,
+        attacker: CDOTA_BaseNPC,
+        victim: CDOTA_BaseNPC
+    ): boolean {
         const attackerTeam = attacker.GetTeamNumber();
         const victimTeam = victim.GetTeamNumber();
 
@@ -259,7 +251,7 @@ export class PhaseManager {
         existing.phase = this.currentPhase;
         existing.elapsed_time = Math.floor(elapsed);
         existing.phase_end_time = this.currentPhase === "INCUBATOR" ? EVO_CONSTANTS.PHASE1_END_TIME : 0;
-        existing.target_score = calculateTargetTeamScore();
+        existing.target_score = calculateTargetTeamScore(getLobbyPlayerCount());
         existing.escalation_mult = calculateEscalationMultiplier(elapsed);
         existing.announced_bosses = this.announcedBosses;
         CustomNetTables.SetTableValue("match_state" as never, "state", existing as never);

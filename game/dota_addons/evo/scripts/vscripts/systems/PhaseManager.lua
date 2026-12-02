@@ -5,7 +5,7 @@ local __TS__New = ____lualib.__TS__New
 local __TS__ArrayMap = ____lualib.__TS__ArrayMap
 local __TS__ArraySplice = ____lualib.__TS__ArraySplice
 local __TS__SourceMapTraceBack = ____lualib.__TS__SourceMapTraceBack
-__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["10"] = 2,["11"] = 2,["12"] = 3,["13"] = 4,["14"] = 5,["15"] = 6,["16"] = 7,["17"] = 8,["18"] = 10,["19"] = 10,["20"] = 12,["21"] = 12,["22"] = 12,["23"] = 20,["24"] = 20,["25"] = 13,["26"] = 14,["27"] = 15,["28"] = 16,["29"] = 17,["30"] = 18,["31"] = 20,["32"] = 22,["33"] = 23,["34"] = 23,["35"] = 23,["36"] = 23,["37"] = 23,["38"] = 24,["39"] = 24,["40"] = 24,["41"] = 24,["42"] = 24,["43"] = 26,["44"] = 22,["45"] = 29,["46"] = 30,["47"] = 29,["48"] = 33,["49"] = 34,["50"] = 33,["51"] = 37,["52"] = 38,["53"] = 39,["54"] = 40,["55"] = 41,["56"] = 42,["57"] = 43,["58"] = 44,["59"] = 44,["60"] = 44,["61"] = 44,["62"] = 44,["64"] = 37,["65"] = 52,["66"] = 53,["67"] = 54,["69"] = 57,["70"] = 58,["71"] = 60,["72"] = 62,["73"] = 66,["74"] = 67,["77"] = 74,["78"] = 75,["79"] = 76,["81"] = 78,["82"] = 79,["83"] = 80,["84"] = 81,["85"] = 82,["88"] = 86,["89"] = 52,["90"] = 89,["91"] = 90,["92"] = 91,["93"] = 89,["94"] = 94,["95"] = 95,["98"] = 96,["99"] = 97,["100"] = 97,["101"] = 97,["102"] = 97,["103"] = 97,["104"] = 97,["105"] = 97,["107"] = 94,["108"] = 107,["109"] = 108,["110"] = 109,["112"] = 110,["113"] = 110,["115"] = 111,["119"] = 113,["120"] = 113,["122"] = 114,["123"] = 114,["125"] = 115,["126"] = 116,["127"] = 117,["129"] = 118,["130"] = 118,["132"] = 119,["133"] = 119,["134"] = 120,["135"] = 121,["136"] = 122,["137"] = 123,["138"] = 124,["139"] = 125,["140"] = 126,["142"] = 119,["145"] = 118,["148"] = 130,["149"] = 107,["150"] = 133,["151"] = 134,["154"] = 135,["155"] = 136,["156"] = 138,["157"] = 144,["158"] = 133,["159"] = 147,["160"] = 148,["161"] = 148,["162"] = 148,["163"] = 148,["164"] = 149,["165"] = 152,["166"] = 155,["167"] = 156,["168"] = 157,["169"] = 158,["170"] = 158,["171"] = 160,["172"] = 165,["174"] = 147,["175"] = 176,["176"] = 177,["179"] = 178,["180"] = 179,["183"] = 180,["186"] = 181,["189"] = 183,["190"] = 183,["191"] = 183,["192"] = 183,["193"] = 184,["194"] = 176,["195"] = 187,["196"] = 188,["197"] = 189,["199"] = 192,["200"] = 193,["201"] = 194,["202"] = 195,["204"] = 197,["205"] = 198,["207"] = 201,["208"] = 202,["209"] = 205,["210"] = 208,["211"] = 209,["213"] = 213,["214"] = 217,["215"] = 218,["217"] = 221,["218"] = 223,["219"] = 229,["220"] = 230,["222"] = 232,["224"] = 235,["225"] = 235,["226"] = 236,["227"] = 237,["228"] = 238,["230"] = 241,["231"] = 187,["232"] = 244,["234"] = 245,["235"] = 245,["237"] = 246,["238"] = 247,["239"] = 247,["241"] = 248,["242"] = 249,["243"] = 249,["245"] = 250,["248"] = 245,["251"] = 244,["252"] = 254,["253"] = 255,["254"] = 255,["255"] = 255,["257"] = 255,["258"] = 259,["259"] = 260,["260"] = 261,["261"] = 262,["262"] = 263,["263"] = 264,["264"] = 265,["265"] = 254});
+__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["10"] = 2,["11"] = 2,["12"] = 3,["13"] = 4,["14"] = 5,["15"] = 6,["16"] = 7,["17"] = 8,["18"] = 9,["19"] = 11,["20"] = 11,["21"] = 13,["22"] = 13,["23"] = 13,["24"] = 21,["25"] = 21,["26"] = 14,["27"] = 15,["28"] = 16,["29"] = 17,["30"] = 18,["31"] = 19,["32"] = 21,["33"] = 23,["34"] = 24,["35"] = 24,["36"] = 24,["37"] = 24,["38"] = 24,["39"] = 25,["40"] = 25,["41"] = 25,["42"] = 25,["43"] = 25,["44"] = 27,["45"] = 23,["46"] = 30,["47"] = 31,["48"] = 30,["49"] = 34,["50"] = 35,["51"] = 34,["52"] = 38,["53"] = 39,["54"] = 40,["55"] = 41,["56"] = 42,["57"] = 43,["58"] = 44,["59"] = 45,["60"] = 45,["61"] = 45,["62"] = 45,["63"] = 45,["65"] = 38,["66"] = 53,["67"] = 54,["68"] = 55,["70"] = 58,["71"] = 59,["72"] = 61,["73"] = 63,["74"] = 67,["75"] = 68,["78"] = 75,["79"] = 76,["80"] = 77,["82"] = 79,["83"] = 80,["84"] = 81,["85"] = 82,["86"] = 83,["89"] = 87,["90"] = 53,["91"] = 90,["92"] = 91,["93"] = 92,["94"] = 90,["95"] = 95,["96"] = 96,["99"] = 97,["100"] = 98,["101"] = 98,["102"] = 98,["103"] = 98,["104"] = 98,["105"] = 98,["106"] = 98,["108"] = 95,["109"] = 108,["110"] = 109,["111"] = 110,["113"] = 111,["114"] = 111,["116"] = 112,["120"] = 114,["121"] = 114,["123"] = 115,["124"] = 115,["126"] = 116,["127"] = 117,["128"] = 118,["130"] = 119,["131"] = 119,["133"] = 120,["134"] = 120,["135"] = 121,["136"] = 122,["137"] = 123,["138"] = 124,["139"] = 125,["140"] = 126,["141"] = 127,["143"] = 120,["146"] = 119,["149"] = 131,["150"] = 108,["151"] = 134,["152"] = 135,["155"] = 136,["156"] = 137,["157"] = 139,["158"] = 145,["159"] = 134,["160"] = 148,["161"] = 149,["162"] = 149,["163"] = 149,["164"] = 149,["165"] = 150,["166"] = 153,["167"] = 156,["168"] = 157,["169"] = 158,["170"] = 159,["171"] = 159,["172"] = 161,["173"] = 166,["175"] = 148,["176"] = 177,["177"] = 178,["180"] = 179,["181"] = 180,["184"] = 181,["187"] = 182,["190"] = 184,["191"] = 184,["192"] = 184,["193"] = 184,["194"] = 185,["195"] = 177,["196"] = 188,["197"] = 193,["198"] = 194,["199"] = 197,["200"] = 200,["201"] = 201,["203"] = 205,["204"] = 209,["205"] = 210,["207"] = 213,["208"] = 215,["209"] = 221,["210"] = 222,["212"] = 224,["214"] = 227,["215"] = 227,["216"] = 228,["217"] = 229,["218"] = 230,["220"] = 233,["221"] = 188,["222"] = 236,["224"] = 237,["225"] = 237,["227"] = 238,["228"] = 239,["229"] = 239,["231"] = 240,["232"] = 241,["233"] = 241,["235"] = 242,["238"] = 237,["241"] = 236,["242"] = 246,["243"] = 247,["244"] = 247,["245"] = 247,["247"] = 247,["248"] = 251,["249"] = 252,["250"] = 253,["251"] = 254,["252"] = 254,["253"] = 254,["254"] = 254,["255"] = 255,["256"] = 256,["257"] = 257,["258"] = 246});
 local ____exports = {}
 local ____bosses_catalog = require("data.bosses_catalog")
 local EVO_BOSSES_CATALOG = ____bosses_catalog.EVO_BOSSES_CATALOG
@@ -15,6 +15,7 @@ local EVO_PLAYABLE_TEAMS = ____game_constants.EVO_PLAYABLE_TEAMS
 local EVO_TIERS = ____game_constants.EVO_TIERS
 local calculateEscalationMultiplier = ____game_constants.calculateEscalationMultiplier
 local calculateTargetTeamScore = ____game_constants.calculateTargetTeamScore
+local getLobbyPlayerCount = ____game_constants.getLobbyPlayerCount
 local ____fountain_combat_guard = require("lib.fountain_combat_guard")
 local markFountainCombatLock = ____fountain_combat_guard.markFountainCombatLock
 ____exports.PhaseManager = __TS__Class()
@@ -192,18 +193,7 @@ function PhaseManager.prototype.onNpcSpawned(self, event)
     )
     unit:AddNewModifier(unit, nil, "modifier_evo_peace_time", {duration = remaining})
 end
-function PhaseManager.prototype.filterDamage(self, event)
-    if event.entindex_attacker_const == nil or event.entindex_victim_const == nil then
-        return true
-    end
-    local attacker = EntIndexToHScript(event.entindex_attacker_const)
-    local victim = EntIndexToHScript(event.entindex_victim_const)
-    if not attacker or attacker:IsNull() or not IsValidEntity(attacker) or not attacker:IsBaseNPC() then
-        return true
-    end
-    if not victim or victim:IsNull() or not IsValidEntity(victim) or not victim:IsBaseNPC() then
-        return true
-    end
+function PhaseManager.prototype.filterDamage(self, event, attacker, victim)
     local attackerTeam = attacker:GetTeamNumber()
     local victimTeam = victim:GetTeamNumber()
     if attacker:GetClassname() == "ent_dota_fountain" and (victimTeam == 4 or victimTeam == 10) then
@@ -236,15 +226,15 @@ function PhaseManager.prototype.clearPeaceTimeModifiers(self)
             do
                 local playerId = i
                 if not PlayerResource:IsValidPlayerID(playerId) then
-                    goto __continue54
+                    goto __continue51
                 end
                 local hero = PlayerResource:GetSelectedHeroEntity(playerId)
                 if not hero or hero:IsNull() or not IsValidEntity(hero) then
-                    goto __continue54
+                    goto __continue51
                 end
                 hero:RemoveModifierByName("modifier_evo_peace_time")
             end
-            ::__continue54::
+            ::__continue51::
             i = i + 1
         end
     end
@@ -258,7 +248,10 @@ function PhaseManager.prototype.syncMatchState(self, elapsed)
     existing.phase = self.currentPhase
     existing.elapsed_time = math.floor(elapsed)
     existing.phase_end_time = self.currentPhase == "INCUBATOR" and EVO_CONSTANTS.PHASE1_END_TIME or 0
-    existing.target_score = calculateTargetTeamScore(nil)
+    existing.target_score = calculateTargetTeamScore(
+        nil,
+        getLobbyPlayerCount(nil)
+    )
     existing.escalation_mult = calculateEscalationMultiplier(nil, elapsed)
     existing.announced_bosses = self.announcedBosses
     CustomNetTables:SetTableValue("match_state", "state", existing)
