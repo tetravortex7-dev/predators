@@ -2,18 +2,29 @@ import { EventBus } from "../core/EventBus";
 import { EVO_BOSSES_CATALOG, getBossDefinition } from "../data/bosses_catalog";
 import { EVO_CONSTANTS } from "../data/game_constants";
 import { HeroAppearance, HeroAppearancePreset } from "../lib/HeroAppearance";
-import { pickRandomBossSpawnOrigin, pickSmartWaypoint, tickBossRoamingAI } from "./boss/boss_combat";
+import { pickRandomBossSpawnOrigin, tickBossRoamingAI } from "./boss/boss_combat";
 import {
+    applyBossMutations,
+    computeLobbyPowerIndex,
     dropBossCore,
     equipPurchasedItems,
     grantBossProgress,
     syncBossAbilitiesLevel,
+    syncBossCatchupOnSpawn,
+    tickBossLiveCatchup,
     upgradeBossHeroAbilities,
 } from "./boss/boss_progression";
+import {
+    applyBossPlaystyleAppearance,
+    pickSmartWaypoint,
+    recordBossIncomingThreat,
+    recordBossMapHotspot,
+} from "./boss/boss_tactics";
 import {
     ActiveBossRuntime,
     BOSS_AI_TICK_SECONDS,
     BOSS_CREEP_XP_MULTIPLIER,
+    BOSS_DEAD_PASSIVE_RATIO,
     BOSS_HERO_KILL_GOLD,
     BOSS_HERO_KILL_XP,
     BOSS_PASSIVE_GOLD_PER_SEC,
@@ -22,9 +33,11 @@ import {
     BossSpawnPoint,
     PatrolWaypoint,
     computeBossScale,
+    createBossRuntime,
     discoverBossMapPositions,
     getBossRequiredXp,
-    revealBossOnMinimap,
+    resetBossCombatState,
+    updateBossMinimapVision,
 } from "./boss/boss_types";
 
 export class BossManager {
@@ -47,23 +60,18 @@ export class BossManager {
 
         ListenToGameEvent("game_rules_state_change", () => this.onGameStateChange(), undefined);
         ListenToGameEvent("entity_killed", (event) => this.onEntityKilled(event), undefined);
+        ListenToGameEvent("entity_hurt", (event) => this.onEntityHurt(event), undefined);
 
         this.eventBus.on("boss_event", ({ bossId, event }) => {
             if (event === "announced" && !this.activeBossIds.includes(bossId)) {
                 this.activeBossIds.push(bossId);
             }
         });
-
         this.eventBus.on("phase_changed", ({ newPhase }) => {
-            if (newPhase === "SURFACE") {
-                this.spawnMatchBosses();
-            }
+            if (newPhase === "SURFACE") this.spawnMatchBosses();
         });
-
         this.eventBus.on("dev_command", ({ command, args }) => {
-            if (command === "-evo_boss") {
-                this.onDevBossCommand(args);
-            }
+            if (command === "-evo_boss") this.onDevBossCommand(args);
         });
     }
 
@@ -93,8 +101,7 @@ export class BossManager {
         if (!unit || unit.IsNull() || !IsValidEntity(unit) || !unit.IsAlive()) return undefined;
 
         const returnPos = unit.GetAbsOrigin();
-        runtime.retreating = false;
-        runtime.retreatPosition = undefined;
+        resetBossCombatState(runtime);
 
         unit.Purge(false, true, false, true, true);
         unit.SetHealth(unit.GetMaxHealth());
@@ -102,15 +109,11 @@ export class BossManager {
 
         for (let i = 0; i < unit.GetAbilityCount(); i++) {
             const ability = unit.GetAbilityByIndex(i);
-            if (ability && !ability.IsNull()) {
-                ability.EndCooldown();
-            }
+            if (ability && !ability.IsNull()) ability.EndCooldown();
         }
         for (let slot = 0; slot < 9; slot++) {
             const item = unit.GetItemInSlot(slot);
-            if (item && !item.IsNull()) {
-                item.EndCooldown();
-            }
+            if (item && !item.IsNull()) item.EndCooldown();
         }
 
         FindClearSpaceForUnit(unit, spawnPos, true);
@@ -126,6 +129,7 @@ export class BossManager {
         const unit = runtime.unit;
         if (!unit || unit.IsNull() || !IsValidEntity(unit) || !unit.IsAlive()) return;
 
+        resetBossCombatState(runtime, returnPos, GameRules.GetDOTATime(false, false));
         FindClearSpaceForUnit(unit, returnPos, true);
         unit.Stop();
 
@@ -144,34 +148,17 @@ export class BossManager {
             this.activeBossIds.length > 0
                 ? this.activeBossIds
                 : EVO_BOSSES_CATALOG.slice(0, EVO_CONSTANTS.BOSS_COUNT_PER_MATCH).map((b) => b.id);
+        const now = GameRules.GetDOTATime(false, false);
 
-        for (let i = 0; i < idsToSpawn.length; i++) {
-            const bossId = idsToSpawn[i];
+        for (const bossId of idsToSpawn) {
             const def = getBossDefinition(bossId);
             if (!def) continue;
 
             let runtime = this.bosses.get(bossId);
             if (!runtime) {
-                const builds = def.itemBuilds;
-                const chosenBuild =
-                    builds.length > 0 ? builds[RandomInt(0, builds.length - 1)] : [];
-                runtime = {
-                    definition: def,
-                    level: 1,
-                    xp: 0,
-                    gold: 0,
-                    itemBuild: chosenBuild,
-                    nextItemIndex: 0,
-                    lastHealBuyTime: -999,
-                    spawnTime: GameRules.GetDOTATime(false, false),
-                    inCourage: false,
-                    retreating: false,
-                    lastMoveOrderTime: -999,
-                    lastAttackOrderTime: -999,
-                };
+                runtime = createBossRuntime(def, now);
                 this.bosses.set(bossId, runtime);
             }
-
             if (!runtime.unit || runtime.unit.IsNull() || !IsValidEntity(runtime.unit) || !runtime.unit.IsAlive()) {
                 this.spawnBossUnit(runtime);
             }
@@ -192,25 +179,19 @@ export class BossManager {
         if (!runtime) return false;
         const unit = runtime.unit;
         if (!unit || unit.IsNull() || !IsValidEntity(unit)) return false;
-        const scale = computeBossScale(runtime.definition, runtime.level);
-        HeroAppearance.applyPreset(unit, { ...preset, scale });
+        HeroAppearance.applyPreset(unit, { ...preset, scale: computeBossScale(runtime.definition, runtime.level) });
         return true;
     }
 
     private spawnBossUnit(runtime: ActiveBossRuntime): void {
         const spawnOrigin = pickRandomBossSpawnOrigin(runtime, this.bossSpawnPoints, this.fountainPositions);
         const now = GameRules.GetDOTATime(false, false);
+        syncBossCatchupOnSpawn(runtime, now);
 
-        if (
-            runtime.unit &&
-            !runtime.unit.IsNull() &&
-            IsValidEntity(runtime.unit) &&
-            runtime.unit.IsHero()
-        ) {
-            const existingHero = runtime.unit;
-            existingHero.RespawnHero(false, false);
-            FindClearSpaceForUnit(existingHero, spawnOrigin, true);
-            this.finalizeSpawnedBoss(runtime, existingHero, now, false);
+        if (runtime.unit && !runtime.unit.IsNull() && IsValidEntity(runtime.unit) && runtime.unit.IsHero()) {
+            runtime.unit.RespawnHero(false, false);
+            FindClearSpaceForUnit(runtime.unit, spawnOrigin, true);
+            this.finalizeSpawnedBoss(runtime, runtime.unit, now, false);
             return;
         }
 
@@ -238,44 +219,39 @@ export class BossManager {
         runtime.entIndex = unit.entindex();
         runtime.spawnTime = now;
         runtime.respawnAtTime = undefined;
-        runtime.retreating = false;
-        runtime.retreatPosition = undefined;
-        runtime.lastMoveOrderTime = -999;
-        runtime.lastAttackTargetIndex = undefined;
-        runtime.lastAttackOrderTime = -999;
-        runtime.targetWaypoint = pickSmartWaypoint(unit.GetAbsOrigin(), now, this.patrolWaypoints);
+        resetBossCombatState(runtime, unit.GetAbsOrigin(), now);
+        runtime.targetWaypoint = pickSmartWaypoint(
+            runtime,
+            unit.GetAbsOrigin(),
+            now,
+            this.patrolWaypoints,
+            this.fountainPositions
+        );
         this.entIndexToBossId.set(unit.entindex(), runtime.definition.id);
 
         const targetScale = computeBossScale(runtime.definition, runtime.level);
         if (runtime.definition.appearance) {
-            HeroAppearance.applyPreset(unit, {
-                ...runtime.definition.appearance,
-                scale: targetScale,
-            });
+            HeroAppearance.applyPreset(unit, { ...runtime.definition.appearance, scale: targetScale });
         } else {
             unit.SetModelScale(targetScale);
         }
 
         if (unit.IsHero()) {
-            while (unit.GetLevel() < runtime.level) {
-                unit.HeroLevelUp(false);
-            }
+            unit.SetRespawnsDisabled(true);
+            while (unit.GetLevel() < runtime.level) unit.HeroLevelUp(false);
             upgradeBossHeroAbilities(unit, runtime.definition);
         } else if (unit.IsCreature()) {
             const delta = runtime.level - unit.GetLevel();
-            if (delta > 0) {
-                unit.CreatureLevelUp(delta);
-            }
+            if (delta > 0) unit.CreatureLevelUp(delta);
             syncBossAbilitiesLevel(unit, runtime.level);
         }
 
-        if (isFreshSpawn) {
-            equipPurchasedItems(unit, runtime);
-        }
-
-        if (runtime.inCourage) {
-            unit.AddNewModifier(unit, undefined, "modifier_evo_boss_courage", {});
-        }
+        if (isFreshSpawn) equipPurchasedItems(unit, runtime);
+        applyBossPlaystyleAppearance(runtime, unit);
+        const lobbyIndex = computeLobbyPowerIndex();
+        unit.AddNewModifier(unit, undefined, "modifier_evo_boss_resilience", { lobby_tier: lobbyIndex.targetTier });
+        applyBossMutations(runtime, unit, lobbyIndex.targetTier);
+        if (runtime.inCourage) unit.AddNewModifier(unit, undefined, "modifier_evo_boss_courage", {});
 
         this.emitBossAnnouncement(runtime, "spawned");
         if (IsInToolsMode()) {
@@ -302,11 +278,7 @@ export class BossManager {
         });
         CustomGameEventManager.Send_ServerToAllClients(
             "evo_boss_announcement" as never,
-            {
-                boss_id: runtime.definition.id,
-                level: runtime.level,
-                event,
-            } as never
+            { boss_id: runtime.definition.id, level: runtime.level, event } as never
         );
     }
 
@@ -316,6 +288,12 @@ export class BossManager {
         for (const runtime of this.bosses.values()) {
             const unit = runtime.unit;
             if (!unit || unit.IsNull() || !IsValidEntity(unit) || !unit.IsAlive()) {
+                grantBossProgress(
+                    runtime,
+                    BOSS_PASSIVE_XP_PER_SEC * BOSS_AI_TICK_SECONDS * BOSS_DEAD_PASSIVE_RATIO,
+                    BOSS_PASSIVE_GOLD_PER_SEC * BOSS_AI_TICK_SECONDS * BOSS_DEAD_PASSIVE_RATIO,
+                    true
+                );
                 if (runtime.respawnAtTime !== undefined && now >= runtime.respawnAtTime) {
                     this.spawnBossUnit(runtime);
                 }
@@ -327,12 +305,13 @@ export class BossManager {
                 BOSS_PASSIVE_XP_PER_SEC * BOSS_AI_TICK_SECONDS,
                 BOSS_PASSIVE_GOLD_PER_SEC * BOSS_AI_TICK_SECONDS
             );
+            tickBossLiveCatchup(runtime, unit, now);
 
             if (!runtime.inCourage && now - runtime.spawnTime >= EVO_CONSTANTS.BOSS_COURAGE_TIME_SECONDS) {
                 this.triggerCourage(runtime);
             }
 
-            revealBossOnMinimap(unit.GetAbsOrigin());
+            updateBossMinimapVision(runtime, unit.GetAbsOrigin(), now);
             tickBossRoamingAI(
                 runtime,
                 unit,
@@ -362,42 +341,70 @@ export class BossManager {
         }
     }
 
+    private onEntityHurt(event: GameEventProvidedProperties & EntityHurtEvent): void {
+        const victimIndex = event.entindex_killed;
+        const attackerIndex = event.entindex_attacker;
+        if (victimIndex === undefined || attackerIndex === undefined) return;
+
+        const now = GameRules.GetDOTATime(false, false);
+        const bossId = this.entIndexToBossId.get(victimIndex);
+        const attacker = EntIndexToHScript(attackerIndex);
+        if (bossId !== undefined) {
+            const runtime = this.bosses.get(bossId);
+            if (runtime && attacker && !attacker.IsNull() && IsValidEntity(attacker) && attacker.IsBaseNPC()) {
+                recordBossIncomingThreat(runtime, attacker, event.damage ?? 1, now);
+            }
+            return;
+        }
+
+        const victim = EntIndexToHScript(victimIndex);
+        if (
+            victim && !victim.IsNull() && IsValidEntity(victim) && victim.IsBaseNPC() && victim.IsRealHero() &&
+            attacker && !attacker.IsNull() && IsValidEntity(attacker) && attacker.IsBaseNPC() && attacker.IsRealHero() &&
+            victim.GetTeamNumber() !== attacker.GetTeamNumber()
+        ) {
+            const fightPos = victim.GetAbsOrigin();
+            for (const runtime of this.bosses.values()) recordBossMapHotspot(runtime, fightPos, now);
+        }
+    }
+
     private onEntityKilled(event: GameEventProvidedProperties & EntityKilledEvent): void {
         const killedIndex = event.entindex_killed;
         const killerIndex = event.entindex_attacker;
+        const now = GameRules.GetDOTATime(false, false);
 
         if (killerIndex !== undefined) {
-            const killerBossId = this.entIndexToBossId.get(killerIndex);
-            if (killerBossId !== undefined) {
-                const killerBoss = this.bosses.get(killerBossId);
-                const victim = EntIndexToHScript(killedIndex);
-                if (killerBoss && victim && !victim.IsNull() && IsValidEntity(victim) && victim.IsBaseNPC()) {
-                    if (victim.IsRealHero()) {
-                        grantBossProgress(killerBoss, BOSS_HERO_KILL_XP, BOSS_HERO_KILL_GOLD);
-                        const victimPid = victim.GetPlayerOwnerID();
-                        if (PlayerResource.IsValidPlayerID(victimPid)) {
-                            CustomGameEventManager.Send_ServerToAllClients(
-                                "evo_boss_killed_hero" as never,
-                                {
-                                    boss_id: killerBossId,
-                                    boss_unit: killerBoss.definition.unitName,
-                                    victim_player_id: victimPid,
-                                    victim_hero: victim.GetUnitName(),
-                                    gold: BOSS_HERO_KILL_GOLD,
-                                } as never
-                            );
+            let killerBossId = this.entIndexToBossId.get(killerIndex);
+            if (killerBossId === undefined) {
+                const attackerEnt = EntIndexToHScript(killerIndex);
+                if (
+                    attackerEnt &&
+                    !attackerEnt.IsNull() &&
+                    IsValidEntity(attackerEnt) &&
+                    attackerEnt.IsBaseNPC() &&
+                    attackerEnt.GetTeamNumber() === BOSS_TEAM
+                ) {
+                    const attackerName = attackerEnt.GetUnitName();
+                    for (const runtime of this.bosses.values()) {
+                        if (runtime.definition.unitName === attackerName) {
+                            killerBossId = runtime.definition.id;
+                            break;
                         }
-                    } else {
-                        const creepXp = Math.max(15, Math.floor(victim.GetDeathXP() * BOSS_CREEP_XP_MULTIPLIER));
-                        const creepGold = Math.max(15, victim.GetGoldBounty());
-                        grantBossProgress(killerBoss, creepXp, creepGold);
                     }
                 }
             }
+            if (killerBossId !== undefined) this.handleBossScoredKill(killerBossId, killedIndex);
         }
 
         const deadBossId = this.entIndexToBossId.get(killedIndex);
-        if (deadBossId === undefined) return;
+        if (deadBossId === undefined) {
+            const killedEnt = EntIndexToHScript(killedIndex);
+            if (killedEnt && !killedEnt.IsNull() && IsValidEntity(killedEnt) && killedEnt.IsBaseNPC() && killedEnt.IsRealHero()) {
+                const deathPos = killedEnt.GetAbsOrigin();
+                for (const runtime of this.bosses.values()) recordBossMapHotspot(runtime, deathPos, now, 2);
+            }
+            return;
+        }
         this.entIndexToBossId.delete(killedIndex);
 
         const runtime = this.bosses.get(deadBossId);
@@ -405,9 +412,7 @@ export class BossManager {
 
         const deadUnit = EntIndexToHScript(killedIndex);
         const dropOrigin =
-            deadUnit && !deadUnit.IsNull() && IsValidEntity(deadUnit)
-                ? deadUnit.GetAbsOrigin()
-                : Vector(0, 0, 128);
+            deadUnit && !deadUnit.IsNull() && IsValidEntity(deadUnit) ? deadUnit.GetAbsOrigin() : Vector(0, 0, 128);
 
         let killerTeam: DotaTeam | undefined;
         let killerPlayerId: PlayerID | undefined;
@@ -416,21 +421,27 @@ export class BossManager {
             if (attacker && !attacker.IsNull() && IsValidEntity(attacker) && attacker.IsBaseNPC()) {
                 killerTeam = attacker.GetTeamNumber();
                 const ownerId = attacker.GetPlayerOwnerID();
-                if (PlayerResource.IsValidPlayerID(ownerId)) {
-                    killerPlayerId = ownerId;
-                }
+                if (PlayerResource.IsValidPlayerID(ownerId)) killerPlayerId = ownerId;
             }
         }
 
         dropBossCore(runtime.definition, dropOrigin, killerPlayerId);
 
+        if (killerPlayerId !== undefined && PlayerResource.IsValidPlayerID(killerPlayerId)) {
+            const killerHero = PlayerResource.GetSelectedHeroEntity(killerPlayerId);
+            if (killerHero && !killerHero.IsNull() && IsValidEntity(killerHero)) {
+                killerHero.ModifyGold(380 + runtime.level * 15, true, ModifyGoldReason.HERO_KILL);
+                killerHero.AddExperience(450 + runtime.level * 35, ModifyXpReason.HERO_KILL, false, true, 0);
+            }
+        }
+
         if (!deadUnit || deadUnit.IsNull() || !IsValidEntity(deadUnit) || !deadUnit.IsBaseNPC() || !deadUnit.IsHero()) {
             runtime.unit = undefined;
         }
         runtime.entIndex = undefined;
-        runtime.retreating = false;
-        runtime.retreatPosition = undefined;
-        runtime.respawnAtTime = GameRules.GetDOTATime(false, false) + EVO_CONSTANTS.BOSS_RESPAWN_SECONDS;
+        runtime.inCourage = false;
+        resetBossCombatState(runtime);
+        runtime.respawnAtTime = now + EVO_CONSTANTS.BOSS_RESPAWN_SECONDS;
 
         this.emitBossAnnouncement(runtime, "killed", killerTeam, killerPlayerId);
         if (IsInToolsMode()) {
@@ -442,20 +453,44 @@ export class BossManager {
         }
     }
 
+    private handleBossScoredKill(killerBossId: string, killedIndex: EntityIndex): void {
+        const killerBoss = this.bosses.get(killerBossId);
+        const victim = EntIndexToHScript(killedIndex);
+        if (!killerBoss || !victim || victim.IsNull() || !IsValidEntity(victim) || !victim.IsBaseNPC()) return;
+
+        if (victim.IsRealHero()) {
+            grantBossProgress(killerBoss, BOSS_HERO_KILL_XP, BOSS_HERO_KILL_GOLD);
+            const victimPid = victim.GetPlayerOwnerID();
+            if (PlayerResource.IsValidPlayerID(victimPid)) {
+                CustomGameEventManager.Send_ServerToAllClients(
+                    "evo_boss_killed_hero" as never,
+                    {
+                        boss_id: killerBossId,
+                        boss_unit: killerBoss.definition.unitName,
+                        victim_player_id: victimPid,
+                        victim_hero: victim.GetUnitName(),
+                        gold: BOSS_HERO_KILL_GOLD,
+                    } as never
+                );
+            }
+        } else {
+            const creepXp = Math.max(15, Math.floor(victim.GetDeathXP() * BOSS_CREEP_XP_MULTIPLIER));
+            const creepGold = Math.max(15, victim.GetGoldBounty());
+            grantBossProgress(killerBoss, creepXp, creepGold);
+        }
+    }
+
     private onDevBossCommand(args: string[]): void {
         const sub = (args[0] ?? "").toLowerCase();
         if (sub === "courage") {
-            for (const runtime of this.bosses.values()) {
-                this.triggerCourage(runtime);
-            }
+            for (const runtime of this.bosses.values()) this.triggerCourage(runtime);
             return;
         }
         if (sub === "lvl") {
             const targetLvl = Math.min(EVO_CONSTANTS.BOSS_MAX_LEVEL, Math.max(1, tonumber(args[1]) ?? 50));
             const targetXp = getBossRequiredXp(targetLvl);
             for (const runtime of this.bosses.values()) {
-                const neededXp = Math.max(0, targetXp - runtime.xp);
-                grantBossProgress(runtime, neededXp, 5000);
+                grantBossProgress(runtime, Math.max(0, targetXp - runtime.xp), 5000);
             }
             return;
         }

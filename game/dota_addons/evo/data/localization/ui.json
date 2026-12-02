@@ -92,76 +92,76 @@
     "en": "Match Over"
   },
   "evo_team_2": {
-    "ru": "Альфа-Амёба",
-    "en": "Alpha Amoeba"
+    "ru": "Player 1",
+    "en": "Player 1"
   },
   "evo_team_3": {
-    "ru": "Бешеный Ген",
-    "en": "Feral Gene"
+    "ru": "Player 2",
+    "en": "Player 2"
   },
   "evo_team_6": {
-    "ru": "Нео-Хитин",
-    "en": "Neo-Chitin"
+    "ru": "Player 3",
+    "en": "Player 3"
   },
   "evo_team_7": {
-    "ru": "Штамм Омега",
-    "en": "Omega Strain"
+    "ru": "Player 4",
+    "en": "Player 4"
   },
   "evo_team_8": {
-    "ru": "Прото-Спора",
-    "en": "Proto-Spore"
+    "ru": "Player 5",
+    "en": "Player 5"
   },
   "evo_team_9": {
-    "ru": "Живая Плазмида",
-    "en": "Living Plasmid"
+    "ru": "Player 6",
+    "en": "Player 6"
   },
   "evo_team_11": {
-    "ru": "Боевой Планктон",
-    "en": "Combat Plankton"
+    "ru": "Player 7",
+    "en": "Player 7"
   },
   "evo_team_12": {
-    "ru": "Кислотный Симбионт",
-    "en": "Acid Symbiont"
+    "ru": "Player 8",
+    "en": "Player 8"
   },
   "DOTA_GoodGuys": {
-    "ru": "Альфа-Амёба",
-    "en": "Alpha Amoeba"
+    "ru": "Player 1",
+    "en": "Player 1"
   },
   "DOTA_BadGuys": {
-    "ru": "Бешеный Ген",
-    "en": "Feral Gene"
+    "ru": "Player 2",
+    "en": "Player 2"
   },
   "DOTA_Custom1": {
-    "ru": "Нео-Хитин",
-    "en": "Neo-Chitin"
+    "ru": "Player 3",
+    "en": "Player 3"
   },
   "DOTA_Custom2": {
-    "ru": "Штамм Омега",
-    "en": "Omega Strain"
+    "ru": "Player 4",
+    "en": "Player 4"
   },
   "DOTA_Custom3": {
-    "ru": "Прото-Спора",
-    "en": "Proto-Spore"
+    "ru": "Player 5",
+    "en": "Player 5"
   },
   "DOTA_Custom4": {
-    "ru": "Живая Плазмида",
-    "en": "Living Plasmid"
+    "ru": "Player 6",
+    "en": "Player 6"
   },
   "DOTA_Custom5": {
-    "ru": "Древний Реликтоид",
-    "en": "Primal Relict"
+    "ru": "Player 9",
+    "en": "Player 9"
   },
   "DOTA_Custom6": {
-    "ru": "Боевой Планктон",
-    "en": "Combat Plankton"
+    "ru": "Player 7",
+    "en": "Player 7"
   },
   "DOTA_Custom7": {
-    "ru": "Кислотный Симбионт",
-    "en": "Acid Symbiont"
+    "ru": "Player 8",
+    "en": "Player 8"
   },
   "DOTA_Custom8": {
-    "ru": "Апекс-Мутант",
-    "en": "Apex Mutant"
+    "ru": "Player 10",
+    "en": "Player 10"
   },
   "evo_fountain_teleport_btn": {
     "ru": "Teleport",

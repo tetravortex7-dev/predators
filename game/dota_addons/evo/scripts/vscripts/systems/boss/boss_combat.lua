@@ -1,77 +1,41 @@
 local ____lualib = require("lualib_bundle")
 local __TS__ArrayFilter = ____lualib.__TS__ArrayFilter
 local __TS__SourceMapTraceBack = ____lualib.__TS__SourceMapTraceBack
-__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["6"] = 1,["7"] = 2,["8"] = 3,["9"] = 4,["10"] = 5,["11"] = 7,["12"] = 7,["13"] = 7,["14"] = 8,["15"] = 8,["16"] = 9,["17"] = 11,["18"] = 14,["19"] = 15,["20"] = 16,["21"] = 17,["22"] = 18,["23"] = 21,["24"] = 26,["25"] = 26,["26"] = 26,["27"] = 26,["28"] = 27,["29"] = 29,["30"] = 30,["32"] = 33,["34"] = 34,["35"] = 34,["36"] = 35,["37"] = 36,["38"] = 37,["39"] = 38,["42"] = 34,["45"] = 42,["46"] = 21,["47"] = 45,["48"] = 51,["49"] = 51,["50"] = 51,["51"] = 51,["52"] = 52,["53"] = 53,["54"] = 53,["55"] = 53,["56"] = 53,["57"] = 56,["58"] = 56,["59"] = 58,["60"] = 59,["61"] = 60,["62"] = 61,["63"] = 62,["64"] = 63,["65"] = 64,["68"] = 67,["69"] = 45,["70"] = 70,["71"] = 75,["72"] = 76,["73"] = 76,["74"] = 76,["75"] = 76,["76"] = 79,["77"] = 80,["78"] = 80,["79"] = 80,["80"] = 80,["81"] = 81,["82"] = 82,["83"] = 83,["85"] = 86,["86"] = 87,["87"] = 87,["88"] = 86,["89"] = 89,["90"] = 91,["91"] = 91,["92"] = 91,["93"] = 92,["94"] = 92,["95"] = 92,["96"] = 92,["97"] = 92,["98"] = 92,["99"] = 92,["100"] = 92,["101"] = 92,["102"] = 92,["103"] = 92,["104"] = 103,["105"] = 91,["106"] = 91,["107"] = 106,["108"] = 107,["109"] = 108,["110"] = 109,["111"] = 70,["112"] = 112,["113"] = 117,["114"] = 117,["116"] = 119,["117"] = 120,["118"] = 121,["119"] = 122,["120"] = 122,["121"] = 122,["122"] = 122,["123"] = 122,["124"] = 123,["125"] = 124,["126"] = 125,["127"] = 126,["128"] = 127,["129"] = 128,["132"] = 131,["133"] = 112,["134"] = 134,["135"] = 135,["136"] = 135,["138"] = 137,["139"] = 138,["140"] = 139,["141"] = 140,["142"] = 140,["143"] = 140,["144"] = 140,["145"] = 140,["146"] = 141,["147"] = 142,["148"] = 143,["149"] = 144,["150"] = 145,["153"] = 148,["154"] = 134,["155"] = 151,["156"] = 152,["157"] = 153,["158"] = 154,["159"] = 155,["161"] = 156,["162"] = 156,["164"] = 157,["165"] = 157,["166"] = 157,["167"] = 157,["168"] = 157,["169"] = 158,["170"] = 159,["171"] = 160,["176"] = 163,["177"] = 151,["178"] = 166,["179"] = 167,["180"] = 167,["181"] = 167,["182"] = 167,["183"] = 167,["184"] = 167,["185"] = 166,["186"] = 175,["187"] = 183,["190"] = 185,["191"] = 186,["194"] = 190,["195"] = 191,["196"] = 192,["197"] = 194,["198"] = 194,["199"] = 194,["200"] = 194,["201"] = 194,["202"] = 194,["203"] = 194,["204"] = 196,["205"] = 197,["206"] = 198,["207"] = 199,["208"] = 200,["209"] = 201,["210"] = 201,["211"] = 201,["212"] = 201,["213"] = 201,["214"] = 201,["218"] = 211,["219"] = 212,["220"] = 213,["221"] = 214,["222"] = 214,["223"] = 214,["224"] = 214,["225"] = 214,["226"] = 214,["227"] = 214,["228"] = 215,["229"] = 216,["230"] = 217,["231"] = 218,["232"] = 219,["235"] = 223,["236"] = 224,["237"] = 224,["238"] = 224,["239"] = 224,["240"] = 224,["241"] = 224,["242"] = 224,["243"] = 224,["244"] = 224,["245"] = 224,["246"] = 224,["247"] = 224,["248"] = 224,["249"] = 224,["250"] = 243,["251"] = 244,["252"] = 245,["253"] = 246,["254"] = 246,["255"] = 246,["256"] = 246,["257"] = 246,["258"] = 247,["259"] = 248,["264"] = 254,["265"] = 255,["266"] = 255,["267"] = 255,["268"] = 255,["269"] = 255,["270"] = 255,["271"] = 255,["272"] = 256,["274"] = 259,["275"] = 260,["276"] = 261,["277"] = 262,["278"] = 263,["279"] = 263,["280"] = 263,["281"] = 263,["282"] = 263,["283"] = 263,["287"] = 273,["288"] = 274,["289"] = 275,["290"] = 276,["291"] = 277,["292"] = 279,["293"] = 280,["294"] = 281,["295"] = 281,["296"] = 281,["297"] = 281,["298"] = 281,["299"] = 281,["300"] = 281,["301"] = 281,["302"] = 282,["306"] = 286,["307"] = 287,["309"] = 289,["310"] = 290,["311"] = 291,["312"] = 292,["315"] = 295,["316"] = 296,["317"] = 297,["318"] = 298,["322"] = 303,["323"] = 304,["324"] = 305,["325"] = 305,["326"] = 305,["327"] = 305,["328"] = 305,["329"] = 306,["330"] = 307,["333"] = 310,["334"] = 311,["335"] = 312,["336"] = 312,["337"] = 312,["338"] = 312,["339"] = 312,["340"] = 312,["344"] = 322,["345"] = 322,["346"] = 322,["347"] = 322,["348"] = 322,["349"] = 322,["350"] = 322,["351"] = 322,["352"] = 322,["353"] = 322,["354"] = 322,["355"] = 322,["356"] = 322,["357"] = 322,["358"] = 334,["359"] = 335,["360"] = 336,["361"] = 337,["362"] = 338,["363"] = 339,["364"] = 339,["365"] = 339,["366"] = 339,["367"] = 339,["368"] = 339,["369"] = 339,["370"] = 340,["374"] = 344,["375"] = 345,["376"] = 346,["380"] = 351,["381"] = 352,["382"] = 353,["384"] = 356,["385"] = 357,["386"] = 358,["387"] = 359,["389"] = 175});
+__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["6"] = 1,["7"] = 2,["8"] = 3,["9"] = 4,["10"] = 5,["11"] = 7,["12"] = 7,["13"] = 8,["14"] = 8,["15"] = 8,["16"] = 9,["17"] = 9,["18"] = 10,["19"] = 11,["20"] = 12,["21"] = 13,["22"] = 14,["23"] = 15,["24"] = 16,["25"] = 17,["26"] = 18,["27"] = 20,["28"] = 22,["29"] = 23,["30"] = 26,["31"] = 27,["32"] = 28,["33"] = 29,["34"] = 32,["35"] = 37,["36"] = 38,["37"] = 38,["38"] = 38,["39"] = 38,["40"] = 41,["41"] = 42,["42"] = 42,["43"] = 42,["44"] = 42,["45"] = 43,["46"] = 44,["47"] = 45,["49"] = 48,["50"] = 49,["51"] = 49,["52"] = 48,["53"] = 51,["54"] = 53,["55"] = 53,["56"] = 53,["57"] = 54,["58"] = 54,["59"] = 54,["60"] = 54,["61"] = 54,["62"] = 54,["63"] = 54,["64"] = 54,["65"] = 54,["66"] = 54,["67"] = 54,["68"] = 65,["69"] = 53,["70"] = 53,["71"] = 68,["72"] = 69,["73"] = 70,["74"] = 71,["75"] = 32,["76"] = 74,["77"] = 75,["78"] = 75,["80"] = 77,["81"] = 78,["82"] = 79,["83"] = 80,["84"] = 80,["85"] = 80,["86"] = 80,["87"] = 80,["88"] = 81,["89"] = 82,["90"] = 83,["91"] = 84,["92"] = 85,["95"] = 88,["96"] = 74,["97"] = 91,["98"] = 92,["99"] = 93,["100"] = 94,["101"] = 95,["103"] = 96,["104"] = 96,["106"] = 97,["107"] = 97,["108"] = 97,["109"] = 97,["110"] = 97,["111"] = 98,["112"] = 99,["113"] = 100,["118"] = 103,["119"] = 91,["120"] = 106,["121"] = 107,["122"] = 107,["123"] = 107,["124"] = 107,["125"] = 107,["126"] = 107,["127"] = 106,["128"] = 115,["129"] = 116,["130"] = 116,["131"] = 116,["132"] = 116,["133"] = 116,["134"] = 116,["135"] = 115,["136"] = 124,["137"] = 125,["138"] = 125,["139"] = 125,["140"] = 125,["141"] = 125,["142"] = 125,["143"] = 124,["144"] = 133,["145"] = 141,["148"] = 143,["149"] = 144,["152"] = 148,["153"] = 150,["154"] = 151,["155"] = 152,["156"] = 152,["157"] = 152,["158"] = 152,["159"] = 153,["160"] = 154,["161"] = 156,["162"] = 157,["165"] = 160,["166"] = 161,["167"] = 162,["168"] = 163,["169"] = 163,["173"] = 168,["174"] = 168,["175"] = 168,["176"] = 168,["177"] = 168,["178"] = 168,["179"] = 168,["180"] = 170,["181"] = 171,["182"] = 171,["183"] = 171,["184"] = 171,["185"] = 171,["186"] = 171,["187"] = 171,["188"] = 171,["189"] = 172,["190"] = 173,["191"] = 174,["192"] = 175,["196"] = 180,["197"] = 180,["198"] = 180,["199"] = 180,["200"] = 180,["201"] = 180,["202"] = 180,["203"] = 180,["204"] = 181,["205"] = 181,["206"] = 181,["207"] = 181,["208"] = 181,["209"] = 181,["210"] = 181,["211"] = 181,["212"] = 182,["213"] = 184,["214"] = 185,["215"] = 185,["216"] = 185,["217"] = 185,["218"] = 185,["219"] = 185,["220"] = 185,["221"] = 185,["222"] = 185,["223"] = 185,["224"] = 185,["225"] = 185,["227"] = 199,["228"] = 200,["229"] = 203,["230"] = 203,["231"] = 203,["232"] = 203,["233"] = 204,["234"] = 206,["235"] = 207,["236"] = 208,["237"] = 209,["238"] = 210,["239"] = 210,["240"] = 210,["241"] = 210,["242"] = 210,["243"] = 210,["244"] = 210,["245"] = 210,["246"] = 210,["247"] = 218,["248"] = 219,["249"] = 220,["250"] = 221,["251"] = 222,["254"] = 226,["255"] = 227,["256"] = 228,["257"] = 228,["258"] = 228,["259"] = 228,["260"] = 228,["261"] = 231,["262"] = 235,["263"] = 236,["264"] = 237,["266"] = 240,["267"] = 244,["268"] = 245,["269"] = 246,["270"] = 247,["271"] = 248,["272"] = 249,["273"] = 250,["274"] = 251,["275"] = 252,["278"] = 255,["279"] = 256,["280"] = 256,["281"] = 256,["282"] = 256,["283"] = 256,["284"] = 256,["285"] = 256,["289"] = 267,["290"] = 272,["291"] = 272,["292"] = 272,["293"] = 272,["294"] = 272,["295"] = 272,["296"] = 272,["297"] = 272,["298"] = 272,["302"] = 278,["303"] = 282,["304"] = 282,["305"] = 282,["306"] = 282,["307"] = 282,["308"] = 282,["309"] = 282,["310"] = 282,["311"] = 282,["312"] = 290,["314"] = 293,["315"] = 294,["316"] = 295,["317"] = 296,["318"] = 297,["323"] = 303,["324"] = 304,["325"] = 305,["326"] = 306,["327"] = 307,["328"] = 309,["329"] = 310,["330"] = 311,["331"] = 312,["332"] = 313,["333"] = 315,["334"] = 317,["335"] = 317,["336"] = 317,["337"] = 317,["338"] = 317,["339"] = 317,["340"] = 317,["341"] = 317,["342"] = 317,["343"] = 317,["344"] = 327,["348"] = 332,["349"] = 332,["350"] = 333,["351"] = 334,["353"] = 337,["354"] = 338,["355"] = 339,["356"] = 340,["357"] = 340,["358"] = 340,["359"] = 340,["360"] = 340,["362"] = 343,["363"] = 347,["364"] = 348,["368"] = 353,["369"] = 354,["370"] = 355,["371"] = 356,["375"] = 362,["376"] = 366,["377"] = 367,["378"] = 368,["379"] = 369,["380"] = 370,["381"] = 371,["385"] = 375,["387"] = 377,["388"] = 379,["389"] = 380,["390"] = 381,["391"] = 382,["392"] = 382,["393"] = 382,["394"] = 382,["395"] = 382,["396"] = 383,["397"] = 384,["400"] = 387,["401"] = 388,["402"] = 389,["403"] = 389,["404"] = 389,["405"] = 389,["406"] = 389,["407"] = 389,["411"] = 400,["413"] = 401,["414"] = 400,["416"] = 399,["417"] = 404,["418"] = 405,["419"] = 405,["420"] = 405,["421"] = 405,["422"] = 405,["423"] = 405,["424"] = 405,["425"] = 405,["426"] = 405,["427"] = 405,["428"] = 405,["429"] = 405,["430"] = 405,["431"] = 405,["432"] = 417,["433"] = 418,["434"] = 419,["435"] = 420,["436"] = 421,["437"] = 422,["438"] = 422,["439"] = 422,["440"] = 422,["441"] = 422,["442"] = 422,["443"] = 422,["444"] = 423,["448"] = 427,["449"] = 428,["450"] = 429,["455"] = 435,["456"] = 436,["457"] = 438,["458"] = 443,["459"] = 444,["461"] = 446,["462"] = 446,["463"] = 446,["464"] = 446,["465"] = 446,["466"] = 446,["467"] = 446,["468"] = 446,["469"] = 447,["471"] = 450,["472"] = 451,["473"] = 452,["474"] = 453,["475"] = 454,["477"] = 456,["480"] = 133});
 local ____exports = {}
 local ____boss_abilities = require("systems.boss.boss_abilities")
 local tryCastDefensiveItem = ____boss_abilities.tryCastDefensiveItem
 local tryCastFarmAbilities = ____boss_abilities.tryCastFarmAbilities
 local tryCastHeroCombatKit = ____boss_abilities.tryCastHeroCombatKit
 local tryUseMobilityItem = ____boss_abilities.tryUseMobilityItem
+local ____boss_itemizer = require("systems.boss.boss_itemizer")
+local ensureBossTpScroll = ____boss_itemizer.ensureBossTpScroll
 local ____boss_progression = require("systems.boss.boss_progression")
 local consumeRuneForBoss = ____boss_progression.consumeRuneForBoss
 local tryMaintainBossHealth = ____boss_progression.tryMaintainBossHealth
-local ____game_constants = require("data.game_constants")
-local isCampSizeAllowedAtTime = ____game_constants.isCampSizeAllowedAtTime
+local ____boss_brain_registry = require("systems.boss.brains.boss_brain_registry")
+local getBossBrain = ____boss_brain_registry.getBossBrain
+local ____boss_tactics = require("systems.boss.boss_tactics")
+local computeLeadPosition = ____boss_tactics.computeLeadPosition
+local detectBossStuck = ____boss_tactics.detectBossStuck
+local evaluateBossPlaystyle = ____boss_tactics.evaluateBossPlaystyle
+local gatherBossHeroCandidates = ____boss_tactics.gatherBossHeroCandidates
+local getPlaystyleRetreatThreshold = ____boss_tactics.getPlaystyleRetreatThreshold
+local pickSmartWaypoint = ____boss_tactics.pickSmartWaypoint
+local pickVectorRetreatPosition = ____boss_tactics.pickVectorRetreatPosition
+local selectSmartHeroTarget = ____boss_tactics.selectSmartHeroTarget
 local ____boss_types = require("systems.boss.boss_types")
+local BOSS_FOW_CHASE_SECONDS = ____boss_types.BOSS_FOW_CHASE_SECONDS
 local BOSS_TEAM = ____boss_types.BOSS_TEAM
 local RECOVER_HP_THRESHOLD = ____boss_types.RECOVER_HP_THRESHOLD
-local RETREAT_HP_THRESHOLD = ____boss_types.RETREAT_HP_THRESHOLD
 local distance2D = ____boss_types.distance2D
-local isHeroProtectedByFountain = ____boss_types.isHeroProtectedByFountain
+local isCampUnlockedForBoss = ____boss_types.isCampUnlockedForBoss
 local isNearAnyFountain = ____boss_types.isNearAnyFountain
-function ____exports.pickSmartWaypoint(self, currentPos, matchTime, patrolWaypoints)
-    local preferred = __TS__ArrayFilter(
-        patrolWaypoints,
-        function(____, w) return isCampSizeAllowedAtTime(nil, w.campSize, matchTime) end
-    )
-    local pool = #preferred > 0 and preferred or patrolWaypoints
-    if #pool == 1 then
-        return pool[1].position
-    end
-    local best = pool[RandomInt(0, #pool - 1) + 1].position
-    do
-        local attempt = 0
-        while attempt < 6 do
-            local candidate = pool[RandomInt(0, #pool - 1) + 1].position
-            local dist = distance2D(nil, currentPos, candidate)
-            if dist >= 900 and dist <= 4500 then
-                best = candidate
-                break
-            end
-            attempt = attempt + 1
-        end
-    end
-    return best
-end
-local function pickRetreatPosition(self, currentPos, matchTime, bossSpawnPoints, patrolWaypoints)
-    local allowedWaypoints = __TS__ArrayFilter(
-        patrolWaypoints,
-        function(____, wp) return isCampSizeAllowedAtTime(nil, wp.campSize, matchTime) end
-    )
-    local waypointPool = #allowedWaypoints > 0 and allowedWaypoints or patrolWaypoints
-    local allowedSpawns = __TS__ArrayFilter(
-        bossSpawnPoints,
-        function(____, sp) return sp.campSize == nil or isCampSizeAllowedAtTime(nil, sp.campSize, matchTime) end
-    )
-    local ____opt_0 = allowedSpawns[1] or bossSpawnPoints[1]
-    local fallbackSpawn = ____opt_0 and ____opt_0.position or Vector(0, 0, 128)
-    local best = fallbackSpawn
-    local bestDist = -1
-    for ____, wp in ipairs(waypointPool) do
-        local dist = distance2D(nil, currentPos, wp.position)
-        if dist >= 1200 and dist <= 2600 and dist > bestDist then
-            bestDist = dist
-            best = wp.position
-        end
-    end
-    return best
-end
 function ____exports.pickRandomBossSpawnOrigin(self, runtime, bossSpawnPoints, fountainPositions)
     local now = GameRules:GetDOTATime(false, false)
     local timeAllowed = __TS__ArrayFilter(
         bossSpawnPoints,
-        function(____, pt) return pt.campSize == nil or isCampSizeAllowedAtTime(nil, pt.campSize, now) end
+        function(____, pt) return pt.campSize == nil or isCampUnlockedForBoss(nil, pt.campSize, now) end
     )
     local unlockedPool = #timeAllowed > 0 and timeAllowed or bossSpawnPoints
     local safePool = __TS__ArrayFilter(
@@ -109,28 +73,6 @@ function ____exports.pickRandomBossSpawnOrigin(self, runtime, bossSpawnPoints, f
     runtime.lastSpawnPosition = chosen
     return chosen
 end
-local function selectPriorityHeroTarget(self, origin, unit, heroes)
-    if #heroes == 0 then
-        return nil
-    end
-    local best
-    local bestScore = -999999
-    for ____, hero in ipairs(heroes) do
-        local dist = distance2D(
-            nil,
-            origin,
-            hero:GetAbsOrigin()
-        )
-        local visibleBonus = unit:CanEntityBeSeenByMyTeam(hero) and 400 or 0
-        local lowHpBonus = (100 - hero:GetHealthPercent()) * 6
-        local score = visibleBonus + lowHpBonus - dist * 0.5
-        if score > bestScore then
-            bestScore = score
-            best = hero
-        end
-    end
-    return best
-end
 local function selectPriorityCreepTarget(self, origin, creeps)
     if #creeps == 0 then
         return nil
@@ -159,7 +101,7 @@ local function findNearbyRune(self, origin, radius)
     for ____, ent in ipairs(runes) do
         do
             if not ent or ent:IsNull() or not IsValidEntity(ent) then
-                goto __continue30
+                goto __continue14
             end
             local dist = distance2D(
                 nil,
@@ -171,9 +113,25 @@ local function findNearbyRune(self, origin, radius)
                 closest = ent
             end
         end
-        ::__continue30::
+        ::__continue14::
     end
     return closest
+end
+local function issueMoveOrder(self, unit, position)
+    ExecuteOrderFromTable({
+        UnitIndex = unit:entindex(),
+        OrderType = 1,
+        Position = position,
+        Queue = false
+    })
+end
+local function issueAttackTargetOrder(self, unit, target)
+    ExecuteOrderFromTable({
+        UnitIndex = unit:entindex(),
+        OrderType = 4,
+        TargetIndex = target:entindex(),
+        Queue = false
+    })
 end
 local function issueAttackMoveOrder(self, unit, position)
     ExecuteOrderFromTable({
@@ -191,9 +149,27 @@ function ____exports.tickBossRoamingAI(self, runtime, unit, now, fountainPositio
     if activeAbility and not activeAbility:IsNull() and activeAbility:IsInAbilityPhase() then
         return
     end
+    evaluateBossPlaystyle(nil, runtime, unit, now)
     local origin = unit:GetAbsOrigin()
     local hpRatio = unit:GetHealthPercent() / 100
+    local maxMana = math.max(
+        1,
+        unit:GetMaxMana()
+    )
+    local manaRatio = unit:GetMana() / maxMana
     local attackRange = unit:Script_GetAttackRange()
+    if isNearAnyFountain(nil, origin, fountainPositions, 950) and runtime.healingAtFountain then
+        if hpRatio < 0.92 or manaRatio < 0.85 then
+            return
+        end
+        runtime.healingAtFountain = false
+        runtime.retreating = false
+        runtime.retreatPosition = nil
+        local ____opt_0 = GameRules.EvoAddon
+        if ____opt_0 and ____opt_0.fountainManager:teleportNonPlayerFromFountain(unit) then
+            return
+        end
+    end
     tryMaintainBossHealth(
         nil,
         runtime,
@@ -202,135 +178,226 @@ function ____exports.tickBossRoamingAI(self, runtime, unit, now, fountainPositio
         now
     )
     if isNearAnyFountain(nil, origin, fountainPositions, 1450) then
-        local safeWaypoint = ____exports.pickSmartWaypoint(nil, origin, now, patrolWaypoints)
+        local safeWaypoint = pickSmartWaypoint(
+            nil,
+            runtime,
+            origin,
+            now,
+            patrolWaypoints,
+            fountainPositions
+        )
         runtime.targetWaypoint = safeWaypoint
-        if not unit:IsMoving() or now - runtime.lastMoveOrderTime >= 1 then
+        if not unit:IsMoving() or now - runtime.lastMoveOrderTime >= 0.8 then
             runtime.lastMoveOrderTime = now
-            ExecuteOrderFromTable({
-                UnitIndex = unit:entindex(),
-                OrderType = 1,
-                Position = safeWaypoint,
-                Queue = false
-            })
+            issueMoveOrder(nil, unit, safeWaypoint.position)
         end
         return
     end
-    if not runtime.inCourage then
-        if not runtime.retreating and hpRatio <= RETREAT_HP_THRESHOLD then
+    local nearbyHeroes = gatherBossHeroCandidates(
+        nil,
+        runtime,
+        unit,
+        origin,
+        now,
+        fountainPositions
+    )
+    local targetHero = selectSmartHeroTarget(
+        nil,
+        runtime,
+        origin,
+        unit,
+        nearbyHeroes,
+        now
+    )
+    local brain = getBossBrain(nil, runtime.definition.id)
+    if (brain and brain.onPostTick) ~= nil then
+        brain:onPostTick({
+            runtime = runtime,
+            unit = unit,
+            origin = origin,
+            now = now,
+            hpRatio = hpRatio,
+            manaRatio = manaRatio,
+            nearbyHeroes = nearbyHeroes,
+            targetHero = targetHero,
+            fountainPositions = fountainPositions,
+            patrolWaypoints = patrolWaypoints
+        })
+    end
+    local isCornered = now < runtime.corneredUntilTime
+    local targetKillable = targetHero ~= nil and targetHero:GetHealthPercent() <= 22 and distance2D(
+        nil,
+        origin,
+        targetHero:GetAbsOrigin()
+    ) <= 550
+    local retreatThreshold = getPlaystyleRetreatThreshold(nil, runtime)
+    if not runtime.inCourage and not isCornered then
+        if not runtime.retreating and hpRatio <= retreatThreshold and not targetKillable then
             runtime.retreating = true
-            runtime.retreatPosition = pickRetreatPosition(
+            runtime.retreatStartTime = now
+            runtime.retreatPosition = pickVectorRetreatPosition(
                 nil,
                 origin,
+                nearbyHeroes,
                 now,
+                fountainPositions,
                 bossSpawnPoints,
                 patrolWaypoints
             )
             runtime.lastMoveOrderTime = -999
-        elseif runtime.retreating and hpRatio >= RECOVER_HP_THRESHOLD then
+        elseif runtime.retreating and (hpRatio >= RECOVER_HP_THRESHOLD or targetKillable) then
             runtime.retreating = false
             runtime.retreatPosition = nil
             runtime.lastMoveOrderTime = -999
         end
     end
-    local heroSearchRadius = runtime.inCourage and FIND_UNITS_EVERYWHERE or 800
-    local nearbyHeroes = __TS__ArrayFilter(
-        FindUnitsInRadius(
-            BOSS_TEAM,
-            origin,
-            nil,
-            heroSearchRadius,
-            2,
-            1,
-            256,
-            1,
-            false
-        ),
-        function(____, h) return h and not h:IsNull() and IsValidEntity(h) and h:IsAlive() and not isHeroProtectedByFountain(nil, h, fountainPositions) end
-    )
     if runtime.retreating then
-        local threat = nearbyHeroes[1]
-        if threat and unit:CanEntityBeSeenByMyTeam(threat) then
-            local dist = distance2D(
-                nil,
-                origin,
-                threat:GetAbsOrigin()
-            )
-            if not unit:IsSilenced() and dist <= 650 then
-                if tryCastDefensiveItem(nil, unit, #nearbyHeroes, dist) then
+        local closestThreat = nearbyHeroes[1]
+        local threatDist = closestThreat ~= nil and distance2D(
+            nil,
+            origin,
+            closestThreat:GetAbsOrigin()
+        ) or 9999
+        if now - runtime.retreatStartTime >= 3.5 and now - runtime.lastHeroDamageTime <= 1.2 and threatDist <= 500 then
+            runtime.retreating = false
+            runtime.retreatPosition = nil
+            runtime.corneredUntilTime = now + 6
+        else
+            if #fountainPositions > 0 and hpRatio <= 0.42 and (now - runtime.lastHeroDamageTime >= 2.5 or threatDist >= 750) then
+                local tpScroll = ensureBossTpScroll(nil, runtime, unit)
+                if tpScroll and tpScroll:IsFullyCastable() then
+                    local bestFountain = fountainPositions[1]
+                    local bestDist = distance2D(nil, origin, bestFountain)
+                    for ____, fp in ipairs(fountainPositions) do
+                        local d = distance2D(nil, origin, fp)
+                        if d < bestDist then
+                            bestDist = d
+                            bestFountain = fp
+                        end
+                    end
+                    runtime.healingAtFountain = true
+                    ExecuteOrderFromTable({
+                        UnitIndex = unit:entindex(),
+                        OrderType = 5,
+                        Position = bestFountain,
+                        AbilityIndex = tpScroll:entindex(),
+                        Queue = false
+                    })
                     return
                 end
             end
+            if closestThreat ~= nil and unit:CanEntityBeSeenByMyTeam(closestThreat) and not unit:IsSilenced() and threatDist <= 750 then
+                if tryCastDefensiveItem(
+                    nil,
+                    unit,
+                    #nearbyHeroes,
+                    threatDist,
+                    runtime.lastHeroDamageTime,
+                    now,
+                    true
+                ) then
+                    return
+                end
+            end
+            if not runtime.retreatPosition or distance2D(nil, origin, runtime.retreatPosition) <= 240 or detectBossStuck(nil, runtime, origin, now) then
+                runtime.retreatPosition = pickVectorRetreatPosition(
+                    nil,
+                    origin,
+                    nearbyHeroes,
+                    now,
+                    fountainPositions,
+                    bossSpawnPoints,
+                    patrolWaypoints
+                )
+                runtime.lastMoveOrderTime = -999
+            end
+            if not unit:IsMoving() or now - runtime.lastMoveOrderTime >= 0.75 then
+                runtime.lastMoveOrderTime = now
+                runtime.lastAttackTargetIndex = nil
+                tryUseMobilityItem(nil, unit, runtime.retreatPosition, true)
+                issueMoveOrder(nil, unit, runtime.retreatPosition)
+            end
+            return
         end
-        if not runtime.retreatPosition or distance2D(nil, origin, runtime.retreatPosition) <= 220 then
-            runtime.retreatPosition = pickRetreatPosition(
-                nil,
-                origin,
-                now,
-                bossSpawnPoints,
-                patrolWaypoints
-            )
-            runtime.lastMoveOrderTime = -999
-        end
-        if not unit:IsMoving() or now - runtime.lastMoveOrderTime >= 1.5 then
-            runtime.lastMoveOrderTime = now
-            runtime.lastAttackTargetIndex = nil
-            tryUseMobilityItem(nil, unit)
-            ExecuteOrderFromTable({
-                UnitIndex = unit:entindex(),
-                OrderType = 1,
-                Position = runtime.retreatPosition,
-                Queue = false
-            })
-        end
-        return
     end
-    local targetHero = selectPriorityHeroTarget(nil, origin, unit, nearbyHeroes)
     if targetHero then
         local canSee = unit:CanEntityBeSeenByMyTeam(targetHero)
         local heroPos = targetHero:GetAbsOrigin()
         local dist = distance2D(nil, origin, heroPos)
+        local targetIdx = targetHero:entindex()
+        local prevTargetIdx = runtime.lastAttackTargetIndex
+        runtime.lastAttackTargetIndex = targetIdx
         if canSee then
-            if not unit:IsSilenced() and not unit:IsAttacking() and dist <= 900 then
+            runtime.lastKnownTargetPos = heroPos
+            runtime.lastKnownTargetTime = now
+            if not unit:IsSilenced() and dist <= 950 then
                 if tryCastHeroCombatKit(
                     nil,
                     unit,
                     runtime.definition,
                     targetHero,
-                    #nearbyHeroes,
-                    runtime.inCourage
+                    nearbyHeroes,
+                    runtime.inCourage,
+                    runtime.lastHeroDamageTime,
+                    now
                 ) then
                     runtime.lastMoveOrderTime = now
                     return
                 end
             end
-            if dist > attackRange + 120 then
-                tryUseMobilityItem(nil, unit)
+            local ____opt_4 = brain and brain.getPreferredEngageRange
+            local preferredRange = ____opt_4 and ____opt_4(brain, runtime, unit) or attackRange
+            if dist > math.max(attackRange + 80, preferredRange + 80) then
+                tryUseMobilityItem(nil, unit, heroPos, false)
             end
-            if not unit:IsAttacking() and (dist > attackRange + 80 or not unit:IsMoving()) then
-                if now - runtime.lastMoveOrderTime >= 1.2 or not unit:IsMoving() then
+            if dist > attackRange + 140 and targetHero:IsMoving() then
+                if now - runtime.lastMoveOrderTime >= 0.4 or not unit:IsMoving() then
                     runtime.lastMoveOrderTime = now
-                    issueAttackMoveOrder(nil, unit, heroPos)
+                    issueMoveOrder(
+                        nil,
+                        unit,
+                        computeLeadPosition(nil, origin, targetHero, dist)
+                    )
                 end
+            elseif not unit:IsAttacking() or now - runtime.lastAttackOrderTime >= 0.75 or prevTargetIdx ~= targetIdx then
+                runtime.lastAttackOrderTime = now
+                issueAttackTargetOrder(nil, unit, targetHero)
             end
-        elseif not unit:IsAttacking() and (not unit:IsMoving() or now - runtime.lastMoveOrderTime >= 1.5) then
+            return
+        end
+        if not unit:IsMoving() or now - runtime.lastMoveOrderTime >= 0.65 then
             runtime.lastMoveOrderTime = now
-            tryUseMobilityItem(nil, unit)
-            issueAttackMoveOrder(nil, unit, heroPos)
+            tryUseMobilityItem(nil, unit, heroPos, false)
+            issueMoveOrder(nil, unit, heroPos)
         end
         return
     end
-    local nearbyRune = findNearbyRune(nil, origin, 650)
+    if runtime.lastKnownTargetPos and now - runtime.lastKnownTargetTime <= BOSS_FOW_CHASE_SECONDS and not isNearAnyFountain(nil, runtime.lastKnownTargetPos, fountainPositions, 1550) then
+        local chaseDist = distance2D(nil, origin, runtime.lastKnownTargetPos)
+        if chaseDist > 160 then
+            if not unit:IsMoving() or now - runtime.lastMoveOrderTime >= 0.7 then
+                runtime.lastMoveOrderTime = now
+                tryUseMobilityItem(nil, unit, runtime.lastKnownTargetPos, false)
+                issueMoveOrder(nil, unit, runtime.lastKnownTargetPos)
+            end
+            return
+        end
+        runtime.lastKnownTargetPos = nil
+    end
+    runtime.lastAttackTargetIndex = nil
+    local runeRadius = runtime.playstyle == "BRUISER" and 1050 or 950
+    local nearbyRune = findNearbyRune(nil, origin, runeRadius)
     if nearbyRune then
         local runeDist = distance2D(
             nil,
             origin,
             nearbyRune:GetAbsOrigin()
         )
-        if runeDist <= 140 then
+        if runeDist <= 150 then
             consumeRuneForBoss(nil, runtime, unit, nearbyRune)
             return
         end
-        if not unit:IsAttacking() and (not unit:IsMoving() or now - runtime.lastMoveOrderTime >= 1.2) then
+        if not unit:IsMoving() or now - runtime.lastMoveOrderTime >= 0.8 then
             runtime.lastMoveOrderTime = now
             ExecuteOrderFromTable({
                 UnitIndex = unit:entindex(),
@@ -341,50 +408,74 @@ function ____exports.tickBossRoamingAI(self, runtime, unit, now, fountainPositio
         end
         return
     end
-    local nearbyCreeps = __TS__ArrayFilter(
-        FindUnitsInRadius(
-            BOSS_TEAM,
-            origin,
-            nil,
-            750,
-            2,
-            18,
-            128,
-            1,
-            false
-        ),
-        function(____, c) return c and not c:IsNull() and IsValidEntity(c) and c:IsAlive() end
-    )
-    local targetCreep = selectPriorityCreepTarget(nil, origin, nearbyCreeps)
-    if targetCreep then
-        local creepPos = targetCreep:GetAbsOrigin()
-        local dist = distance2D(nil, origin, creepPos)
-        if not unit:IsSilenced() and not unit:IsAttacking() and dist <= 420 then
-            if tryCastFarmAbilities(
-                nil,
-                unit,
-                runtime.definition,
-                targetCreep,
-                nearbyCreeps
-            ) then
-                runtime.lastMoveOrderTime = now
-                return
-            end
-        end
-        if not unit:IsAttacking() and not unit:IsMoving() then
-            runtime.lastMoveOrderTime = now
-            issueAttackMoveOrder(nil, unit, creepPos)
-        end
-        return
+    local ____temp_10 = runtime.playstyle == "GANKER"
+    if ____temp_10 then
+        local ____opt_8 = runtime.targetWaypoint
+        ____temp_10 = (____opt_8 and ____opt_8.campSize) == "gank"
     end
-    if not runtime.targetWaypoint or distance2D(nil, origin, runtime.targetWaypoint) <= 280 then
-        runtime.targetWaypoint = ____exports.pickSmartWaypoint(nil, origin, now, patrolWaypoints)
+    local skipCreepsForGank = ____temp_10 and distance2D(nil, origin, runtime.targetWaypoint.position) <= 2800
+    if not skipCreepsForGank then
+        local nearbyCreeps = __TS__ArrayFilter(
+            FindUnitsInRadius(
+                BOSS_TEAM,
+                origin,
+                nil,
+                750,
+                2,
+                18,
+                128,
+                1,
+                false
+            ),
+            function(____, c) return c and not c:IsNull() and IsValidEntity(c) and c:IsAlive() end
+        )
+        local targetCreep = selectPriorityCreepTarget(nil, origin, nearbyCreeps)
+        if targetCreep then
+            local creepPos = targetCreep:GetAbsOrigin()
+            local dist = distance2D(nil, origin, creepPos)
+            if not unit:IsSilenced() and not unit:IsAttacking() and dist <= 420 then
+                if tryCastFarmAbilities(
+                    nil,
+                    unit,
+                    runtime.definition,
+                    targetCreep,
+                    nearbyCreeps
+                ) then
+                    runtime.lastMoveOrderTime = now
+                    return
+                end
+            end
+            if not unit:IsAttacking() and not unit:IsMoving() then
+                runtime.lastMoveOrderTime = now
+                issueAttackMoveOrder(nil, unit, creepPos)
+            end
+            return
+        end
+    end
+    local stuck = detectBossStuck(nil, runtime, origin, now)
+    local shouldRefreshGank = runtime.playstyle == "GANKER" and now - runtime.lastMoveOrderTime >= 3
+    if not runtime.targetWaypoint or distance2D(nil, origin, runtime.targetWaypoint.position) <= 280 or stuck or shouldRefreshGank then
+        if runtime.targetWaypoint and not stuck and runtime.targetWaypoint.campSize ~= "gank" then
+            runtime.visitedWaypoints:set(runtime.targetWaypoint.key, now)
+        end
+        runtime.targetWaypoint = pickSmartWaypoint(
+            nil,
+            runtime,
+            origin,
+            now,
+            patrolWaypoints,
+            fountainPositions
+        )
         runtime.lastMoveOrderTime = -999
     end
-    if not unit:IsAttacking() and not unit:IsMoving() then
+    if not unit:IsAttacking() and (not unit:IsMoving() or now - runtime.lastMoveOrderTime >= 1.5) then
         runtime.lastMoveOrderTime = now
-        tryUseMobilityItem(nil, unit)
-        issueAttackMoveOrder(nil, unit, runtime.targetWaypoint)
+        tryUseMobilityItem(nil, unit, runtime.targetWaypoint.position, false)
+        if skipCreepsForGank then
+            issueMoveOrder(nil, unit, runtime.targetWaypoint.position)
+        else
+            issueAttackMoveOrder(nil, unit, runtime.targetWaypoint.position)
+        end
     end
 end
 return ____exports

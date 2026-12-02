@@ -1,6 +1,7 @@
 import { HeroAppearancePreset } from "../lib/HeroAppearance";
 
 export type BossAbilityUsage = "HERO_ONLY" | "FARM_AND_HERO" | "ULTIMATE_COMBAT";
+export type BossPlaystyle = "FARMER" | "GANKER" | "BRUISER";
 
 export interface BossAbilityRule {
     readonly abilityName: string;
@@ -21,6 +22,7 @@ export interface BossDefinition {
     readonly modelScaleMin: number;
     readonly modelScaleMax: number;
     readonly appearance?: HeroAppearancePreset;
+    readonly styleAppearances?: Partial<Record<BossPlaystyle, readonly HeroAppearancePreset[]>>;
     readonly coreItemName: string;
     readonly grantedAbilityName: string;
     readonly ownerHeroName: string;
@@ -35,85 +37,57 @@ export interface BossDefinition {
 
 export const EVO_BOSSES_CATALOG: readonly BossDefinition[] = [
     {
-        id: "evo_boss_slardar",
-        unitName: "npc_dota_evo_boss_slardar",
-        modelScaleMin: 0.7,
-        modelScaleMax: 1.1,
-        appearance: {
-            scale: 0.7,
-            hideBaseWearables: true,
-            displayName: "Эласмир, Хозяин Прилива",
-            wearables: [
-                {
-                    model: "models/items/slardar/dota_plus_slardar_head/dota_plus_slardar_head.vmdl",
-                    particles: [
-                        "particles/econ/items/slardar/dota_plus_slardar/dota_plus_slardar_head.vpcf",
-                    ],
-                },
-                {
-                    model: "models/items/slardar/dota_plus_slardar_back/dota_plus_slardar_back.vmdl",
-                },
-                {
-                    model: "models/items/slardar/dota_plus_slardar_arm/dota_plus_slardar_arm.vmdl",
-                },
-                {
-                    model: "models/items/slardar/dota_plus_slardar_weapon/dota_plus_slardar_weapon.vmdl",
-                    particles: [
-                        "particles/econ/items/slardar/dota_plus_slardar/dota_plus_slardar_weapon.vpcf",
-                    ],
-                },
-            ],
-        },
+        id: "evo_boss_chaos_knight",
+        unitName: "npc_dota_hero_chaos_knight",
+        modelScaleMin: 0.95,
+        modelScaleMax: 1.25,
         coreItemName: "item_evo_boss_core_alpha",
-        grantedAbilityName: "evo_elasmyr_maelstrom_slam",
-        ownerHeroName: "npc_dota_hero_slardar",
+        grantedAbilityName: "chaos_knight_reality_rift",
+        ownerHeroName: "npc_dota_hero_chaos_knight",
         abilities: [
-            "evo_elasmyr_tidal_lunge",
-            "evo_elasmyr_maelstrom_slam",
-            "evo_elasmyr_adaptive_scales",
-            "evo_elasmyr_bash",
-            "evo_elasmyr_abyssal_flood",
+            "chaos_knight_chaos_bolt",
+            "chaos_knight_reality_rift",
+            "chaos_knight_chaos_strike",
+            "chaos_knight_phantasm",
         ],
         abilityUpgradeOrder: [
-            "evo_elasmyr_maelstrom_slam",
-            "evo_elasmyr_adaptive_scales",
-            "evo_elasmyr_tidal_lunge",
+            "chaos_knight_reality_rift",
+            "chaos_knight_chaos_bolt",
+            "chaos_knight_chaos_strike",
         ],
         abilityRules: [
             {
-                abilityName: "evo_elasmyr_tidal_lunge",
+                abilityName: "chaos_knight_chaos_bolt",
                 usage: "HERO_ONLY",
-                maxCastDistance: 520,
+                maxCastDistance: 525,
             },
             {
-                abilityName: "evo_elasmyr_maelstrom_slam",
-                usage: "FARM_AND_HERO",
-                minManaRatioForFarm: 0.45,
-                minFarmTargets: 2,
-                maxCastDistance: 340,
+                abilityName: "chaos_knight_reality_rift",
+                usage: "HERO_ONLY",
+                maxCastDistance: 650,
             },
             {
-                abilityName: "evo_elasmyr_abyssal_flood",
+                abilityName: "chaos_knight_phantasm",
                 usage: "ULTIMATE_COMBAT",
-                maxCastDistance: 580,
+                maxCastDistance: 750,
             },
         ],
         itemBuilds: [
             [
                 { itemName: "item_phase_boots", goldCost: 1500 },
-                { itemName: "item_heart", goldCost: 5000 },
-                { itemName: "item_assault", goldCost: 6500 },
-                { itemName: "item_shivas_guard", goldCost: 7500 },
-                { itemName: "item_satanic", goldCost: 8500 },
-                { itemName: "item_skadi", goldCost: 10000 },
+                { itemName: "item_sange_and_yasha", goldCost: 4100 },
+                { itemName: "item_black_king_bar", goldCost: 4050 },
+                { itemName: "item_heart", goldCost: 5200 },
+                { itemName: "item_assault", goldCost: 5125 },
+                { itemName: "item_satanic", goldCost: 5050 },
             ],
             [
-                { itemName: "item_power_treads", goldCost: 1400 },
-                { itemName: "item_bfury", goldCost: 4200 },
-                { itemName: "item_sange_and_yasha", goldCost: 5000 },
-                { itemName: "item_demons_claw_lua", goldCost: 7500 },
-                { itemName: "item_butterfly", goldCost: 8000 },
-                { itemName: "item_monkey_king_bar", goldCost: 9000 },
+                { itemName: "item_phase_boots", goldCost: 1500 },
+                { itemName: "item_blink", goldCost: 2250 },
+                { itemName: "item_echo_sabre", goldCost: 2700 },
+                { itemName: "item_black_king_bar", goldCost: 4050 },
+                { itemName: "item_skadi", goldCost: 5300 },
+                { itemName: "item_abyssal_blade", goldCost: 6250 },
             ],
         ],
         baseScoreReward: 50,

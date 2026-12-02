@@ -1,5 +1,6 @@
 import { BossDefinition } from "../../data/bosses_catalog";
-import { EVO_CONSTANTS } from "../../data/game_constants";
+import { EVO_CONSTANTS, EVO_PLAYABLE_TEAMS } from "../../data/game_constants";
+import { tickBossAdaptiveItemizer } from "./boss_itemizer";
 import {
     ActiveBossRuntime,
     COMBINED_POTION_COST,
@@ -12,6 +13,125 @@ import {
 } from "./boss_types";
 
 const bossShardKillers: Map<EntityIndex, PlayerID> = new Map();
+
+const BOSS_MUTATION_POOL: readonly string[] = [
+    "modifier_evo_mut_colossus",
+    "modifier_evo_mut_adaptive_carapace",
+    "modifier_evo_mut_colossus_shield",
+    "modifier_evo_mut_phase_shift",
+    "modifier_evo_mut_mystic_pulse",
+    "modifier_evo_mut_blade_resonance",
+];
+
+export interface LobbyPowerIndex {
+    readonly targetTier: number;
+    readonly targetLevel: number;
+    readonly targetNetworth: number;
+}
+
+export function computeLobbyPowerIndex(): LobbyPowerIndex {
+    const samples: Array<{ tier: number; effLevel: number; networth: number }> = [];
+
+    for (let i = 0; i < DOTA_MAX_TEAM_PLAYERS; i++) {
+        const pid = i as PlayerID;
+        if (!PlayerResource.IsValidPlayerID(pid)) continue;
+        if (!EVO_PLAYABLE_TEAMS.includes(PlayerResource.GetTeam(pid))) continue;
+        const hero = PlayerResource.GetSelectedHeroEntity(pid);
+        if (!hero || hero.IsNull() || !IsValidEntity(hero)) continue;
+
+        const tierMod = hero.FindModifierByName("modifier_evo_hero_tier");
+        const tier = Math.max(1, tierMod ? tierMod.GetStackCount() : 1);
+        const effLevel = Math.min(EVO_CONSTANTS.BOSS_MAX_LEVEL, tier * 7 + hero.GetLevel());
+
+        let itemValue = 0;
+        for (let slot = 0; slot <= 8; slot++) {
+            const item = hero.GetItemInSlot(slot);
+            if (item && !item.IsNull()) {
+                itemValue += item.GetCost();
+            }
+        }
+        const networth = itemValue + PlayerResource.GetGold(pid);
+        samples.push({ tier, effLevel, networth });
+    }
+
+    if (samples.length === 0) {
+        return { targetTier: 1, targetLevel: 1, targetNetworth: 0 };
+    }
+
+    samples.sort((a, b) => b.effLevel * 1000 + b.networth - (a.effLevel * 1000 + a.networth));
+    const topCount = Math.max(1, Math.ceil(samples.length / 2));
+
+    let sumTier = 0;
+    let sumLevel = 0;
+    let sumNetworth = 0;
+    for (let i = 0; i < topCount; i++) {
+        sumTier += samples[i].tier;
+        sumLevel += samples[i].effLevel;
+        sumNetworth += samples[i].networth;
+    }
+
+    const avgTier = sumTier / topCount;
+    const avgLevel = sumLevel / topCount;
+    const avgNetworth = sumNetworth / topCount;
+    const leader = samples[0];
+
+    return {
+        targetTier: Math.max(1, Math.round(avgTier * 0.6 + leader.tier * 0.4)),
+        targetLevel: Math.min(
+            EVO_CONSTANTS.BOSS_MAX_LEVEL,
+            Math.max(1, Math.round(avgLevel * 0.6 + leader.effLevel * 0.4))
+        ),
+        targetNetworth: Math.floor(avgNetworth * 0.6 + leader.networth * 0.4),
+    };
+}
+
+export function applyBossMutations(runtime: ActiveBossRuntime, unit: CDOTA_BaseNPC, targetTier: number): void {
+    const desiredCount = targetTier >= 4 ? 2 : targetTier >= 3 ? 1 : 0;
+
+    while (runtime.grantedMutations.length < desiredCount) {
+        const available = BOSS_MUTATION_POOL.filter((m) => !runtime.grantedMutations.includes(m));
+        if (available.length === 0) break;
+        const chosen = available[RandomInt(0, available.length - 1)];
+        runtime.grantedMutations.push(chosen);
+        if (IsInToolsMode()) {
+            GameRules.SendCustomMessage(`[Evo] ${runtime.definition.id} mutated: ${chosen}`, 0, 0);
+        }
+    }
+
+    for (const modName of runtime.grantedMutations) {
+        if (!unit.HasModifier(modName)) {
+            unit.AddNewModifier(unit, undefined, modName, {});
+        }
+    }
+}
+
+export function tickBossLiveCatchup(runtime: ActiveBossRuntime, unit: CDOTA_BaseNPC, now: number): void {
+    if (now - runtime.lastCatchupTime < 5.0) return;
+    if (now - runtime.lastHeroDamageTime < 4.0) return;
+    runtime.lastCatchupTime = now;
+
+    const index = computeLobbyPowerIndex();
+    unit.AddNewModifier(unit, undefined, "modifier_evo_boss_resilience", { lobby_tier: index.targetTier });
+    applyBossMutations(runtime, unit, index.targetTier);
+
+    let xpDelta = 0;
+    if (index.targetLevel > runtime.level) {
+        const stepLevel = Math.min(index.targetLevel, runtime.level + 5);
+        xpDelta = Math.max(0, getBossRequiredXp(stepLevel) - runtime.xp);
+    }
+
+    let goldDelta = 0;
+    const desiredNetworth = Math.floor(index.targetNetworth * 1.15);
+    const currentNetworth = runtime.spentGold + runtime.gold;
+    if (desiredNetworth > currentNetworth) {
+        goldDelta = Math.min(3500, desiredNetworth - currentNetworth);
+    }
+
+    if (xpDelta > 0 || goldDelta > 0) {
+        grantBossProgress(runtime, xpDelta, goldDelta);
+        tickBossAdaptiveItemizer(runtime, unit, now);
+    }
+}
 
 function canUpgradeBossAbility(
     hero: CDOTA_BaseNPC_Hero,
@@ -96,7 +216,7 @@ export function upgradeBossHeroAbilities(hero: CDOTA_BaseNPC_Hero, definition: B
 }
 
 export function syncBossAbilitiesLevel(unit: CDOTA_BaseNPC, bossLevel: number): void {
-    const targetAbilityLevel = Math.min(15, Math.max(1, Math.floor((bossLevel - 1) / 10) + 1));
+    const targetAbilityLevel = Math.min(15, Math.max(1, Math.floor((bossLevel - 1) / 8) + 1));
     for (let i = 0; i < unit.GetAbilityCount(); i++) {
         const ability = unit.GetAbilityByIndex(i);
         if (!ability || ability.IsNull()) continue;
@@ -108,22 +228,45 @@ export function syncBossAbilitiesLevel(unit: CDOTA_BaseNPC, bossLevel: number): 
 }
 
 export function equipPurchasedItems(unit: CDOTA_BaseNPC, runtime: ActiveBossRuntime): void {
-    for (let i = 0; i < runtime.nextItemIndex; i++) {
-        const step = runtime.itemBuild[i];
-        if (step !== undefined) {
-            unit.AddItemByName(step.itemName);
-        }
+    for (const itemName of runtime.purchasedItems) {
+        unit.AddItemByName(itemName);
     }
 }
 
-export function grantBossProgress(runtime: ActiveBossRuntime, xpDelta: number, goldDelta: number): void {
+export function syncBossCatchupOnSpawn(runtime: ActiveBossRuntime, matchTime: number): void {
+    const index = computeLobbyPowerIndex();
+    const timeBaselineLevel = Math.max(1, Math.floor(Math.max(0, matchTime - EVO_CONSTANTS.PHASE1_END_TIME) / 28) + 1);
+    const targetLevel = Math.min(EVO_CONSTANTS.BOSS_MAX_LEVEL, Math.max(timeBaselineLevel, index.targetLevel));
+
+    if (targetLevel > runtime.level) {
+        const reqXp = getBossRequiredXp(targetLevel);
+        if (reqXp > runtime.xp) {
+            runtime.xp = reqXp;
+        }
+        runtime.level = targetLevel;
+    }
+
+    const desiredNetworth = Math.floor(index.targetNetworth * 1.15);
+    const currentNetworth = runtime.spentGold + runtime.gold;
+    if (desiredNetworth > currentNetworth) {
+        runtime.gold += desiredNetworth - currentNetworth;
+    }
+}
+
+export function grantBossProgress(
+    runtime: ActiveBossRuntime,
+    xpDelta: number,
+    goldDelta: number,
+    allowWhileDead: boolean = false
+): void {
     const unit = runtime.unit;
-    if (!unit || unit.IsNull() || !IsValidEntity(unit) || !unit.IsAlive()) return;
+    const isAliveUnit = unit !== undefined && !unit.IsNull() && IsValidEntity(unit) && unit.IsAlive();
+    if (!isAliveUnit && !allowWhileDead) return;
 
     runtime.xp += xpDelta;
     runtime.gold += goldDelta;
 
-    if (unit.IsHero()) {
+    if (isAliveUnit && unit.IsHero()) {
         const nativeLevel = unit.GetLevel();
         if (nativeLevel > runtime.level) {
             runtime.level = nativeLevel;
@@ -138,14 +281,18 @@ export function grantBossProgress(runtime: ActiveBossRuntime, xpDelta: number, g
 
         runtime.level = nextLevel;
         leveledUp = true;
-        if (unit.IsHero()) {
-            while (unit.GetLevel() < runtime.level) {
-                unit.HeroLevelUp(false);
+        if (isAliveUnit) {
+            if (unit.IsHero()) {
+                while (unit.GetLevel() < runtime.level) {
+                    unit.HeroLevelUp(false);
+                }
+            } else if (unit.IsCreature()) {
+                unit.CreatureLevelUp(1);
             }
-        } else if (unit.IsCreature()) {
-            unit.CreatureLevelUp(1);
         }
     }
+
+    if (!isAliveUnit) return;
 
     if (leveledUp) {
         unit.SetModelScale(computeBossScale(runtime.definition, runtime.level));
@@ -159,21 +306,7 @@ export function grantBossProgress(runtime: ActiveBossRuntime, xpDelta: number, g
         syncBossAbilitiesLevel(unit, runtime.level);
     }
 
-    while (runtime.nextItemIndex < runtime.itemBuild.length) {
-        const nextStep = runtime.itemBuild[runtime.nextItemIndex];
-        if (runtime.gold < nextStep.goldCost) break;
-
-        runtime.gold -= nextStep.goldCost;
-        runtime.nextItemIndex += 1;
-        unit.AddItemByName(nextStep.itemName);
-        if (IsInToolsMode()) {
-            GameRules.SendCustomMessage(
-                `[Evo] ${runtime.definition.id} (Lv.${runtime.level}) bought ${nextStep.itemName}`,
-                0,
-                0
-            );
-        }
-    }
+    tickBossAdaptiveItemizer(runtime, unit, GameRules.GetDOTATime(false, false));
 }
 
 export function dropBossCore(_definition: BossDefinition, origin: Vector, killerPlayerId?: PlayerID): void {
@@ -248,6 +381,7 @@ export function tryMaintainBossHealth(
     now: number
 ): void {
     if (hpRatio > HEAL_POTION_HP_THRESHOLD) return;
+    if (now - runtime.lastHeroDamageTime < 3.0) return;
     if (
         unit.HasModifier("modifier_heal_potion_active") ||
         unit.HasModifier("modifier_combined_potion_active") ||
@@ -314,7 +448,7 @@ export function consumeRuneForBoss(
     const runeType = runeApi.GetRuneType !== undefined ? runeApi.GetRuneType() : RuneType.BOUNTY;
 
     if (runeType === RuneType.BOUNTY) {
-        grantBossProgress(runtime, 200, 220);
+        grantBossProgress(runtime, 220, 250);
     } else if (runeType === RuneType.DOUBLEDAMAGE) {
         unit.AddNewModifier(unit, undefined, "modifier_rune_doubledamage", { duration: 45 });
     } else if (runeType === RuneType.HASTE) {
@@ -323,12 +457,11 @@ export function consumeRuneForBoss(
         unit.AddNewModifier(unit, undefined, "modifier_rune_regen", { duration: 30 });
     } else if (runeType === RuneType.ARCANE) {
         unit.AddNewModifier(unit, undefined, "modifier_rune_arcane", { duration: 50 });
-    } else if (runeType === RuneType.INVISIBILITY) {
-        unit.AddNewModifier(unit, undefined, "modifier_rune_invis", { duration: 45 });
     } else if (runeType === RuneType.SHIELD) {
         unit.AddNewModifier(unit, undefined, "modifier_rune_shield", { duration: 75 });
     } else {
-        grantBossProgress(runtime, 150, 150);
+        unit.AddNewModifier(unit, undefined, "modifier_rune_haste", { duration: 12 });
+        grantBossProgress(runtime, 180, 180);
     }
 
     unit.EmitSound("General.RunePickUp");

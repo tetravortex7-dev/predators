@@ -280,4 +280,31 @@
 		{
 		}
 	}
+
+	"npc_dota_hero_chaos_knight"
+	{
+		"override_hero"				"npc_dota_hero_chaos_knight"
+		"AttributePrimary"			"DOTA_ATTRIBUTE_STRENGTH"
+		"AttributeBaseStrength"		"34"
+		"AttributeStrengthGain"		"4.6"
+		"AttributeBaseAgility"		"24"
+		"AttributeAgilityGain"		"2.8"
+		"AttributeBaseIntelligence"	"22"
+		"AttributeIntelligenceGain"	"2.2"
+		"ArmorPhysical"				"4"
+		"MagicalResistance"			"25"
+		"AttackDamageMin"			"36"
+		"AttackDamageMax"			"54"
+		"AttackRate"				"1.6"
+		"MovementSpeed"				"325"
+		"StatusHealth"				"200"
+		"StatusHealthRegen"			"3.5"
+		"StatusMana"				"120"
+		"StatusManaRegen"			"2.0"
+		"VisionDaytimeRange"		"1600"
+		"VisionNighttimeRange"		"1200"
+		"Facets"
+		{
+		}
+	}
 }

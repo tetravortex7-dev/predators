@@ -161,6 +161,11 @@ export class EvoGameMode {
             LuaModifierMotionType.NONE
         );
         LinkLuaModifier(
+            "modifier_evo_boss_resilience",
+            "modifiers/modifier_evo_boss_resilience",
+            LuaModifierMotionType.NONE
+        );
+        LinkLuaModifier(
             "modifier_evo_world_pause",
             "modifiers/modifier_evo_world_pause",
             LuaModifierMotionType.NONE
@@ -173,6 +178,11 @@ export class EvoGameMode {
         LinkLuaModifier(
             "modifier_fountain_buff_lua",
             "modifiers/modifier_fountain_buff_lua",
+            LuaModifierMotionType.NONE
+        );
+        LinkLuaModifier(
+            "modifier_evo_tp_anchor",
+            "modifiers/modifier_evo_tp_anchor",
             LuaModifierMotionType.NONE
         );
         LinkLuaModifier(

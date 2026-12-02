@@ -32,10 +32,14 @@ export class modifier_fountain_aura_lua extends BaseModifier {
         const duelMgr = GameRules.EvoAddon?.duelManager;
         if (duelMgr && duelMgr.isActiveDuelist(target)) return true;
         const team = target.GetTeamNumber();
-        if (team === DotaTeam.NEUTRALS || team === DotaTeam.CUSTOM_5 || team === DotaTeam.NOTEAM) {
+        if (team === DotaTeam.NEUTRALS || team === DotaTeam.NOTEAM) {
             return true;
         }
-        if (!PlayerResource.IsValidPlayerID(target.GetPlayerOwnerID())) return true;
+        if (team === DotaTeam.CUSTOM_5) {
+            if (!target.IsRealHero()) return true;
+        } else if (!PlayerResource.IsValidPlayerID(target.GetPlayerOwnerID())) {
+            return true;
+        }
         if (!target.HasModifier("modifier_fountain_buff_lua") && isFountainCombatLocked(target)) {
             return true;
         }

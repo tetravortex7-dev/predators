@@ -4,68 +4,30 @@ import {
     tryCastHeroCombatKit,
     tryUseMobilityItem,
 } from "./boss_abilities";
+import { ensureBossTpScroll } from "./boss_itemizer";
 import { consumeRuneForBoss, tryMaintainBossHealth } from "./boss_progression";
-import { isCampSizeAllowedAtTime } from "../../data/game_constants";
+import { getBossBrain } from "./brains/boss_brain_registry";
+import {
+    computeLeadPosition,
+    detectBossStuck,
+    evaluateBossPlaystyle,
+    gatherBossHeroCandidates,
+    getPlaystyleRetreatThreshold,
+    pickSmartWaypoint,
+    pickVectorRetreatPosition,
+    selectSmartHeroTarget,
+} from "./boss_tactics";
 import {
     ActiveBossRuntime,
+    BOSS_FOW_CHASE_SECONDS,
     BOSS_TEAM,
     BossSpawnPoint,
     PatrolWaypoint,
     RECOVER_HP_THRESHOLD,
-    RETREAT_HP_THRESHOLD,
     distance2D,
-    isHeroProtectedByFountain,
+    isCampUnlockedForBoss,
     isNearAnyFountain,
 } from "./boss_types";
-
-export function pickSmartWaypoint(
-    currentPos: Vector,
-    matchTime: number,
-    patrolWaypoints: readonly PatrolWaypoint[]
-): Vector {
-    const preferred = patrolWaypoints.filter((w) => isCampSizeAllowedAtTime(w.campSize, matchTime));
-    const pool = preferred.length > 0 ? preferred : patrolWaypoints;
-
-    if (pool.length === 1) {
-        return pool[0].position;
-    }
-
-    let best = pool[RandomInt(0, pool.length - 1)].position;
-    for (let attempt = 0; attempt < 6; attempt++) {
-        const candidate = pool[RandomInt(0, pool.length - 1)].position;
-        const dist = distance2D(currentPos, candidate);
-        if (dist >= 900 && dist <= 4500) {
-            best = candidate;
-            break;
-        }
-    }
-    return best;
-}
-
-function pickRetreatPosition(
-    currentPos: Vector,
-    matchTime: number,
-    bossSpawnPoints: readonly BossSpawnPoint[],
-    patrolWaypoints: readonly PatrolWaypoint[]
-): Vector {
-    const allowedWaypoints = patrolWaypoints.filter((wp) => isCampSizeAllowedAtTime(wp.campSize, matchTime));
-    const waypointPool = allowedWaypoints.length > 0 ? allowedWaypoints : patrolWaypoints;
-    const allowedSpawns = bossSpawnPoints.filter(
-        (sp) => sp.campSize === undefined || isCampSizeAllowedAtTime(sp.campSize, matchTime)
-    );
-    const fallbackSpawn = (allowedSpawns[0] ?? bossSpawnPoints[0])?.position ?? Vector(0, 0, 128);
-
-    let best = fallbackSpawn;
-    let bestDist = -1;
-    for (const wp of waypointPool) {
-        const dist = distance2D(currentPos, wp.position);
-        if (dist >= 1200 && dist <= 2600 && dist > bestDist) {
-            bestDist = dist;
-            best = wp.position;
-        }
-    }
-    return best;
-}
 
 export function pickRandomBossSpawnOrigin(
     runtime: ActiveBossRuntime,
@@ -74,7 +36,7 @@ export function pickRandomBossSpawnOrigin(
 ): Vector {
     const now = GameRules.GetDOTATime(false, false);
     const timeAllowed = bossSpawnPoints.filter(
-        (pt) => pt.campSize === undefined || isCampSizeAllowedAtTime(pt.campSize, now)
+        (pt) => pt.campSize === undefined || isCampUnlockedForBoss(pt.campSize, now)
     );
     const unlockedPool = timeAllowed.length > 0 ? timeAllowed : bossSpawnPoints;
     const safePool = unlockedPool.filter((pt) => !isNearAnyFountain(pt.position, fountainPositions, 1600));
@@ -109,28 +71,6 @@ export function pickRandomBossSpawnOrigin(
     return chosen;
 }
 
-function selectPriorityHeroTarget(
-    origin: Vector,
-    unit: CDOTA_BaseNPC,
-    heroes: CDOTA_BaseNPC[]
-): CDOTA_BaseNPC | undefined {
-    if (heroes.length === 0) return undefined;
-
-    let best: CDOTA_BaseNPC | undefined;
-    let bestScore = -999999;
-    for (const hero of heroes) {
-        const dist = distance2D(origin, hero.GetAbsOrigin());
-        const visibleBonus = unit.CanEntityBeSeenByMyTeam(hero) ? 400 : 0;
-        const lowHpBonus = (100 - hero.GetHealthPercent()) * 6;
-        const score = visibleBonus + lowHpBonus - dist * 0.5;
-        if (score > bestScore) {
-            bestScore = score;
-            best = hero;
-        }
-    }
-    return best;
-}
-
 function selectPriorityCreepTarget(origin: Vector, creeps: CDOTA_BaseNPC[]): CDOTA_BaseNPC | undefined {
     if (creeps.length === 0) return undefined;
 
@@ -163,6 +103,24 @@ function findNearbyRune(origin: Vector, radius: number): CBaseEntity | undefined
     return closest;
 }
 
+function issueMoveOrder(unit: CDOTA_BaseNPC, position: Vector): void {
+    ExecuteOrderFromTable({
+        UnitIndex: unit.entindex(),
+        OrderType: UnitOrder.MOVE_TO_POSITION,
+        Position: position,
+        Queue: false,
+    });
+}
+
+function issueAttackTargetOrder(unit: CDOTA_BaseNPC, target: CDOTA_BaseNPC): void {
+    ExecuteOrderFromTable({
+        UnitIndex: unit.entindex(),
+        OrderType: UnitOrder.ATTACK_TARGET,
+        TargetIndex: target.entindex(),
+        Queue: false,
+    });
+}
+
 function issueAttackMoveOrder(unit: CDOTA_BaseNPC, position: Vector): void {
     ExecuteOrderFromTable({
         UnitIndex: unit.entindex(),
@@ -187,127 +145,246 @@ export function tickBossRoamingAI(
         return;
     }
 
+    evaluateBossPlaystyle(runtime, unit, now);
+
     const origin = unit.GetAbsOrigin();
     const hpRatio = unit.GetHealthPercent() / 100;
+    const maxMana = Math.max(1, unit.GetMaxMana());
+    const manaRatio = unit.GetMana() / maxMana;
     const attackRange = unit.Script_GetAttackRange();
+
+    if (isNearAnyFountain(origin, fountainPositions, 950) && runtime.healingAtFountain) {
+        if (hpRatio < 0.92 || manaRatio < 0.85) {
+            return;
+        }
+        runtime.healingAtFountain = false;
+        runtime.retreating = false;
+        runtime.retreatPosition = undefined;
+        if (GameRules.EvoAddon?.fountainManager.teleportNonPlayerFromFountain(unit)) {
+            return;
+        }
+    }
 
     tryMaintainBossHealth(runtime, unit, hpRatio, now);
 
     if (isNearAnyFountain(origin, fountainPositions, 1450)) {
-        const safeWaypoint = pickSmartWaypoint(origin, now, patrolWaypoints);
+        const safeWaypoint = pickSmartWaypoint(runtime, origin, now, patrolWaypoints, fountainPositions);
         runtime.targetWaypoint = safeWaypoint;
-        if (!unit.IsMoving() || now - runtime.lastMoveOrderTime >= 1.0) {
+        if (!unit.IsMoving() || now - runtime.lastMoveOrderTime >= 0.8) {
             runtime.lastMoveOrderTime = now;
-            ExecuteOrderFromTable({
-                UnitIndex: unit.entindex(),
-                OrderType: UnitOrder.MOVE_TO_POSITION,
-                Position: safeWaypoint,
-                Queue: false,
-            });
+            issueMoveOrder(unit, safeWaypoint.position);
         }
         return;
     }
 
-    if (!runtime.inCourage) {
-        if (!runtime.retreating && hpRatio <= RETREAT_HP_THRESHOLD) {
+    const nearbyHeroes = gatherBossHeroCandidates(runtime, unit, origin, now, fountainPositions);
+    const targetHero = selectSmartHeroTarget(runtime, origin, unit, nearbyHeroes, now);
+    const brain = getBossBrain(runtime.definition.id);
+
+    if (brain?.onPostTick !== undefined) {
+        brain.onPostTick({
+            runtime,
+            unit,
+            origin,
+            now,
+            hpRatio,
+            manaRatio,
+            nearbyHeroes,
+            targetHero,
+            fountainPositions,
+            patrolWaypoints,
+        });
+    }
+
+    const isCornered = now < runtime.corneredUntilTime;
+    const targetKillable =
+        targetHero !== undefined &&
+        targetHero.GetHealthPercent() <= 22 &&
+        distance2D(origin, targetHero.GetAbsOrigin()) <= 550;
+    const retreatThreshold = getPlaystyleRetreatThreshold(runtime);
+
+    if (!runtime.inCourage && !isCornered) {
+        if (!runtime.retreating && hpRatio <= retreatThreshold && !targetKillable) {
             runtime.retreating = true;
-            runtime.retreatPosition = pickRetreatPosition(origin, now, bossSpawnPoints, patrolWaypoints);
+            runtime.retreatStartTime = now;
+            runtime.retreatPosition = pickVectorRetreatPosition(
+                origin,
+                nearbyHeroes,
+                now,
+                fountainPositions,
+                bossSpawnPoints,
+                patrolWaypoints
+            );
             runtime.lastMoveOrderTime = -999;
-        } else if (runtime.retreating && hpRatio >= RECOVER_HP_THRESHOLD) {
+        } else if (runtime.retreating && (hpRatio >= RECOVER_HP_THRESHOLD || targetKillable)) {
             runtime.retreating = false;
             runtime.retreatPosition = undefined;
             runtime.lastMoveOrderTime = -999;
         }
     }
 
-    const heroSearchRadius = runtime.inCourage ? FIND_UNITS_EVERYWHERE : 800;
-    const nearbyHeroes = FindUnitsInRadius(
-        BOSS_TEAM,
-        origin,
-        undefined,
-        heroSearchRadius,
-        UnitTargetTeam.ENEMY,
-        UnitTargetType.HERO,
-        UnitTargetFlags.NO_INVIS,
-        FindOrder.CLOSEST,
-        false
-    ).filter(
-        (h) =>
-            h &&
-            !h.IsNull() &&
-            IsValidEntity(h) &&
-            h.IsAlive() &&
-            !isHeroProtectedByFountain(h, fountainPositions)
-    );
-
     if (runtime.retreating) {
-        const threat = nearbyHeroes[0];
-        if (threat && unit.CanEntityBeSeenByMyTeam(threat)) {
-            const dist = distance2D(origin, threat.GetAbsOrigin());
-            if (!unit.IsSilenced() && dist <= 650) {
-                if (tryCastDefensiveItem(unit, nearbyHeroes.length, dist)) {
+        const closestThreat = nearbyHeroes[0];
+        const threatDist = closestThreat !== undefined ? distance2D(origin, closestThreat.GetAbsOrigin()) : 9999;
+
+        if (
+            now - runtime.retreatStartTime >= 3.5 &&
+            now - runtime.lastHeroDamageTime <= 1.2 &&
+            threatDist <= 500
+        ) {
+            runtime.retreating = false;
+            runtime.retreatPosition = undefined;
+            runtime.corneredUntilTime = now + 6.0;
+        } else {
+            if (
+                fountainPositions.length > 0 &&
+                hpRatio <= 0.42 &&
+                (now - runtime.lastHeroDamageTime >= 2.5 || threatDist >= 750)
+            ) {
+                const tpScroll = ensureBossTpScroll(runtime, unit);
+                if (tpScroll && tpScroll.IsFullyCastable()) {
+                    let bestFountain = fountainPositions[0];
+                    let bestDist = distance2D(origin, bestFountain);
+                    for (const fp of fountainPositions) {
+                        const d = distance2D(origin, fp);
+                        if (d < bestDist) {
+                            bestDist = d;
+                            bestFountain = fp;
+                        }
+                    }
+                    runtime.healingAtFountain = true;
+                    ExecuteOrderFromTable({
+                        UnitIndex: unit.entindex(),
+                        OrderType: UnitOrder.CAST_POSITION,
+                        Position: bestFountain,
+                        AbilityIndex: tpScroll.entindex(),
+                        Queue: false,
+                    });
                     return;
                 }
             }
-        }
+            if (
+                closestThreat !== undefined &&
+                unit.CanEntityBeSeenByMyTeam(closestThreat) &&
+                !unit.IsSilenced() &&
+                threatDist <= 750
+            ) {
+                if (tryCastDefensiveItem(unit, nearbyHeroes.length, threatDist, runtime.lastHeroDamageTime, now, true)) {
+                    return;
+                }
+            }
 
-        if (!runtime.retreatPosition || distance2D(origin, runtime.retreatPosition) <= 220) {
-            runtime.retreatPosition = pickRetreatPosition(origin, now, bossSpawnPoints, patrolWaypoints);
-            runtime.lastMoveOrderTime = -999;
-        }
+            if (
+                !runtime.retreatPosition ||
+                distance2D(origin, runtime.retreatPosition) <= 240 ||
+                detectBossStuck(runtime, origin, now)
+            ) {
+                runtime.retreatPosition = pickVectorRetreatPosition(
+                    origin,
+                    nearbyHeroes,
+                    now,
+                    fountainPositions,
+                    bossSpawnPoints,
+                    patrolWaypoints
+                );
+                runtime.lastMoveOrderTime = -999;
+            }
 
-        if (!unit.IsMoving() || now - runtime.lastMoveOrderTime >= 1.5) {
-            runtime.lastMoveOrderTime = now;
-            runtime.lastAttackTargetIndex = undefined;
-            tryUseMobilityItem(unit);
-            ExecuteOrderFromTable({
-                UnitIndex: unit.entindex(),
-                OrderType: UnitOrder.MOVE_TO_POSITION,
-                Position: runtime.retreatPosition,
-                Queue: false,
-            });
+            if (!unit.IsMoving() || now - runtime.lastMoveOrderTime >= 0.75) {
+                runtime.lastMoveOrderTime = now;
+                runtime.lastAttackTargetIndex = undefined;
+                tryUseMobilityItem(unit, runtime.retreatPosition, true);
+                issueMoveOrder(unit, runtime.retreatPosition);
+            }
+            return;
         }
-        return;
     }
 
-    const targetHero = selectPriorityHeroTarget(origin, unit, nearbyHeroes);
     if (targetHero) {
         const canSee = unit.CanEntityBeSeenByMyTeam(targetHero);
         const heroPos = targetHero.GetAbsOrigin();
         const dist = distance2D(origin, heroPos);
+        const targetIdx = targetHero.entindex();
 
+        const prevTargetIdx = runtime.lastAttackTargetIndex;
+        runtime.lastAttackTargetIndex = targetIdx;
         if (canSee) {
-            if (!unit.IsSilenced() && !unit.IsAttacking() && dist <= 900) {
-                if (tryCastHeroCombatKit(unit, runtime.definition, targetHero, nearbyHeroes.length, runtime.inCourage)) {
+            runtime.lastKnownTargetPos = heroPos;
+            runtime.lastKnownTargetTime = now;
+
+            if (!unit.IsSilenced() && dist <= 950) {
+                if (
+                    tryCastHeroCombatKit(
+                        unit,
+                        runtime.definition,
+                        targetHero,
+                        nearbyHeroes,
+                        runtime.inCourage,
+                        runtime.lastHeroDamageTime,
+                        now
+                    )
+                ) {
                     runtime.lastMoveOrderTime = now;
                     return;
                 }
             }
-            if (dist > attackRange + 120) {
-                tryUseMobilityItem(unit);
+
+            const preferredRange = brain?.getPreferredEngageRange?.(runtime, unit) ?? attackRange;
+            if (dist > Math.max(attackRange + 80, preferredRange + 80)) {
+                tryUseMobilityItem(unit, heroPos, false);
             }
-            if (!unit.IsAttacking() && (dist > attackRange + 80 || !unit.IsMoving())) {
-                if (now - runtime.lastMoveOrderTime >= 1.2 || !unit.IsMoving()) {
+
+            if (dist > attackRange + 140 && targetHero.IsMoving()) {
+                if (now - runtime.lastMoveOrderTime >= 0.4 || !unit.IsMoving()) {
                     runtime.lastMoveOrderTime = now;
-                    issueAttackMoveOrder(unit, heroPos);
+                    issueMoveOrder(unit, computeLeadPosition(origin, targetHero, dist));
                 }
+            } else if (
+                !unit.IsAttacking() ||
+                now - runtime.lastAttackOrderTime >= 0.75 ||
+                prevTargetIdx !== targetIdx
+            ) {
+                runtime.lastAttackOrderTime = now;
+                issueAttackTargetOrder(unit, targetHero);
             }
-        } else if (!unit.IsAttacking() && (!unit.IsMoving() || now - runtime.lastMoveOrderTime >= 1.5)) {
+            return;
+        }
+
+        if (!unit.IsMoving() || now - runtime.lastMoveOrderTime >= 0.65) {
             runtime.lastMoveOrderTime = now;
-            tryUseMobilityItem(unit);
-            issueAttackMoveOrder(unit, heroPos);
+            tryUseMobilityItem(unit, heroPos, false);
+            issueMoveOrder(unit, heroPos);
         }
         return;
     }
 
-    const nearbyRune = findNearbyRune(origin, 650);
+    if (
+        runtime.lastKnownTargetPos &&
+        now - runtime.lastKnownTargetTime <= BOSS_FOW_CHASE_SECONDS &&
+        !isNearAnyFountain(runtime.lastKnownTargetPos, fountainPositions, 1550)
+    ) {
+        const chaseDist = distance2D(origin, runtime.lastKnownTargetPos);
+        if (chaseDist > 160) {
+            if (!unit.IsMoving() || now - runtime.lastMoveOrderTime >= 0.7) {
+                runtime.lastMoveOrderTime = now;
+                tryUseMobilityItem(unit, runtime.lastKnownTargetPos, false);
+                issueMoveOrder(unit, runtime.lastKnownTargetPos);
+            }
+            return;
+        }
+        runtime.lastKnownTargetPos = undefined;
+    }
+    runtime.lastAttackTargetIndex = undefined;
+
+    const runeRadius = runtime.playstyle === "BRUISER" ? 1050 : 950;
+    const nearbyRune = findNearbyRune(origin, runeRadius);
     if (nearbyRune) {
         const runeDist = distance2D(origin, nearbyRune.GetAbsOrigin());
-        if (runeDist <= 140) {
+        if (runeDist <= 150) {
             consumeRuneForBoss(runtime, unit, nearbyRune);
             return;
         }
-        if (!unit.IsAttacking() && (!unit.IsMoving() || now - runtime.lastMoveOrderTime >= 1.2)) {
+        if (!unit.IsMoving() || now - runtime.lastMoveOrderTime >= 0.8) {
             runtime.lastMoveOrderTime = now;
             ExecuteOrderFromTable({
                 UnitIndex: unit.entindex(),
@@ -319,43 +396,64 @@ export function tickBossRoamingAI(
         return;
     }
 
-    const nearbyCreeps = FindUnitsInRadius(
-        BOSS_TEAM,
-        origin,
-        undefined,
-        750,
-        UnitTargetTeam.ENEMY,
-        UnitTargetType.BASIC,
-        UnitTargetFlags.FOW_VISIBLE,
-        FindOrder.CLOSEST,
-        false
-    ).filter((c) => c && !c.IsNull() && IsValidEntity(c) && c.IsAlive());
+    const skipCreepsForGank =
+        runtime.playstyle === "GANKER" &&
+        runtime.targetWaypoint?.campSize === "gank" &&
+        distance2D(origin, runtime.targetWaypoint.position) <= 2800;
 
-    const targetCreep = selectPriorityCreepTarget(origin, nearbyCreeps);
-    if (targetCreep) {
-        const creepPos = targetCreep.GetAbsOrigin();
-        const dist = distance2D(origin, creepPos);
-        if (!unit.IsSilenced() && !unit.IsAttacking() && dist <= 420) {
-            if (tryCastFarmAbilities(unit, runtime.definition, targetCreep, nearbyCreeps)) {
-                runtime.lastMoveOrderTime = now;
-                return;
+    if (!skipCreepsForGank) {
+        const nearbyCreeps = FindUnitsInRadius(
+            BOSS_TEAM,
+            origin,
+            undefined,
+            750,
+            UnitTargetTeam.ENEMY,
+            UnitTargetType.BASIC,
+            UnitTargetFlags.FOW_VISIBLE,
+            FindOrder.CLOSEST,
+            false
+        ).filter((c) => c && !c.IsNull() && IsValidEntity(c) && c.IsAlive());
+
+        const targetCreep = selectPriorityCreepTarget(origin, nearbyCreeps);
+        if (targetCreep) {
+            const creepPos = targetCreep.GetAbsOrigin();
+            const dist = distance2D(origin, creepPos);
+            if (!unit.IsSilenced() && !unit.IsAttacking() && dist <= 420) {
+                if (tryCastFarmAbilities(unit, runtime.definition, targetCreep, nearbyCreeps)) {
+                    runtime.lastMoveOrderTime = now;
+                    return;
+                }
             }
+            if (!unit.IsAttacking() && !unit.IsMoving()) {
+                runtime.lastMoveOrderTime = now;
+                issueAttackMoveOrder(unit, creepPos);
+            }
+            return;
         }
-        if (!unit.IsAttacking() && !unit.IsMoving()) {
-            runtime.lastMoveOrderTime = now;
-            issueAttackMoveOrder(unit, creepPos);
-        }
-        return;
     }
 
-    if (!runtime.targetWaypoint || distance2D(origin, runtime.targetWaypoint) <= 280) {
-        runtime.targetWaypoint = pickSmartWaypoint(origin, now, patrolWaypoints);
+    const stuck = detectBossStuck(runtime, origin, now);
+    const shouldRefreshGank = runtime.playstyle === "GANKER" && now - runtime.lastMoveOrderTime >= 3.0;
+    if (
+        !runtime.targetWaypoint ||
+        distance2D(origin, runtime.targetWaypoint.position) <= 280 ||
+        stuck ||
+        shouldRefreshGank
+    ) {
+        if (runtime.targetWaypoint && !stuck && runtime.targetWaypoint.campSize !== "gank") {
+            runtime.visitedWaypoints.set(runtime.targetWaypoint.key, now);
+        }
+        runtime.targetWaypoint = pickSmartWaypoint(runtime, origin, now, patrolWaypoints, fountainPositions);
         runtime.lastMoveOrderTime = -999;
     }
 
-    if (!unit.IsAttacking() && !unit.IsMoving()) {
+    if (!unit.IsAttacking() && (!unit.IsMoving() || now - runtime.lastMoveOrderTime >= 1.5)) {
         runtime.lastMoveOrderTime = now;
-        tryUseMobilityItem(unit);
-        issueAttackMoveOrder(unit, runtime.targetWaypoint);
+        tryUseMobilityItem(unit, runtime.targetWaypoint.position, false);
+        if (skipCreepsForGank) {
+            issueMoveOrder(unit, runtime.targetWaypoint.position);
+        } else {
+            issueAttackMoveOrder(unit, runtime.targetWaypoint.position);
+        }
     }
 }

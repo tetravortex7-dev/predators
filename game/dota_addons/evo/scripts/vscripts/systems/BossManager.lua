@@ -8,7 +8,7 @@ local __TS__ArraySlice = ____lualib.__TS__ArraySlice
 local __TS__ArrayMap = ____lualib.__TS__ArrayMap
 local __TS__ObjectAssign = ____lualib.__TS__ObjectAssign
 local __TS__SourceMapTraceBack = ____lualib.__TS__SourceMapTraceBack
-__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["13"] = 2,["14"] = 2,["15"] = 2,["16"] = 3,["17"] = 3,["18"] = 4,["19"] = 4,["20"] = 5,["21"] = 5,["22"] = 5,["23"] = 5,["24"] = 6,["25"] = 7,["26"] = 8,["27"] = 9,["28"] = 10,["29"] = 11,["30"] = 13,["31"] = 15,["32"] = 16,["33"] = 17,["34"] = 18,["35"] = 19,["36"] = 20,["37"] = 21,["38"] = 24,["39"] = 25,["40"] = 26,["41"] = 27,["42"] = 30,["43"] = 30,["44"] = 30,["45"] = 40,["46"] = 40,["47"] = 31,["48"] = 32,["49"] = 33,["50"] = 34,["51"] = 35,["52"] = 36,["53"] = 37,["54"] = 38,["55"] = 40,["56"] = 42,["57"] = 43,["58"] = 44,["59"] = 45,["60"] = 46,["61"] = 48,["62"] = 48,["63"] = 48,["64"] = 48,["65"] = 48,["66"] = 49,["67"] = 49,["68"] = 49,["69"] = 49,["70"] = 49,["71"] = 51,["72"] = 51,["73"] = 51,["74"] = 51,["75"] = 51,["76"] = 51,["77"] = 51,["78"] = 52,["79"] = 53,["80"] = 53,["82"] = 51,["83"] = 51,["84"] = 57,["85"] = 57,["86"] = 57,["87"] = 57,["88"] = 57,["89"] = 58,["90"] = 59,["92"] = 57,["93"] = 57,["94"] = 63,["95"] = 63,["96"] = 63,["97"] = 63,["98"] = 63,["99"] = 63,["100"] = 63,["101"] = 64,["102"] = 65,["104"] = 63,["105"] = 63,["106"] = 42,["107"] = 70,["108"] = 71,["109"] = 72,["110"] = 73,["112"] = 70,["113"] = 77,["114"] = 78,["115"] = 79,["117"] = 80,["118"] = 81,["119"] = 81,["121"] = 82,["122"] = 83,["127"] = 86,["128"] = 77,["129"] = 89,["130"] = 90,["131"] = 91,["132"] = 91,["134"] = 92,["135"] = 93,["136"] = 93,["138"] = 95,["139"] = 96,["140"] = 97,["141"] = 99,["142"] = 99,["143"] = 99,["144"] = 99,["145"] = 99,["146"] = 99,["147"] = 99,["148"] = 100,["149"] = 101,["151"] = 103,["152"] = 103,["153"] = 104,["154"] = 105,["155"] = 106,["157"] = 103,["161"] = 109,["162"] = 109,["163"] = 110,["164"] = 111,["165"] = 112,["167"] = 109,["170"] = 116,["171"] = 117,["172"] = 118,["173"] = 119,["174"] = 120,["175"] = 89,["176"] = 123,["177"] = 124,["178"] = 125,["181"] = 126,["182"] = 127,["185"] = 129,["186"] = 130,["187"] = 132,["188"] = 133,["189"] = 138,["191"] = 123,["192"] = 142,["193"] = 143,["194"] = 146,["195"] = 146,["196"] = 146,["198"] = 148,["199"] = 148,["201"] = 149,["202"] = 150,["203"] = 151,["204"] = 151,["206"] = 153,["207"] = 154,["208"] = 155,["209"] = 156,["210"] = 158,["211"] = 158,["212"] = 158,["213"] = 158,["214"] = 158,["215"] = 158,["216"] = 158,["217"] = 158,["218"] = 158,["219"] = 158,["220"] = 158,["221"] = 158,["222"] = 158,["223"] = 158,["224"] = 172,["226"] = 175,["227"] = 176,["231"] = 148,["234"] = 180,["235"] = 181,["236"] = 182,["237"] = 182,["238"] = 182,["239"] = 182,["240"] = 182,["242"] = 142,["243"] = 190,["244"] = 191,["245"] = 192,["246"] = 192,["248"] = 193,["249"] = 194,["250"] = 194,["252"] = 195,["253"] = 196,["254"] = 196,["255"] = 196,["256"] = 196,["257"] = 197,["258"] = 190,["259"] = 200,["260"] = 201,["261"] = 202,["262"] = 205,["263"] = 210,["264"] = 211,["265"] = 212,["266"] = 213,["269"] = 217,["270"] = 217,["271"] = 217,["272"] = 217,["273"] = 217,["274"] = 217,["275"] = 217,["276"] = 224,["277"] = 225,["280"] = 226,["281"] = 217,["282"] = 217,["283"] = 200,["284"] = 231,["285"] = 237,["286"] = 238,["287"] = 239,["288"] = 240,["289"] = 241,["290"] = 242,["291"] = 243,["292"] = 244,["293"] = 245,["294"] = 246,["295"] = 246,["296"] = 246,["297"] = 246,["298"] = 246,["299"] = 246,["300"] = 247,["301"] = 247,["302"] = 247,["303"] = 247,["304"] = 249,["305"] = 250,["306"] = 251,["307"] = 251,["308"] = 251,["309"] = 251,["311"] = 256,["313"] = 259,["314"] = 260,["315"] = 261,["317"] = 263,["318"] = 264,["319"] = 265,["320"] = 266,["321"] = 267,["323"] = 269,["325"] = 272,["326"] = 273,["328"] = 276,["329"] = 277,["331"] = 280,["332"] = 281,["333"] = 282,["334"] = 282,["335"] = 282,["336"] = 282,["337"] = 282,["339"] = 231,["340"] = 290,["341"] = 296,["342"] = 296,["343"] = 296,["344"] = 296,["345"] = 296,["346"] = 296,["347"] = 296,["348"] = 303,["349"] = 290,["350"] = 313,["351"] = 314,["352"] = 316,["354"] = 317,["355"] = 318,["356"] = 319,["357"] = 320,["359"] = 322,["361"] = 325,["362"] = 331,["363"] = 332,["365"] = 335,["366"] = 335,["367"] = 335,["368"] = 335,["369"] = 336,["370"] = 336,["371"] = 336,["372"] = 336,["373"] = 336,["374"] = 336,["375"] = 336,["376"] = 336,["377"] = 336,["381"] = 346,["382"] = 313,["383"] = 349,["384"] = 350,["387"] = 351,["388"] = 352,["389"] = 354,["390"] = 355,["391"] = 356,["393"] = 359,["394"] = 360,["395"] = 361,["397"] = 349,["398"] = 365,["399"] = 366,["400"] = 367,["401"] = 369,["402"] = 370,["403"] = 371,["404"] = 372,["405"] = 373,["406"] = 374,["407"] = 375,["408"] = 376,["409"] = 377,["410"] = 378,["411"] = 379,["412"] = 379,["413"] = 381,["414"] = 381,["415"] = 381,["416"] = 381,["417"] = 381,["418"] = 381,["419"] = 379,["420"] = 379,["423"] = 391,["424"] = 391,["425"] = 391,["426"] = 391,["427"] = 392,["428"] = 392,["429"] = 392,["430"] = 392,["431"] = 393,["436"] = 399,["437"] = 400,["440"] = 401,["441"] = 403,["442"] = 404,["445"] = 406,["446"] = 407,["447"] = 412,["448"] = 413,["449"] = 414,["450"] = 415,["451"] = 416,["452"] = 417,["453"] = 418,["454"] = 419,["455"] = 420,["459"] = 425,["460"] = 427,["461"] = 428,["463"] = 430,["464"] = 431,["465"] = 432,["466"] = 433,["467"] = 435,["468"] = 436,["469"] = 437,["471"] = 365,["472"] = 445,["473"] = 446,["474"] = 447,["475"] = 448,["476"] = 449,["480"] = 453,["481"] = 454,["482"] = 454,["483"] = 454,["484"] = 454,["485"] = 454,["486"] = 454,["487"] = 454,["488"] = 455,["489"] = 456,["490"] = 457,["491"] = 458,["495"] = 462,["496"] = 445});
+__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["13"] = 2,["14"] = 2,["15"] = 2,["16"] = 3,["17"] = 3,["18"] = 4,["19"] = 4,["20"] = 5,["21"] = 5,["22"] = 5,["23"] = 6,["24"] = 7,["25"] = 8,["26"] = 9,["27"] = 10,["28"] = 11,["29"] = 12,["30"] = 13,["31"] = 14,["32"] = 15,["33"] = 17,["34"] = 18,["35"] = 19,["36"] = 20,["37"] = 21,["38"] = 23,["39"] = 25,["40"] = 26,["41"] = 27,["42"] = 28,["43"] = 29,["44"] = 30,["45"] = 31,["46"] = 32,["47"] = 35,["48"] = 36,["49"] = 37,["50"] = 38,["51"] = 39,["52"] = 40,["53"] = 43,["54"] = 43,["55"] = 43,["56"] = 53,["57"] = 53,["58"] = 44,["59"] = 45,["60"] = 46,["61"] = 47,["62"] = 48,["63"] = 49,["64"] = 50,["65"] = 51,["66"] = 53,["67"] = 55,["68"] = 56,["69"] = 57,["70"] = 58,["71"] = 59,["72"] = 61,["73"] = 61,["74"] = 61,["75"] = 61,["76"] = 61,["77"] = 62,["78"] = 62,["79"] = 62,["80"] = 62,["81"] = 62,["82"] = 63,["83"] = 63,["84"] = 63,["85"] = 63,["86"] = 63,["87"] = 65,["88"] = 65,["89"] = 65,["90"] = 65,["91"] = 65,["92"] = 65,["93"] = 65,["94"] = 66,["95"] = 67,["96"] = 67,["98"] = 65,["99"] = 65,["100"] = 70,["101"] = 70,["102"] = 70,["103"] = 70,["104"] = 70,["105"] = 71,["106"] = 71,["108"] = 70,["109"] = 70,["110"] = 73,["111"] = 73,["112"] = 73,["113"] = 73,["114"] = 73,["115"] = 73,["116"] = 73,["117"] = 74,["118"] = 74,["120"] = 73,["121"] = 73,["122"] = 55,["123"] = 78,["124"] = 79,["125"] = 80,["126"] = 81,["128"] = 78,["129"] = 85,["130"] = 86,["131"] = 87,["133"] = 88,["134"] = 89,["135"] = 89,["137"] = 90,["138"] = 91,["143"] = 94,["144"] = 85,["145"] = 97,["146"] = 98,["147"] = 99,["148"] = 99,["150"] = 100,["151"] = 101,["152"] = 101,["154"] = 103,["155"] = 104,["156"] = 106,["157"] = 106,["158"] = 106,["159"] = 106,["160"] = 106,["161"] = 106,["162"] = 106,["163"] = 107,["164"] = 108,["166"] = 110,["167"] = 110,["168"] = 111,["169"] = 112,["170"] = 112,["172"] = 110,["176"] = 114,["177"] = 114,["178"] = 115,["179"] = 116,["180"] = 116,["182"] = 114,["185"] = 119,["186"] = 120,["187"] = 121,["188"] = 122,["189"] = 123,["190"] = 97,["191"] = 126,["192"] = 127,["193"] = 128,["196"] = 129,["197"] = 130,["200"] = 132,["201"] = 132,["202"] = 132,["203"] = 132,["204"] = 132,["205"] = 132,["206"] = 133,["207"] = 134,["208"] = 136,["209"] = 137,["210"] = 142,["212"] = 126,["213"] = 146,["214"] = 147,["215"] = 150,["216"] = 150,["217"] = 150,["218"] = 151,["219"] = 153,["221"] = 154,["222"] = 155,["223"] = 155,["225"] = 157,["226"] = 158,["227"] = 159,["228"] = 160,["230"] = 162,["231"] = 163,["236"] = 167,["237"] = 168,["238"] = 169,["239"] = 169,["240"] = 169,["241"] = 169,["242"] = 169,["244"] = 146,["245"] = 177,["246"] = 178,["247"] = 179,["248"] = 179,["250"] = 180,["251"] = 181,["252"] = 181,["254"] = 182,["255"] = 182,["256"] = 182,["257"] = 182,["258"] = 182,["259"] = 182,["260"] = 182,["261"] = 182,["262"] = 183,["263"] = 177,["264"] = 186,["265"] = 187,["266"] = 188,["267"] = 189,["268"] = 191,["269"] = 192,["270"] = 193,["271"] = 194,["274"] = 198,["275"] = 198,["276"] = 198,["277"] = 198,["278"] = 198,["279"] = 198,["280"] = 198,["281"] = 205,["282"] = 206,["285"] = 207,["286"] = 198,["287"] = 198,["288"] = 186,["289"] = 212,["290"] = 218,["291"] = 219,["292"] = 220,["293"] = 221,["294"] = 222,["295"] = 222,["296"] = 222,["297"] = 222,["298"] = 222,["299"] = 222,["300"] = 223,["301"] = 223,["302"] = 223,["303"] = 223,["304"] = 223,["305"] = 223,["306"] = 223,["307"] = 223,["308"] = 230,["309"] = 230,["310"] = 230,["311"] = 230,["312"] = 232,["313"] = 233,["314"] = 234,["315"] = 234,["316"] = 234,["317"] = 234,["319"] = 236,["321"] = 239,["322"] = 240,["323"] = 241,["324"] = 241,["326"] = 242,["327"] = 243,["328"] = 244,["329"] = 245,["330"] = 245,["332"] = 246,["334"] = 249,["335"] = 249,["337"] = 250,["338"] = 251,["339"] = 252,["340"] = 253,["341"] = 254,["342"] = 254,["344"] = 256,["345"] = 257,["346"] = 258,["347"] = 258,["348"] = 258,["349"] = 258,["350"] = 258,["352"] = 212,["353"] = 266,["354"] = 272,["355"] = 272,["356"] = 272,["357"] = 272,["358"] = 272,["359"] = 272,["360"] = 272,["361"] = 279,["362"] = 266,["363"] = 285,["364"] = 286,["365"] = 288,["367"] = 289,["368"] = 290,["369"] = 291,["370"] = 291,["371"] = 291,["372"] = 291,["373"] = 291,["374"] = 291,["375"] = 291,["376"] = 297,["377"] = 298,["379"] = 300,["381"] = 303,["382"] = 308,["383"] = 310,["384"] = 311,["386"] = 314,["387"] = 314,["388"] = 314,["389"] = 314,["390"] = 314,["391"] = 314,["392"] = 315,["393"] = 315,["394"] = 315,["395"] = 315,["396"] = 315,["397"] = 315,["398"] = 315,["399"] = 315,["400"] = 315,["404"] = 325,["405"] = 285,["406"] = 328,["407"] = 329,["410"] = 330,["411"] = 331,["412"] = 333,["413"] = 334,["414"] = 335,["416"] = 338,["417"] = 339,["418"] = 340,["420"] = 328,["421"] = 344,["422"] = 345,["423"] = 346,["424"] = 347,["427"] = 349,["428"] = 350,["429"] = 351,["430"] = 352,["431"] = 353,["432"] = 354,["433"] = 355,["434"] = 355,["435"] = 355,["436"] = 355,["437"] = 355,["438"] = 355,["439"] = 355,["443"] = 360,["444"] = 362,["445"] = 366,["446"] = 367,["447"] = 367,["450"] = 344,["451"] = 371,["452"] = 372,["453"] = 373,["454"] = 374,["455"] = 376,["456"] = 377,["457"] = 378,["458"] = 379,["459"] = 381,["460"] = 387,["461"] = 388,["462"] = 389,["463"] = 390,["469"] = 396,["470"] = 396,["473"] = 399,["474"] = 400,["475"] = 401,["476"] = 402,["477"] = 403,["478"] = 404,["479"] = 404,["480"] = 404,["481"] = 404,["482"] = 404,["483"] = 404,["484"] = 404,["485"] = 404,["490"] = 408,["491"] = 410,["492"] = 411,["495"] = 413,["496"] = 414,["497"] = 417,["498"] = 418,["499"] = 419,["500"] = 420,["501"] = 421,["502"] = 422,["503"] = 423,["504"] = 424,["505"] = 424,["509"] = 428,["510"] = 430,["511"] = 431,["512"] = 432,["513"] = 433,["514"] = 434,["515"] = 434,["516"] = 434,["517"] = 434,["518"] = 434,["519"] = 434,["520"] = 434,["523"] = 438,["524"] = 439,["526"] = 441,["527"] = 442,["528"] = 443,["529"] = 444,["530"] = 446,["531"] = 447,["532"] = 448,["534"] = 371,["535"] = 456,["536"] = 457,["537"] = 458,["538"] = 459,["541"] = 461,["542"] = 462,["543"] = 463,["544"] = 464,["545"] = 465,["546"] = 465,["547"] = 467,["548"] = 467,["549"] = 467,["550"] = 467,["551"] = 467,["552"] = 467,["553"] = 465,["554"] = 465,["557"] = 477,["558"] = 477,["559"] = 477,["560"] = 477,["561"] = 478,["562"] = 478,["563"] = 478,["564"] = 478,["565"] = 479,["567"] = 456,["568"] = 483,["569"] = 484,["570"] = 485,["571"] = 486,["572"] = 486,["576"] = 489,["577"] = 490,["578"] = 490,["579"] = 490,["580"] = 490,["581"] = 490,["582"] = 490,["583"] = 490,["584"] = 491,["585"] = 492,["586"] = 493,["587"] = 493,["588"] = 493,["589"] = 493,["590"] = 493,["591"] = 493,["595"] = 497,["596"] = 483});
 local ____exports = {}
 local ____bosses_catalog = require("data.bosses_catalog")
 local EVO_BOSSES_CATALOG = ____bosses_catalog.EVO_BOSSES_CATALOG
@@ -19,26 +19,37 @@ local ____HeroAppearance = require("lib.HeroAppearance")
 local HeroAppearance = ____HeroAppearance.HeroAppearance
 local ____boss_combat = require("systems.boss.boss_combat")
 local pickRandomBossSpawnOrigin = ____boss_combat.pickRandomBossSpawnOrigin
-local pickSmartWaypoint = ____boss_combat.pickSmartWaypoint
 local tickBossRoamingAI = ____boss_combat.tickBossRoamingAI
 local ____boss_progression = require("systems.boss.boss_progression")
+local applyBossMutations = ____boss_progression.applyBossMutations
+local computeLobbyPowerIndex = ____boss_progression.computeLobbyPowerIndex
 local dropBossCore = ____boss_progression.dropBossCore
 local equipPurchasedItems = ____boss_progression.equipPurchasedItems
 local grantBossProgress = ____boss_progression.grantBossProgress
 local syncBossAbilitiesLevel = ____boss_progression.syncBossAbilitiesLevel
+local syncBossCatchupOnSpawn = ____boss_progression.syncBossCatchupOnSpawn
+local tickBossLiveCatchup = ____boss_progression.tickBossLiveCatchup
 local upgradeBossHeroAbilities = ____boss_progression.upgradeBossHeroAbilities
+local ____boss_tactics = require("systems.boss.boss_tactics")
+local applyBossPlaystyleAppearance = ____boss_tactics.applyBossPlaystyleAppearance
+local pickSmartWaypoint = ____boss_tactics.pickSmartWaypoint
+local recordBossIncomingThreat = ____boss_tactics.recordBossIncomingThreat
+local recordBossMapHotspot = ____boss_tactics.recordBossMapHotspot
 local ____boss_types = require("systems.boss.boss_types")
 local BOSS_AI_TICK_SECONDS = ____boss_types.BOSS_AI_TICK_SECONDS
 local BOSS_CREEP_XP_MULTIPLIER = ____boss_types.BOSS_CREEP_XP_MULTIPLIER
+local BOSS_DEAD_PASSIVE_RATIO = ____boss_types.BOSS_DEAD_PASSIVE_RATIO
 local BOSS_HERO_KILL_GOLD = ____boss_types.BOSS_HERO_KILL_GOLD
 local BOSS_HERO_KILL_XP = ____boss_types.BOSS_HERO_KILL_XP
 local BOSS_PASSIVE_GOLD_PER_SEC = ____boss_types.BOSS_PASSIVE_GOLD_PER_SEC
 local BOSS_PASSIVE_XP_PER_SEC = ____boss_types.BOSS_PASSIVE_XP_PER_SEC
 local BOSS_TEAM = ____boss_types.BOSS_TEAM
 local computeBossScale = ____boss_types.computeBossScale
+local createBossRuntime = ____boss_types.createBossRuntime
 local discoverBossMapPositions = ____boss_types.discoverBossMapPositions
 local getBossRequiredXp = ____boss_types.getBossRequiredXp
-local revealBossOnMinimap = ____boss_types.revealBossOnMinimap
+local resetBossCombatState = ____boss_types.resetBossCombatState
+local updateBossMinimapVision = ____boss_types.updateBossMinimapVision
 ____exports.BossManager = __TS__Class()
 local BossManager = ____exports.BossManager
 BossManager.name = "BossManager"
@@ -66,6 +77,11 @@ function BossManager.prototype.init(self)
     ListenToGameEvent(
         "entity_killed",
         function(event) return self:onEntityKilled(event) end,
+        nil
+    )
+    ListenToGameEvent(
+        "entity_hurt",
+        function(event) return self:onEntityHurt(event) end,
         nil
     )
     self.eventBus:on(
@@ -116,13 +132,13 @@ function BossManager.prototype.getStrongestAliveBoss(self)
         do
             local unit = runtime.unit
             if not unit or unit:IsNull() or not IsValidEntity(unit) or not unit:IsAlive() then
-                goto __continue15
+                goto __continue16
             end
             if not best or runtime.level > best.level then
                 best = {bossId = runtime.definition.id, unit = unit, level = runtime.level}
             end
         end
-        ::__continue15::
+        ::__continue16::
     end
     return best
 end
@@ -136,8 +152,7 @@ function BossManager.prototype.prepareBossForArena(self, bossId, spawnPos, lookT
         return nil
     end
     local returnPos = unit:GetAbsOrigin()
-    runtime.retreating = false
-    runtime.retreatPosition = nil
+    resetBossCombatState(nil, runtime)
     unit:Purge(
         false,
         true,
@@ -182,6 +197,12 @@ function BossManager.prototype.returnBossFromArena(self, bossId, returnPos, boss
     if not unit or unit:IsNull() or not IsValidEntity(unit) or not unit:IsAlive() then
         return
     end
+    resetBossCombatState(
+        nil,
+        runtime,
+        returnPos,
+        GameRules:GetDOTATime(false, false)
+    )
     FindClearSpaceForUnit(unit, returnPos, true)
     unit:Stop()
     if bossWon then
@@ -194,42 +215,23 @@ function BossManager.prototype.spawnMatchBosses(self)
         __TS__ArraySlice(EVO_BOSSES_CATALOG, 0, EVO_CONSTANTS.BOSS_COUNT_PER_MATCH),
         function(____, b) return b.id end
     )
-    do
-        local i = 0
-        while i < #idsToSpawn do
-            do
-                local bossId = idsToSpawn[i + 1]
-                local def = getBossDefinition(nil, bossId)
-                if not def then
-                    goto __continue32
-                end
-                local runtime = self.bosses:get(bossId)
-                if not runtime then
-                    local builds = def.itemBuilds
-                    local chosenBuild = #builds > 0 and builds[RandomInt(0, #builds - 1) + 1] or ({})
-                    runtime = {
-                        definition = def,
-                        level = 1,
-                        xp = 0,
-                        gold = 0,
-                        itemBuild = chosenBuild,
-                        nextItemIndex = 0,
-                        lastHealBuyTime = -999,
-                        spawnTime = GameRules:GetDOTATime(false, false),
-                        inCourage = false,
-                        retreating = false,
-                        lastMoveOrderTime = -999,
-                        lastAttackOrderTime = -999
-                    }
-                    self.bosses:set(bossId, runtime)
-                end
-                if not runtime.unit or runtime.unit:IsNull() or not IsValidEntity(runtime.unit) or not runtime.unit:IsAlive() then
-                    self:spawnBossUnit(runtime)
-                end
+    local now = GameRules:GetDOTATime(false, false)
+    for ____, bossId in ipairs(idsToSpawn) do
+        do
+            local def = getBossDefinition(nil, bossId)
+            if not def then
+                goto __continue33
             end
-            ::__continue32::
-            i = i + 1
+            local runtime = self.bosses:get(bossId)
+            if not runtime then
+                runtime = createBossRuntime(nil, def, now)
+                self.bosses:set(bossId, runtime)
+            end
+            if not runtime.unit or runtime.unit:IsNull() or not IsValidEntity(runtime.unit) or not runtime.unit:IsAlive() then
+                self:spawnBossUnit(runtime)
+            end
         end
+        ::__continue33::
     end
     if not self.thinkerStarted then
         self.thinkerStarted = true
@@ -249,21 +251,24 @@ function BossManager.prototype.setBossWearables(self, bossId, preset)
     if not unit or unit:IsNull() or not IsValidEntity(unit) then
         return false
     end
-    local scale = computeBossScale(nil, runtime.definition, runtime.level)
     HeroAppearance:applyPreset(
         unit,
-        __TS__ObjectAssign({}, preset, {scale = scale})
+        __TS__ObjectAssign(
+            {},
+            preset,
+            {scale = computeBossScale(nil, runtime.definition, runtime.level)}
+        )
     )
     return true
 end
 function BossManager.prototype.spawnBossUnit(self, runtime)
     local spawnOrigin = pickRandomBossSpawnOrigin(nil, runtime, self.bossSpawnPoints, self.fountainPositions)
     local now = GameRules:GetDOTATime(false, false)
+    syncBossCatchupOnSpawn(nil, runtime, now)
     if runtime.unit and not runtime.unit:IsNull() and IsValidEntity(runtime.unit) and runtime.unit:IsHero() then
-        local existingHero = runtime.unit
-        existingHero:RespawnHero(false, false)
-        FindClearSpaceForUnit(existingHero, spawnOrigin, true)
-        self:finalizeSpawnedBoss(runtime, existingHero, now, false)
+        runtime.unit:RespawnHero(false, false)
+        FindClearSpaceForUnit(runtime.unit, spawnOrigin, true)
+        self:finalizeSpawnedBoss(runtime, runtime.unit, now, false)
         return
     end
     CreateUnitByNameAsync(
@@ -286,16 +291,19 @@ function BossManager.prototype.finalizeSpawnedBoss(self, runtime, unit, now, isF
     runtime.entIndex = unit:entindex()
     runtime.spawnTime = now
     runtime.respawnAtTime = nil
-    runtime.retreating = false
-    runtime.retreatPosition = nil
-    runtime.lastMoveOrderTime = -999
-    runtime.lastAttackTargetIndex = nil
-    runtime.lastAttackOrderTime = -999
+    resetBossCombatState(
+        nil,
+        runtime,
+        unit:GetAbsOrigin(),
+        now
+    )
     runtime.targetWaypoint = pickSmartWaypoint(
         nil,
+        runtime,
         unit:GetAbsOrigin(),
         now,
-        self.patrolWaypoints
+        self.patrolWaypoints,
+        self.fountainPositions
     )
     self.entIndexToBossId:set(
         unit:entindex(),
@@ -311,6 +319,7 @@ function BossManager.prototype.finalizeSpawnedBoss(self, runtime, unit, now, isF
         unit:SetModelScale(targetScale)
     end
     if unit:IsHero() then
+        unit:SetRespawnsDisabled(true)
         while unit:GetLevel() < runtime.level do
             unit:HeroLevelUp(false)
         end
@@ -325,6 +334,10 @@ function BossManager.prototype.finalizeSpawnedBoss(self, runtime, unit, now, isF
     if isFreshSpawn then
         equipPurchasedItems(nil, unit, runtime)
     end
+    applyBossPlaystyleAppearance(nil, runtime, unit)
+    local lobbyIndex = computeLobbyPowerIndex(nil)
+    unit:AddNewModifier(unit, nil, "modifier_evo_boss_resilience", {lobby_tier = lobbyIndex.targetTier})
+    applyBossMutations(nil, runtime, unit, lobbyIndex.targetTier)
     if runtime.inCourage then
         unit:AddNewModifier(unit, nil, "modifier_evo_boss_courage", {})
     end
@@ -353,18 +366,28 @@ function BossManager.prototype.onThink(self)
         do
             local unit = runtime.unit
             if not unit or unit:IsNull() or not IsValidEntity(unit) or not unit:IsAlive() then
+                grantBossProgress(
+                    nil,
+                    runtime,
+                    BOSS_PASSIVE_XP_PER_SEC * BOSS_AI_TICK_SECONDS * BOSS_DEAD_PASSIVE_RATIO,
+                    BOSS_PASSIVE_GOLD_PER_SEC * BOSS_AI_TICK_SECONDS * BOSS_DEAD_PASSIVE_RATIO,
+                    true
+                )
                 if runtime.respawnAtTime ~= nil and now >= runtime.respawnAtTime then
                     self:spawnBossUnit(runtime)
                 end
-                goto __continue57
+                goto __continue59
             end
             grantBossProgress(nil, runtime, BOSS_PASSIVE_XP_PER_SEC * BOSS_AI_TICK_SECONDS, BOSS_PASSIVE_GOLD_PER_SEC * BOSS_AI_TICK_SECONDS)
+            tickBossLiveCatchup(nil, runtime, unit, now)
             if not runtime.inCourage and now - runtime.spawnTime >= EVO_CONSTANTS.BOSS_COURAGE_TIME_SECONDS then
                 self:triggerCourage(runtime)
             end
-            revealBossOnMinimap(
+            updateBossMinimapVision(
                 nil,
-                unit:GetAbsOrigin()
+                runtime,
+                unit:GetAbsOrigin(),
+                now
             )
             tickBossRoamingAI(
                 nil,
@@ -376,7 +399,7 @@ function BossManager.prototype.onThink(self)
                 self.patrolWaypoints
             )
         end
-        ::__continue57::
+        ::__continue59::
     end
     return BOSS_AI_TICK_SECONDS
 end
@@ -395,46 +418,73 @@ function BossManager.prototype.triggerCourage(self, runtime)
         GameRules:SendCustomMessage(("[Evo] " .. runtime.definition.id) .. " entered COURAGE mode!", 0, 0)
     end
 end
+function BossManager.prototype.onEntityHurt(self, event)
+    local victimIndex = event.entindex_killed
+    local attackerIndex = event.entindex_attacker
+    if victimIndex == nil or attackerIndex == nil then
+        return
+    end
+    local now = GameRules:GetDOTATime(false, false)
+    local bossId = self.entIndexToBossId:get(victimIndex)
+    local attacker = EntIndexToHScript(attackerIndex)
+    if bossId ~= nil then
+        local runtime = self.bosses:get(bossId)
+        if runtime and attacker and not attacker:IsNull() and IsValidEntity(attacker) and attacker:IsBaseNPC() then
+            recordBossIncomingThreat(
+                nil,
+                runtime,
+                attacker,
+                event.damage or 1,
+                now
+            )
+        end
+        return
+    end
+    local victim = EntIndexToHScript(victimIndex)
+    if victim and not victim:IsNull() and IsValidEntity(victim) and victim:IsBaseNPC() and victim:IsRealHero() and attacker and not attacker:IsNull() and IsValidEntity(attacker) and attacker:IsBaseNPC() and attacker:IsRealHero() and victim:GetTeamNumber() ~= attacker:GetTeamNumber() then
+        local fightPos = victim:GetAbsOrigin()
+        for ____, runtime in __TS__Iterator(self.bosses:values()) do
+            recordBossMapHotspot(nil, runtime, fightPos, now)
+        end
+    end
+end
 function BossManager.prototype.onEntityKilled(self, event)
     local killedIndex = event.entindex_killed
     local killerIndex = event.entindex_attacker
+    local now = GameRules:GetDOTATime(false, false)
     if killerIndex ~= nil then
         local killerBossId = self.entIndexToBossId:get(killerIndex)
-        if killerBossId ~= nil then
-            local killerBoss = self.bosses:get(killerBossId)
-            local victim = EntIndexToHScript(killedIndex)
-            if killerBoss and victim and not victim:IsNull() and IsValidEntity(victim) and victim:IsBaseNPC() then
-                if victim:IsRealHero() then
-                    grantBossProgress(nil, killerBoss, BOSS_HERO_KILL_XP, BOSS_HERO_KILL_GOLD)
-                    local victimPid = victim:GetPlayerOwnerID()
-                    if PlayerResource:IsValidPlayerID(victimPid) then
-                        CustomGameEventManager:Send_ServerToAllClients(
-                            "evo_boss_killed_hero",
-                            {
-                                boss_id = killerBossId,
-                                boss_unit = killerBoss.definition.unitName,
-                                victim_player_id = victimPid,
-                                victim_hero = victim:GetUnitName(),
-                                gold = BOSS_HERO_KILL_GOLD
-                            }
-                        )
+        if killerBossId == nil then
+            local attackerEnt = EntIndexToHScript(killerIndex)
+            if attackerEnt and not attackerEnt:IsNull() and IsValidEntity(attackerEnt) and attackerEnt:IsBaseNPC() and attackerEnt:GetTeamNumber() == BOSS_TEAM then
+                local attackerName = attackerEnt:GetUnitName()
+                for ____, runtime in __TS__Iterator(self.bosses:values()) do
+                    if runtime.definition.unitName == attackerName then
+                        killerBossId = runtime.definition.id
+                        break
                     end
-                else
-                    local creepXp = math.max(
-                        15,
-                        math.floor(victim:GetDeathXP() * BOSS_CREEP_XP_MULTIPLIER)
-                    )
-                    local creepGold = math.max(
-                        15,
-                        victim:GetGoldBounty()
-                    )
-                    grantBossProgress(nil, killerBoss, creepXp, creepGold)
                 end
             end
+        end
+        if killerBossId ~= nil then
+            self:handleBossScoredKill(killerBossId, killedIndex)
         end
     end
     local deadBossId = self.entIndexToBossId:get(killedIndex)
     if deadBossId == nil then
+        local killedEnt = EntIndexToHScript(killedIndex)
+        if killedEnt and not killedEnt:IsNull() and IsValidEntity(killedEnt) and killedEnt:IsBaseNPC() and killedEnt:IsRealHero() then
+            local deathPos = killedEnt:GetAbsOrigin()
+            for ____, runtime in __TS__Iterator(self.bosses:values()) do
+                recordBossMapHotspot(
+                    nil,
+                    runtime,
+                    deathPos,
+                    now,
+                    2
+                )
+            end
+        end
         return
     end
     self.entIndexToBossId:delete(killedIndex)
@@ -457,16 +507,62 @@ function BossManager.prototype.onEntityKilled(self, event)
         end
     end
     dropBossCore(nil, runtime.definition, dropOrigin, killerPlayerId)
+    if killerPlayerId ~= nil and PlayerResource:IsValidPlayerID(killerPlayerId) then
+        local killerHero = PlayerResource:GetSelectedHeroEntity(killerPlayerId)
+        if killerHero and not killerHero:IsNull() and IsValidEntity(killerHero) then
+            killerHero:ModifyGold(380 + runtime.level * 15, true, 12)
+            killerHero:AddExperience(
+                450 + runtime.level * 35,
+                1,
+                false,
+                true,
+                0
+            )
+        end
+    end
     if not deadUnit or deadUnit:IsNull() or not IsValidEntity(deadUnit) or not deadUnit:IsBaseNPC() or not deadUnit:IsHero() then
         runtime.unit = nil
     end
     runtime.entIndex = nil
-    runtime.retreating = false
-    runtime.retreatPosition = nil
-    runtime.respawnAtTime = GameRules:GetDOTATime(false, false) + EVO_CONSTANTS.BOSS_RESPAWN_SECONDS
+    runtime.inCourage = false
+    resetBossCombatState(nil, runtime)
+    runtime.respawnAtTime = now + EVO_CONSTANTS.BOSS_RESPAWN_SECONDS
     self:emitBossAnnouncement(runtime, "killed", killerTeam, killerPlayerId)
     if IsInToolsMode() then
         GameRules:SendCustomMessage(("[Evo] Boss " .. runtime.definition.id) .. " slain! Aghanim's Shard & Boss Reward Chest dropped!", 0, 0)
+    end
+end
+function BossManager.prototype.handleBossScoredKill(self, killerBossId, killedIndex)
+    local killerBoss = self.bosses:get(killerBossId)
+    local victim = EntIndexToHScript(killedIndex)
+    if not killerBoss or not victim or victim:IsNull() or not IsValidEntity(victim) or not victim:IsBaseNPC() then
+        return
+    end
+    if victim:IsRealHero() then
+        grantBossProgress(nil, killerBoss, BOSS_HERO_KILL_XP, BOSS_HERO_KILL_GOLD)
+        local victimPid = victim:GetPlayerOwnerID()
+        if PlayerResource:IsValidPlayerID(victimPid) then
+            CustomGameEventManager:Send_ServerToAllClients(
+                "evo_boss_killed_hero",
+                {
+                    boss_id = killerBossId,
+                    boss_unit = killerBoss.definition.unitName,
+                    victim_player_id = victimPid,
+                    victim_hero = victim:GetUnitName(),
+                    gold = BOSS_HERO_KILL_GOLD
+                }
+            )
+        end
+    else
+        local creepXp = math.max(
+            15,
+            math.floor(victim:GetDeathXP() * BOSS_CREEP_XP_MULTIPLIER)
+        )
+        local creepGold = math.max(
+            15,
+            victim:GetGoldBounty()
+        )
+        grantBossProgress(nil, killerBoss, creepXp, creepGold)
     end
 end
 function BossManager.prototype.onDevBossCommand(self, args)
@@ -487,8 +583,12 @@ function BossManager.prototype.onDevBossCommand(self, args)
         )
         local targetXp = getBossRequiredXp(nil, targetLvl)
         for ____, runtime in __TS__Iterator(self.bosses:values()) do
-            local neededXp = math.max(0, targetXp - runtime.xp)
-            grantBossProgress(nil, runtime, neededXp, 5000)
+            grantBossProgress(
+                nil,
+                runtime,
+                math.max(0, targetXp - runtime.xp),
+                5000
+            )
         end
         return
     end

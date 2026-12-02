@@ -53,4 +53,19 @@
 		"VisionDaytimeRange"		"1800"
 		"VisionNighttimeRange"		"1800"
 	}
+
+	"npc_evo_tp_anchor"
+	{
+		"BaseClass"					"npc_dota_building"
+		"Model"						"models/development/invisiblebox.vmdl"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_NO_ATTACK"
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_NONE"
+		"BoundsHullName"			"DOTA_HULL_SIZE_SMALL"
+		"RingRadius"				"60"
+		"StatusHealth"				"1000"
+		"StatusHealthRegen"			"100"
+		"UnitRelationshipClass"		"DOTA_NPC_UNIT_RELATIONSHIP_TYPE_BUILDING"
+		"VisionDaytimeRange"		"0"
+		"VisionNighttimeRange"		"0"
+	}
 }

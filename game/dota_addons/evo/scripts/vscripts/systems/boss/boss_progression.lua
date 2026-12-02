@@ -1,13 +1,20 @@
 local ____lualib = require("lualib_bundle")
 local Map = ____lualib.Map
 local __TS__New = ____lualib.__TS__New
+local __TS__ArrayIncludes = ____lualib.__TS__ArrayIncludes
+local __TS__ArraySort = ____lualib.__TS__ArraySort
+local __TS__ArrayFilter = ____lualib.__TS__ArrayFilter
 local __TS__StringStartsWith = ____lualib.__TS__StringStartsWith
 local Set = ____lualib.Set
 local __TS__SourceMapTraceBack = ____lualib.__TS__SourceMapTraceBack
-__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["9"] = 2,["10"] = 2,["11"] = 3,["12"] = 5,["13"] = 6,["14"] = 7,["15"] = 8,["16"] = 9,["17"] = 10,["18"] = 11,["19"] = 14,["20"] = 16,["21"] = 21,["22"] = 21,["24"] = 22,["25"] = 23,["26"] = 23,["28"] = 24,["29"] = 24,["31"] = 25,["32"] = 25,["34"] = 26,["35"] = 26,["37"] = 27,["38"] = 28,["39"] = 29,["41"] = 31,["42"] = 16,["43"] = 34,["44"] = 39,["46"] = 41,["47"] = 41,["49"] = 42,["50"] = 43,["51"] = 43,["53"] = 44,["54"] = 45,["58"] = 41,["61"] = 49,["62"] = 50,["63"] = 51,["64"] = 52,["67"] = 56,["68"] = 57,["69"] = 58,["70"] = 59,["74"] = 63,["75"] = 63,["77"] = 64,["78"] = 65,["79"] = 65,["81"] = 66,["82"] = 67,["83"] = 67,["85"] = 68,["88"] = 63,["92"] = 71,["93"] = 71,["95"] = 72,["96"] = 73,["97"] = 73,["99"] = 74,["100"] = 74,["101"] = 74,["102"] = 74,["103"] = 75,["107"] = 71,["110"] = 79,["111"] = 34,["112"] = 82,["113"] = 83,["114"] = 84,["115"] = 85,["116"] = 86,["117"] = 87,["118"] = 88,["119"] = 89,["122"] = 91,["123"] = 92,["124"] = 93,["127"] = 82,["128"] = 98,["129"] = 99,["130"] = 99,["131"] = 99,["132"] = 99,["133"] = 99,["134"] = 99,["135"] = 99,["137"] = 100,["138"] = 100,["140"] = 101,["141"] = 102,["142"] = 102,["144"] = 103,["145"] = 103,["146"] = 103,["147"] = 103,["148"] = 104,["149"] = 105,["153"] = 100,["156"] = 98,["157"] = 110,["159"] = 111,["160"] = 111,["161"] = 112,["162"] = 113,["163"] = 114,["165"] = 111,["168"] = 110,["169"] = 119,["170"] = 120,["171"] = 121,["174"] = 123,["175"] = 124,["176"] = 126,["177"] = 127,["178"] = 128,["179"] = 129,["182"] = 133,["183"] = 134,["184"] = 135,["185"] = 136,["186"] = 137,["189"] = 139,["190"] = 140,["191"] = 141,["192"] = 142,["193"] = 143,["195"] = 145,["196"] = 146,["199"] = 150,["200"] = 151,["202"] = 154,["203"] = 155,["204"] = 156,["207"] = 159,["209"] = 162,["210"] = 163,["211"] = 164,["214"] = 166,["215"] = 167,["216"] = 168,["217"] = 169,["218"] = 170,["219"] = 170,["220"] = 170,["221"] = 170,["222"] = 170,["225"] = 119,["226"] = 179,["227"] = 180,["228"] = 181,["229"] = 182,["230"] = 183,["231"] = 184,["232"] = 184,["233"] = 184,["234"] = 184,["235"] = 184,["236"] = 189,["237"] = 189,["238"] = 189,["239"] = 189,["240"] = 189,["241"] = 189,["242"] = 189,["243"] = 190,["244"] = 191,["245"] = 191,["246"] = 191,["247"] = 191,["250"] = 195,["251"] = 196,["252"] = 197,["253"] = 198,["254"] = 199,["255"] = 199,["256"] = 199,["257"] = 199,["258"] = 199,["259"] = 204,["260"] = 204,["261"] = 204,["262"] = 204,["263"] = 204,["264"] = 204,["265"] = 204,["267"] = 179,["268"] = 208,["269"] = 209,["270"] = 209,["272"] = 211,["273"] = 212,["274"] = 213,["275"] = 215,["276"] = 220,["277"] = 221,["278"] = 222,["279"] = 223,["280"] = 224,["281"] = 225,["284"] = 228,["288"] = 233,["289"] = 208,["290"] = 236,["292"] = 237,["293"] = 237,["294"] = 238,["295"] = 239,["296"] = 239,["298"] = 237,["301"] = 241,["302"] = 236,["303"] = 244,["304"] = 250,["307"] = 252,["310"] = 259,["311"] = 264,["312"] = 265,["313"] = 265,["314"] = 265,["315"] = 265,["316"] = 265,["317"] = 265,["318"] = 265,["321"] = 275,["324"] = 276,["327"] = 278,["328"] = 279,["329"] = 280,["330"] = 281,["331"] = 283,["332"] = 284,["333"] = 285,["334"] = 286,["335"] = 287,["336"] = 288,["338"] = 291,["341"] = 293,["342"] = 294,["343"] = 295,["344"] = 296,["345"] = 297,["346"] = 297,["347"] = 297,["348"] = 297,["349"] = 297,["350"] = 297,["351"] = 297,["353"] = 244,["354"] = 307,["355"] = 312,["358"] = 313,["359"] = 314,["360"] = 316,["361"] = 317,["362"] = 318,["363"] = 319,["364"] = 320,["365"] = 321,["366"] = 322,["367"] = 323,["368"] = 324,["369"] = 325,["370"] = 326,["371"] = 327,["372"] = 328,["373"] = 329,["375"] = 331,["377"] = 334,["378"] = 335,["379"] = 307});
+__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["12"] = 136,["13"] = 2,["14"] = 2,["15"] = 2,["16"] = 3,["17"] = 3,["18"] = 4,["19"] = 6,["20"] = 7,["21"] = 8,["22"] = 9,["23"] = 10,["24"] = 11,["25"] = 12,["26"] = 136,["27"] = 141,["28"] = 141,["30"] = 142,["31"] = 143,["32"] = 143,["34"] = 144,["35"] = 144,["37"] = 145,["38"] = 145,["40"] = 146,["41"] = 146,["43"] = 147,["44"] = 148,["45"] = 149,["47"] = 151,["49"] = 154,["50"] = 159,["52"] = 161,["53"] = 161,["55"] = 162,["56"] = 163,["57"] = 163,["59"] = 164,["60"] = 165,["64"] = 161,["67"] = 169,["68"] = 170,["69"] = 171,["70"] = 172,["73"] = 176,["74"] = 177,["75"] = 178,["76"] = 179,["80"] = 183,["81"] = 183,["83"] = 184,["84"] = 185,["85"] = 185,["87"] = 186,["88"] = 187,["89"] = 187,["91"] = 188,["94"] = 183,["98"] = 191,["99"] = 191,["101"] = 192,["102"] = 193,["103"] = 193,["105"] = 194,["106"] = 194,["107"] = 194,["108"] = 194,["109"] = 195,["113"] = 191,["116"] = 199,["118"] = 202,["119"] = 203,["120"] = 204,["121"] = 205,["122"] = 206,["123"] = 207,["124"] = 208,["125"] = 209,["128"] = 211,["129"] = 212,["130"] = 213,["133"] = 202,["134"] = 218,["135"] = 219,["136"] = 219,["137"] = 219,["138"] = 219,["139"] = 219,["140"] = 219,["141"] = 219,["143"] = 220,["144"] = 220,["146"] = 221,["147"] = 222,["148"] = 222,["150"] = 223,["151"] = 223,["152"] = 223,["153"] = 223,["154"] = 224,["155"] = 225,["159"] = 220,["162"] = 218,["163"] = 256,["164"] = 260,["165"] = 260,["167"] = 262,["168"] = 263,["169"] = 264,["172"] = 266,["173"] = 267,["174"] = 269,["175"] = 270,["176"] = 271,["177"] = 272,["180"] = 276,["181"] = 277,["182"] = 278,["183"] = 279,["184"] = 280,["187"] = 282,["188"] = 283,["189"] = 284,["190"] = 285,["191"] = 286,["192"] = 287,["194"] = 289,["195"] = 290,["199"] = 295,["202"] = 297,["203"] = 298,["205"] = 301,["206"] = 302,["207"] = 303,["210"] = 306,["212"] = 309,["213"] = 309,["214"] = 309,["215"] = 309,["216"] = 309,["217"] = 309,["218"] = 256,["219"] = 15,["220"] = 17,["221"] = 17,["222"] = 17,["223"] = 17,["224"] = 17,["225"] = 17,["226"] = 17,["227"] = 17,["228"] = 32,["229"] = 33,["231"] = 35,["232"] = 35,["234"] = 36,["235"] = 37,["236"] = 37,["238"] = 38,["239"] = 38,["240"] = 38,["241"] = 38,["242"] = 38,["244"] = 39,["245"] = 40,["246"] = 40,["248"] = 42,["249"] = 43,["250"] = 43,["251"] = 43,["252"] = 43,["253"] = 44,["254"] = 44,["255"] = 44,["256"] = 44,["257"] = 46,["259"] = 47,["260"] = 47,["261"] = 48,["262"] = 49,["263"] = 50,["265"] = 47,["268"] = 53,["269"] = 54,["272"] = 35,["275"] = 57,["276"] = 58,["278"] = 61,["279"] = 61,["280"] = 61,["281"] = 61,["282"] = 62,["283"] = 62,["284"] = 62,["285"] = 62,["286"] = 64,["287"] = 65,["288"] = 66,["290"] = 67,["291"] = 67,["292"] = 68,["293"] = 69,["294"] = 70,["295"] = 67,["298"] = 73,["299"] = 74,["300"] = 75,["301"] = 76,["302"] = 78,["303"] = 79,["304"] = 79,["305"] = 79,["306"] = 78,["307"] = 80,["308"] = 80,["309"] = 82,["310"] = 82,["311"] = 82,["312"] = 80,["313"] = 78,["314"] = 78,["315"] = 78,["316"] = 32,["317"] = 88,["318"] = 89,["319"] = 91,["320"] = 92,["321"] = 92,["322"] = 92,["323"] = 92,["324"] = 93,["327"] = 94,["328"] = 95,["329"] = 95,["330"] = 96,["331"] = 97,["334"] = 101,["335"] = 102,["336"] = 103,["339"] = 88,["340"] = 108,["341"] = 109,["344"] = 110,["347"] = 111,["348"] = 113,["349"] = 114,["350"] = 115,["351"] = 117,["352"] = 118,["353"] = 119,["354"] = 120,["355"] = 120,["356"] = 120,["357"] = 120,["359"] = 123,["360"] = 124,["361"] = 125,["362"] = 126,["363"] = 127,["365"] = 130,["366"] = 131,["367"] = 132,["369"] = 108,["370"] = 230,["371"] = 231,["372"] = 232,["374"] = 230,["375"] = 236,["376"] = 237,["377"] = 238,["378"] = 238,["379"] = 238,["380"] = 238,["381"] = 239,["382"] = 239,["383"] = 239,["384"] = 239,["385"] = 241,["386"] = 242,["387"] = 243,["388"] = 244,["390"] = 246,["392"] = 249,["393"] = 250,["394"] = 251,["395"] = 252,["397"] = 236,["398"] = 312,["399"] = 313,["400"] = 314,["401"] = 315,["402"] = 316,["403"] = 317,["404"] = 317,["405"] = 317,["406"] = 317,["407"] = 317,["408"] = 322,["409"] = 322,["410"] = 322,["411"] = 322,["412"] = 322,["413"] = 322,["414"] = 322,["415"] = 323,["416"] = 324,["417"] = 324,["418"] = 324,["419"] = 324,["422"] = 328,["423"] = 329,["424"] = 330,["425"] = 331,["426"] = 332,["427"] = 332,["428"] = 332,["429"] = 332,["430"] = 332,["431"] = 337,["432"] = 337,["433"] = 337,["434"] = 337,["435"] = 337,["436"] = 337,["437"] = 337,["439"] = 312,["440"] = 341,["441"] = 342,["442"] = 342,["444"] = 344,["445"] = 345,["446"] = 346,["447"] = 348,["448"] = 353,["449"] = 354,["450"] = 355,["451"] = 356,["452"] = 357,["453"] = 358,["456"] = 361,["460"] = 366,["461"] = 341,["462"] = 369,["464"] = 370,["465"] = 370,["466"] = 371,["467"] = 372,["468"] = 372,["470"] = 370,["473"] = 374,["474"] = 369,["475"] = 377,["476"] = 383,["479"] = 384,["482"] = 386,["485"] = 393,["486"] = 398,["487"] = 399,["488"] = 399,["489"] = 399,["490"] = 399,["491"] = 399,["492"] = 399,["493"] = 399,["496"] = 409,["499"] = 410,["502"] = 412,["503"] = 413,["504"] = 414,["505"] = 415,["506"] = 417,["507"] = 418,["508"] = 419,["509"] = 420,["510"] = 421,["511"] = 422,["513"] = 425,["516"] = 427,["517"] = 428,["518"] = 429,["519"] = 430,["520"] = 431,["521"] = 431,["522"] = 431,["523"] = 431,["524"] = 431,["525"] = 431,["526"] = 431,["528"] = 377,["529"] = 441,["530"] = 446,["533"] = 447,["534"] = 448,["535"] = 450,["536"] = 451,["537"] = 452,["538"] = 453,["539"] = 454,["540"] = 455,["541"] = 456,["542"] = 457,["543"] = 458,["544"] = 459,["545"] = 460,["546"] = 461,["548"] = 463,["549"] = 464,["551"] = 467,["552"] = 468,["553"] = 441});
 local ____exports = {}
+local canUpgradeBossAbility, pickNextAbilityToUpgrade
 local ____game_constants = require("data.game_constants")
 local EVO_CONSTANTS = ____game_constants.EVO_CONSTANTS
+local EVO_PLAYABLE_TEAMS = ____game_constants.EVO_PLAYABLE_TEAMS
+local ____boss_itemizer = require("systems.boss.boss_itemizer")
+local tickBossAdaptiveItemizer = ____boss_itemizer.tickBossAdaptiveItemizer
 local ____boss_types = require("systems.boss.boss_types")
 local COMBINED_POTION_COST = ____boss_types.COMBINED_POTION_COST
 local HEAL_POTION_BUY_COOLDOWN = ____boss_types.HEAL_POTION_BUY_COOLDOWN
@@ -16,8 +23,7 @@ local HEAL_POTION_HP_THRESHOLD = ____boss_types.HEAL_POTION_HP_THRESHOLD
 local IGNORED_BOSS_ABILITIES = ____boss_types.IGNORED_BOSS_ABILITIES
 local computeBossScale = ____boss_types.computeBossScale
 local getBossRequiredXp = ____boss_types.getBossRequiredXp
-local bossShardKillers = __TS__New(Map)
-local function canUpgradeBossAbility(self, hero, ability, skipped)
+function canUpgradeBossAbility(self, hero, ability, skipped)
     if not ability or ability:IsNull() then
         return false
     end
@@ -40,7 +46,7 @@ local function canUpgradeBossAbility(self, hero, ability, skipped)
     end
     return true
 end
-local function pickNextAbilityToUpgrade(self, hero, definition, skipped)
+function pickNextAbilityToUpgrade(self, hero, definition, skipped)
     local abilityCount = hero:GetAbilityCount()
     do
         local i = 0
@@ -48,13 +54,13 @@ local function pickNextAbilityToUpgrade(self, hero, definition, skipped)
             do
                 local ability = hero:GetAbilityByIndex(i)
                 if not canUpgradeBossAbility(nil, hero, ability, skipped) then
-                    goto __continue10
+                    goto __continue34
                 end
                 if ability:GetAbilityType() == 1 then
                     return ability
                 end
             end
-            ::__continue10::
+            ::__continue34::
             i = i + 1
         end
     end
@@ -76,15 +82,15 @@ local function pickNextAbilityToUpgrade(self, hero, definition, skipped)
             do
                 local ability = hero:GetAbilityByIndex(i)
                 if not canUpgradeBossAbility(nil, hero, ability, skipped) then
-                    goto __continue19
+                    goto __continue43
                 end
                 local name = ability:GetAbilityName()
                 if __TS__StringStartsWith(name, "special_bonus_") or ability:IsAttributeBonus() then
-                    goto __continue19
+                    goto __continue43
                 end
                 return ability
             end
-            ::__continue19::
+            ::__continue43::
             i = i + 1
         end
     end
@@ -94,7 +100,7 @@ local function pickNextAbilityToUpgrade(self, hero, definition, skipped)
             do
                 local ability = hero:GetAbilityByIndex(i)
                 if not canUpgradeBossAbility(nil, hero, ability, skipped) then
-                    goto __continue22
+                    goto __continue46
                 end
                 if __TS__StringStartsWith(
                     ability:GetAbilityName(),
@@ -103,7 +109,7 @@ local function pickNextAbilityToUpgrade(self, hero, definition, skipped)
                     return ability
                 end
             end
-            ::__continue22::
+            ::__continue46::
             i = i + 1
         end
     end
@@ -130,7 +136,7 @@ function ____exports.syncBossAbilitiesLevel(self, unit, bossLevel)
         15,
         math.max(
             1,
-            math.floor((bossLevel - 1) / 10) + 1
+            math.floor((bossLevel - 1) / 8) + 1
         )
     )
     do
@@ -139,7 +145,7 @@ function ____exports.syncBossAbilitiesLevel(self, unit, bossLevel)
             do
                 local ability = unit:GetAbilityByIndex(i)
                 if not ability or ability:IsNull() then
-                    goto __continue30
+                    goto __continue54
                 end
                 local capped = math.min(
                     ability:GetMaxLevel(),
@@ -149,31 +155,23 @@ function ____exports.syncBossAbilitiesLevel(self, unit, bossLevel)
                     ability:SetLevel(capped)
                 end
             end
-            ::__continue30::
+            ::__continue54::
             i = i + 1
         end
     end
 end
-function ____exports.equipPurchasedItems(self, unit, runtime)
-    do
-        local i = 0
-        while i < runtime.nextItemIndex do
-            local step = runtime.itemBuild[i + 1]
-            if step ~= nil then
-                unit:AddItemByName(step.itemName)
-            end
-            i = i + 1
-        end
+function ____exports.grantBossProgress(self, runtime, xpDelta, goldDelta, allowWhileDead)
+    if allowWhileDead == nil then
+        allowWhileDead = false
     end
-end
-function ____exports.grantBossProgress(self, runtime, xpDelta, goldDelta)
     local unit = runtime.unit
-    if not unit or unit:IsNull() or not IsValidEntity(unit) or not unit:IsAlive() then
+    local isAliveUnit = unit ~= nil and not unit:IsNull() and IsValidEntity(unit) and unit:IsAlive()
+    if not isAliveUnit and not allowWhileDead then
         return
     end
     runtime.xp = runtime.xp + xpDelta
     runtime.gold = runtime.gold + goldDelta
-    if unit:IsHero() then
+    if isAliveUnit and unit:IsHero() then
         local nativeLevel = unit:GetLevel()
         if nativeLevel > runtime.level then
             runtime.level = nativeLevel
@@ -188,13 +186,18 @@ function ____exports.grantBossProgress(self, runtime, xpDelta, goldDelta)
         end
         runtime.level = nextLevel
         leveledUp = true
-        if unit:IsHero() then
-            while unit:GetLevel() < runtime.level do
-                unit:HeroLevelUp(false)
+        if isAliveUnit then
+            if unit:IsHero() then
+                while unit:GetLevel() < runtime.level do
+                    unit:HeroLevelUp(false)
+                end
+            elseif unit:IsCreature() then
+                unit:CreatureLevelUp(1)
             end
-        elseif unit:IsCreature() then
-            unit:CreatureLevelUp(1)
         end
+    end
+    if not isAliveUnit then
+        return
     end
     if leveledUp then
         unit:SetModelScale(computeBossScale(nil, runtime.definition, runtime.level))
@@ -206,21 +209,190 @@ function ____exports.grantBossProgress(self, runtime, xpDelta, goldDelta)
     else
         ____exports.syncBossAbilitiesLevel(nil, unit, runtime.level)
     end
-    while runtime.nextItemIndex < #runtime.itemBuild do
-        local nextStep = runtime.itemBuild[runtime.nextItemIndex + 1]
-        if runtime.gold < nextStep.goldCost then
+    tickBossAdaptiveItemizer(
+        nil,
+        runtime,
+        unit,
+        GameRules:GetDOTATime(false, false)
+    )
+end
+local bossShardKillers = __TS__New(Map)
+local BOSS_MUTATION_POOL = {
+    "modifier_evo_mut_colossus",
+    "modifier_evo_mut_adaptive_carapace",
+    "modifier_evo_mut_colossus_shield",
+    "modifier_evo_mut_phase_shift",
+    "modifier_evo_mut_mystic_pulse",
+    "modifier_evo_mut_blade_resonance"
+}
+function ____exports.computeLobbyPowerIndex(self)
+    local samples = {}
+    do
+        local i = 0
+        while i < DOTA_MAX_TEAM_PLAYERS do
+            do
+                local pid = i
+                if not PlayerResource:IsValidPlayerID(pid) then
+                    goto __continue3
+                end
+                if not __TS__ArrayIncludes(
+                    EVO_PLAYABLE_TEAMS,
+                    PlayerResource:GetTeam(pid)
+                ) then
+                    goto __continue3
+                end
+                local hero = PlayerResource:GetSelectedHeroEntity(pid)
+                if not hero or hero:IsNull() or not IsValidEntity(hero) then
+                    goto __continue3
+                end
+                local tierMod = hero:FindModifierByName("modifier_evo_hero_tier")
+                local tier = math.max(
+                    1,
+                    tierMod and tierMod:GetStackCount() or 1
+                )
+                local effLevel = math.min(
+                    EVO_CONSTANTS.BOSS_MAX_LEVEL,
+                    tier * 7 + hero:GetLevel()
+                )
+                local itemValue = 0
+                do
+                    local slot = 0
+                    while slot <= 8 do
+                        local item = hero:GetItemInSlot(slot)
+                        if item and not item:IsNull() then
+                            itemValue = itemValue + item:GetCost()
+                        end
+                        slot = slot + 1
+                    end
+                end
+                local networth = itemValue + PlayerResource:GetGold(pid)
+                samples[#samples + 1] = {tier = tier, effLevel = effLevel, networth = networth}
+            end
+            ::__continue3::
+            i = i + 1
+        end
+    end
+    if #samples == 0 then
+        return {targetTier = 1, targetLevel = 1, targetNetworth = 0}
+    end
+    __TS__ArraySort(
+        samples,
+        function(____, a, b) return b.effLevel * 1000 + b.networth - (a.effLevel * 1000 + a.networth) end
+    )
+    local topCount = math.max(
+        1,
+        math.ceil(#samples / 2)
+    )
+    local sumTier = 0
+    local sumLevel = 0
+    local sumNetworth = 0
+    do
+        local i = 0
+        while i < topCount do
+            sumTier = sumTier + samples[i + 1].tier
+            sumLevel = sumLevel + samples[i + 1].effLevel
+            sumNetworth = sumNetworth + samples[i + 1].networth
+            i = i + 1
+        end
+    end
+    local avgTier = sumTier / topCount
+    local avgLevel = sumLevel / topCount
+    local avgNetworth = sumNetworth / topCount
+    local leader = samples[1]
+    return {
+        targetTier = math.max(
+            1,
+            math.floor(avgTier * 0.6 + leader.tier * 0.4 + 0.5)
+        ),
+        targetLevel = math.min(
+            EVO_CONSTANTS.BOSS_MAX_LEVEL,
+            math.max(
+                1,
+                math.floor(avgLevel * 0.6 + leader.effLevel * 0.4 + 0.5)
+            )
+        ),
+        targetNetworth = math.floor(avgNetworth * 0.6 + leader.networth * 0.4)
+    }
+end
+function ____exports.applyBossMutations(self, runtime, unit, targetTier)
+    local desiredCount = targetTier >= 4 and 2 or (targetTier >= 3 and 1 or 0)
+    while #runtime.grantedMutations < desiredCount do
+        local available = __TS__ArrayFilter(
+            BOSS_MUTATION_POOL,
+            function(____, m) return not __TS__ArrayIncludes(runtime.grantedMutations, m) end
+        )
+        if #available == 0 then
             break
         end
-        runtime.gold = runtime.gold - nextStep.goldCost
-        runtime.nextItemIndex = runtime.nextItemIndex + 1
-        unit:AddItemByName(nextStep.itemName)
+        local chosen = available[RandomInt(0, #available - 1) + 1]
+        local ____runtime_grantedMutations_0 = runtime.grantedMutations
+        ____runtime_grantedMutations_0[#____runtime_grantedMutations_0 + 1] = chosen
         if IsInToolsMode() then
-            GameRules:SendCustomMessage(
-                (((("[Evo] " .. runtime.definition.id) .. " (Lv.") .. tostring(runtime.level)) .. ") bought ") .. nextStep.itemName,
-                0,
-                0
-            )
+            GameRules:SendCustomMessage((("[Evo] " .. runtime.definition.id) .. " mutated: ") .. chosen, 0, 0)
         end
+    end
+    for ____, modName in ipairs(runtime.grantedMutations) do
+        if not unit:HasModifier(modName) then
+            unit:AddNewModifier(unit, nil, modName, {})
+        end
+    end
+end
+function ____exports.tickBossLiveCatchup(self, runtime, unit, now)
+    if now - runtime.lastCatchupTime < 5 then
+        return
+    end
+    if now - runtime.lastHeroDamageTime < 4 then
+        return
+    end
+    runtime.lastCatchupTime = now
+    local index = ____exports.computeLobbyPowerIndex(nil)
+    unit:AddNewModifier(unit, nil, "modifier_evo_boss_resilience", {lobby_tier = index.targetTier})
+    ____exports.applyBossMutations(nil, runtime, unit, index.targetTier)
+    local xpDelta = 0
+    if index.targetLevel > runtime.level then
+        local stepLevel = math.min(index.targetLevel, runtime.level + 5)
+        xpDelta = math.max(
+            0,
+            getBossRequiredXp(nil, stepLevel) - runtime.xp
+        )
+    end
+    local goldDelta = 0
+    local desiredNetworth = math.floor(index.targetNetworth * 1.15)
+    local currentNetworth = runtime.spentGold + runtime.gold
+    if desiredNetworth > currentNetworth then
+        goldDelta = math.min(3500, desiredNetworth - currentNetworth)
+    end
+    if xpDelta > 0 or goldDelta > 0 then
+        ____exports.grantBossProgress(nil, runtime, xpDelta, goldDelta)
+        tickBossAdaptiveItemizer(nil, runtime, unit, now)
+    end
+end
+function ____exports.equipPurchasedItems(self, unit, runtime)
+    for ____, itemName in ipairs(runtime.purchasedItems) do
+        unit:AddItemByName(itemName)
+    end
+end
+function ____exports.syncBossCatchupOnSpawn(self, runtime, matchTime)
+    local index = ____exports.computeLobbyPowerIndex(nil)
+    local timeBaselineLevel = math.max(
+        1,
+        math.floor(math.max(0, matchTime - EVO_CONSTANTS.PHASE1_END_TIME) / 28) + 1
+    )
+    local targetLevel = math.min(
+        EVO_CONSTANTS.BOSS_MAX_LEVEL,
+        math.max(timeBaselineLevel, index.targetLevel)
+    )
+    if targetLevel > runtime.level then
+        local reqXp = getBossRequiredXp(nil, targetLevel)
+        if reqXp > runtime.xp then
+            runtime.xp = reqXp
+        end
+        runtime.level = targetLevel
+    end
+    local desiredNetworth = math.floor(index.targetNetworth * 1.15)
+    local currentNetworth = runtime.spentGold + runtime.gold
+    if desiredNetworth > currentNetworth then
+        runtime.gold = runtime.gold + (desiredNetworth - currentNetworth)
     end
 end
 function ____exports.dropBossCore(self, _definition, origin, killerPlayerId)
@@ -304,6 +476,9 @@ function ____exports.tryMaintainBossHealth(self, runtime, unit, hpRatio, now)
     if hpRatio > HEAL_POTION_HP_THRESHOLD then
         return
     end
+    if now - runtime.lastHeroDamageTime < 3 then
+        return
+    end
     if unit:HasModifier("modifier_heal_potion_active") or unit:HasModifier("modifier_combined_potion_active") or unit:HasModifier("modifier_flask_healing") then
         return
     end
@@ -358,7 +533,7 @@ function ____exports.consumeRuneForBoss(self, runtime, unit, rune)
     local runeApi = rune
     local runeType = runeApi.GetRuneType ~= nil and runeApi:GetRuneType() or 5
     if runeType == 5 then
-        ____exports.grantBossProgress(nil, runtime, 200, 220)
+        ____exports.grantBossProgress(nil, runtime, 220, 250)
     elseif runeType == 0 then
         unit:AddNewModifier(unit, nil, "modifier_rune_doubledamage", {duration = 45})
     elseif runeType == 1 then
@@ -367,12 +542,11 @@ function ____exports.consumeRuneForBoss(self, runtime, unit, rune)
         unit:AddNewModifier(unit, nil, "modifier_rune_regen", {duration = 30})
     elseif runeType == 6 then
         unit:AddNewModifier(unit, nil, "modifier_rune_arcane", {duration = 50})
-    elseif runeType == 3 then
-        unit:AddNewModifier(unit, nil, "modifier_rune_invis", {duration = 45})
     elseif runeType == 9 then
         unit:AddNewModifier(unit, nil, "modifier_rune_shield", {duration = 75})
     else
-        ____exports.grantBossProgress(nil, runtime, 150, 150)
+        unit:AddNewModifier(unit, nil, "modifier_rune_haste", {duration = 12})
+        ____exports.grantBossProgress(nil, runtime, 180, 180)
     end
     unit:EmitSound("General.RunePickUp")
     UTIL_Remove(rune)

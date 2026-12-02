@@ -1,45 +1,32 @@
 local ____lualib = require("lualib_bundle")
 local __TS__SourceMapTraceBack = ____lualib.__TS__SourceMapTraceBack
-__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["5"] = 36,["6"] = 37,["7"] = 37,["8"] = 37,["9"] = 37,["10"] = 37,["11"] = 37,["12"] = 37,["13"] = 37,["14"] = 70,["15"] = 70,["16"] = 70,["17"] = 70,["18"] = 70,["19"] = 70,["20"] = 37,["21"] = 37,["22"] = 82,["23"] = 88,["24"] = 88,["25"] = 88,["26"] = 88,["27"] = 88,["28"] = 37,["29"] = 101,["30"] = 102,["31"] = 102,["32"] = 102,["33"] = 102,["34"] = 102,["35"] = 102,["36"] = 101,["37"] = 110,["38"] = 110,["39"] = 110,["40"] = 110,["41"] = 110,["42"] = 110,["43"] = 37,["44"] = 37,["45"] = 37,["46"] = 37,["47"] = 36,["48"] = 125,["49"] = 126,["50"] = 127,["51"] = 128,["54"] = 131,["55"] = 125,["56"] = 134,["57"] = 135,["58"] = 136,["59"] = 137,["62"] = 140,["63"] = 134});
+__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["5"] = 38,["6"] = 39,["7"] = 39,["8"] = 39,["9"] = 39,["10"] = 39,["11"] = 39,["12"] = 39,["13"] = 39,["14"] = 39,["15"] = 39,["16"] = 75,["17"] = 76,["18"] = 76,["19"] = 76,["20"] = 76,["21"] = 76,["22"] = 76,["23"] = 75,["24"] = 84,["25"] = 84,["26"] = 84,["27"] = 84,["28"] = 84,["29"] = 84,["30"] = 39,["31"] = 39,["32"] = 39,["33"] = 39,["34"] = 38,["35"] = 99,["36"] = 100,["37"] = 101,["38"] = 102,["41"] = 105,["42"] = 99,["43"] = 108,["44"] = 109,["45"] = 110,["46"] = 111,["49"] = 114,["50"] = 108});
 local ____exports = {}
 ____exports.EVO_BOSSES_CATALOG = {{
-    id = "evo_boss_slardar",
-    unitName = "npc_dota_evo_boss_slardar",
-    modelScaleMin = 0.7,
-    modelScaleMax = 1.1,
-    appearance = {scale = 0.7, hideBaseWearables = true, displayName = "Эласмир, Хозяин Прилива", wearables = {{model = "models/items/slardar/dota_plus_slardar_head/dota_plus_slardar_head.vmdl", particles = {"particles/econ/items/slardar/dota_plus_slardar/dota_plus_slardar_head.vpcf"}}, {model = "models/items/slardar/dota_plus_slardar_back/dota_plus_slardar_back.vmdl"}, {model = "models/items/slardar/dota_plus_slardar_arm/dota_plus_slardar_arm.vmdl"}, {model = "models/items/slardar/dota_plus_slardar_weapon/dota_plus_slardar_weapon.vmdl", particles = {"particles/econ/items/slardar/dota_plus_slardar/dota_plus_slardar_weapon.vpcf"}}}},
+    id = "evo_boss_chaos_knight",
+    unitName = "npc_dota_hero_chaos_knight",
+    modelScaleMin = 0.95,
+    modelScaleMax = 1.25,
     coreItemName = "item_evo_boss_core_alpha",
-    grantedAbilityName = "evo_elasmyr_maelstrom_slam",
-    ownerHeroName = "npc_dota_hero_slardar",
-    abilities = {
-        "evo_elasmyr_tidal_lunge",
-        "evo_elasmyr_maelstrom_slam",
-        "evo_elasmyr_adaptive_scales",
-        "evo_elasmyr_bash",
-        "evo_elasmyr_abyssal_flood"
-    },
-    abilityUpgradeOrder = {"evo_elasmyr_maelstrom_slam", "evo_elasmyr_adaptive_scales", "evo_elasmyr_tidal_lunge"},
-    abilityRules = {{abilityName = "evo_elasmyr_tidal_lunge", usage = "HERO_ONLY", maxCastDistance = 520}, {
-        abilityName = "evo_elasmyr_maelstrom_slam",
-        usage = "FARM_AND_HERO",
-        minManaRatioForFarm = 0.45,
-        minFarmTargets = 2,
-        maxCastDistance = 340
-    }, {abilityName = "evo_elasmyr_abyssal_flood", usage = "ULTIMATE_COMBAT", maxCastDistance = 580}},
+    grantedAbilityName = "chaos_knight_reality_rift",
+    ownerHeroName = "npc_dota_hero_chaos_knight",
+    abilities = {"chaos_knight_chaos_bolt", "chaos_knight_reality_rift", "chaos_knight_chaos_strike", "chaos_knight_phantasm"},
+    abilityUpgradeOrder = {"chaos_knight_reality_rift", "chaos_knight_chaos_bolt", "chaos_knight_chaos_strike"},
+    abilityRules = {{abilityName = "chaos_knight_chaos_bolt", usage = "HERO_ONLY", maxCastDistance = 525}, {abilityName = "chaos_knight_reality_rift", usage = "HERO_ONLY", maxCastDistance = 650}, {abilityName = "chaos_knight_phantasm", usage = "ULTIMATE_COMBAT", maxCastDistance = 750}},
     itemBuilds = {{
         {itemName = "item_phase_boots", goldCost = 1500},
-        {itemName = "item_heart", goldCost = 5000},
-        {itemName = "item_assault", goldCost = 6500},
-        {itemName = "item_shivas_guard", goldCost = 7500},
-        {itemName = "item_satanic", goldCost = 8500},
-        {itemName = "item_skadi", goldCost = 10000}
+        {itemName = "item_sange_and_yasha", goldCost = 4100},
+        {itemName = "item_black_king_bar", goldCost = 4050},
+        {itemName = "item_heart", goldCost = 5200},
+        {itemName = "item_assault", goldCost = 5125},
+        {itemName = "item_satanic", goldCost = 5050}
     }, {
-        {itemName = "item_power_treads", goldCost = 1400},
-        {itemName = "item_bfury", goldCost = 4200},
-        {itemName = "item_sange_and_yasha", goldCost = 5000},
-        {itemName = "item_demons_claw_lua", goldCost = 7500},
-        {itemName = "item_butterfly", goldCost = 8000},
-        {itemName = "item_monkey_king_bar", goldCost = 9000}
+        {itemName = "item_phase_boots", goldCost = 1500},
+        {itemName = "item_blink", goldCost = 2250},
+        {itemName = "item_echo_sabre", goldCost = 2700},
+        {itemName = "item_black_king_bar", goldCost = 4050},
+        {itemName = "item_skadi", goldCost = 5300},
+        {itemName = "item_abyssal_blade", goldCost = 6250}
     }},
     baseScoreReward = 50,
     maxScoreReward = 125,

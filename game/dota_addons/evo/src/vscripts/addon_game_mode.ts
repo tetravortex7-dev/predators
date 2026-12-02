@@ -166,6 +166,14 @@ function Precache(this: void, context: CScriptPrecacheContext): void {
     for (const boss of EVO_BOSSES_CATALOG) {
         PrecacheUnitByNameSync(boss.unitName, context);
         precacheUniquePreset(boss.appearance, seenModels, seenParticles, context);
+        if (boss.styleAppearances) {
+            for (const presets of Object.values(boss.styleAppearances)) {
+                if (!presets) continue;
+                for (const preset of presets) {
+                    precacheUniquePreset(preset, seenModels, seenParticles, context);
+                }
+            }
+        }
     }
 
     const startBody = getInitialStartBody();

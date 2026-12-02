@@ -1,4 +1,5 @@
 import { BossAbilityRule, BossDefinition } from "../../data/bosses_catalog";
+import { getBossBrain } from "./brains/boss_brain_registry";
 import {
     DEFAULT_FARM_MANA_RESERVE,
     IGNORED_BOSS_ABILITIES,
@@ -22,6 +23,18 @@ function findAbilityRule(definition: BossDefinition, abilityName: string): BossA
         }
     }
     return undefined;
+}
+
+function isBossDebuffed(unit: CDOTA_BaseNPC): boolean {
+    if (unit.IsRooted() || unit.IsDisarmed() || unit.IsSilenced()) return true;
+    const mods = unit.FindAllModifiers();
+    for (const mod of mods) {
+        if (!mod || mod.IsNull()) continue;
+        if (mod.IsDebuff() && mod.GetRemainingTime() >= 1.0) {
+            return true;
+        }
+    }
+    return false;
 }
 
 function castAbilityAtTarget(
@@ -76,7 +89,7 @@ function castAbilityAtTarget(
     return false;
 }
 
-export function tryUseMobilityItem(unit: CDOTA_BaseNPC): void {
+export function tryUseMobilityItem(unit: CDOTA_BaseNPC, targetPos?: Vector, isRetreat: boolean = false): void {
     const phase = unit.FindItemInInventory("item_phase_boots");
     if (phase && phase.IsFullyCastable()) {
         ExecuteOrderFromTable({
@@ -86,14 +99,76 @@ export function tryUseMobilityItem(unit: CDOTA_BaseNPC): void {
             Queue: false,
         });
     }
+
+    if (!targetPos) return;
+    const blink =
+        unit.FindItemInInventory("item_evo_ironclad_blink") ??
+        unit.FindItemInInventory("item_evo_phantom_blink") ??
+        unit.FindItemInInventory("item_evo_aether_blink") ??
+        unit.FindItemInInventory("item_overwhelming_blink") ??
+        unit.FindItemInInventory("item_swift_blink") ??
+        unit.FindItemInInventory("item_blink");
+    if (!blink || !blink.IsFullyCastable()) return;
+
+    const origin = unit.GetAbsOrigin();
+    const dist = distance2D(origin, targetPos);
+    const minDist = isRetreat ? 350 : 420;
+    if (dist < minDist) return;
+
+    let dest = targetPos;
+    if (dist > 1150) {
+        const dx = (targetPos.x - origin.x) / dist;
+        const dy = (targetPos.y - origin.y) / dist;
+        dest = Vector(origin.x + dx * 1150, origin.y + dy * 1150, origin.z);
+    }
+
+    ExecuteOrderFromTable({
+        UnitIndex: unit.entindex(),
+        OrderType: UnitOrder.CAST_POSITION,
+        Position: dest,
+        AbilityIndex: blink.entindex(),
+        Queue: false,
+    });
 }
 
-export function tryCastDefensiveItem(unit: CDOTA_BaseNPC, enemyHeroCount: number, dist: number): boolean {
+export function tryCastDefensiveItem(
+    unit: CDOTA_BaseNPC,
+    enemyHeroCount: number,
+    dist: number,
+    lastHeroDamageTime: number,
+    now: number,
+    isRetreating: boolean = false
+): boolean {
     const hpRatio = unit.GetHealthPercent() / 100;
+    const attackRange = unit.Script_GetAttackRange();
+    const recentlyHit = now - lastHeroDamageTime <= 1.4;
 
-    if (hpRatio <= 0.85 || enemyHeroCount >= 2) {
+    if (!isRetreating && hpRatio <= 0.45 && dist <= attackRange + 150 && !unit.IsDisarmed()) {
+        const satanic = unit.FindItemInInventory("item_satanic");
+        if (satanic && satanic.IsFullyCastable()) {
+            ExecuteOrderFromTable({
+                UnitIndex: unit.entindex(),
+                OrderType: UnitOrder.CAST_NO_TARGET,
+                AbilityIndex: satanic.entindex(),
+                Queue: false,
+            });
+            return true;
+        }
+    }
+
+    if ((hpRatio <= 0.7 || enemyHeroCount >= 2 || isBossDebuffed(unit)) && dist <= 850) {
+        const grandCross = unit.FindItemInInventory("item_evo_grand_cross");
+        if (grandCross && grandCross.IsFullyCastable()) {
+            ExecuteOrderFromTable({
+                UnitIndex: unit.entindex(),
+                OrderType: UnitOrder.CAST_NO_TARGET,
+                AbilityIndex: grandCross.entindex(),
+                Queue: false,
+            });
+            return true;
+        }
         const bkb = unit.FindItemInInventory("item_black_king_bar");
-        if (bkb && bkb.IsFullyCastable() && dist <= 700) {
+        if (bkb && bkb.IsFullyCastable()) {
             ExecuteOrderFromTable({
                 UnitIndex: unit.entindex(),
                 OrderType: UnitOrder.CAST_NO_TARGET,
@@ -104,7 +179,31 @@ export function tryCastDefensiveItem(unit: CDOTA_BaseNPC, enemyHeroCount: number
         }
     }
 
-    if (hpRatio <= 0.9 && dist <= 550) {
+    if (hpRatio <= 0.8 && recentlyHit && dist <= 850) {
+        const aegisCloak = unit.FindItemInInventory("item_evo_aegis_cloak");
+        if (aegisCloak && aegisCloak.IsFullyCastable()) {
+            ExecuteOrderFromTable({
+                UnitIndex: unit.entindex(),
+                OrderType: UnitOrder.CAST_TARGET,
+                TargetIndex: unit.entindex(),
+                AbilityIndex: aegisCloak.entindex(),
+                Queue: false,
+            });
+            return true;
+        }
+    }
+
+    if (recentlyHit && dist <= 650) {
+        const reflectShield = unit.FindItemInInventory("item_evo_reflect_shield");
+        if (reflectShield && reflectShield.IsFullyCastable()) {
+            ExecuteOrderFromTable({
+                UnitIndex: unit.entindex(),
+                OrderType: UnitOrder.CAST_NO_TARGET,
+                AbilityIndex: reflectShield.entindex(),
+                Queue: false,
+            });
+            return true;
+        }
         const bladeMail = unit.FindItemInInventory("item_blade_mail");
         if (bladeMail && bladeMail.IsFullyCastable()) {
             ExecuteOrderFromTable({
@@ -124,6 +223,20 @@ export function tryCastDefensiveItem(unit: CDOTA_BaseNPC, enemyHeroCount: number
                 UnitIndex: unit.entindex(),
                 OrderType: UnitOrder.CAST_NO_TARGET,
                 AbilityIndex: shiva.entindex(),
+                Queue: false,
+            });
+            return true;
+        }
+    }
+
+    if (!isRetreating && recentlyHit && dist <= 650) {
+        const mjollnir = unit.FindItemInInventory("item_mjollnir");
+        if (mjollnir && mjollnir.IsFullyCastable()) {
+            ExecuteOrderFromTable({
+                UnitIndex: unit.entindex(),
+                OrderType: UnitOrder.CAST_TARGET,
+                TargetIndex: unit.entindex(),
+                AbilityIndex: mjollnir.entindex(),
                 Queue: false,
             });
             return true;
@@ -174,25 +287,47 @@ export function tryCastHeroCombatKit(
     unit: CDOTA_BaseNPC,
     definition: BossDefinition,
     target: CDOTA_BaseNPC,
-    nearbyHeroCount: number,
-    inCourage: boolean
+    nearbyHeroes: readonly CDOTA_BaseNPC[],
+    inCourage: boolean,
+    lastHeroDamageTime: number,
+    now: number
 ): boolean {
     const dist = distance2D(unit.GetAbsOrigin(), target.GetAbsOrigin());
+    const nearbyHeroCount = nearbyHeroes.length;
 
-    const abyssal = unit.FindItemInInventory("item_abyssal_blade");
-    if (abyssal && abyssal.IsFullyCastable() && dist <= 300) {
+    if (!target.IsStunned() && !target.IsHexed()) {
+        const abyssal = unit.FindItemInInventory("item_abyssal_blade");
+        if (abyssal && abyssal.IsFullyCastable() && dist <= 300) {
+            ExecuteOrderFromTable({
+                UnitIndex: unit.entindex(),
+                OrderType: UnitOrder.CAST_TARGET,
+                TargetIndex: target.entindex(),
+                AbilityIndex: abyssal.entindex(),
+                Queue: false,
+            });
+            return true;
+        }
+    }
+
+    const thorsHammer = unit.FindItemInInventory("item_evo_thors_hammer");
+    if (thorsHammer && thorsHammer.IsFullyCastable() && dist <= 650) {
         ExecuteOrderFromTable({
             UnitIndex: unit.entindex(),
             OrderType: UnitOrder.CAST_TARGET,
             TargetIndex: target.entindex(),
-            AbilityIndex: abyssal.entindex(),
+            AbilityIndex: thorsHammer.entindex(),
             Queue: false,
         });
         return true;
     }
 
-    if (tryCastDefensiveItem(unit, nearbyHeroCount, dist)) {
+    if (tryCastDefensiveItem(unit, nearbyHeroCount, dist, lastHeroDamageTime, now, false)) {
         return true;
+    }
+
+    const brain = getBossBrain(definition.id);
+    if (brain?.useCombatAbilities !== undefined) {
+        return brain.useCombatAbilities(unit, target, nearbyHeroes, inCourage);
     }
 
     return tryCastBossHeroAbilities(unit, definition, target, nearbyHeroCount, inCourage);
@@ -216,6 +351,11 @@ export function tryCastFarmAbilities(
     targetCreep: CDOTA_BaseNPC,
     nearbyCreeps: CDOTA_BaseNPC[]
 ): boolean {
+    const brain = getBossBrain(definition.id);
+    if (brain?.useFarmAbilities !== undefined) {
+        return brain.useFarmAbilities(unit, targetCreep, nearbyCreeps);
+    }
+
     const origin = unit.GetAbsOrigin();
     const dist = distance2D(origin, targetCreep.GetAbsOrigin());
     const maxMana = Math.max(1, unit.GetMaxMana());

@@ -30,6 +30,7 @@ export class FountainManager {
 
     private started = false;
     private matchEnded = false;
+    private anchorsSpawned = false;
     private lastSyncedSignature = "";
 
     constructor(
@@ -115,6 +116,48 @@ export class FountainManager {
             if (len < 1) return Vector(1, 0, 0);
             return Vector(dx / len, dy / len, 0);
         });
+
+        this.spawnTeamTpAnchors();
+    }
+
+    private spawnTeamTpAnchors(): void {
+        if (this.anchorsSpawned || this.allFountainPositions.length === 0) return;
+        this.anchorsSpawned = true;
+
+        const teams: DotaTeam[] = [...EVO_PLAYABLE_TEAMS, DotaTeam.CUSTOM_5];
+        for (const fPos of this.allFountainPositions) {
+            for (const team of teams) {
+                const anchor = CreateUnitByName("npc_evo_tp_anchor", fPos, false, undefined, undefined, team);
+                if (anchor && !anchor.IsNull() && IsValidEntity(anchor)) {
+                    anchor.AddNewModifier(anchor, undefined, "modifier_evo_tp_anchor", {});
+                }
+            }
+        }
+    }
+
+    public teleportNonPlayerFromFountain(unit: CDOTA_BaseNPC): boolean {
+        if (this.matchEnded || !unit || unit.IsNull() || !IsValidEntity(unit) || !unit.IsAlive()) return false;
+        const targetPos = this.pickRandomSafeDestination(unit.GetTeamNumber());
+        const startPfx = ParticleManager.CreateParticle(
+            PARTICLE_BLINK_START,
+            ParticleAttachment.WORLDORIGIN,
+            undefined
+        );
+        ParticleManager.SetParticleControl(startPfx, 0, unit.GetAbsOrigin());
+        ParticleManager.ReleaseParticleIndex(startPfx);
+
+        unit.RemoveModifierByName("modifier_fountain_buff_lua");
+        FindClearSpaceForUnit(unit, targetPos, true);
+        unit.Stop();
+
+        const endPfx = ParticleManager.CreateParticle(
+            PARTICLE_BLINK_END,
+            ParticleAttachment.WORLDORIGIN,
+            undefined
+        );
+        ParticleManager.SetParticleControl(endPfx, 0, unit.GetAbsOrigin());
+        ParticleManager.ReleaseParticleIndex(endPfx);
+        return true;
     }
 
     private selectTwoBaseFountains(fountains: readonly CDOTA_BaseNPC[]): CDOTA_BaseNPC[] {
