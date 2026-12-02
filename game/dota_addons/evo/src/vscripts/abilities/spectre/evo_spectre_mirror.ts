@@ -48,7 +48,7 @@ export class modifier_evo_spectre_mirror_inversion extends BaseModifier {
         return false;
     }
     GetTexture(): string {
-        return "evo_spectre_mirror_inversion";
+        return "spectre/mirror/inversion";
     }
     DeclareFunctions(): ModifierFunction[] {
         return [dotaModifierFunction("MODIFIER_EVENT_ON_TAKEDAMAGE")];
@@ -100,7 +100,7 @@ export class modifier_evo_spectre_mirror_w_buff extends BaseModifier {
         return true;
     }
     GetTexture(): string {
-        return "evo_spectre_mirror_w";
+        return "spectre/mirror/w";
     }
     OnCreated(params: { charges?: number }): void {
         this.bonusAs = 50;

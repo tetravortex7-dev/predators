@@ -40,7 +40,7 @@ ____exports.EVO_BRANCH_SLARDAR_BODIES = {
         kitAbilities = {
             "evo_slardar_t1_q",
             "evo_slardar_t1_w",
-            "evo_slardar_t1_e",
+            "slardar_bash",
             "evo_slardar_t1_d",
             "evo_slardar_innate"
         },

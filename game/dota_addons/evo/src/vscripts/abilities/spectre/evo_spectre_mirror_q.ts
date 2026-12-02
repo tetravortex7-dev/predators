@@ -460,7 +460,7 @@ export class modifier_evo_spectre_mirror_q_phase extends BaseModifier {
         return true;
     }
     GetTexture(): string {
-        return "evo_spectre_mirror_q";
+        return "spectre/mirror/q";
     }
     OnCreated(): void {
         this.msPct = 14;

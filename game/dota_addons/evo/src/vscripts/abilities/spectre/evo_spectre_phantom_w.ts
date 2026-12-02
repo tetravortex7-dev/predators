@@ -224,7 +224,7 @@ export class modifier_evo_spectre_phantom_w_active extends BaseModifier {
         return true;
     }
     GetTexture(): string {
-        return "evo_spectre_phantom_w";
+        return "spectre/phantom/w";
     }
     GetEffectName(): string {
         return "particles/units/heroes/hero_spectre/spectre_ambient_blade.vpcf";
@@ -277,7 +277,7 @@ export class modifier_evo_spectre_phantom_ms_steal extends BaseModifier {
         return true;
     }
     GetTexture(): string {
-        return "evo_spectre_phantom_w";
+        return "spectre/phantom/w";
     }
     OnCreated(params: { amount?: number }): void {
         this.isDebuffFlag = (params && (params.amount ?? 0) < 0) || this.GetParent().GetTeamNumber() !== this.GetCaster()?.GetTeamNumber();
@@ -309,7 +309,7 @@ export class modifier_evo_spectre_phantom_root extends BaseModifier {
         return true;
     }
     GetTexture(): string {
-        return "evo_spectre_phantom_w";
+        return "spectre/phantom/w";
     }
     GetEffectName(): string {
         return "particles/units/heroes/hero_treant/treant_bramble_root.vpcf";

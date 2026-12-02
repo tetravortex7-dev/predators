@@ -77,7 +77,7 @@ function modifier_evo_spectre_bastion_e_surge.prototype.IsPurgable(self)
     return true
 end
 function modifier_evo_spectre_bastion_e_surge.prototype.GetTexture(self)
-    return "evo_spectre_bastion_e"
+    return "spectre/bastion/e"
 end
 modifier_evo_spectre_bastion_e_surge = __TS__DecorateLegacy(
     {registerModifier(nil, "modifier_evo_spectre_bastion_e_surge")},
@@ -106,7 +106,7 @@ function modifier_evo_spectre_bastion_e_passive.prototype.RemoveOnDeath(self)
     return false
 end
 function modifier_evo_spectre_bastion_e_passive.prototype.GetTexture(self)
-    return "evo_spectre_bastion_e"
+    return "spectre/bastion/e"
 end
 function modifier_evo_spectre_bastion_e_passive.prototype.OnCreated(self)
     self.lastHurtTime = -999
@@ -297,7 +297,7 @@ function modifier_evo_spectre_bastion_r_dome.prototype.IsPurgable(self)
     return false
 end
 function modifier_evo_spectre_bastion_r_dome.prototype.GetTexture(self)
-    return "evo_spectre_bastion_r"
+    return "spectre/bastion/r"
 end
 function modifier_evo_spectre_bastion_r_dome.prototype.OnCreated(self)
     self.radius = 475
@@ -412,7 +412,7 @@ function modifier_evo_spectre_bastion_r_shield.prototype.IsPurgable(self)
     return false
 end
 function modifier_evo_spectre_bastion_r_shield.prototype.GetTexture(self)
-    return "evo_spectre_bastion_r"
+    return "spectre/bastion/r"
 end
 function modifier_evo_spectre_bastion_r_shield.prototype.OnCreated(self, params)
     self.radius = 475

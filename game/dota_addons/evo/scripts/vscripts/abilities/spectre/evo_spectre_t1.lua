@@ -95,7 +95,7 @@ function modifier_evo_spectre_dispersion_haste.prototype.IsPurgable(self)
     return true
 end
 function modifier_evo_spectre_dispersion_haste.prototype.GetTexture(self)
-    return "evo_spectre_phantom_dispersion"
+    return "spectre/phantom/dispersion"
 end
 function modifier_evo_spectre_dispersion_haste.prototype.OnCreated(self)
     self.msPct = 15
@@ -138,7 +138,7 @@ function modifier_evo_spectre_dispersion_charge.prototype.RemoveOnDeath(self)
     return false
 end
 function modifier_evo_spectre_dispersion_charge.prototype.GetTexture(self)
-    return "evo_spectre_phantom_dispersion"
+    return "spectre/phantom/dispersion"
 end
 function modifier_evo_spectre_dispersion_charge.prototype.OnCreated(self)
     if IsServer() and self:GetStackCount() <= 0 then
@@ -230,10 +230,10 @@ function modifier_evo_spectre_dispersion.prototype.GetTexture(self)
     if ability and not ability:IsNull() then
         local name = ability:GetAbilityName()
         if name == "evo_spectre_dispersion" then
-            return "evo_spectre_dispersion"
+            return "spectre/t1/dispersion"
         end
         if __TS__StringStartsWith(name, "evo_spectre_phantom_dispersion") then
-            return "evo_spectre_phantom_dispersion"
+            return "spectre/phantom/dispersion"
         end
     end
     return "spectre_dispersion"

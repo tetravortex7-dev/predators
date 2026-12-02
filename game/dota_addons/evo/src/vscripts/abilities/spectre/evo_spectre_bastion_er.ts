@@ -53,7 +53,7 @@ export class modifier_evo_spectre_bastion_e_surge extends BaseModifier {
         return true;
     }
     GetTexture(): string {
-        return "evo_spectre_bastion_e";
+        return "spectre/bastion/e";
     }
 }
 
@@ -75,7 +75,7 @@ export class modifier_evo_spectre_bastion_e_passive extends BaseModifier {
         return false;
     }
     GetTexture(): string {
-        return "evo_spectre_bastion_e";
+        return "spectre/bastion/e";
     }
     OnCreated(): void {
         this.lastHurtTime = -999;
@@ -233,7 +233,7 @@ export class modifier_evo_spectre_bastion_r_dome extends BaseModifier {
         return false;
     }
     GetTexture(): string {
-        return "evo_spectre_bastion_r";
+        return "spectre/bastion/r";
     }
     OnCreated(): void {
         this.radius = 475;
@@ -321,7 +321,7 @@ export class modifier_evo_spectre_bastion_r_shield extends BaseModifier {
         return false;
     }
     GetTexture(): string {
-        return "evo_spectre_bastion_r";
+        return "spectre/bastion/r";
     }
     OnCreated(params: { capacity?: number }): void {
         this.radius = 475;

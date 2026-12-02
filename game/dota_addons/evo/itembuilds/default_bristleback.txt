@@ -10,6 +10,7 @@
 			"item"		"item_quelling_blade"
 			"item"		"item_gauntlets"
 			"item"		"item_ring_of_protection"
+			"item"		"item_bottle"
 			"item"		"item_evo_greater_healing_salve"
 			"item"		"item_evo_cocktail"
 		}

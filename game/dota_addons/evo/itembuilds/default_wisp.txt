@@ -8,7 +8,7 @@
 		"#DOTA_Item_Build_Starting_Items"
 		{
 			"item"		"item_quelling_blade"
-			"item"		"item_branches"
+			"item"		"item_bottle"
 			"item"		"item_circlet"
 			"item"		"item_evo_greater_healing_salve"
 			"item"		"item_evo_greater_clarity"

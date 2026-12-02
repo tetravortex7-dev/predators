@@ -373,7 +373,7 @@ export class modifier_evo_spectre_phantom_r_storm extends BaseModifier {
         return false;
     }
     GetTexture(): string {
-        return "evo_spectre_phantom_r";
+        return "spectre/phantom/r";
     }
 }
 
@@ -389,6 +389,6 @@ export class modifier_evo_spectre_phantom_r_free_d extends BaseModifier {
         return false;
     }
     GetTexture(): string {
-        return "evo_spectre_phantom_d";
+        return "spectre/phantom/d";
     }
 }

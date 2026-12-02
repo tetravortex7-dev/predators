@@ -94,6 +94,20 @@
         return out;
     }
 
+    const SHARD_MIN_TIER = 2;
+
+    function getHeroTier(hero: EntityIndex): number {
+        if (hero === -1 || !Entities.IsValidEntity(hero)) return 0;
+        const n = Entities.GetNumBuffs(hero);
+        for (let i = 0; i < n; i++) {
+            const buff = Entities.GetBuff(hero, i);
+            if (Buffs.GetName(hero, buff) === "modifier_evo_hero_tier") {
+                return Buffs.GetStackCount(hero, buff);
+            }
+        }
+        return 0;
+    }
+
     function heroOwnsShard(hero: EntityIndex): boolean {
         if (hero === -1 || !Entities.IsValidEntity(hero)) return false;
         const n = Entities.GetNumBuffs(hero);
@@ -196,9 +210,40 @@
         return txt === shardLoc || txt === roshanLoc || txt.includes("aghanim's shard");
     }
 
-    function patchAghsSection(section: Panel, upgrades: readonly ShardUpgradeInfo[], owned: boolean): void {
+    function renderShardLockedNotice(host: Panel): void {
+        let box = host.FindChild("EvoCustomShardList");
+        if (!box) {
+            box = $.CreatePanel("Panel", host, "EvoCustomShardList");
+        }
+        box.style.flowChildren = "down";
+        box.style.width = "330px";
+        box.style.padding = "6px 8px 8px 8px";
+        box.style.visibility = "visible";
+
+        const tok = "#evo_shard_requires_t2";
+        const loc = $.Localize(tok);
+        const msg = loc && loc !== tok ? loc : "Aghanim's Shard unlocks starting at Tier 2 evolution.";
+        const sig = `locked|${msg}`;
+        if (box.GetAttributeString("evo_sig", "") === sig) return;
+        box.SetAttributeString("evo_sig", sig);
+        box.RemoveAndDeleteChildren();
+
+        const lbl = $.CreatePanel("Label", box, "") as LabelPanel;
+        lbl.text = msg;
+        lbl.style.color = "#9ab0cd";
+        lbl.style.fontSize = "15px";
+        lbl.style.width = "100%";
+    }
+
+    function patchAghsSection(
+        section: Panel,
+        upgrades: readonly ShardUpgradeInfo[],
+        owned: boolean,
+        tier: number
+    ): void {
         const noUpgradeText = $.Localize("#DOTA_AbilityTooltip_No_Aghs_Upgrade_Found");
-        if (upgrades.length === 0) {
+        const showLocked = tier < SHARD_MIN_TIER;
+        if (!showLocked && upgrades.length === 0) {
             clearPanelById(section, "EvoCustomShardList");
             for (const lbl of collectMatchingLabels(section, noUpgradeText)) {
                 lbl.style.visibility = null;
@@ -228,7 +273,11 @@
                 section.FindChildTraverse("InsetContainer") ??
                 section;
         }
-        renderShardCards(host, upgrades, owned);
+        if (showLocked) {
+            renderShardLockedNotice(host);
+        } else {
+            renderShardCards(host, upgrades, owned);
+        }
     }
 
     function patchAbilityShardBanner(abilityTip: Panel, upgrades: readonly ShardUpgradeInfo[], owned: boolean): void {
@@ -316,14 +365,15 @@
         if (!root) return;
 
         const hero = getTargetHero();
-        const upgrades = getHeroShardUpgrades(hero);
+        const tier = getHeroTier(hero);
+        const upgrades = tier >= SHARD_MIN_TIER ? getHeroShardUpgrades(hero) : [];
         const owned = heroOwnsShard(hero);
 
         const aghsStatusTip = root.FindChildTraverse("DOTAHUDAghsStatusTooltip");
         if (aghsStatusTip && aghsStatusTip.IsValid() && aghsStatusTip.visible) {
             const shardSection = aghsStatusTip.FindChildTraverse("BottomSection");
             if (shardSection && shardSection.IsValid()) {
-                patchAghsSection(shardSection, upgrades, owned);
+                patchAghsSection(shardSection, upgrades, owned, tier);
             }
         }
 
@@ -331,7 +381,7 @@
         if (abilityTip && abilityTip.IsValid() && abilityTip.visible) {
             if (isAghsShardAbilityTooltip(abilityTip)) {
                 clearPanelById(abilityTip, "EvoAbilityShardBanner");
-                patchAghsSection(abilityTip, upgrades, owned);
+                patchAghsSection(abilityTip, upgrades, owned, tier);
             } else {
                 clearPanelById(abilityTip, "EvoCustomShardList");
                 patchAbilityShardBanner(abilityTip, upgrades, owned);

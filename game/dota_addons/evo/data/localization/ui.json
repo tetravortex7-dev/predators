@@ -295,6 +295,10 @@
     "ru": "Улучшается с Aghanim's Shard",
     "en": "Aghanim's Shard Upgrade"
   },
+  "evo_shard_requires_t2": {
+    "ru": "Aghanim's Shard доступен начиная с T2 эволюции.",
+    "en": "Aghanim's Shard unlocks starting at Tier 2 evolution."
+  },
   "DOTA_Tooltip_modifier_evo_peace_time": {
     "ru": "Инкубатор (мирное время)",
     "en": "Incubator (Peace Time)"

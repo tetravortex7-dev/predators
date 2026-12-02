@@ -1,4 +1,5 @@
 import { EventBus } from "../core/EventBus";
+import { isShardBlockedForHero } from "./OrderFilterManager";
 import { ITEM_RECIPES, ItemRecipeEntry } from "../data/item_recipe_graph";
 import { GEM_CONFIG_BY_NAME, GemConfig, applyFortificationToTarget, getFortifiableCandidates, isFortifiableCandidate, lockFortifiedItem, registerGemSocketOpener } from "../items/boss/evo_boss_relics";
 import { EvoItemStateStore, FortifiedItemRecord, isValidUnit } from "../items/item_helpers";
@@ -130,7 +131,9 @@ export class GemFortificationManager {
         if (this.pendingConflicts.has(playerId)) return true;
 
         const addedItem = asValidItem(EntIndexToHScript(event.item_entindex_const));
-        if (!addedItem || addedItem.IsCombineLocked()) return true;
+        if (!addedItem) return true;
+        if (isShardBlockedForHero(parent, addedItem)) return false;
+        if (addedItem.IsCombineLocked()) return true;
 
         const unlockedPool: CDOTA_Item[] = [];
         const seen: Set<EntityIndex> = new Set();

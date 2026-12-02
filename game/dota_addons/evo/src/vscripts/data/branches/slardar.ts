@@ -35,7 +35,7 @@ export const EVO_BRANCH_SLARDAR_BODIES: readonly BodyDefinition[] = [
         baseArmor: 3.0,
         innateAbility: "evo_slardar_innate",
         signatureAbility: "evo_slardar_t1_w",
-        kitAbilities: ["evo_slardar_t1_q", "evo_slardar_t1_w", "evo_slardar_t1_e", "evo_slardar_t1_d", "evo_slardar_innate"],
+        kitAbilities: ["evo_slardar_t1_q", "evo_slardar_t1_w", "slardar_bash", "evo_slardar_t1_d", "evo_slardar_innate"],
         kitAbilityLevel: 1,
     },
     {

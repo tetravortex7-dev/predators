@@ -27,7 +27,7 @@ export class modifier_evo_spectre_armor_shred extends BaseModifier {
         return true;
     }
     GetTexture(): string {
-        return "evo_spectre_phantom_w";
+        return "spectre/phantom/w";
     }
     OnCreated(params: { shred?: number }): void {
         this.shred = 4;
@@ -68,7 +68,7 @@ export class modifier_evo_spectre_reality_ms extends BaseModifier {
         return true;
     }
     GetTexture(): string {
-        return "evo_spectre_phantom_d";
+        return "spectre/phantom/d";
     }
     OnCreated(): void {
         this.msPct = 25;
@@ -104,7 +104,7 @@ export class modifier_evo_spectre_portal_slow extends BaseModifier {
         return true;
     }
     GetTexture(): string {
-        return "evo_spectre_phantom_e";
+        return "spectre/phantom/e";
     }
     OnCreated(): void {
         this.slowPct = 15;
@@ -135,7 +135,7 @@ export class modifier_evo_spectre_bastion_slow extends BaseModifier {
         return true;
     }
     GetTexture(): string {
-        return "evo_spectre_bastion_q";
+        return "spectre/bastion/q";
     }
     OnCreated(): void {
         this.slowPct = 25;
@@ -169,7 +169,7 @@ export class modifier_evo_spectre_bastion_break_ms extends BaseModifier {
         return true;
     }
     GetTexture(): string {
-        return "evo_spectre_bastion_e";
+        return "spectre/bastion/e";
     }
     OnCreated(): void {
         this.msPct = 25;
@@ -200,7 +200,7 @@ export class modifier_evo_spectre_mirror_q_slow extends BaseModifier {
         return true;
     }
     GetTexture(): string {
-        return "evo_spectre_mirror_q";
+        return "spectre/mirror/q";
     }
     OnCreated(): void {
         this.slowPct = 14;

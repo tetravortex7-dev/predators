@@ -6,7 +6,7 @@ local __TS__StringSplit = ____lualib.__TS__StringSplit
 local __TS__ArrayFilter = ____lualib.__TS__ArrayFilter
 local __TS__ArraySlice = ____lualib.__TS__ArraySlice
 local __TS__SourceMapTraceBack = ____lualib.__TS__SourceMapTraceBack
-__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["11"] = 3,["12"] = 3,["13"] = 4,["14"] = 4,["15"] = 6,["16"] = 6,["17"] = 6,["18"] = 10,["19"] = 10,["20"] = 11,["21"] = 7,["22"] = 9,["23"] = 14,["24"] = 15,["25"] = 15,["26"] = 15,["27"] = 15,["28"] = 15,["29"] = 14,["30"] = 18,["31"] = 19,["34"] = 23,["35"] = 24,["36"] = 25,["39"] = 29,["40"] = 30,["43"] = 34,["44"] = 35,["47"] = 39,["48"] = 40,["49"] = 41,["52"] = 45,["53"] = 45,["54"] = 45,["55"] = 45,["56"] = 46,["57"] = 47,["59"] = 49,["60"] = 50,["63"] = 51,["64"] = 52,["65"] = 53,["69"] = 56,["72"] = 57,["73"] = 57,["74"] = 57,["75"] = 57,["79"] = 60,["82"] = 61,["83"] = 61,["84"] = 61,["85"] = 61,["86"] = 62,["87"] = 62,["88"] = 62,["89"] = 62,["90"] = 62,["91"] = 63,["92"] = 64,["96"] = 67,["99"] = 68,["103"] = 71,["106"] = 72,["107"] = 73,["108"] = 73,["109"] = 73,["111"] = 73,["112"] = 73,["113"] = 73,["115"] = 73,["117"] = 73,["119"] = 73,["120"] = 74,["121"] = 75,["122"] = 76,["123"] = 77,["127"] = 80,["130"] = 87,["131"] = 88,["137"] = 92,["142"] = 18,["143"] = 98,["144"] = 99,["145"] = 100,["146"] = 101,["147"] = 102,["148"] = 102,["149"] = 102,["150"] = 102,["151"] = 102,["152"] = 101,["153"] = 135,["156"] = 139,["157"] = 140,["158"] = 141,["159"] = 142,["160"] = 143,["161"] = 144,["165"] = 149,["166"] = 150,["167"] = 151,["168"] = 152,["169"] = 153,["170"] = 153,["171"] = 153,["173"] = 153,["175"] = 153,["176"] = 154,["177"] = 154,["178"] = 154,["179"] = 154,["180"] = 154,["181"] = 154,["182"] = 154,["183"] = 155,["186"] = 159,["187"] = 160,["188"] = 161,["189"] = 162,["192"] = 166,["193"] = 167,["194"] = 167,["195"] = 167,["196"] = 167,["197"] = 168,["198"] = 169,["199"] = 170,["203"] = 175,["204"] = 176,["205"] = 177,["206"] = 178,["207"] = 179,["208"] = 180,["210"] = 98,["211"] = 184,["212"] = 185,["213"] = 185,["214"] = 185,["215"] = 185,["217"] = 186,["218"] = 186,["219"] = 187,["222"] = 188,["223"] = 186,["226"] = 190,["227"] = 184,["228"] = 193,["229"] = 194,["230"] = 193});
+__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["11"] = 3,["12"] = 3,["13"] = 4,["14"] = 4,["15"] = 6,["16"] = 6,["17"] = 6,["18"] = 10,["19"] = 10,["20"] = 11,["21"] = 7,["22"] = 9,["23"] = 14,["24"] = 15,["27"] = 18,["28"] = 18,["29"] = 18,["30"] = 18,["31"] = 18,["32"] = 14,["33"] = 21,["34"] = 22,["37"] = 26,["38"] = 27,["39"] = 28,["42"] = 32,["43"] = 33,["46"] = 37,["47"] = 38,["50"] = 42,["51"] = 43,["52"] = 44,["55"] = 48,["56"] = 48,["57"] = 48,["58"] = 48,["59"] = 49,["60"] = 50,["62"] = 52,["63"] = 53,["66"] = 54,["67"] = 55,["68"] = 56,["72"] = 59,["75"] = 60,["76"] = 60,["77"] = 60,["78"] = 60,["82"] = 63,["85"] = 64,["86"] = 64,["87"] = 64,["88"] = 64,["89"] = 65,["90"] = 65,["91"] = 65,["92"] = 65,["93"] = 65,["94"] = 66,["95"] = 67,["99"] = 70,["102"] = 71,["106"] = 74,["109"] = 75,["110"] = 76,["111"] = 76,["112"] = 76,["114"] = 76,["115"] = 76,["116"] = 76,["118"] = 76,["120"] = 76,["122"] = 76,["123"] = 77,["124"] = 78,["125"] = 79,["126"] = 80,["130"] = 83,["133"] = 90,["134"] = 91,["140"] = 95,["145"] = 21,["146"] = 101,["147"] = 102,["148"] = 103,["149"] = 104,["150"] = 105,["151"] = 105,["152"] = 105,["153"] = 105,["154"] = 105,["155"] = 104,["156"] = 138,["159"] = 142,["160"] = 143,["161"] = 144,["162"] = 145,["163"] = 146,["164"] = 147,["168"] = 152,["169"] = 153,["170"] = 154,["171"] = 155,["172"] = 156,["173"] = 156,["174"] = 156,["176"] = 156,["178"] = 156,["179"] = 157,["180"] = 157,["181"] = 157,["182"] = 157,["183"] = 157,["184"] = 157,["185"] = 157,["186"] = 158,["189"] = 162,["190"] = 163,["191"] = 164,["192"] = 165,["195"] = 169,["196"] = 170,["197"] = 170,["198"] = 170,["199"] = 170,["200"] = 171,["201"] = 172,["202"] = 173,["206"] = 178,["207"] = 179,["208"] = 180,["209"] = 181,["210"] = 182,["211"] = 183,["213"] = 101,["214"] = 187,["215"] = 188,["216"] = 188,["217"] = 188,["218"] = 188,["220"] = 189,["221"] = 189,["222"] = 190,["225"] = 191,["226"] = 189,["229"] = 193,["230"] = 187,["231"] = 196,["232"] = 197,["233"] = 196});
 local ____exports = {}
 local ____game_constants = require("data.game_constants")
 local EVO_CONSTANTS = ____game_constants.EVO_CONSTANTS
@@ -21,6 +21,9 @@ function DevCheats.prototype.____constructor(self, eventBus, levelingManager)
     self.devFowDisabled = false
 end
 function DevCheats.prototype.init(self)
+    if not IsInToolsMode() then
+        return
+    end
     ListenToGameEvent(
         "player_chat",
         function(event) return self:onPlayerChat(event) end,
@@ -28,7 +31,7 @@ function DevCheats.prototype.init(self)
     )
 end
 function DevCheats.prototype.onPlayerChat(self, event)
-    if not IsInToolsMode() and not GameRules:IsCheatMode() then
+    if not IsInToolsMode() then
         return
     end
     local text = __TS__StringTrim(event.text or "")
@@ -56,9 +59,9 @@ function DevCheats.prototype.onPlayerChat(self, event)
     local command = string.lower(parts[1])
     local args = __TS__ArraySlice(parts, 1)
     repeat
-        local ____switch12 = command
-        local ____cond12 = ____switch12 == "-evo_gold"
-        if ____cond12 then
+        local ____switch13 = command
+        local ____cond13 = ____switch13 == "-evo_gold"
+        if ____cond13 then
             do
                 local amount = tonumber(args[1]) or 1000
                 hero:ModifyGold(amount, true, 8)
@@ -66,8 +69,8 @@ function DevCheats.prototype.onPlayerChat(self, event)
                 break
             end
         end
-        ____cond12 = ____cond12 or ____switch12 == "-evo_lvl"
-        if ____cond12 then
+        ____cond13 = ____cond13 or ____switch13 == "-evo_lvl"
+        if ____cond13 then
             do
                 self:levelUpHero(
                     hero,
@@ -76,8 +79,8 @@ function DevCheats.prototype.onPlayerChat(self, event)
                 break
             end
         end
-        ____cond12 = ____cond12 or ____switch12 == "-evo_fortify"
-        if ____cond12 then
+        ____cond13 = ____cond13 or ____switch13 == "-evo_fortify"
+        if ____cond13 then
             do
                 local count = math.max(
                     1,
@@ -93,15 +96,15 @@ function DevCheats.prototype.onPlayerChat(self, event)
                 break
             end
         end
-        ____cond12 = ____cond12 or ____switch12 == "-evo_look"
-        if ____cond12 then
+        ____cond13 = ____cond13 or ____switch13 == "-evo_look"
+        if ____cond13 then
             do
                 self:handleLookCommand(playerId, hero, args)
                 break
             end
         end
-        ____cond12 = ____cond12 or ____switch12 == "-evo_fow"
-        if ____cond12 then
+        ____cond13 = ____cond13 or ____switch13 == "-evo_fow"
+        if ____cond13 then
             do
                 local mode = string.lower(args[1] or "")
                 local ____temp_1
@@ -124,8 +127,8 @@ function DevCheats.prototype.onPlayerChat(self, event)
                 break
             end
         end
-        ____cond12 = ____cond12 or (____switch12 == "-evo_evo" or ____switch12 == "-evo_morph" or ____switch12 == "-evo_duel" or ____switch12 == "-evo_boss" or ____switch12 == "-evo_score" or ____switch12 == "-evo_tp" or ____switch12 == "-evo_mut")
-        if ____cond12 then
+        ____cond13 = ____cond13 or (____switch13 == "-evo_evo" or ____switch13 == "-evo_morph" or ____switch13 == "-evo_duel" or ____switch13 == "-evo_boss" or ____switch13 == "-evo_score" or ____switch13 == "-evo_tp" or ____switch13 == "-evo_mut")
+        if ____cond13 then
             do
                 self.eventBus:emit("dev_command", {playerId = playerId, command = command, args = args})
                 self:say((("[Dev] Dispatched " .. command) .. " ") .. table.concat(args, " "))

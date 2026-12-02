@@ -19,7 +19,6 @@ LinkLuaModifier("modifier_evo_slardar_t1_innate_passive", SCRIPT_PATH, LuaModifi
 LinkLuaModifier("modifier_evo_slardar_t1_innate_buff", SCRIPT_PATH, LuaModifierMotionType.NONE);
 LinkLuaModifier("modifier_evo_slardar_t1_q_buff", SCRIPT_PATH, LuaModifierMotionType.NONE);
 LinkLuaModifier("modifier_evo_slardar_t1_w_slow", SCRIPT_PATH, LuaModifierMotionType.NONE);
-LinkLuaModifier("modifier_evo_slardar_t1_e_passive", SCRIPT_PATH, LuaModifierMotionType.NONE);
 
 @registerAbility("evo_slardar_innate")
 export class evo_slardar_innate extends BaseAbility {
@@ -89,7 +88,7 @@ export class modifier_evo_slardar_t1_innate_buff extends BaseModifier {
         return false;
     }
     GetTexture(): string {
-        return "slardar_seaborn_sentinel";
+        return "slardar/t1/innate";
     }
     OnCreated(): void {
         this.bonusMsPct = 10;
@@ -152,7 +151,7 @@ export class modifier_evo_slardar_t1_q_buff extends BaseModifier {
         return true;
     }
     GetTexture(): string {
-        return "slardar_sprint";
+        return "slardar/t1/q";
     }
     GetEffectName(): string {
         return "particles/units/heroes/hero_slardar/slardar_sprint.vpcf";
@@ -255,7 +254,7 @@ export class modifier_evo_slardar_t1_w_slow extends BaseModifier {
         return true;
     }
     GetTexture(): string {
-        return "slardar_slithereen_crush";
+        return "slardar/t1/w";
     }
     OnCreated(): void {
         this.slowPct = 15;
@@ -276,77 +275,6 @@ export class modifier_evo_slardar_t1_w_slow extends BaseModifier {
     }
 }
 
-@registerAbility("evo_slardar_t1_e")
-export class evo_slardar_t1_e extends BaseAbility {
-    GetIntrinsicModifierName(): string {
-        return "modifier_evo_slardar_t1_e_passive";
-    }
-}
-
-@registerModifier("modifier_evo_slardar_t1_e_passive")
-export class modifier_evo_slardar_t1_e_passive extends BaseModifier {
-    private attackCount = 0;
-
-    IsHidden(): boolean {
-        return this.GetStackCount() <= 0;
-    }
-    IsDebuff(): boolean {
-        return false;
-    }
-    IsPurgable(): boolean {
-        return false;
-    }
-    RemoveOnDeath(): boolean {
-        return false;
-    }
-    GetTexture(): string {
-        return "slardar_bash";
-    }
-    OnCreated(): void {
-        this.attackCount = 0;
-    }
-    OnRefresh(): void {
-        if (this.attackCount === undefined) {
-            this.attackCount = 0;
-        }
-    }
-    DeclareFunctions(): ModifierFunction[] {
-        return df(["MODIFIER_EVENT_ON_ATTACK_LANDED"]);
-    }
-    OnAttackLanded(event: ModifierAttackEvent): void {
-        if (!IsServer()) return;
-        const parent = this.GetParent();
-        const target = event.target;
-        if (!isValidSlardarUnit(parent) || event.attacker !== parent) return;
-        if (parent.PassivesDisabled()) return;
-        if (!isValidSlardarEnemy(parent, target)) return;
-        const ab = this.GetAbility();
-        if (!ab || ab.IsNull() || ab.GetLevel() <= 0) return;
-
-        this.attackCount = (this.attackCount ?? 0) + 1;
-        const req = ab.GetSpecialValueFor("attacks_required") || 4;
-        if (this.attackCount >= req) {
-            this.attackCount = 0;
-            this.SetStackCount(0);
-            const stunDur = ab.GetSpecialValueFor("bash_duration") || 0.7;
-            const bonusDmg = ab.GetSpecialValueFor("bonus_damage");
-            target.EmitSound("Hero_Slardar.Bash");
-            target.AddNewModifier(parent, ab, "modifier_stunned", { duration: stunDur });
-            if (bonusDmg > 0) {
-                ApplyDamage({
-                    victim: target,
-                    attacker: parent,
-                    ability: ab,
-                    damage: bonusDmg,
-                    damage_type: DamageTypes.PHYSICAL,
-                });
-            }
-        } else {
-            this.SetStackCount(this.attackCount);
-        }
-    }
-}
-
 @registerAbility("evo_slardar_t1_d")
 export class evo_slardar_t1_d extends BaseAbility {
     OnSpellStart(): void {
@@ -363,7 +291,7 @@ export class evo_slardar_t1_d extends BaseAbility {
             armorReduction,
             dmgAmpPct: 0,
             isSlime: false,
-            texture: "slardar_amplify_damage",
+            texture: "slardar/t1/d",
         });
     }
 }

@@ -252,7 +252,7 @@ function modifier_evo_spectre_phantom_w_active.prototype.IsPurgable(self)
     return true
 end
 function modifier_evo_spectre_phantom_w_active.prototype.GetTexture(self)
-    return "evo_spectre_phantom_w"
+    return "spectre/phantom/w"
 end
 function modifier_evo_spectre_phantom_w_active.prototype.GetEffectName(self)
     return "particles/units/heroes/hero_spectre/spectre_ambient_blade.vpcf"
@@ -310,7 +310,7 @@ function modifier_evo_spectre_phantom_ms_steal.prototype.IsPurgable(self)
     return true
 end
 function modifier_evo_spectre_phantom_ms_steal.prototype.GetTexture(self)
-    return "evo_spectre_phantom_w"
+    return "spectre/phantom/w"
 end
 function modifier_evo_spectre_phantom_ms_steal.prototype.OnCreated(self, params)
     local ____temp_3 = params and (params.amount or 0) < 0
@@ -353,7 +353,7 @@ function modifier_evo_spectre_phantom_root.prototype.IsPurgable(self)
     return true
 end
 function modifier_evo_spectre_phantom_root.prototype.GetTexture(self)
-    return "evo_spectre_phantom_w"
+    return "spectre/phantom/w"
 end
 function modifier_evo_spectre_phantom_root.prototype.GetEffectName(self)
     return "particles/units/heroes/hero_treant/treant_bramble_root.vpcf"

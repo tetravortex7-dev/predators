@@ -101,7 +101,7 @@ function modifier_evo_spectre_bastion_q_shield.prototype.IsPurgable(self)
     return true
 end
 function modifier_evo_spectre_bastion_q_shield.prototype.GetTexture(self)
-    return "evo_spectre_bastion_q"
+    return "spectre/bastion/q"
 end
 function modifier_evo_spectre_bastion_q_shield.prototype.OnCreated(self, params)
     self.maxCapacity = 160

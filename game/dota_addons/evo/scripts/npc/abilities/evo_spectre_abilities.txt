@@ -4,7 +4,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_t1"
-		"AbilityTextureName"			"evo_spectre_dispersion"
+		"AbilityTextureName"			"spectre/t1/dispersion"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
 		"MaxLevel"						"1"
 		"Innate"						"1"
@@ -25,7 +25,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_t1"
-		"AbilityTextureName"			"evo_spectre_phantom_dispersion"
+		"AbilityTextureName"			"spectre/phantom/dispersion"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
 		"MaxLevel"						"1"
 		"Innate"						"1"
@@ -49,7 +49,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_t1"
-		"AbilityTextureName"			"evo_spectre_phantom_dispersion"
+		"AbilityTextureName"			"spectre/phantom/dispersion"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
 		"MaxLevel"						"1"
 		"Innate"						"1"
@@ -78,7 +78,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_t1"
-		"AbilityTextureName"			"evo_spectre_phantom_dispersion"
+		"AbilityTextureName"			"spectre/phantom/dispersion"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
 		"MaxLevel"						"1"
 		"Innate"						"1"
@@ -107,7 +107,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_t1"
-		"AbilityTextureName"			"evo_spectre_t1_w"
+		"AbilityTextureName"			"spectre/t1/w"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AOE"
 		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
 		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
@@ -134,7 +134,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_phantom_w"
-		"AbilityTextureName"			"evo_spectre_phantom_w"
+		"AbilityTextureName"			"spectre/phantom/w"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
 		"AbilityUnitDamageType"			"DAMAGE_TYPE_PURE"
 		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
@@ -161,7 +161,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_phantom_w"
-		"AbilityTextureName"			"evo_spectre_phantom_w"
+		"AbilityTextureName"			"spectre/phantom/w"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
 		"AbilityUnitDamageType"			"DAMAGE_TYPE_PURE"
 		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
@@ -191,7 +191,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_phantom_w"
-		"AbilityTextureName"			"evo_spectre_phantom_w"
+		"AbilityTextureName"			"spectre/phantom/w"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
 		"AbilityUnitDamageType"			"DAMAGE_TYPE_PURE"
 		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
@@ -221,7 +221,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_phantom_er"
-		"AbilityTextureName"			"evo_spectre_phantom_e"
+		"AbilityTextureName"			"spectre/phantom/e"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
 		"MaxLevel"						"4"
 		"AbilityCastPoint"				"0.15"
@@ -241,7 +241,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_phantom_er"
-		"AbilityTextureName"			"evo_spectre_phantom_e"
+		"AbilityTextureName"			"spectre/phantom/e"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
 		"MaxLevel"						"5"
 		"AbilityCastPoint"				"0.15"
@@ -263,7 +263,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_phantom_er"
-		"AbilityTextureName"			"evo_spectre_phantom_d"
+		"AbilityTextureName"			"spectre/phantom/d"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
 		"HasShardUpgrade"				"1"
 		"MaxLevel"						"3"
@@ -297,7 +297,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_phantom_er"
-		"AbilityTextureName"			"evo_spectre_phantom_d"
+		"AbilityTextureName"			"spectre/phantom/d"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
 		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
 		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
@@ -338,7 +338,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_phantom_er"
-		"AbilityTextureName"			"evo_spectre_phantom_r"
+		"AbilityTextureName"			"spectre/phantom/r"
 		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
 		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
@@ -366,7 +366,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_bastion"
-		"AbilityTextureName"			"evo_spectre_bastion_q"
+		"AbilityTextureName"			"spectre/bastion/q"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
 		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
 		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO"
@@ -392,7 +392,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_bastion"
-		"AbilityTextureName"			"evo_spectre_bastion_q"
+		"AbilityTextureName"			"spectre/bastion/q"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
 		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
 		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO"
@@ -419,7 +419,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_bastion"
-		"AbilityTextureName"			"evo_spectre_bastion_q"
+		"AbilityTextureName"			"spectre/bastion/q"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_IGNORE_PSEUDO_QUEUE | DOTA_ABILITY_BEHAVIOR_UNRESTRICTED"
 		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
 		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO"
@@ -447,7 +447,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_bastion"
-		"AbilityTextureName"			"evo_spectre_bastion_w"
+		"AbilityTextureName"			"spectre/bastion/w"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
 		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
 		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
@@ -470,7 +470,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_bastion"
-		"AbilityTextureName"			"evo_spectre_bastion_w"
+		"AbilityTextureName"			"spectre/bastion/w"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
 		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
 		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
@@ -494,7 +494,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_bastion"
-		"AbilityTextureName"			"evo_spectre_bastion_w"
+		"AbilityTextureName"			"spectre/bastion/w"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
 		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
 		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
@@ -520,7 +520,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_bastion_er"
-		"AbilityTextureName"			"evo_spectre_bastion_e"
+		"AbilityTextureName"			"spectre/bastion/e"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
 		"HasShardUpgrade"				"1"
 		"MaxLevel"						"4"
@@ -541,7 +541,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_bastion_er"
-		"AbilityTextureName"			"evo_spectre_bastion_e"
+		"AbilityTextureName"			"spectre/bastion/e"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
 		"HasShardUpgrade"				"1"
 		"MaxLevel"						"5"
@@ -564,7 +564,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_bastion_er"
-		"AbilityTextureName"			"evo_spectre_bastion_e"
+		"AbilityTextureName"			"spectre/bastion/e"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
 		"HasShardUpgrade"				"1"
 		"MaxLevel"						"5"
@@ -588,7 +588,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_bastion_er"
-		"AbilityTextureName"			"evo_spectre_bastion_r"
+		"AbilityTextureName"			"spectre/bastion/r"
 		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
 		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
@@ -617,7 +617,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_mirror"
-		"AbilityTextureName"			"evo_spectre_mirror_inversion"
+		"AbilityTextureName"			"spectre/mirror/inversion"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
 		"MaxLevel"						"1"
 		"Innate"						"1"
@@ -636,7 +636,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_mirror"
-		"AbilityTextureName"			"evo_spectre_mirror_inversion"
+		"AbilityTextureName"			"spectre/mirror/inversion"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
 		"MaxLevel"						"1"
 		"Innate"						"1"
@@ -660,7 +660,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_mirror"
-		"AbilityTextureName"			"evo_spectre_mirror_inversion"
+		"AbilityTextureName"			"spectre/mirror/inversion"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
 		"MaxLevel"						"1"
 		"Innate"						"1"
@@ -689,7 +689,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_mirror_q"
-		"AbilityTextureName"			"evo_spectre_mirror_q"
+		"AbilityTextureName"			"spectre/mirror/q"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
 		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
 		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
@@ -721,7 +721,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_mirror_q"
-		"AbilityTextureName"			"evo_spectre_mirror_q"
+		"AbilityTextureName"			"spectre/mirror/q"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
 		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
 		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
@@ -753,7 +753,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_mirror_q"
-		"AbilityTextureName"			"evo_spectre_mirror_q"
+		"AbilityTextureName"			"spectre/mirror/q"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
 		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
 		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
@@ -787,7 +787,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_mirror"
-		"AbilityTextureName"			"evo_spectre_mirror_w"
+		"AbilityTextureName"			"spectre/mirror/w"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
 		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
 		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
@@ -810,7 +810,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_mirror"
-		"AbilityTextureName"			"evo_spectre_mirror_w"
+		"AbilityTextureName"			"spectre/mirror/w"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
 		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
 		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
@@ -836,7 +836,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_mirror"
-		"AbilityTextureName"			"evo_spectre_mirror_w"
+		"AbilityTextureName"			"spectre/mirror/w"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
 		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
 		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
@@ -864,7 +864,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_mirror_er"
-		"AbilityTextureName"			"evo_spectre_mirror_e"
+		"AbilityTextureName"			"spectre/mirror/e"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
 		"MaxLevel"						"4"
 		"AbilityCastPoint"				"0.0"
@@ -884,7 +884,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_mirror_er"
-		"AbilityTextureName"			"evo_spectre_mirror_e"
+		"AbilityTextureName"			"spectre/mirror/e"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
 		"MaxLevel"						"5"
 		"AbilityCastPoint"				"0.0"
@@ -905,7 +905,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_mirror_er"
-		"AbilityTextureName"			"evo_spectre_mirror_e"
+		"AbilityTextureName"			"spectre/mirror/e"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
 		"MaxLevel"						"5"
 		"AbilityCastPoint"				"0.0"
@@ -928,7 +928,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/spectre/evo_spectre_mirror_er"
-		"AbilityTextureName"			"evo_spectre_mirror_r"
+		"AbilityTextureName"			"spectre/mirror/r"
 		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
 		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"

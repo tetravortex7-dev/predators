@@ -94,7 +94,7 @@ export class modifier_evo_spectre_bastion_q_shield extends BaseModifier {
         return true;
     }
     GetTexture(): string {
-        return "evo_spectre_bastion_q";
+        return "spectre/bastion/q";
     }
     OnCreated(params: { capacity?: number }): void {
         this.maxCapacity = 160;

@@ -3,7 +3,7 @@ local __TS__Class = ____lualib.__TS__Class
 local __TS__ClassExtends = ____lualib.__TS__ClassExtends
 local __TS__DecorateLegacy = ____lualib.__TS__DecorateLegacy
 local __TS__SourceMapTraceBack = ____lualib.__TS__SourceMapTraceBack
-__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["8"] = 1,["9"] = 2,["10"] = 3,["11"] = 4,["12"] = 5,["13"] = 7,["14"] = 8,["15"] = 9,["16"] = 10,["17"] = 11,["18"] = 12,["19"] = 13,["20"] = 16,["21"] = 18,["22"] = 19,["23"] = 20,["24"] = 21,["25"] = 22,["26"] = 24,["27"] = 25,["28"] = 24,["29"] = 25,["30"] = 26,["31"] = 27,["32"] = 26,["33"] = 25,["34"] = 24,["35"] = 25,["37"] = 25,["38"] = 31,["39"] = 32,["40"] = 31,["41"] = 32,["42"] = 33,["43"] = 34,["44"] = 33,["45"] = 36,["46"] = 37,["47"] = 36,["48"] = 39,["49"] = 40,["50"] = 39,["51"] = 42,["52"] = 43,["55"] = 44,["56"] = 45,["57"] = 42,["58"] = 47,["59"] = 48,["60"] = 47,["61"] = 50,["62"] = 51,["65"] = 52,["66"] = 53,["67"] = 54,["70"] = 55,["71"] = 56,["74"] = 59,["75"] = 60,["76"] = 61,["79"] = 64,["81"] = 50,["82"] = 67,["83"] = 68,["86"] = 69,["87"] = 70,["88"] = 71,["90"] = 67,["91"] = 32,["92"] = 31,["93"] = 32,["95"] = 32,["96"] = 76,["97"] = 77,["98"] = 76,["99"] = 77,["101"] = 77,["102"] = 78,["103"] = 79,["104"] = 80,["105"] = 76,["106"] = 82,["107"] = 83,["108"] = 82,["109"] = 85,["110"] = 86,["111"] = 85,["112"] = 88,["113"] = 89,["114"] = 88,["115"] = 91,["116"] = 92,["117"] = 91,["118"] = 94,["119"] = 95,["120"] = 96,["121"] = 97,["122"] = 98,["123"] = 99,["124"] = 100,["125"] = 101,["126"] = 102,["127"] = 103,["128"] = 103,["130"] = 104,["131"] = 104,["133"] = 105,["134"] = 105,["137"] = 94,["138"] = 108,["139"] = 109,["140"] = 108,["141"] = 111,["142"] = 112,["143"] = 111,["144"] = 118,["145"] = 119,["146"] = 118,["147"] = 121,["148"] = 122,["149"] = 121,["150"] = 124,["151"] = 125,["152"] = 124,["153"] = 77,["154"] = 76,["155"] = 77,["157"] = 77,["158"] = 129,["159"] = 130,["160"] = 129,["161"] = 130,["162"] = 131,["163"] = 132,["166"] = 133,["167"] = 134,["170"] = 135,["171"] = 136,["172"] = 137,["173"] = 131,["174"] = 130,["175"] = 129,["176"] = 130,["178"] = 130,["179"] = 141,["180"] = 142,["181"] = 141,["182"] = 142,["184"] = 142,["185"] = 143,["186"] = 141,["187"] = 145,["188"] = 146,["189"] = 145,["190"] = 148,["191"] = 149,["192"] = 148,["193"] = 151,["194"] = 152,["195"] = 151,["196"] = 154,["197"] = 155,["198"] = 154,["199"] = 157,["200"] = 158,["201"] = 157,["202"] = 160,["203"] = 161,["204"] = 160,["205"] = 163,["206"] = 164,["207"] = 165,["208"] = 166,["209"] = 167,["210"] = 168,["211"] = 168,["214"] = 163,["215"] = 171,["216"] = 172,["217"] = 171,["218"] = 174,["219"] = 175,["220"] = 174,["221"] = 177,["222"] = 178,["223"] = 177,["224"] = 180,["225"] = 181,["226"] = 180,["227"] = 142,["228"] = 141,["229"] = 142,["231"] = 142,["232"] = 185,["233"] = 186,["234"] = 185,["235"] = 186,["236"] = 187,["237"] = 188,["238"] = 187,["239"] = 190,["240"] = 191,["243"] = 192,["244"] = 193,["247"] = 194,["248"] = 195,["249"] = 196,["250"] = 197,["251"] = 198,["252"] = 200,["253"] = 201,["254"] = 206,["255"] = 207,["256"] = 207,["257"] = 207,["258"] = 207,["259"] = 207,["260"] = 208,["261"] = 210,["262"] = 210,["263"] = 210,["264"] = 210,["265"] = 210,["266"] = 210,["267"] = 210,["268"] = 210,["269"] = 210,["270"] = 210,["271"] = 210,["272"] = 221,["274"] = 222,["275"] = 222,["277"] = 223,["278"] = 224,["279"] = 224,["280"] = 224,["281"] = 224,["282"] = 224,["283"] = 224,["284"] = 224,["286"] = 232,["287"] = 233,["288"] = 236,["293"] = 190,["294"] = 186,["295"] = 185,["296"] = 186,["298"] = 186,["299"] = 244,["300"] = 245,["301"] = 244,["302"] = 245,["304"] = 245,["305"] = 246,["306"] = 244,["307"] = 248,["308"] = 249,["309"] = 248,["310"] = 251,["311"] = 252,["312"] = 251,["313"] = 254,["314"] = 255,["315"] = 254,["316"] = 257,["317"] = 258,["318"] = 257,["319"] = 260,["320"] = 261,["321"] = 262,["322"] = 263,["323"] = 264,["324"] = 265,["325"] = 265,["328"] = 260,["329"] = 268,["330"] = 269,["331"] = 268,["332"] = 271,["333"] = 272,["334"] = 271,["335"] = 274,["336"] = 275,["337"] = 274,["338"] = 245,["339"] = 244,["340"] = 245,["342"] = 245,["343"] = 279,["344"] = 280,["345"] = 279,["346"] = 280,["347"] = 281,["348"] = 282,["349"] = 281,["350"] = 280,["351"] = 279,["352"] = 280,["354"] = 280,["355"] = 286,["356"] = 287,["357"] = 286,["358"] = 287,["360"] = 287,["361"] = 288,["362"] = 286,["363"] = 290,["364"] = 291,["365"] = 290,["366"] = 293,["367"] = 294,["368"] = 293,["369"] = 296,["370"] = 297,["371"] = 296,["372"] = 299,["373"] = 300,["374"] = 299,["375"] = 302,["376"] = 303,["377"] = 302,["378"] = 305,["379"] = 306,["380"] = 305,["381"] = 308,["382"] = 309,["383"] = 310,["385"] = 308,["386"] = 313,["387"] = 314,["388"] = 313,["389"] = 316,["390"] = 317,["393"] = 318,["394"] = 319,["395"] = 320,["398"] = 321,["401"] = 322,["404"] = 323,["405"] = 324,["408"] = 326,["409"] = 327,["410"] = 328,["411"] = 329,["412"] = 330,["413"] = 331,["414"] = 332,["415"] = 333,["416"] = 334,["417"] = 335,["418"] = 336,["419"] = 336,["420"] = 336,["421"] = 336,["422"] = 336,["423"] = 336,["424"] = 336,["427"] = 345,["429"] = 316,["430"] = 287,["431"] = 286,["432"] = 287,["434"] = 287,["435"] = 350,["436"] = 351,["437"] = 350,["438"] = 351,["439"] = 352,["440"] = 353,["443"] = 354,["444"] = 355,["445"] = 356,["448"] = 357,["451"] = 358,["452"] = 359,["453"] = 360,["454"] = 361,["455"] = 361,["456"] = 361,["457"] = 361,["458"] = 361,["459"] = 361,["460"] = 361,["461"] = 361,["462"] = 361,["463"] = 361,["464"] = 361,["465"] = 361,["466"] = 361,["467"] = 352,["468"] = 351,["469"] = 350,["470"] = 351,["472"] = 351});
+__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["8"] = 1,["9"] = 2,["10"] = 3,["11"] = 4,["12"] = 5,["13"] = 7,["14"] = 8,["15"] = 9,["16"] = 10,["17"] = 11,["18"] = 12,["19"] = 13,["20"] = 16,["21"] = 18,["22"] = 19,["23"] = 20,["24"] = 21,["25"] = 23,["26"] = 24,["27"] = 23,["28"] = 24,["29"] = 25,["30"] = 26,["31"] = 25,["32"] = 24,["33"] = 23,["34"] = 24,["36"] = 24,["37"] = 30,["38"] = 31,["39"] = 30,["40"] = 31,["41"] = 32,["42"] = 33,["43"] = 32,["44"] = 35,["45"] = 36,["46"] = 35,["47"] = 38,["48"] = 39,["49"] = 38,["50"] = 41,["51"] = 42,["54"] = 43,["55"] = 44,["56"] = 41,["57"] = 46,["58"] = 47,["59"] = 46,["60"] = 49,["61"] = 50,["64"] = 51,["65"] = 52,["66"] = 53,["69"] = 54,["70"] = 55,["73"] = 58,["74"] = 59,["75"] = 60,["78"] = 63,["80"] = 49,["81"] = 66,["82"] = 67,["85"] = 68,["86"] = 69,["87"] = 70,["89"] = 66,["90"] = 31,["91"] = 30,["92"] = 31,["94"] = 31,["95"] = 75,["96"] = 76,["97"] = 75,["98"] = 76,["100"] = 76,["101"] = 77,["102"] = 78,["103"] = 79,["104"] = 75,["105"] = 81,["106"] = 82,["107"] = 81,["108"] = 84,["109"] = 85,["110"] = 84,["111"] = 87,["112"] = 88,["113"] = 87,["114"] = 90,["115"] = 91,["116"] = 90,["117"] = 93,["118"] = 94,["119"] = 95,["120"] = 96,["121"] = 97,["122"] = 98,["123"] = 99,["124"] = 100,["125"] = 101,["126"] = 102,["127"] = 102,["129"] = 103,["130"] = 103,["132"] = 104,["133"] = 104,["136"] = 93,["137"] = 107,["138"] = 108,["139"] = 107,["140"] = 110,["141"] = 111,["142"] = 110,["143"] = 117,["144"] = 118,["145"] = 117,["146"] = 120,["147"] = 121,["148"] = 120,["149"] = 123,["150"] = 124,["151"] = 123,["152"] = 76,["153"] = 75,["154"] = 76,["156"] = 76,["157"] = 128,["158"] = 129,["159"] = 128,["160"] = 129,["161"] = 130,["162"] = 131,["165"] = 132,["166"] = 133,["169"] = 134,["170"] = 135,["171"] = 136,["172"] = 130,["173"] = 129,["174"] = 128,["175"] = 129,["177"] = 129,["178"] = 140,["179"] = 141,["180"] = 140,["181"] = 141,["183"] = 141,["184"] = 142,["185"] = 140,["186"] = 144,["187"] = 145,["188"] = 144,["189"] = 147,["190"] = 148,["191"] = 147,["192"] = 150,["193"] = 151,["194"] = 150,["195"] = 153,["196"] = 154,["197"] = 153,["198"] = 156,["199"] = 157,["200"] = 156,["201"] = 159,["202"] = 160,["203"] = 159,["204"] = 162,["205"] = 163,["206"] = 164,["207"] = 165,["208"] = 166,["209"] = 167,["210"] = 167,["213"] = 162,["214"] = 170,["215"] = 171,["216"] = 170,["217"] = 173,["218"] = 174,["219"] = 173,["220"] = 176,["221"] = 177,["222"] = 176,["223"] = 179,["224"] = 180,["225"] = 179,["226"] = 141,["227"] = 140,["228"] = 141,["230"] = 141,["231"] = 184,["232"] = 185,["233"] = 184,["234"] = 185,["235"] = 186,["236"] = 187,["237"] = 186,["238"] = 189,["239"] = 190,["242"] = 191,["243"] = 192,["246"] = 193,["247"] = 194,["248"] = 195,["249"] = 196,["250"] = 197,["251"] = 199,["252"] = 200,["253"] = 205,["254"] = 206,["255"] = 206,["256"] = 206,["257"] = 206,["258"] = 206,["259"] = 207,["260"] = 209,["261"] = 209,["262"] = 209,["263"] = 209,["264"] = 209,["265"] = 209,["266"] = 209,["267"] = 209,["268"] = 209,["269"] = 209,["270"] = 209,["271"] = 220,["273"] = 221,["274"] = 221,["276"] = 222,["277"] = 223,["278"] = 223,["279"] = 223,["280"] = 223,["281"] = 223,["282"] = 223,["283"] = 223,["285"] = 231,["286"] = 232,["287"] = 235,["292"] = 189,["293"] = 185,["294"] = 184,["295"] = 185,["297"] = 185,["298"] = 243,["299"] = 244,["300"] = 243,["301"] = 244,["303"] = 244,["304"] = 245,["305"] = 243,["306"] = 247,["307"] = 248,["308"] = 247,["309"] = 250,["310"] = 251,["311"] = 250,["312"] = 253,["313"] = 254,["314"] = 253,["315"] = 256,["316"] = 257,["317"] = 256,["318"] = 259,["319"] = 260,["320"] = 261,["321"] = 262,["322"] = 263,["323"] = 264,["324"] = 264,["327"] = 259,["328"] = 267,["329"] = 268,["330"] = 267,["331"] = 270,["332"] = 271,["333"] = 270,["334"] = 273,["335"] = 274,["336"] = 273,["337"] = 244,["338"] = 243,["339"] = 244,["341"] = 244,["342"] = 278,["343"] = 279,["344"] = 278,["345"] = 279,["346"] = 280,["347"] = 281,["350"] = 282,["351"] = 283,["352"] = 284,["355"] = 285,["358"] = 286,["359"] = 287,["360"] = 288,["361"] = 289,["362"] = 289,["363"] = 289,["364"] = 289,["365"] = 289,["366"] = 289,["367"] = 289,["368"] = 289,["369"] = 289,["370"] = 289,["371"] = 289,["372"] = 289,["373"] = 289,["374"] = 280,["375"] = 279,["376"] = 278,["377"] = 279,["379"] = 279});
 local ____exports = {}
 local ____dota_ts_adapter = require("lib.dota_ts_adapter")
 local BaseAbility = ____dota_ts_adapter.BaseAbility
@@ -22,7 +22,6 @@ LinkLuaModifier("modifier_evo_slardar_t1_innate_passive", SCRIPT_PATH, 0)
 LinkLuaModifier("modifier_evo_slardar_t1_innate_buff", SCRIPT_PATH, 0)
 LinkLuaModifier("modifier_evo_slardar_t1_q_buff", SCRIPT_PATH, 0)
 LinkLuaModifier("modifier_evo_slardar_t1_w_slow", SCRIPT_PATH, 0)
-LinkLuaModifier("modifier_evo_slardar_t1_e_passive", SCRIPT_PATH, 0)
 ____exports.evo_slardar_innate = __TS__Class()
 local evo_slardar_innate = ____exports.evo_slardar_innate
 evo_slardar_innate.name = "evo_slardar_innate"
@@ -113,7 +112,7 @@ function modifier_evo_slardar_t1_innate_buff.prototype.IsPurgable(self)
     return false
 end
 function modifier_evo_slardar_t1_innate_buff.prototype.GetTexture(self)
-    return "slardar_seaborn_sentinel"
+    return "slardar/t1/innate"
 end
 function modifier_evo_slardar_t1_innate_buff.prototype.OnCreated(self)
     self.bonusMsPct = 10
@@ -194,7 +193,7 @@ function modifier_evo_slardar_t1_q_buff.prototype.IsPurgable(self)
     return true
 end
 function modifier_evo_slardar_t1_q_buff.prototype.GetTexture(self)
-    return "slardar_sprint"
+    return "slardar/t1/q"
 end
 function modifier_evo_slardar_t1_q_buff.prototype.GetEffectName(self)
     return "particles/units/heroes/hero_slardar/slardar_sprint.vpcf"
@@ -314,7 +313,7 @@ function modifier_evo_slardar_t1_w_slow.prototype.IsPurgable(self)
     return true
 end
 function modifier_evo_slardar_t1_w_slow.prototype.GetTexture(self)
-    return "slardar_slithereen_crush"
+    return "slardar/t1/w"
 end
 function modifier_evo_slardar_t1_w_slow.prototype.OnCreated(self)
     self.slowPct = 15
@@ -340,98 +339,6 @@ modifier_evo_slardar_t1_w_slow = __TS__DecorateLegacy(
     modifier_evo_slardar_t1_w_slow
 )
 ____exports.modifier_evo_slardar_t1_w_slow = modifier_evo_slardar_t1_w_slow
-____exports.evo_slardar_t1_e = __TS__Class()
-local evo_slardar_t1_e = ____exports.evo_slardar_t1_e
-evo_slardar_t1_e.name = "evo_slardar_t1_e"
-__TS__ClassExtends(evo_slardar_t1_e, BaseAbility)
-function evo_slardar_t1_e.prototype.GetIntrinsicModifierName(self)
-    return "modifier_evo_slardar_t1_e_passive"
-end
-evo_slardar_t1_e = __TS__DecorateLegacy(
-    {registerAbility(nil, "evo_slardar_t1_e")},
-    evo_slardar_t1_e
-)
-____exports.evo_slardar_t1_e = evo_slardar_t1_e
-____exports.modifier_evo_slardar_t1_e_passive = __TS__Class()
-local modifier_evo_slardar_t1_e_passive = ____exports.modifier_evo_slardar_t1_e_passive
-modifier_evo_slardar_t1_e_passive.name = "modifier_evo_slardar_t1_e_passive"
-__TS__ClassExtends(modifier_evo_slardar_t1_e_passive, BaseModifier)
-function modifier_evo_slardar_t1_e_passive.prototype.____constructor(self, ...)
-    BaseModifier.prototype.____constructor(self, ...)
-    self.attackCount = 0
-end
-function modifier_evo_slardar_t1_e_passive.prototype.IsHidden(self)
-    return self:GetStackCount() <= 0
-end
-function modifier_evo_slardar_t1_e_passive.prototype.IsDebuff(self)
-    return false
-end
-function modifier_evo_slardar_t1_e_passive.prototype.IsPurgable(self)
-    return false
-end
-function modifier_evo_slardar_t1_e_passive.prototype.RemoveOnDeath(self)
-    return false
-end
-function modifier_evo_slardar_t1_e_passive.prototype.GetTexture(self)
-    return "slardar_bash"
-end
-function modifier_evo_slardar_t1_e_passive.prototype.OnCreated(self)
-    self.attackCount = 0
-end
-function modifier_evo_slardar_t1_e_passive.prototype.OnRefresh(self)
-    if self.attackCount == nil then
-        self.attackCount = 0
-    end
-end
-function modifier_evo_slardar_t1_e_passive.prototype.DeclareFunctions(self)
-    return df(nil, {"MODIFIER_EVENT_ON_ATTACK_LANDED"})
-end
-function modifier_evo_slardar_t1_e_passive.prototype.OnAttackLanded(self, event)
-    if not IsServer() then
-        return
-    end
-    local parent = self:GetParent()
-    local target = event.target
-    if not isValidSlardarUnit(nil, parent) or event.attacker ~= parent then
-        return
-    end
-    if parent:PassivesDisabled() then
-        return
-    end
-    if not isValidSlardarEnemy(nil, parent, target) then
-        return
-    end
-    local ab = self:GetAbility()
-    if not ab or ab:IsNull() or ab:GetLevel() <= 0 then
-        return
-    end
-    self.attackCount = (self.attackCount or 0) + 1
-    local req = ab:GetSpecialValueFor("attacks_required") or 4
-    if self.attackCount >= req then
-        self.attackCount = 0
-        self:SetStackCount(0)
-        local stunDur = ab:GetSpecialValueFor("bash_duration") or 0.7
-        local bonusDmg = ab:GetSpecialValueFor("bonus_damage")
-        target:EmitSound("Hero_Slardar.Bash")
-        target:AddNewModifier(parent, ab, "modifier_stunned", {duration = stunDur})
-        if bonusDmg > 0 then
-            ApplyDamage({
-                victim = target,
-                attacker = parent,
-                ability = ab,
-                damage = bonusDmg,
-                damage_type = 1
-            })
-        end
-    else
-        self:SetStackCount(self.attackCount)
-    end
-end
-modifier_evo_slardar_t1_e_passive = __TS__DecorateLegacy(
-    {registerModifier(nil, "modifier_evo_slardar_t1_e_passive")},
-    modifier_evo_slardar_t1_e_passive
-)
-____exports.modifier_evo_slardar_t1_e_passive = modifier_evo_slardar_t1_e_passive
 ____exports.evo_slardar_t1_d = __TS__Class()
 local evo_slardar_t1_d = ____exports.evo_slardar_t1_d
 evo_slardar_t1_d.name = "evo_slardar_t1_d"
@@ -461,7 +368,7 @@ function evo_slardar_t1_d.prototype.OnSpellStart(self)
             armorReduction = armorReduction,
             dmgAmpPct = 0,
             isSlime = false,
-            texture = "slardar_amplify_damage"
+            texture = "slardar/t1/d"
         }
     )
 end

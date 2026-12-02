@@ -4,7 +4,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/slardar/evo_slardar_t1"
-		"AbilityTextureName"			"slardar_seaborn_sentinel"
+		"AbilityTextureName"			"slardar/t1/innate"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
 		"MaxLevel"						"1"
 		"Innate"						"1"
@@ -21,7 +21,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/slardar/evo_slardar_t1"
-		"AbilityTextureName"			"slardar_sprint"
+		"AbilityTextureName"			"slardar/t1/q"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL"
 		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
 		"MaxLevel"						"3"
@@ -39,7 +39,7 @@
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/slardar/evo_slardar_t1"
-		"AbilityTextureName"			"slardar_slithereen_crush"
+		"AbilityTextureName"			"slardar/t1/w"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET"
 		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"
 		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
@@ -58,29 +58,11 @@
 		}
 	}
 
-	"evo_slardar_t1_e"
-	{
-		"BaseClass"						"ability_lua"
-		"ScriptFile"					"abilities/slardar/evo_slardar_t1"
-		"AbilityTextureName"			"slardar_bash"
-		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
-		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"
-		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
-		"SpellDispellableType"			"SPELL_DISPELLABLE_YES_STRONG"
-		"MaxLevel"						"3"
-		"AbilityValues"
-		{
-			"attack_threshold"			"4"
-			"stun_duration"				"0.7"
-			"bonus_damage"				"15 25 35"
-		}
-	}
-
 	"evo_slardar_t1_d"
 	{
 		"BaseClass"						"ability_lua"
 		"ScriptFile"					"abilities/slardar/evo_slardar_t1"
-		"AbilityTextureName"			"slardar_amplify_damage"
+		"AbilityTextureName"			"slardar/t1/d"
 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE"
 		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
 		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"

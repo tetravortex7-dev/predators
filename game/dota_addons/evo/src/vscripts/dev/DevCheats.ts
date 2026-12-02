@@ -12,11 +12,14 @@ export class DevCheats {
     ) {}
 
     public init(): void {
+        if (!IsInToolsMode()) {
+            return;
+        }
         ListenToGameEvent("player_chat", (event) => this.onPlayerChat(event), undefined);
     }
 
     private onPlayerChat(event: GameEventProvidedProperties & PlayerChatEvent): void {
-        if (!IsInToolsMode() && !GameRules.IsCheatMode()) {
+        if (!IsInToolsMode()) {
             return;
         }
 

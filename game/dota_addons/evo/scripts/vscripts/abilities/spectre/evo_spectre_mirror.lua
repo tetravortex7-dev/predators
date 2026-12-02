@@ -69,7 +69,7 @@ function modifier_evo_spectre_mirror_inversion.prototype.RemoveOnDeath(self)
     return false
 end
 function modifier_evo_spectre_mirror_inversion.prototype.GetTexture(self)
-    return "evo_spectre_mirror_inversion"
+    return "spectre/mirror/inversion"
 end
 function modifier_evo_spectre_mirror_inversion.prototype.DeclareFunctions(self)
     return {dotaModifierFunction(nil, "MODIFIER_EVENT_ON_TAKEDAMAGE")}
@@ -145,7 +145,7 @@ function modifier_evo_spectre_mirror_w_buff.prototype.IsPurgable(self)
     return true
 end
 function modifier_evo_spectre_mirror_w_buff.prototype.GetTexture(self)
-    return "evo_spectre_mirror_w"
+    return "spectre/mirror/w"
 end
 function modifier_evo_spectre_mirror_w_buff.prototype.OnCreated(self, params)
     self.bonusAs = 50

@@ -35,7 +35,7 @@ function modifier_evo_spectre_armor_shred.prototype.IsPurgable(self)
     return true
 end
 function modifier_evo_spectre_armor_shred.prototype.GetTexture(self)
-    return "evo_spectre_phantom_w"
+    return "spectre/phantom/w"
 end
 function modifier_evo_spectre_armor_shred.prototype.OnCreated(self, params)
     self.shred = 4
@@ -92,7 +92,7 @@ function modifier_evo_spectre_reality_ms.prototype.IsPurgable(self)
     return true
 end
 function modifier_evo_spectre_reality_ms.prototype.GetTexture(self)
-    return "evo_spectre_phantom_d"
+    return "spectre/phantom/d"
 end
 function modifier_evo_spectre_reality_ms.prototype.OnCreated(self)
     self.msPct = 25
@@ -136,7 +136,7 @@ function modifier_evo_spectre_portal_slow.prototype.IsPurgable(self)
     return true
 end
 function modifier_evo_spectre_portal_slow.prototype.GetTexture(self)
-    return "evo_spectre_phantom_e"
+    return "spectre/phantom/e"
 end
 function modifier_evo_spectre_portal_slow.prototype.OnCreated(self)
     self.slowPct = 15
@@ -177,7 +177,7 @@ function modifier_evo_spectre_bastion_slow.prototype.IsPurgable(self)
     return true
 end
 function modifier_evo_spectre_bastion_slow.prototype.GetTexture(self)
-    return "evo_spectre_bastion_q"
+    return "spectre/bastion/q"
 end
 function modifier_evo_spectre_bastion_slow.prototype.OnCreated(self)
     self.slowPct = 25
@@ -221,7 +221,7 @@ function modifier_evo_spectre_bastion_break_ms.prototype.IsPurgable(self)
     return true
 end
 function modifier_evo_spectre_bastion_break_ms.prototype.GetTexture(self)
-    return "evo_spectre_bastion_e"
+    return "spectre/bastion/e"
 end
 function modifier_evo_spectre_bastion_break_ms.prototype.OnCreated(self)
     self.msPct = 25
@@ -262,7 +262,7 @@ function modifier_evo_spectre_mirror_q_slow.prototype.IsPurgable(self)
     return true
 end
 function modifier_evo_spectre_mirror_q_slow.prototype.GetTexture(self)
-    return "evo_spectre_mirror_q"
+    return "spectre/mirror/q"
 end
 function modifier_evo_spectre_mirror_q_slow.prototype.OnCreated(self)
     self.slowPct = 14

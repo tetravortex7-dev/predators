@@ -153,7 +153,7 @@ function modifier_evo_spectre_mirror_e_active.prototype.IsPurgable(self)
     return true
 end
 function modifier_evo_spectre_mirror_e_active.prototype.GetTexture(self)
-    return "evo_spectre_mirror_e"
+    return "spectre/mirror/e"
 end
 function modifier_evo_spectre_mirror_e_active.prototype.OnCreated(self, params)
     self.physReduce = 35
@@ -231,7 +231,7 @@ function modifier_evo_spectre_mirror_e_taunt.prototype.IsPurgable(self)
     return true
 end
 function modifier_evo_spectre_mirror_e_taunt.prototype.GetTexture(self)
-    return "evo_spectre_mirror_e"
+    return "spectre/mirror/e"
 end
 function modifier_evo_spectre_mirror_e_taunt.prototype.OnCreated(self)
     if not IsServer() then
@@ -303,7 +303,7 @@ function modifier_evo_spectre_mirror_r_aura.prototype.IsPurgable(self)
     return false
 end
 function modifier_evo_spectre_mirror_r_aura.prototype.GetTexture(self)
-    return "evo_spectre_mirror_r"
+    return "spectre/mirror/r"
 end
 function modifier_evo_spectre_mirror_r_aura.prototype.IsAura(self)
     return true
@@ -365,7 +365,7 @@ function modifier_evo_spectre_mirror_r_ally.prototype.IsPurgable(self)
     return false
 end
 function modifier_evo_spectre_mirror_r_ally.prototype.GetTexture(self)
-    return "evo_spectre_mirror_r"
+    return "spectre/mirror/r"
 end
 function modifier_evo_spectre_mirror_r_ally.prototype.DeclareFunctions(self)
     return {dotaModifierFunction(nil, "MODIFIER_EVENT_ON_TAKEDAMAGE")}

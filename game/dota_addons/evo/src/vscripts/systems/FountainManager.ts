@@ -24,6 +24,7 @@ export class FountainManager {
     private readonly playerBaseIndex: Map<PlayerID, number> = new Map();
     private readonly baseCounts: [number, number] = [0, 0];
     private readonly initialSpawnDone: Set<PlayerID> = new Set();
+    private readonly courierSpawned: Set<PlayerID> = new Set();
     private readonly pendingRespawn: Set<PlayerID> = new Set();
     private readonly lastTeleportTime: Map<PlayerID, number> = new Map();
 
@@ -281,10 +282,24 @@ export class FountainManager {
             this.initialSpawnDone.add(playerId);
             FindClearSpaceForUnit(hero, homePos, true);
             hero.Stop();
+            if (isInitial) {
+                this.spawnStartingFlyingCourier(playerId, homePos);
+            }
             this.focusCameraBriefly(playerId, hero);
         }
 
         this.syncFountainHudState(false);
+    }
+
+    private spawnStartingFlyingCourier(playerId: PlayerID, homePos: Vector): void {
+        if (this.courierSpawned.has(playerId)) return;
+        const player = PlayerResource.GetPlayer(playerId);
+        if (!player || player.IsNull()) return;
+        this.courierSpawned.add(playerId);
+        const courier = player.SpawnCourierAtPosition(homePos);
+        if (courier && !courier.IsNull() && IsValidEntity(courier)) {
+            courier.UpgradeCourier(3);
+        }
     }
 
     private onEntityKilled(event: GameEventProvidedProperties & EntityKilledEvent): void {

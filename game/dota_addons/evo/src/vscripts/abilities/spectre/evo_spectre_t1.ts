@@ -65,7 +65,7 @@ export class modifier_evo_spectre_dispersion_haste extends BaseModifier {
         return true;
     }
     GetTexture(): string {
-        return "evo_spectre_phantom_dispersion";
+        return "spectre/phantom/dispersion";
     }
     OnCreated(): void {
         this.msPct = 15;
@@ -103,7 +103,7 @@ export class modifier_evo_spectre_dispersion_charge extends BaseModifier {
         return false;
     }
     GetTexture(): string {
-        return "evo_spectre_phantom_dispersion";
+        return "spectre/phantom/dispersion";
     }
     OnCreated(): void {
         if (IsServer() && this.GetStackCount() <= 0) {
@@ -177,8 +177,8 @@ export class modifier_evo_spectre_dispersion extends BaseModifier {
         const ability = this.GetAbility();
         if (ability && !ability.IsNull()) {
             const name = ability.GetAbilityName();
-            if (name === "evo_spectre_dispersion") return "evo_spectre_dispersion";
-            if (name.startsWith("evo_spectre_phantom_dispersion")) return "evo_spectre_phantom_dispersion";
+            if (name === "evo_spectre_dispersion") return "spectre/t1/dispersion";
+            if (name.startsWith("evo_spectre_phantom_dispersion")) return "spectre/phantom/dispersion";
         }
         return "spectre_dispersion";
     }

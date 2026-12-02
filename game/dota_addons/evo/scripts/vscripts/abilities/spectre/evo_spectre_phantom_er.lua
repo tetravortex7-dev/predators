@@ -444,7 +444,7 @@ function modifier_evo_spectre_phantom_r_storm.prototype.IsPurgable(self)
     return false
 end
 function modifier_evo_spectre_phantom_r_storm.prototype.GetTexture(self)
-    return "evo_spectre_phantom_r"
+    return "spectre/phantom/r"
 end
 modifier_evo_spectre_phantom_r_storm = __TS__DecorateLegacy(
     {registerModifier(nil, "modifier_evo_spectre_phantom_r_storm")},
@@ -465,7 +465,7 @@ function modifier_evo_spectre_phantom_r_free_d.prototype.IsPurgable(self)
     return false
 end
 function modifier_evo_spectre_phantom_r_free_d.prototype.GetTexture(self)
-    return "evo_spectre_phantom_d"
+    return "spectre/phantom/d"
 end
 modifier_evo_spectre_phantom_r_free_d = __TS__DecorateLegacy(
     {registerModifier(nil, "modifier_evo_spectre_phantom_r_free_d")},

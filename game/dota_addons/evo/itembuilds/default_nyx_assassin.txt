@@ -9,7 +9,7 @@
 		{
 			"item"		"item_mantle"
 			"item"		"item_circlet"
-			"item"		"item_branches"
+			"item"		"item_bottle"
 			"item"		"item_evo_greater_clarity"
 			"item"		"item_evo_cocktail"
 		}

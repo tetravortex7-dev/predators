@@ -205,6 +205,8 @@ export class EvoGameMode {
         this.detectionSlotManager.init();
         this.itemSystemManager.init();
         this.gemFortificationManager.init();
-        this.devCheats.init();
+        if (IsInToolsMode()) {
+            this.devCheats.init();
+        }
     }
 }

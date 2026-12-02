@@ -117,7 +117,7 @@ export class modifier_evo_spectre_mirror_e_active extends BaseModifier {
         return true;
     }
     GetTexture(): string {
-        return "evo_spectre_mirror_e";
+        return "spectre/mirror/e";
     }
     OnCreated(params: { shield?: number }): void {
         this.physReduce = 35;
@@ -172,7 +172,7 @@ export class modifier_evo_spectre_mirror_e_taunt extends BaseModifier {
         return true;
     }
     GetTexture(): string {
-        return "evo_spectre_mirror_e";
+        return "spectre/mirror/e";
     }
     OnCreated(): void {
         if (!IsServer()) return;
@@ -232,7 +232,7 @@ export class modifier_evo_spectre_mirror_r_aura extends BaseModifier {
         return false;
     }
     GetTexture(): string {
-        return "evo_spectre_mirror_r";
+        return "spectre/mirror/r";
     }
     IsAura(): boolean {
         return true;
@@ -280,7 +280,7 @@ export class modifier_evo_spectre_mirror_r_ally extends BaseModifier {
         return false;
     }
     GetTexture(): string {
-        return "evo_spectre_mirror_r";
+        return "spectre/mirror/r";
     }
     DeclareFunctions(): ModifierFunction[] {
         return [dotaModifierFunction("MODIFIER_EVENT_ON_TAKEDAMAGE")];

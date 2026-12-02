@@ -556,7 +556,7 @@ function modifier_evo_spectre_mirror_q_phase.prototype.IsPurgable(self)
     return true
 end
 function modifier_evo_spectre_mirror_q_phase.prototype.GetTexture(self)
-    return "evo_spectre_mirror_q"
+    return "spectre/mirror/q"
 end
 function modifier_evo_spectre_mirror_q_phase.prototype.OnCreated(self)
     self.msPct = 14

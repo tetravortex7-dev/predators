@@ -75,30 +75,6 @@
     "ru": "ДЛИТЕЛЬНОСТЬ ЗАМЕДЛЕНИЯ:",
     "en": "SLOW DURATION:"
   },
-  "DOTA_Tooltip_ability_evo_slardar_t1_e": {
-    "ru": "Глубокий удар",
-    "en": "Bash of the Deep"
-  },
-  "DOTA_Tooltip_ability_evo_slardar_t1_e_Description": {
-    "ru": "Каждая <b>%attack_threshold%-я атака</b> по врагу <font color='#7998b5'>оглушает</font> цель на <font color='#7998b5'>%stun_duration%</font> сек. и наносит <font color='#e03e2e'>%bonus_damage% дополнительного физического урона</font>.<br><br>Тип развеивания: <span class=\"GameplayValues GameplayVariable\">сильное</span>",
-    "en": "Every <b>%attack_threshold%th attack</b> against an enemy <font color='#7998b5'>bashes</font> the target for <font color='#7998b5'>%stun_duration%</font>s and deals <font color='#e03e2e'>%bonus_damage% bonus physical damage</font>.<br><br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Strong Dispel</span>"
-  },
-  "DOTA_Tooltip_ability_evo_slardar_t1_e_Note0": {
-    "ru": "Проходит сквозь невосприимчивость к эффектам, не срабатывает по постройкам и отключается истощением.",
-    "en": "Pierces debuff immunity, does not trigger against buildings, and is disabled by Break."
-  },
-  "DOTA_Tooltip_ability_evo_slardar_t1_e_attack_threshold": {
-    "ru": "АТАК ДО СРАБАТЫВАНИЯ:",
-    "en": "ATTACKS REQUIRED:"
-  },
-  "DOTA_Tooltip_ability_evo_slardar_t1_e_stun_duration": {
-    "ru": "ДЛИТЕЛЬНОСТЬ ОГЛУШЕНИЯ:",
-    "en": "BASH DURATION:"
-  },
-  "DOTA_Tooltip_ability_evo_slardar_t1_e_bonus_damage": {
-    "ru": "ДОП. УРОН:",
-    "en": "BONUS DAMAGE:"
-  },
   "DOTA_Tooltip_ability_evo_slardar_t1_d": {
     "ru": "Едкая дымка",
     "en": "Corrosive Haze"
@@ -1578,14 +1554,6 @@
   "DOTA_Tooltip_modifier_evo_slardar_t1_w_slow_Description": {
     "ru": "Скорость передвижения изменена на <font color='#7998b5'>%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>.",
     "en": "Movement speed modified by <font color='#7998b5'>%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>."
-  },
-  "DOTA_Tooltip_modifier_evo_slardar_t1_e_passive": {
-    "ru": "Глубокий удар",
-    "en": "Bash of the Deep"
-  },
-  "DOTA_Tooltip_modifier_evo_slardar_t1_e_passive_Description": {
-    "ru": "Счётчик атак способности <b>Глубокий удар</b>. На 4-й атаке цель будет <font color='#7998b5'>оглушена</font> и получит дополнительный <font color='#e03e2e'>физический урон</font>.",
-    "en": "Attack counter for <b>Bash of the Deep</b>. The 4th attack will <font color='#7998b5'>bash</font> the target and deal bonus <font color='#e03e2e'>physical damage</font>."
   },
   "DOTA_Tooltip_modifier_evo_slardar_slug_innate_buff": {
     "ru": "Слизистый покров",
