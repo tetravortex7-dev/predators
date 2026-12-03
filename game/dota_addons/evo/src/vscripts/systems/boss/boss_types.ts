@@ -67,10 +67,10 @@ export interface ActiveBossRuntime {
 
 export const BOSS_TEAM = DotaTeam.CUSTOM_5;
 export const BOSS_AI_TICK_SECONDS = 0.25;
-export const BOSS_PASSIVE_XP_PER_SEC = 11;
+export const BOSS_PASSIVE_XP_PER_SEC = 5;
 export const BOSS_PASSIVE_GOLD_PER_SEC = 13;
 export const BOSS_DEAD_PASSIVE_RATIO = 0.6;
-export const BOSS_CREEP_XP_MULTIPLIER = 1.3;
+export const BOSS_CREEP_XP_MULTIPLIER = 1.75;
 export const BOSS_HERO_KILL_XP = 650;
 export const BOSS_HERO_KILL_GOLD = 400;
 
@@ -286,4 +286,26 @@ export function discoverBossMapPositions(): {
     }
 
     return { fountainPositions, bossSpawnPoints, patrolWaypoints };
+}
+
+export function countLiveNeutralsNear(pos: Vector, radius: number = 600): number {
+    const units = FindUnitsInRadius(
+        BOSS_TEAM,
+        pos,
+        undefined,
+        radius,
+        UnitTargetTeam.ENEMY,
+        UnitTargetType.BASIC,
+        UnitTargetFlags.NONE,
+        FindOrder.ANY,
+        false
+    );
+    let count = 0;
+    for (const u of units) {
+        if (!u || u.IsNull() || !IsValidEntity(u) || !u.IsAlive()) continue;
+        if (u.GetTeamNumber() !== DotaTeam.NEUTRALS) continue;
+        if (u.IsInvulnerable() || u.IsOutOfGame()) continue;
+        count += 1;
+    }
+    return count;
 }

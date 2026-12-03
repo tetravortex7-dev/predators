@@ -3,12 +3,13 @@ import {
     ActiveBossRuntime,
     BOSS_TEAM,
     PatrolWaypoint,
+    countLiveNeutralsNear,
     distance2D,
     isCampUnlockedForBoss,
     isHeroProtectedByFountain,
     isNearAnyFountain,
 } from "../../boss_types";
-import { countLiveNeutralsNear } from "../../boss_tactics";
+import { analyzeEnemyThreatProfile } from "../../boss_itemizer";
 import { BossBrain, BossBrainContext } from "../boss_brain_types";
 import { useChaosKnightCombatAbilities, useChaosKnightFarmAbilities } from "./use_abilities";
 
@@ -201,6 +202,45 @@ export const CHAOS_KNIGHT_BOSS_BRAIN: BossBrain = {
         if (rift && !rift.IsNull() && rift.GetLevel() > 0 && rift.IsFullyCastable()) {
             return Math.max(550, rift.GetCastRange(unit.GetAbsOrigin(), undefined));
         }
+        return undefined;
+    },
+
+    chooseTalent(
+        runtime: ActiveBossRuntime | undefined,
+        _hero: CDOTA_BaseNPC_Hero,
+        tier: number,
+        left: CDOTABaseAbility,
+        right: CDOTABaseAbility
+    ): CDOTABaseAbility | undefined {
+        const style = runtime?.playstyle ?? "BRUISER";
+        const profile = analyzeEnemyThreatProfile();
+        let targetName: string | undefined;
+
+        if (tier === 0) {
+            targetName =
+                style === "GANKER" || profile === "MAGES"
+                    ? "special_bonus_unique_chaos_knight_2"
+                    : "special_bonus_unique_chaos_knight_6";
+        } else if (tier === 1) {
+            targetName =
+                style === "GANKER"
+                    ? "special_bonus_unique_chaos_knight_8"
+                    : "special_bonus_strength_10";
+        } else if (tier === 2) {
+            targetName =
+                style === "GANKER" && profile !== "MAGES" && profile !== "CARRIES"
+                    ? "special_bonus_unique_chaos_knight_3"
+                    : "special_bonus_unique_chaos_knight";
+        } else if (tier === 3) {
+            targetName =
+                style === "BRUISER" || profile === "TANKS"
+                    ? "special_bonus_unique_chaos_knight_5"
+                    : "special_bonus_unique_chaos_knight_7";
+        }
+
+        if (!targetName) return undefined;
+        if (left.GetAbilityName() === targetName) return left;
+        if (right.GetAbilityName() === targetName) return right;
         return undefined;
     },
 

@@ -95,8 +95,7 @@
 	"item_ultimate_scepter"
 	{"ItemPurchasable"				"0"}
 	"item_recipe_ultimate_scepter"
-	{"ItemPurchasable"				"0"
-	 "ItemRecipe"					"0"}
+	{"ItemPurchasable"				"0"}
 
 	"item_ultimate_scepter_2"
 	{"ItemPurchasable"				"0"}

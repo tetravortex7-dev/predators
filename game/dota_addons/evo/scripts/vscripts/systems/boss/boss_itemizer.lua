@@ -6,15 +6,69 @@ local __TS__ObjectAssign = ____lualib.__TS__ObjectAssign
 local __TS__ArrayIndexOf = ____lualib.__TS__ArrayIndexOf
 local __TS__ArraySplice = ____lualib.__TS__ArraySplice
 local __TS__SourceMapTraceBack = ____lualib.__TS__SourceMapTraceBack
-__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["11"] = 36,["12"] = 1,["13"] = 1,["14"] = 2,["15"] = 2,["16"] = 2,["17"] = 2,["18"] = 269,["19"] = 270,["22"] = 272,["24"] = 273,["25"] = 273,["27"] = 274,["28"] = 275,["29"] = 275,["31"] = 276,["32"] = 277,["33"] = 277,["35"] = 278,["36"] = 278,["38"] = 279,["42"] = 273,["45"] = 283,["48"] = 285,["49"] = 286,["50"] = 287,["51"] = 289,["52"] = 290,["53"] = 291,["56"] = 293,["57"] = 294,["58"] = 295,["59"] = 295,["60"] = 295,["61"] = 295,["62"] = 295,["63"] = 295,["64"] = 295,["65"] = 296,["68"] = 14,["69"] = 14,["70"] = 14,["71"] = 14,["72"] = 14,["73"] = 14,["74"] = 14,["75"] = 14,["76"] = 14,["77"] = 14,["78"] = 14,["79"] = 14,["80"] = 14,["81"] = 14,["82"] = 14,["83"] = 14,["84"] = 14,["85"] = 14,["86"] = 14,["87"] = 14,["88"] = 14,["89"] = 36,["90"] = 43,["91"] = 43,["92"] = 43,["93"] = 43,["94"] = 43,["95"] = 43,["96"] = 43,["97"] = 43,["98"] = 43,["99"] = 43,["100"] = 43,["101"] = 55,["102"] = 55,["103"] = 55,["104"] = 55,["105"] = 55,["106"] = 55,["107"] = 55,["108"] = 55,["109"] = 55,["110"] = 55,["111"] = 55,["112"] = 55,["113"] = 55,["114"] = 69,["115"] = 69,["116"] = 69,["117"] = 69,["118"] = 69,["119"] = 69,["120"] = 69,["121"] = 69,["122"] = 69,["123"] = 69,["124"] = 69,["125"] = 81,["126"] = 82,["127"] = 83,["128"] = 84,["130"] = 86,["131"] = 86,["133"] = 87,["134"] = 88,["135"] = 88,["137"] = 89,["138"] = 89,["139"] = 89,["140"] = 89,["141"] = 89,["143"] = 90,["144"] = 91,["145"] = 91,["147"] = 93,["148"] = 94,["149"] = 94,["150"] = 95,["151"] = 95,["152"] = 96,["153"] = 96,["155"] = 98,["156"] = 99,["159"] = 102,["160"] = 102,["162"] = 103,["163"] = 104,["164"] = 104,["166"] = 105,["167"] = 106,["168"] = 106,["170"] = 107,["171"] = 107,["173"] = 108,["174"] = 108,["178"] = 102,["183"] = 86,["186"] = 112,["187"] = 113,["188"] = 113,["190"] = 114,["191"] = 114,["193"] = 115,["194"] = 115,["196"] = 116,["197"] = 116,["199"] = 117,["200"] = 81,["201"] = 120,["202"] = 121,["203"] = 122,["204"] = 122,["207"] = 124,["208"] = 120,["209"] = 127,["210"] = 128,["212"] = 129,["213"] = 129,["214"] = 130,["215"] = 131,["216"] = 131,["218"] = 129,["221"] = 133,["222"] = 127,["223"] = 136,["224"] = 141,["225"] = 143,["226"] = 144,["228"] = 147,["229"] = 148,["230"] = 149,["231"] = 150,["232"] = 151,["234"] = 153,["235"] = 154,["236"] = 155,["237"] = 156,["239"] = 159,["240"] = 160,["241"] = 161,["242"] = 162,["243"] = 163,["245"] = 165,["246"] = 166,["248"] = 168,["249"] = 169,["250"] = 170,["251"] = 171,["252"] = 172,["254"] = 174,["255"] = 175,["257"] = 177,["258"] = 178,["259"] = 179,["260"] = 180,["261"] = 181,["263"] = 183,["264"] = 184,["267"] = 187,["268"] = 188,["271"] = 192,["272"] = 193,["273"] = 194,["274"] = 195,["276"] = 198,["277"] = 199,["279"] = 201,["280"] = 202,["282"] = 204,["283"] = 205,["285"] = 207,["286"] = 208,["288"] = 211,["289"] = 212,["290"] = 213,["291"] = 213,["293"] = 214,["294"] = 214,["297"] = 217,["298"] = 218,["300"] = 219,["301"] = 219,["304"] = 220,["305"] = 220,["307"] = 221,["308"] = 222,["309"] = 222,["311"] = 223,["312"] = 224,["313"] = 225,["315"] = 227,["318"] = 220,["325"] = 232,["326"] = 136,["327"] = 235,["328"] = 236,["329"] = 237,["330"] = 239,["331"] = 240,["332"] = 241,["333"] = 242,["334"] = 243,["337"] = 246,["338"] = 247,["339"] = 248,["340"] = 249,["341"] = 250,["342"] = 251,["343"] = 251,["345"] = 253,["346"] = 254,["347"] = 255,["348"] = 255,["351"] = 257,["352"] = 258,["355"] = 266,["356"] = 235,["357"] = 300,["358"] = 301,["359"] = 302,["360"] = 303,["362"] = 305,["363"] = 306,["364"] = 307,["366"] = 309,["367"] = 309,["369"] = 310,["370"] = 311,["371"] = 300});
+__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["11"] = 40,["12"] = 1,["13"] = 1,["14"] = 2,["15"] = 2,["16"] = 2,["17"] = 2,["18"] = 131,["19"] = 132,["21"] = 133,["22"] = 133,["23"] = 134,["24"] = 135,["25"] = 135,["27"] = 133,["30"] = 137,["32"] = 218,["33"] = 223,["34"] = 224,["35"] = 225,["36"] = 225,["38"] = 226,["39"] = 226,["42"] = 229,["43"] = 230,["45"] = 231,["46"] = 231,["49"] = 232,["50"] = 232,["52"] = 233,["53"] = 234,["54"] = 234,["56"] = 235,["57"] = 237,["58"] = 242,["60"] = 244,["63"] = 232,["70"] = 249,["72"] = 352,["73"] = 353,["76"] = 355,["78"] = 356,["79"] = 356,["81"] = 357,["82"] = 358,["83"] = 358,["85"] = 359,["86"] = 360,["87"] = 360,["89"] = 361,["90"] = 361,["92"] = 362,["96"] = 356,["99"] = 366,["102"] = 368,["103"] = 369,["104"] = 370,["105"] = 372,["106"] = 373,["107"] = 374,["110"] = 376,["111"] = 377,["112"] = 378,["113"] = 378,["114"] = 378,["115"] = 378,["116"] = 378,["117"] = 378,["118"] = 378,["119"] = 379,["122"] = 14,["123"] = 14,["124"] = 14,["125"] = 14,["126"] = 14,["127"] = 14,["128"] = 14,["129"] = 14,["130"] = 14,["131"] = 14,["132"] = 14,["133"] = 14,["134"] = 14,["135"] = 14,["136"] = 14,["137"] = 14,["138"] = 14,["139"] = 14,["140"] = 14,["141"] = 14,["142"] = 14,["143"] = 14,["144"] = 14,["145"] = 14,["146"] = 14,["147"] = 40,["148"] = 47,["149"] = 47,["150"] = 47,["151"] = 47,["152"] = 47,["153"] = 47,["154"] = 47,["155"] = 47,["156"] = 47,["157"] = 47,["158"] = 47,["159"] = 59,["160"] = 59,["161"] = 59,["162"] = 59,["163"] = 59,["164"] = 59,["165"] = 59,["166"] = 59,["167"] = 59,["168"] = 59,["169"] = 59,["170"] = 59,["171"] = 59,["172"] = 73,["173"] = 73,["174"] = 73,["175"] = 73,["176"] = 73,["177"] = 73,["178"] = 73,["179"] = 73,["180"] = 73,["181"] = 73,["182"] = 73,["183"] = 85,["184"] = 86,["185"] = 87,["186"] = 88,["188"] = 90,["189"] = 90,["191"] = 91,["192"] = 92,["193"] = 92,["195"] = 93,["196"] = 93,["197"] = 93,["198"] = 93,["199"] = 93,["201"] = 94,["202"] = 95,["203"] = 95,["205"] = 97,["206"] = 98,["207"] = 98,["208"] = 99,["209"] = 99,["210"] = 100,["211"] = 100,["213"] = 102,["214"] = 103,["217"] = 106,["218"] = 106,["220"] = 107,["221"] = 108,["222"] = 108,["224"] = 109,["225"] = 110,["226"] = 110,["228"] = 111,["229"] = 111,["231"] = 112,["232"] = 112,["236"] = 106,["241"] = 90,["244"] = 116,["245"] = 117,["246"] = 117,["248"] = 118,["249"] = 118,["251"] = 119,["252"] = 119,["254"] = 120,["255"] = 120,["257"] = 121,["258"] = 85,["259"] = 124,["260"] = 125,["261"] = 126,["262"] = 126,["265"] = 128,["266"] = 124,["267"] = 140,["268"] = 145,["269"] = 147,["270"] = 148,["272"] = 151,["273"] = 152,["274"] = 153,["275"] = 154,["276"] = 155,["278"] = 157,["279"] = 158,["280"] = 159,["281"] = 160,["283"] = 163,["284"] = 164,["285"] = 165,["286"] = 166,["287"] = 167,["289"] = 169,["290"] = 170,["292"] = 172,["293"] = 173,["294"] = 174,["295"] = 175,["296"] = 176,["298"] = 178,["299"] = 179,["301"] = 181,["302"] = 182,["303"] = 183,["304"] = 184,["305"] = 185,["307"] = 187,["308"] = 188,["311"] = 191,["312"] = 192,["315"] = 196,["316"] = 197,["317"] = 198,["318"] = 199,["320"] = 202,["321"] = 203,["323"] = 205,["324"] = 206,["326"] = 208,["327"] = 209,["329"] = 211,["330"] = 212,["332"] = 215,["333"] = 140,["334"] = 252,["335"] = 257,["336"] = 258,["337"] = 260,["338"] = 261,["340"] = 264,["341"] = 265,["342"] = 266,["343"] = 267,["344"] = 268,["346"] = 270,["347"] = 271,["349"] = 273,["350"] = 274,["352"] = 276,["353"] = 277,["356"] = 280,["357"] = 281,["358"] = 282,["359"] = 283,["361"] = 285,["362"] = 286,["363"] = 287,["364"] = 288,["365"] = 289,["367"] = 291,["368"] = 292,["371"] = 296,["372"] = 297,["373"] = 298,["374"] = 299,["376"] = 302,["377"] = 303,["379"] = 305,["380"] = 306,["382"] = 308,["383"] = 309,["385"] = 312,["386"] = 252,["387"] = 315,["388"] = 316,["389"] = 318,["390"] = 318,["391"] = 319,["393"] = 320,["395"] = 317,["396"] = 322,["397"] = 323,["398"] = 324,["399"] = 325,["400"] = 326,["403"] = 329,["404"] = 330,["405"] = 331,["406"] = 332,["407"] = 333,["408"] = 334,["409"] = 334,["411"] = 336,["412"] = 337,["413"] = 338,["414"] = 338,["417"] = 340,["418"] = 341,["421"] = 349,["422"] = 315,["423"] = 383,["424"] = 384,["425"] = 385,["426"] = 386,["428"] = 388,["429"] = 389,["430"] = 390,["432"] = 392,["433"] = 392,["435"] = 393,["436"] = 394,["437"] = 383});
 local ____exports = {}
-local tryLockAndFortifyT5Slot, BOSS_GEM_POOL
+local countMainInventoryItems, resolveAdaptivePlan, tryLockAndFortifyT5Slot, BOSS_GEM_POOL
 local ____game_constants = require("data.game_constants")
 local EVO_PLAYABLE_TEAMS = ____game_constants.EVO_PLAYABLE_TEAMS
 local ____evo_boss_relics = require("items.boss.evo_boss_relics")
 local GEM_CONFIG_BY_NAME = ____evo_boss_relics.GEM_CONFIG_BY_NAME
 local applyFortificationToTarget = ____evo_boss_relics.applyFortificationToTarget
 local isFortifiableCandidate = ____evo_boss_relics.isFortifiableCandidate
+function countMainInventoryItems(self, unit)
+    local count = 0
+    do
+        local slot = 0
+        while slot <= 5 do
+            local item = unit:GetItemInSlot(slot)
+            if item and not item:IsNull() then
+                count = count + 1
+            end
+            slot = slot + 1
+        end
+    end
+    return count
+end
+function resolveAdaptivePlan(self, runtime, unit, plan)
+    local usedSlots = countMainInventoryItems(nil, unit)
+    for ____, opt in ipairs(plan) do
+        if opt.replaces ~= nil then
+            return opt
+        end
+        if usedSlots < 6 then
+            return opt
+        end
+    end
+    if usedSlots >= 6 then
+        for ____, opt in ipairs(plan) do
+            do
+                if not opt.isT5 then
+                    goto __continue60
+                end
+                do
+                    local slot = 0
+                    while slot <= 5 do
+                        do
+                            local existing = unit:GetItemInSlot(slot)
+                            if not existing or existing:IsNull() then
+                                goto __continue62
+                            end
+                            local name = existing:GetAbilityName()
+                            if name == "item_phase_boots" or name == "item_power_treads" or runtime.lockedT5Items:has(name) or ____exports.BOSS_T5_ITEMS:has(name) then
+                                goto __continue62
+                            end
+                            return __TS__ObjectAssign({}, opt, {replaces = name})
+                        end
+                        ::__continue62::
+                        slot = slot + 1
+                    end
+                end
+            end
+            ::__continue60::
+        end
+    end
+    return nil
+end
 function tryLockAndFortifyT5Slot(self, runtime, unit, now)
     if now < 300 or now - runtime.lastT5LockTime < 300 then
         return
@@ -26,19 +80,19 @@ function tryLockAndFortifyT5Slot(self, runtime, unit, now)
             do
                 local item = unit:GetItemInSlot(slot)
                 if not item or item:IsNull() or not IsValidEntity(item) then
-                    goto __continue75
+                    goto __continue96
                 end
                 local name = item:GetAbilityName()
                 if not ____exports.BOSS_T5_ITEMS:has(name) then
-                    goto __continue75
+                    goto __continue96
                 end
                 if runtime.lockedT5Items:has(name) or not isFortifiableCandidate(nil, item) then
-                    goto __continue75
+                    goto __continue96
                 end
                 candidate = item
                 break
             end
-            ::__continue75::
+            ::__continue96::
             slot = slot + 1
         end
     end
@@ -84,7 +138,11 @@ ____exports.BOSS_T5_ITEMS = __TS__New(Set, {
     "item_satanic",
     "item_heart",
     "item_skadi",
-    "item_assault"
+    "item_assault",
+    "item_shivas_guard",
+    "item_greater_crit",
+    "item_hurricane_pike",
+    "item_octarine_core"
 })
 BOSS_GEM_POOL = {"item_evo_gem_amber", "item_evo_gem_dark", "item_evo_gem_emerald", "item_evo_gem_solar"}
 local TANK_ITEMS = __TS__New(Set, {
@@ -206,20 +264,6 @@ local function hasItemOrUpgrade(self, unit, names)
     end
     return false
 end
-local function countMainInventoryItems(self, unit)
-    local count = 0
-    do
-        local slot = 0
-        while slot <= 5 do
-            local item = unit:GetItemInSlot(slot)
-            if item and not item:IsNull() then
-                count = count + 1
-            end
-            slot = slot + 1
-        end
-    end
-    return count
-end
 local function pickNextAdaptivePurchase(self, runtime, unit, profile)
     local plan = {}
     if not hasItemOrUpgrade(nil, unit, {"item_phase_boots"}) then
@@ -285,48 +329,70 @@ local function pickNextAdaptivePurchase(self, runtime, unit, profile)
     if not hasItemOrUpgrade(nil, unit, {"item_abyssal_blade"}) then
         plan[#plan + 1] = {itemName = "item_abyssal_blade", goldCost = 6250, isT5 = true}
     end
-    local usedSlots = countMainInventoryItems(nil, unit)
-    for ____, opt in ipairs(plan) do
-        if opt.replaces ~= nil then
-            return opt
-        end
-        if usedSlots < 6 then
-            return opt
-        end
+    return resolveAdaptivePlan(nil, runtime, unit, plan)
+end
+local function pickNevermoreAdaptivePurchase(self, runtime, unit, profile)
+    local plan = {}
+    local preferMagic = runtime.playstyle == "GANKER" or profile == "CARRIES"
+    if not hasItemOrUpgrade(nil, unit, {"item_power_treads"}) then
+        plan[#plan + 1] = {itemName = "item_power_treads", goldCost = 1400}
     end
-    if usedSlots >= 6 then
-        for ____, opt in ipairs(plan) do
-            do
-                if not opt.isT5 then
-                    goto __continue59
-                end
-                do
-                    local slot = 0
-                    while slot <= 5 do
-                        do
-                            local existing = unit:GetItemInSlot(slot)
-                            if not existing or existing:IsNull() then
-                                goto __continue61
-                            end
-                            local name = existing:GetAbilityName()
-                            if name == "item_phase_boots" or runtime.lockedT5Items:has(name) or ____exports.BOSS_T5_ITEMS:has(name) then
-                                goto __continue61
-                            end
-                            return __TS__ObjectAssign({}, opt, {replaces = name})
-                        end
-                        ::__continue61::
-                        slot = slot + 1
-                    end
-                end
+    if preferMagic then
+        if not hasItemOrUpgrade(nil, unit, {"item_blink", "item_evo_aether_blink", "item_evo_phantom_blink"}) then
+            plan[#plan + 1] = {itemName = "item_blink", goldCost = 2250}
+        elseif unit:FindItemInInventory("item_blink") ~= nil then
+            plan[#plan + 1] = {itemName = "item_evo_aether_blink", replaces = "item_blink", goldCost = 3000, isT5 = true}
+        end
+        if not hasItemOrUpgrade(nil, unit, {"item_cyclone"}) then
+            plan[#plan + 1] = {itemName = "item_cyclone", goldCost = 2725}
+        end
+        if not hasItemOrUpgrade(nil, unit, {"item_shivas_guard"}) then
+            plan[#plan + 1] = {itemName = "item_shivas_guard", goldCost = 5175, isT5 = true}
+        end
+        if not hasItemOrUpgrade(nil, unit, {"item_evo_archmages_staff"}) then
+            plan[#plan + 1] = {itemName = "item_evo_archmages_staff", goldCost = 5400, isT5 = true}
+        end
+    else
+        if not hasItemOrUpgrade(nil, unit, {"item_dragon_lance", "item_hurricane_pike"}) then
+            plan[#plan + 1] = {itemName = "item_dragon_lance", goldCost = 1900}
+        elseif unit:FindItemInInventory("item_dragon_lance") ~= nil then
+            plan[#plan + 1] = {itemName = "item_hurricane_pike", replaces = "item_dragon_lance", goldCost = 2550, isT5 = true}
+        end
+        if profile == "TANKS" then
+            if not hasItemOrUpgrade(nil, unit, {"item_evo_shieldbreaker", "item_evo_thors_hammer"}) then
+                plan[#plan + 1] = {itemName = "item_evo_shieldbreaker", goldCost = 3200}
+            elseif unit:FindItemInInventory("item_evo_shieldbreaker") ~= nil then
+                plan[#plan + 1] = {itemName = "item_evo_thors_hammer", replaces = "item_evo_shieldbreaker", goldCost = 3200, isT5 = true}
             end
-            ::__continue59::
+        elseif profile == "MAGES" and not hasItemOrUpgrade(nil, unit, {"item_evo_aegis_cloak"}) then
+            plan[#plan + 1] = {itemName = "item_evo_aegis_cloak", goldCost = 4600, isT5 = true}
         end
     end
-    return nil
+    if not hasItemOrUpgrade(nil, unit, {"item_black_king_bar", "item_evo_grand_cross"}) then
+        plan[#plan + 1] = {itemName = "item_black_king_bar", goldCost = 4050}
+    elseif unit:FindItemInInventory("item_black_king_bar") ~= nil then
+        plan[#plan + 1] = {itemName = "item_evo_grand_cross", replaces = "item_black_king_bar", goldCost = 2800, isT5 = true}
+    end
+    if not hasItemOrUpgrade(nil, unit, {"item_satanic", "item_evo_bloodsucker"}) then
+        plan[#plan + 1] = {itemName = "item_evo_bloodsucker", goldCost = 5200, isT5 = true}
+    end
+    if not hasItemOrUpgrade(nil, unit, {"item_skadi"}) then
+        plan[#plan + 1] = {itemName = "item_skadi", goldCost = 5300, isT5 = true}
+    end
+    if not hasItemOrUpgrade(nil, unit, {"item_greater_crit"}) then
+        plan[#plan + 1] = {itemName = "item_greater_crit", goldCost = 5100, isT5 = true}
+    end
+    return resolveAdaptivePlan(nil, runtime, unit, plan)
 end
 function ____exports.tickBossAdaptiveItemizer(self, runtime, unit, now)
     local profile = ____exports.analyzeEnemyThreatProfile(nil)
-    local nextOpt = pickNextAdaptivePurchase(nil, runtime, unit, profile)
+    local ____temp_0
+    if runtime.definition.id == "evo_boss_nevermore" then
+        ____temp_0 = pickNevermoreAdaptivePurchase(nil, runtime, unit, profile)
+    else
+        ____temp_0 = pickNextAdaptivePurchase(nil, runtime, unit, profile)
+    end
+    local nextOpt = ____temp_0
     if nextOpt and runtime.gold >= nextOpt.goldCost then
         if nextOpt.replaces ~= nil then
             local oldItem = unit:FindItemInInventory(nextOpt.replaces)
@@ -339,8 +405,8 @@ function ____exports.tickBossAdaptiveItemizer(self, runtime, unit, now)
         runtime.nextItemIndex = runtime.nextItemIndex + 1
         unit:AddItemByName(nextOpt.itemName)
         if not __TS__ArrayIncludes(runtime.purchasedItems, nextOpt.itemName) then
-            local ____runtime_purchasedItems_0 = runtime.purchasedItems
-            ____runtime_purchasedItems_0[#____runtime_purchasedItems_0 + 1] = nextOpt.itemName
+            local ____runtime_purchasedItems_1 = runtime.purchasedItems
+            ____runtime_purchasedItems_1[#____runtime_purchasedItems_1 + 1] = nextOpt.itemName
         end
         if nextOpt.replaces ~= nil then
             local idx = __TS__ArrayIndexOf(runtime.purchasedItems, nextOpt.replaces)

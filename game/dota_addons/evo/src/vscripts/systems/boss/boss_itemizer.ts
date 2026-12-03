@@ -31,6 +31,10 @@ export const BOSS_T5_ITEMS: ReadonlySet<string> = new Set([
     "item_heart",
     "item_skadi",
     "item_assault",
+    "item_shivas_guard",
+    "item_greater_crit",
+    "item_hurricane_pike",
+    "item_octarine_core",
 ]);
 
 const BOSS_GEM_POOL: readonly string[] = [
@@ -208,6 +212,14 @@ function pickNextAdaptivePurchase(
         plan.push({ itemName: "item_abyssal_blade", goldCost: 6250, isT5: true });
     }
 
+    return resolveAdaptivePlan(runtime, unit, plan);
+}
+
+function resolveAdaptivePlan(
+    runtime: ActiveBossRuntime,
+    unit: CDOTA_BaseNPC,
+    plan: readonly BossUpgradeOption[]
+): BossUpgradeOption | undefined {
     const usedSlots = countMainInventoryItems(unit);
     for (const opt of plan) {
         if (opt.replaces !== undefined) return opt;
@@ -221,7 +233,12 @@ function pickNextAdaptivePurchase(
                 const existing = unit.GetItemInSlot(slot);
                 if (!existing || existing.IsNull()) continue;
                 const name = existing.GetAbilityName();
-                if (name === "item_phase_boots" || runtime.lockedT5Items.has(name) || BOSS_T5_ITEMS.has(name)) {
+                if (
+                    name === "item_phase_boots" ||
+                    name === "item_power_treads" ||
+                    runtime.lockedT5Items.has(name) ||
+                    BOSS_T5_ITEMS.has(name)
+                ) {
                     continue;
                 }
                 return { ...opt, replaces: name };
@@ -232,9 +249,75 @@ function pickNextAdaptivePurchase(
     return undefined;
 }
 
+function pickNevermoreAdaptivePurchase(
+    runtime: ActiveBossRuntime,
+    unit: CDOTA_BaseNPC,
+    profile: LobbyThreatProfile
+): BossUpgradeOption | undefined {
+    const plan: BossUpgradeOption[] = [];
+    const preferMagic = runtime.playstyle === "GANKER" || profile === "CARRIES";
+
+    if (!hasItemOrUpgrade(unit, ["item_power_treads"])) {
+        plan.push({ itemName: "item_power_treads", goldCost: 1400 });
+    }
+
+    if (preferMagic) {
+        if (!hasItemOrUpgrade(unit, ["item_blink", "item_evo_aether_blink", "item_evo_phantom_blink"])) {
+            plan.push({ itemName: "item_blink", goldCost: 2250 });
+        } else if (unit.FindItemInInventory("item_blink") !== undefined) {
+            plan.push({ itemName: "item_evo_aether_blink", replaces: "item_blink", goldCost: 3000, isT5: true });
+        }
+        if (!hasItemOrUpgrade(unit, ["item_cyclone"])) {
+            plan.push({ itemName: "item_cyclone", goldCost: 2725 });
+        }
+        if (!hasItemOrUpgrade(unit, ["item_shivas_guard"])) {
+            plan.push({ itemName: "item_shivas_guard", goldCost: 5175, isT5: true });
+        }
+        if (!hasItemOrUpgrade(unit, ["item_evo_archmages_staff"])) {
+            plan.push({ itemName: "item_evo_archmages_staff", goldCost: 5400, isT5: true });
+        }
+    } else {
+        if (!hasItemOrUpgrade(unit, ["item_dragon_lance", "item_hurricane_pike"])) {
+            plan.push({ itemName: "item_dragon_lance", goldCost: 1900 });
+        } else if (unit.FindItemInInventory("item_dragon_lance") !== undefined) {
+            plan.push({ itemName: "item_hurricane_pike", replaces: "item_dragon_lance", goldCost: 2550, isT5: true });
+        }
+        if (profile === "TANKS") {
+            if (!hasItemOrUpgrade(unit, ["item_evo_shieldbreaker", "item_evo_thors_hammer"])) {
+                plan.push({ itemName: "item_evo_shieldbreaker", goldCost: 3200 });
+            } else if (unit.FindItemInInventory("item_evo_shieldbreaker") !== undefined) {
+                plan.push({ itemName: "item_evo_thors_hammer", replaces: "item_evo_shieldbreaker", goldCost: 3200, isT5: true });
+            }
+        } else if (profile === "MAGES" && !hasItemOrUpgrade(unit, ["item_evo_aegis_cloak"])) {
+            plan.push({ itemName: "item_evo_aegis_cloak", goldCost: 4600, isT5: true });
+        }
+    }
+
+    if (!hasItemOrUpgrade(unit, ["item_black_king_bar", "item_evo_grand_cross"])) {
+        plan.push({ itemName: "item_black_king_bar", goldCost: 4050 });
+    } else if (unit.FindItemInInventory("item_black_king_bar") !== undefined) {
+        plan.push({ itemName: "item_evo_grand_cross", replaces: "item_black_king_bar", goldCost: 2800, isT5: true });
+    }
+
+    if (!hasItemOrUpgrade(unit, ["item_satanic", "item_evo_bloodsucker"])) {
+        plan.push({ itemName: "item_evo_bloodsucker", goldCost: 5200, isT5: true });
+    }
+    if (!hasItemOrUpgrade(unit, ["item_skadi"])) {
+        plan.push({ itemName: "item_skadi", goldCost: 5300, isT5: true });
+    }
+    if (!hasItemOrUpgrade(unit, ["item_greater_crit"])) {
+        plan.push({ itemName: "item_greater_crit", goldCost: 5100, isT5: true });
+    }
+
+    return resolveAdaptivePlan(runtime, unit, plan);
+}
+
 export function tickBossAdaptiveItemizer(runtime: ActiveBossRuntime, unit: CDOTA_BaseNPC, now: number): void {
     const profile = analyzeEnemyThreatProfile();
-    const nextOpt = pickNextAdaptivePurchase(runtime, unit, profile);
+    const nextOpt =
+        runtime.definition.id === "evo_boss_nevermore"
+            ? pickNevermoreAdaptivePurchase(runtime, unit, profile)
+            : pickNextAdaptivePurchase(runtime, unit, profile);
 
     if (nextOpt && runtime.gold >= nextOpt.goldCost) {
         if (nextOpt.replaces !== undefined) {

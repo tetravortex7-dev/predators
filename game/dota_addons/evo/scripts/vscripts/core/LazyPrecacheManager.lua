@@ -3,8 +3,9 @@ local __TS__Class = ____lualib.__TS__Class
 local Map = ____lualib.Map
 local __TS__New = ____lualib.__TS__New
 local Set = ____lualib.Set
+local __TS__StringStartsWith = ____lualib.__TS__StringStartsWith
 local __TS__SourceMapTraceBack = ____lualib.__TS__SourceMapTraceBack
-__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["9"] = 1,["10"] = 1,["11"] = 2,["12"] = 2,["13"] = 4,["14"] = 5,["15"] = 7,["16"] = 7,["17"] = 7,["19"] = 8,["20"] = 9,["21"] = 10,["22"] = 11,["23"] = 12,["24"] = 7,["25"] = 14,["26"] = 15,["27"] = 16,["28"] = 14,["29"] = 19,["30"] = 20,["33"] = 21,["36"] = 22,["37"] = 24,["38"] = 25,["39"] = 25,["40"] = 27,["41"] = 28,["42"] = 29,["44"] = 31,["45"] = 32,["46"] = 33,["47"] = 33,["48"] = 33,["49"] = 33,["50"] = 33,["51"] = 33,["52"] = 34,["53"] = 35,["55"] = 37,["56"] = 25,["57"] = 25,["58"] = 25,["59"] = 19,["60"] = 43,["61"] = 44,["62"] = 44,["63"] = 44,["64"] = 44,["66"] = 44,["67"] = 43,["68"] = 47,["69"] = 48,["70"] = 49,["73"] = 53,["74"] = 54,["75"] = 55,["76"] = 56,["78"] = 59,["79"] = 60,["80"] = 61,["83"] = 65,["84"] = 66,["85"] = 66,["86"] = 68,["87"] = 69,["88"] = 70,["89"] = 71,["90"] = 72,["92"] = 74,["93"] = 76,["94"] = 76,["95"] = 77,["97"] = 77,["99"] = 78,["100"] = 79,["102"] = 66,["103"] = 66,["104"] = 66,["105"] = 47,["106"] = 86,["107"] = 87,["108"] = 88,["109"] = 89,["110"] = 90,["111"] = 92,["113"] = 93,["114"] = 93,["116"] = 94,["117"] = 95,["118"] = 96,["123"] = 100,["124"] = 102,["125"] = 107,["126"] = 108,["129"] = 112,["130"] = 113,["131"] = 86,["132"] = 116,["133"] = 117,["136"] = 118,["137"] = 119,["138"] = 119,["139"] = 121,["140"] = 122,["141"] = 122,["143"] = 123,["144"] = 124,["145"] = 125,["146"] = 125,["147"] = 125,["148"] = 125,["149"] = 125,["150"] = 126,["151"] = 119,["152"] = 119,["153"] = 119,["154"] = 116});
+__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["10"] = 1,["11"] = 1,["12"] = 2,["13"] = 2,["14"] = 4,["15"] = 5,["16"] = 7,["17"] = 7,["18"] = 7,["20"] = 8,["21"] = 9,["22"] = 10,["23"] = 11,["24"] = 12,["25"] = 7,["26"] = 14,["27"] = 15,["28"] = 16,["29"] = 14,["30"] = 19,["31"] = 20,["34"] = 21,["37"] = 22,["38"] = 24,["39"] = 25,["40"] = 25,["41"] = 27,["42"] = 28,["43"] = 29,["45"] = 31,["46"] = 32,["47"] = 33,["48"] = 33,["49"] = 33,["50"] = 33,["51"] = 33,["52"] = 33,["53"] = 34,["54"] = 35,["56"] = 37,["57"] = 25,["58"] = 25,["59"] = 25,["60"] = 19,["61"] = 43,["62"] = 44,["63"] = 44,["64"] = 44,["65"] = 44,["67"] = 44,["68"] = 43,["69"] = 47,["70"] = 48,["71"] = 49,["74"] = 53,["75"] = 54,["76"] = 55,["77"] = 56,["79"] = 59,["80"] = 60,["81"] = 61,["84"] = 65,["85"] = 66,["86"] = 66,["87"] = 68,["88"] = 69,["89"] = 70,["90"] = 71,["91"] = 72,["93"] = 74,["94"] = 76,["95"] = 76,["96"] = 77,["98"] = 77,["100"] = 78,["101"] = 79,["103"] = 66,["104"] = 66,["105"] = 66,["106"] = 47,["107"] = 86,["108"] = 87,["109"] = 88,["110"] = 89,["111"] = 90,["112"] = 92,["114"] = 93,["115"] = 93,["117"] = 94,["118"] = 95,["119"] = 96,["124"] = 100,["125"] = 101,["126"] = 102,["127"] = 103,["129"] = 106,["130"] = 111,["131"] = 112,["134"] = 116,["135"] = 117,["136"] = 86,["137"] = 120,["139"] = 121,["140"] = 121,["141"] = 122,["142"] = 123,["143"] = 124,["145"] = 121,["148"] = 127,["149"] = 120,["150"] = 130,["151"] = 131,["154"] = 132,["155"] = 133,["156"] = 133,["157"] = 135,["158"] = 136,["159"] = 136,["161"] = 137,["162"] = 138,["163"] = 138,["165"] = 139,["166"] = 140,["167"] = 141,["168"] = 141,["169"] = 141,["170"] = 141,["171"] = 141,["172"] = 141,["173"] = 142,["174"] = 133,["175"] = 133,["176"] = 133,["177"] = 130});
 local ____exports = {}
 local ____bodies_catalog = require("data.bodies_catalog")
 local EVO_BODIES_CATALOG = ____bodies_catalog.EVO_BODIES_CATALOG
@@ -121,6 +122,10 @@ function LazyPrecacheManager.prototype.collectUnits(self)
         ::__continue21::
     end
     for ____, boss in ipairs(EVO_BOSSES_CATALOG) do
+        if __TS__StringStartsWith(boss.unitName, "npc_dota_hero_") and not seenBoss:has(boss.unitName) then
+            seenBoss:add(boss.unitName)
+            bosses[#bosses + 1] = boss.unitName
+        end
         if boss.ownerHeroName and #boss.ownerHeroName > 0 and boss.ownerHeroName ~= boss.unitName and not seenBoss:has(boss.ownerHeroName) then
             seenBoss:add(boss.ownerHeroName)
             bosses[#bosses + 1] = boss.ownerHeroName
@@ -128,6 +133,19 @@ function LazyPrecacheManager.prototype.collectUnits(self)
     end
     self.heroUnits = heroes
     self.bossUnits = bosses
+end
+function LazyPrecacheManager.prototype.getFirstValidPlayerId(self)
+    do
+        local i = 0
+        while i < DOTA_MAX_TEAM_PLAYERS do
+            local pid = i
+            if PlayerResource:IsValidPlayerID(pid) and PlayerResource:GetPlayer(pid) ~= nil then
+                return pid
+            end
+            i = i + 1
+        end
+    end
+    return nil
 end
 function LazyPrecacheManager.prototype.startBossPrecache(self)
     if #self.bossUnits == 0 then
@@ -140,12 +158,17 @@ function LazyPrecacheManager.prototype.startBossPrecache(self)
             if idx >= #self.bossUnits then
                 return nil
             end
+            local playerId = self:getFirstValidPlayerId()
+            if playerId == nil then
+                return 1
+            end
             local unitName = self.bossUnits[idx + 1]
             idx = idx + 1
             PrecacheUnitByNameAsync(
                 unitName,
                 function()
-                end
+                end,
+                playerId
             )
             return idx < #self.bossUnits and STEP_INTERVAL_SECONDS or nil
         end,

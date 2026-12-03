@@ -16,11 +16,14 @@ import {
     PatrolWaypoint,
     RETREAT_HP_THRESHOLD,
     computeBossScale,
+    countLiveNeutralsNear,
     distance2D,
     isCampUnlockedForBoss,
     isHeroProtectedByFountain,
     isNearAnyFountain,
 } from "./boss_types";
+
+export { countLiveNeutralsNear };
 
 export function recordBossIncomingThreat(
     runtime: ActiveBossRuntime,
@@ -368,28 +371,6 @@ export function pickVectorRetreatPosition(
         return Vector(origin.x + awayX * 1400, origin.y + awayY * 1400, origin.z);
     }
     return bossSpawnPoints[0]?.position ?? Vector(0, 0, 128);
-}
-
-export function countLiveNeutralsNear(pos: Vector, radius: number = 600): number {
-    const units = FindUnitsInRadius(
-        BOSS_TEAM,
-        pos,
-        undefined,
-        radius,
-        UnitTargetTeam.ENEMY,
-        UnitTargetType.BASIC,
-        UnitTargetFlags.NONE,
-        FindOrder.ANY,
-        false
-    );
-    let count = 0;
-    for (const u of units) {
-        if (!u || u.IsNull() || !IsValidEntity(u) || !u.IsAlive()) continue;
-        if (u.GetTeamNumber() !== DotaTeam.NEUTRALS) continue;
-        if (u.IsInvulnerable() || u.IsOutOfGame()) continue;
-        count += 1;
-    }
-    return count;
 }
 
 export function pickSmartWaypoint(

@@ -1,15 +1,11 @@
 import { BossDefinition } from "../../data/bosses_catalog";
 import { EVO_CONSTANTS, EVO_PLAYABLE_TEAMS } from "../../data/game_constants";
 import { tickBossAdaptiveItemizer } from "./boss_itemizer";
+import { getBossBrain } from "./brains/boss_brain_registry";
 import {
-    ActiveBossRuntime,
-    COMBINED_POTION_COST,
-    HEAL_POTION_BUY_COOLDOWN,
-    HEAL_POTION_COST,
-    HEAL_POTION_HP_THRESHOLD,
-    IGNORED_BOSS_ABILITIES,
-    computeBossScale,
-    getBossRequiredXp,
+    ActiveBossRuntime, COMBINED_POTION_COST, HEAL_POTION_BUY_COOLDOWN,
+    HEAL_POTION_COST, HEAL_POTION_HP_THRESHOLD, IGNORED_BOSS_ABILITIES,
+    computeBossScale, getBossRequiredXp,
 } from "./boss_types";
 
 const bossShardKillers: Map<EntityIndex, PlayerID> = new Map();
@@ -41,7 +37,7 @@ export function computeLobbyPowerIndex(): LobbyPowerIndex {
 
         const tierMod = hero.FindModifierByName("modifier_evo_hero_tier");
         const tier = Math.max(1, tierMod ? tierMod.GetStackCount() : 1);
-        const effLevel = Math.min(EVO_CONSTANTS.BOSS_MAX_LEVEL, tier * 7 + hero.GetLevel());
+        const effLevel = Math.min(EVO_CONSTANTS.BOSS_MAX_LEVEL, (tier - 1) * 4 + hero.GetLevel() + 1);
 
         let itemValue = 0;
         for (let slot = 0; slot <= 8; slot++) {
@@ -114,12 +110,6 @@ export function tickBossLiveCatchup(runtime: ActiveBossRuntime, unit: CDOTA_Base
     unit.AddNewModifier(unit, undefined, "modifier_evo_boss_resilience", { lobby_tier: index.targetTier });
     applyBossMutations(runtime, unit, index.targetTier);
 
-    let xpDelta = 0;
-    if (index.targetLevel > runtime.level) {
-        const stepLevel = Math.min(index.targetLevel, runtime.level + 5);
-        xpDelta = Math.max(0, getBossRequiredXp(stepLevel) - runtime.xp);
-    }
-
     let goldDelta = 0;
     const desiredNetworth = Math.floor(index.targetNetworth * 1.15);
     const currentNetworth = runtime.spentGold + runtime.gold;
@@ -127,10 +117,49 @@ export function tickBossLiveCatchup(runtime: ActiveBossRuntime, unit: CDOTA_Base
         goldDelta = Math.min(3500, desiredNetworth - currentNetworth);
     }
 
-    if (xpDelta > 0 || goldDelta > 0) {
-        grantBossProgress(runtime, xpDelta, goldDelta);
+    if (goldDelta > 0) {
+        grantBossProgress(runtime, 0, goldDelta);
         tickBossAdaptiveItemizer(runtime, unit, now);
     }
+}
+
+const TALENT_FIRST_UNLOCK_LEVELS: readonly number[] = [10, 15, 20, 25];
+const TALENT_SECOND_UNLOCK_LEVELS: readonly number[] = [27, 28, 29, 30];
+
+function pickNextBossTalent(
+    hero: CDOTA_BaseNPC_Hero, definition: BossDefinition, skipped: ReadonlySet<string>, runtime?: ActiveBossRuntime
+): CDOTABaseAbility | undefined {
+    const talents: CDOTABaseAbility[] = [];
+    for (let i = 0; i < hero.GetAbilityCount(); i++) {
+        const ab = hero.GetAbilityByIndex(i);
+        if (!ab || ab.IsNull()) continue;
+        const name = ab.GetAbilityName();
+        if (name.startsWith("special_bonus_") && !name.startsWith("special_bonus_evo_")) talents.push(ab);
+    }
+    const heroLevel = hero.GetLevel();
+    const pairs = Math.min(4, Math.floor(talents.length / 2));
+    const brain = getBossBrain(definition.id);
+
+    for (let tier = 0; tier < pairs; tier++) {
+        if (heroLevel < TALENT_FIRST_UNLOCK_LEVELS[tier]) continue;
+        const left = talents[tier * 2];
+        const right = talents[tier * 2 + 1];
+        if (left.GetLevel() > 0 || right.GetLevel() > 0) continue;
+        const preferred = brain?.chooseTalent?.(runtime, hero, tier, left, right);
+        if (preferred && !skipped.has(preferred.GetAbilityName())) return preferred;
+        const opts = [left, right].filter((t) => !skipped.has(t.GetAbilityName()));
+        if (opts.length > 0) return opts[RandomInt(0, opts.length - 1)];
+    }
+
+    for (let tier = 0; tier < pairs; tier++) {
+        if (heroLevel < TALENT_SECOND_UNLOCK_LEVELS[tier]) continue;
+        const left = talents[tier * 2];
+        const right = talents[tier * 2 + 1];
+        if (left.GetLevel() === 0 && !skipped.has(left.GetAbilityName())) return left;
+        if (right.GetLevel() === 0 && !skipped.has(right.GetAbilityName())) return right;
+    }
+
+    return undefined;
 }
 
 function canUpgradeBossAbility(
@@ -152,9 +181,7 @@ function canUpgradeBossAbility(
 }
 
 function pickNextAbilityToUpgrade(
-    hero: CDOTA_BaseNPC_Hero,
-    definition: BossDefinition,
-    skipped: ReadonlySet<string>
+    hero: CDOTA_BaseNPC_Hero, definition: BossDefinition, skipped: ReadonlySet<string>, runtime?: ActiveBossRuntime
 ): CDOTABaseAbility | undefined {
     const abilityCount = hero.GetAbilityCount();
 
@@ -166,18 +193,17 @@ function pickNextAbilityToUpgrade(
         }
     }
 
+    const talent = pickNextBossTalent(hero, definition, skipped, runtime);
+    if (talent) return talent;
+
     for (const preferredName of definition.abilityUpgradeOrder) {
         const ability = hero.FindAbilityByName(preferredName);
-        if (canUpgradeBossAbility(hero, ability, skipped) && ability.GetLevel() === 0) {
-            return ability;
-        }
+        if (canUpgradeBossAbility(hero, ability, skipped) && ability.GetLevel() === 0) return ability;
     }
 
     for (const preferredName of definition.abilityUpgradeOrder) {
         const ability = hero.FindAbilityByName(preferredName);
-        if (canUpgradeBossAbility(hero, ability, skipped)) {
-            return ability;
-        }
+        if (canUpgradeBossAbility(hero, ability, skipped)) return ability;
     }
 
     for (let i = 0; i < abilityCount; i++) {
@@ -188,27 +214,25 @@ function pickNextAbilityToUpgrade(
         return ability;
     }
 
-    for (let i = 0; i < abilityCount; i++) {
-        const ability = hero.GetAbilityByIndex(i);
-        if (!canUpgradeBossAbility(hero, ability, skipped)) continue;
-        if (ability.GetAbilityName().startsWith("special_bonus_")) {
-            return ability;
-        }
-    }
-
     return undefined;
 }
 
-export function upgradeBossHeroAbilities(hero: CDOTA_BaseNPC_Hero, definition: BossDefinition): void {
+export function upgradeBossHeroAbilities(
+    hero: CDOTA_BaseNPC_Hero, definition: BossDefinition, runtime?: ActiveBossRuntime
+): void {
     const skipped = new Set<string>();
     let safety = 40;
     while (hero.GetAbilityPoints() > 0 && safety > 0) {
         safety -= 1;
         const pointsBefore = hero.GetAbilityPoints();
-        const chosen = pickNextAbilityToUpgrade(hero, definition, skipped);
+        const chosen = pickNextAbilityToUpgrade(hero, definition, skipped, runtime);
         if (!chosen) break;
 
         hero.UpgradeAbility(chosen);
+        if (chosen.GetAbilityName().startsWith("special_bonus_") && chosen.GetLevel() === 0) {
+            chosen.SetLevel(1);
+            hero.SetAbilityPoints(Math.max(0, pointsBefore - 1));
+        }
         if (hero.GetAbilityPoints() >= pointsBefore) {
             skipped.add(chosen.GetAbilityName());
         }
@@ -233,19 +257,8 @@ export function equipPurchasedItems(unit: CDOTA_BaseNPC, runtime: ActiveBossRunt
     }
 }
 
-export function syncBossCatchupOnSpawn(runtime: ActiveBossRuntime, matchTime: number): void {
+export function syncBossCatchupOnSpawn(runtime: ActiveBossRuntime, _matchTime: number): void {
     const index = computeLobbyPowerIndex();
-    const timeBaselineLevel = Math.max(1, Math.floor(Math.max(0, matchTime - EVO_CONSTANTS.PHASE1_END_TIME) / 28) + 1);
-    const targetLevel = Math.min(EVO_CONSTANTS.BOSS_MAX_LEVEL, Math.max(timeBaselineLevel, index.targetLevel));
-
-    if (targetLevel > runtime.level) {
-        const reqXp = getBossRequiredXp(targetLevel);
-        if (reqXp > runtime.xp) {
-            runtime.xp = reqXp;
-        }
-        runtime.level = targetLevel;
-    }
-
     const desiredNetworth = Math.floor(index.targetNetworth * 1.15);
     const currentNetworth = runtime.spentGold + runtime.gold;
     if (desiredNetworth > currentNetworth) {
@@ -300,7 +313,7 @@ export function grantBossProgress(
 
     if (unit.IsHero()) {
         if (unit.GetAbilityPoints() > 0) {
-            upgradeBossHeroAbilities(unit, runtime.definition);
+            upgradeBossHeroAbilities(unit, runtime.definition, runtime);
         }
     } else {
         syncBossAbilitiesLevel(unit, runtime.level);

@@ -164,7 +164,9 @@ function Precache(this: void, context: CScriptPrecacheContext): void {
     }
 
     for (const boss of EVO_BOSSES_CATALOG) {
-        PrecacheUnitByNameSync(boss.unitName, context);
+        if (!boss.unitName.startsWith("npc_dota_hero_")) {
+            PrecacheUnitByNameSync(boss.unitName, context);
+        }
         precacheUniquePreset(boss.appearance, seenModels, seenParticles, context);
         if (boss.styleAppearances) {
             for (const presets of Object.values(boss.styleAppearances)) {

@@ -7,14 +7,16 @@ local __TS__ArrayFilter = ____lualib.__TS__ArrayFilter
 local __TS__StringStartsWith = ____lualib.__TS__StringStartsWith
 local Set = ____lualib.Set
 local __TS__SourceMapTraceBack = ____lualib.__TS__SourceMapTraceBack
-__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["12"] = 136,["13"] = 2,["14"] = 2,["15"] = 2,["16"] = 3,["17"] = 3,["18"] = 4,["19"] = 6,["20"] = 7,["21"] = 8,["22"] = 9,["23"] = 10,["24"] = 11,["25"] = 12,["26"] = 136,["27"] = 141,["28"] = 141,["30"] = 142,["31"] = 143,["32"] = 143,["34"] = 144,["35"] = 144,["37"] = 145,["38"] = 145,["40"] = 146,["41"] = 146,["43"] = 147,["44"] = 148,["45"] = 149,["47"] = 151,["49"] = 154,["50"] = 159,["52"] = 161,["53"] = 161,["55"] = 162,["56"] = 163,["57"] = 163,["59"] = 164,["60"] = 165,["64"] = 161,["67"] = 169,["68"] = 170,["69"] = 171,["70"] = 172,["73"] = 176,["74"] = 177,["75"] = 178,["76"] = 179,["80"] = 183,["81"] = 183,["83"] = 184,["84"] = 185,["85"] = 185,["87"] = 186,["88"] = 187,["89"] = 187,["91"] = 188,["94"] = 183,["98"] = 191,["99"] = 191,["101"] = 192,["102"] = 193,["103"] = 193,["105"] = 194,["106"] = 194,["107"] = 194,["108"] = 194,["109"] = 195,["113"] = 191,["116"] = 199,["118"] = 202,["119"] = 203,["120"] = 204,["121"] = 205,["122"] = 206,["123"] = 207,["124"] = 208,["125"] = 209,["128"] = 211,["129"] = 212,["130"] = 213,["133"] = 202,["134"] = 218,["135"] = 219,["136"] = 219,["137"] = 219,["138"] = 219,["139"] = 219,["140"] = 219,["141"] = 219,["143"] = 220,["144"] = 220,["146"] = 221,["147"] = 222,["148"] = 222,["150"] = 223,["151"] = 223,["152"] = 223,["153"] = 223,["154"] = 224,["155"] = 225,["159"] = 220,["162"] = 218,["163"] = 256,["164"] = 260,["165"] = 260,["167"] = 262,["168"] = 263,["169"] = 264,["172"] = 266,["173"] = 267,["174"] = 269,["175"] = 270,["176"] = 271,["177"] = 272,["180"] = 276,["181"] = 277,["182"] = 278,["183"] = 279,["184"] = 280,["187"] = 282,["188"] = 283,["189"] = 284,["190"] = 285,["191"] = 286,["192"] = 287,["194"] = 289,["195"] = 290,["199"] = 295,["202"] = 297,["203"] = 298,["205"] = 301,["206"] = 302,["207"] = 303,["210"] = 306,["212"] = 309,["213"] = 309,["214"] = 309,["215"] = 309,["216"] = 309,["217"] = 309,["218"] = 256,["219"] = 15,["220"] = 17,["221"] = 17,["222"] = 17,["223"] = 17,["224"] = 17,["225"] = 17,["226"] = 17,["227"] = 17,["228"] = 32,["229"] = 33,["231"] = 35,["232"] = 35,["234"] = 36,["235"] = 37,["236"] = 37,["238"] = 38,["239"] = 38,["240"] = 38,["241"] = 38,["242"] = 38,["244"] = 39,["245"] = 40,["246"] = 40,["248"] = 42,["249"] = 43,["250"] = 43,["251"] = 43,["252"] = 43,["253"] = 44,["254"] = 44,["255"] = 44,["256"] = 44,["257"] = 46,["259"] = 47,["260"] = 47,["261"] = 48,["262"] = 49,["263"] = 50,["265"] = 47,["268"] = 53,["269"] = 54,["272"] = 35,["275"] = 57,["276"] = 58,["278"] = 61,["279"] = 61,["280"] = 61,["281"] = 61,["282"] = 62,["283"] = 62,["284"] = 62,["285"] = 62,["286"] = 64,["287"] = 65,["288"] = 66,["290"] = 67,["291"] = 67,["292"] = 68,["293"] = 69,["294"] = 70,["295"] = 67,["298"] = 73,["299"] = 74,["300"] = 75,["301"] = 76,["302"] = 78,["303"] = 79,["304"] = 79,["305"] = 79,["306"] = 78,["307"] = 80,["308"] = 80,["309"] = 82,["310"] = 82,["311"] = 82,["312"] = 80,["313"] = 78,["314"] = 78,["315"] = 78,["316"] = 32,["317"] = 88,["318"] = 89,["319"] = 91,["320"] = 92,["321"] = 92,["322"] = 92,["323"] = 92,["324"] = 93,["327"] = 94,["328"] = 95,["329"] = 95,["330"] = 96,["331"] = 97,["334"] = 101,["335"] = 102,["336"] = 103,["339"] = 88,["340"] = 108,["341"] = 109,["344"] = 110,["347"] = 111,["348"] = 113,["349"] = 114,["350"] = 115,["351"] = 117,["352"] = 118,["353"] = 119,["354"] = 120,["355"] = 120,["356"] = 120,["357"] = 120,["359"] = 123,["360"] = 124,["361"] = 125,["362"] = 126,["363"] = 127,["365"] = 130,["366"] = 131,["367"] = 132,["369"] = 108,["370"] = 230,["371"] = 231,["372"] = 232,["374"] = 230,["375"] = 236,["376"] = 237,["377"] = 238,["378"] = 238,["379"] = 238,["380"] = 238,["381"] = 239,["382"] = 239,["383"] = 239,["384"] = 239,["385"] = 241,["386"] = 242,["387"] = 243,["388"] = 244,["390"] = 246,["392"] = 249,["393"] = 250,["394"] = 251,["395"] = 252,["397"] = 236,["398"] = 312,["399"] = 313,["400"] = 314,["401"] = 315,["402"] = 316,["403"] = 317,["404"] = 317,["405"] = 317,["406"] = 317,["407"] = 317,["408"] = 322,["409"] = 322,["410"] = 322,["411"] = 322,["412"] = 322,["413"] = 322,["414"] = 322,["415"] = 323,["416"] = 324,["417"] = 324,["418"] = 324,["419"] = 324,["422"] = 328,["423"] = 329,["424"] = 330,["425"] = 331,["426"] = 332,["427"] = 332,["428"] = 332,["429"] = 332,["430"] = 332,["431"] = 337,["432"] = 337,["433"] = 337,["434"] = 337,["435"] = 337,["436"] = 337,["437"] = 337,["439"] = 312,["440"] = 341,["441"] = 342,["442"] = 342,["444"] = 344,["445"] = 345,["446"] = 346,["447"] = 348,["448"] = 353,["449"] = 354,["450"] = 355,["451"] = 356,["452"] = 357,["453"] = 358,["456"] = 361,["460"] = 366,["461"] = 341,["462"] = 369,["464"] = 370,["465"] = 370,["466"] = 371,["467"] = 372,["468"] = 372,["470"] = 370,["473"] = 374,["474"] = 369,["475"] = 377,["476"] = 383,["479"] = 384,["482"] = 386,["485"] = 393,["486"] = 398,["487"] = 399,["488"] = 399,["489"] = 399,["490"] = 399,["491"] = 399,["492"] = 399,["493"] = 399,["496"] = 409,["499"] = 410,["502"] = 412,["503"] = 413,["504"] = 414,["505"] = 415,["506"] = 417,["507"] = 418,["508"] = 419,["509"] = 420,["510"] = 421,["511"] = 422,["513"] = 425,["516"] = 427,["517"] = 428,["518"] = 429,["519"] = 430,["520"] = 431,["521"] = 431,["522"] = 431,["523"] = 431,["524"] = 431,["525"] = 431,["526"] = 431,["528"] = 377,["529"] = 441,["530"] = 446,["533"] = 447,["534"] = 448,["535"] = 450,["536"] = 451,["537"] = 452,["538"] = 453,["539"] = 454,["540"] = 455,["541"] = 456,["542"] = 457,["543"] = 458,["544"] = 459,["545"] = 460,["546"] = 461,["548"] = 463,["549"] = 464,["551"] = 467,["552"] = 468,["553"] = 441});
+__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["12"] = 126,["13"] = 2,["14"] = 2,["15"] = 2,["16"] = 3,["17"] = 3,["18"] = 4,["19"] = 4,["20"] = 5,["21"] = 6,["22"] = 6,["23"] = 7,["24"] = 7,["25"] = 7,["26"] = 8,["27"] = 8,["28"] = 129,["29"] = 132,["31"] = 133,["32"] = 133,["34"] = 134,["35"] = 135,["36"] = 135,["38"] = 136,["39"] = 137,["40"] = 137,["44"] = 133,["47"] = 139,["48"] = 140,["49"] = 140,["50"] = 140,["51"] = 140,["52"] = 141,["54"] = 143,["55"] = 143,["57"] = 144,["58"] = 144,["60"] = 145,["61"] = 146,["62"] = 147,["63"] = 147,["65"] = 148,["66"] = 148,["67"] = 148,["68"] = 148,["69"] = 148,["70"] = 148,["71"] = 148,["72"] = 148,["73"] = 148,["74"] = 149,["75"] = 149,["77"] = 150,["78"] = 150,["79"] = 150,["80"] = 150,["81"] = 151,["82"] = 151,["86"] = 143,["90"] = 154,["91"] = 154,["93"] = 155,["94"] = 155,["96"] = 156,["97"] = 157,["98"] = 158,["99"] = 158,["101"] = 159,["102"] = 159,["106"] = 154,["109"] = 162,["111"] = 165,["112"] = 170,["113"] = 170,["115"] = 171,["116"] = 172,["117"] = 172,["119"] = 173,["120"] = 173,["122"] = 174,["123"] = 174,["125"] = 175,["126"] = 175,["128"] = 176,["129"] = 177,["130"] = 178,["132"] = 180,["134"] = 183,["135"] = 186,["137"] = 188,["138"] = 188,["140"] = 189,["141"] = 190,["142"] = 190,["144"] = 191,["145"] = 192,["149"] = 188,["152"] = 196,["153"] = 196,["154"] = 196,["155"] = 196,["156"] = 196,["157"] = 196,["158"] = 196,["159"] = 197,["160"] = 197,["162"] = 199,["163"] = 200,["164"] = 201,["165"] = 201,["168"] = 204,["169"] = 205,["170"] = 206,["171"] = 206,["175"] = 209,["176"] = 209,["178"] = 210,["179"] = 211,["180"] = 211,["182"] = 212,["183"] = 213,["184"] = 213,["186"] = 214,["189"] = 209,["192"] = 217,["194"] = 220,["195"] = 223,["196"] = 224,["197"] = 225,["198"] = 226,["199"] = 227,["200"] = 228,["201"] = 228,["202"] = 228,["203"] = 228,["204"] = 228,["205"] = 228,["206"] = 228,["207"] = 229,["210"] = 231,["211"] = 232,["212"] = 232,["213"] = 232,["214"] = 232,["215"] = 233,["216"] = 234,["218"] = 236,["219"] = 237,["222"] = 220,["223"] = 242,["224"] = 243,["225"] = 243,["226"] = 243,["227"] = 243,["228"] = 243,["229"] = 243,["230"] = 243,["232"] = 244,["233"] = 244,["235"] = 245,["236"] = 246,["237"] = 246,["239"] = 247,["240"] = 247,["241"] = 247,["242"] = 247,["243"] = 248,["244"] = 249,["248"] = 244,["251"] = 242,["252"] = 269,["253"] = 273,["254"] = 273,["256"] = 275,["257"] = 276,["258"] = 277,["261"] = 279,["262"] = 280,["263"] = 282,["264"] = 283,["265"] = 284,["266"] = 285,["269"] = 289,["270"] = 290,["271"] = 291,["272"] = 292,["273"] = 293,["276"] = 295,["277"] = 296,["278"] = 297,["279"] = 298,["280"] = 299,["281"] = 300,["283"] = 302,["284"] = 303,["288"] = 308,["291"] = 310,["292"] = 311,["294"] = 314,["295"] = 315,["296"] = 316,["299"] = 319,["301"] = 322,["302"] = 322,["303"] = 322,["304"] = 322,["305"] = 322,["306"] = 322,["307"] = 269,["308"] = 11,["309"] = 13,["310"] = 13,["311"] = 13,["312"] = 13,["313"] = 13,["314"] = 13,["315"] = 13,["316"] = 13,["317"] = 28,["318"] = 29,["320"] = 31,["321"] = 31,["323"] = 32,["324"] = 33,["325"] = 33,["327"] = 34,["328"] = 34,["329"] = 34,["330"] = 34,["331"] = 34,["333"] = 35,["334"] = 36,["335"] = 36,["337"] = 38,["338"] = 39,["339"] = 39,["340"] = 39,["341"] = 39,["342"] = 40,["343"] = 40,["344"] = 40,["345"] = 40,["346"] = 42,["348"] = 43,["349"] = 43,["350"] = 44,["351"] = 45,["352"] = 46,["354"] = 43,["357"] = 49,["358"] = 50,["361"] = 31,["364"] = 53,["365"] = 54,["367"] = 57,["368"] = 57,["369"] = 57,["370"] = 57,["371"] = 58,["372"] = 58,["373"] = 58,["374"] = 58,["375"] = 60,["376"] = 61,["377"] = 62,["379"] = 63,["380"] = 63,["381"] = 64,["382"] = 65,["383"] = 66,["384"] = 63,["387"] = 69,["388"] = 70,["389"] = 71,["390"] = 72,["391"] = 74,["392"] = 75,["393"] = 75,["394"] = 75,["395"] = 74,["396"] = 76,["397"] = 76,["398"] = 78,["399"] = 78,["400"] = 78,["401"] = 76,["402"] = 74,["403"] = 74,["404"] = 74,["405"] = 28,["406"] = 84,["407"] = 85,["408"] = 87,["409"] = 88,["410"] = 88,["411"] = 88,["412"] = 88,["413"] = 89,["416"] = 90,["417"] = 91,["418"] = 91,["419"] = 92,["420"] = 93,["423"] = 97,["424"] = 98,["425"] = 99,["428"] = 84,["429"] = 104,["430"] = 105,["433"] = 106,["436"] = 107,["437"] = 109,["438"] = 110,["439"] = 111,["440"] = 113,["441"] = 114,["442"] = 115,["443"] = 116,["444"] = 117,["446"] = 120,["447"] = 121,["448"] = 122,["450"] = 104,["451"] = 126,["452"] = 127,["453"] = 254,["454"] = 255,["455"] = 256,["457"] = 254,["458"] = 260,["459"] = 261,["460"] = 262,["461"] = 263,["462"] = 264,["463"] = 265,["465"] = 260,["466"] = 325,["467"] = 326,["468"] = 327,["469"] = 328,["470"] = 329,["471"] = 330,["472"] = 330,["473"] = 330,["474"] = 330,["475"] = 330,["476"] = 335,["477"] = 335,["478"] = 335,["479"] = 335,["480"] = 335,["481"] = 335,["482"] = 335,["483"] = 336,["484"] = 337,["485"] = 337,["486"] = 337,["487"] = 337,["490"] = 341,["491"] = 342,["492"] = 343,["493"] = 344,["494"] = 345,["495"] = 345,["496"] = 345,["497"] = 345,["498"] = 345,["499"] = 350,["500"] = 350,["501"] = 350,["502"] = 350,["503"] = 350,["504"] = 350,["505"] = 350,["507"] = 325,["508"] = 354,["509"] = 355,["510"] = 355,["512"] = 357,["513"] = 358,["514"] = 359,["515"] = 361,["516"] = 366,["517"] = 367,["518"] = 368,["519"] = 369,["520"] = 370,["521"] = 371,["524"] = 374,["528"] = 379,["529"] = 354,["530"] = 382,["532"] = 383,["533"] = 383,["534"] = 384,["535"] = 385,["536"] = 385,["538"] = 383,["541"] = 387,["542"] = 382,["543"] = 390,["544"] = 396,["547"] = 397,["550"] = 399,["553"] = 406,["554"] = 411,["555"] = 412,["556"] = 412,["557"] = 412,["558"] = 412,["559"] = 412,["560"] = 412,["561"] = 412,["564"] = 422,["567"] = 423,["570"] = 425,["571"] = 426,["572"] = 427,["573"] = 428,["574"] = 430,["575"] = 431,["576"] = 432,["577"] = 433,["578"] = 434,["579"] = 435,["581"] = 438,["584"] = 440,["585"] = 441,["586"] = 442,["587"] = 443,["588"] = 444,["589"] = 444,["590"] = 444,["591"] = 444,["592"] = 444,["593"] = 444,["594"] = 444,["596"] = 390,["597"] = 454,["598"] = 459,["601"] = 460,["602"] = 461,["603"] = 463,["604"] = 464,["605"] = 465,["606"] = 466,["607"] = 467,["608"] = 468,["609"] = 469,["610"] = 470,["611"] = 471,["612"] = 472,["613"] = 473,["614"] = 474,["616"] = 476,["617"] = 477,["619"] = 480,["620"] = 481,["621"] = 454});
 local ____exports = {}
-local canUpgradeBossAbility, pickNextAbilityToUpgrade
+local pickNextBossTalent, canUpgradeBossAbility, pickNextAbilityToUpgrade, TALENT_FIRST_UNLOCK_LEVELS, TALENT_SECOND_UNLOCK_LEVELS
 local ____game_constants = require("data.game_constants")
 local EVO_CONSTANTS = ____game_constants.EVO_CONSTANTS
 local EVO_PLAYABLE_TEAMS = ____game_constants.EVO_PLAYABLE_TEAMS
 local ____boss_itemizer = require("systems.boss.boss_itemizer")
 local tickBossAdaptiveItemizer = ____boss_itemizer.tickBossAdaptiveItemizer
+local ____boss_brain_registry = require("systems.boss.brains.boss_brain_registry")
+local getBossBrain = ____boss_brain_registry.getBossBrain
 local ____boss_types = require("systems.boss.boss_types")
 local COMBINED_POTION_COST = ____boss_types.COMBINED_POTION_COST
 local HEAL_POTION_BUY_COOLDOWN = ____boss_types.HEAL_POTION_BUY_COOLDOWN
@@ -23,6 +25,89 @@ local HEAL_POTION_HP_THRESHOLD = ____boss_types.HEAL_POTION_HP_THRESHOLD
 local IGNORED_BOSS_ABILITIES = ____boss_types.IGNORED_BOSS_ABILITIES
 local computeBossScale = ____boss_types.computeBossScale
 local getBossRequiredXp = ____boss_types.getBossRequiredXp
+function pickNextBossTalent(self, hero, definition, skipped, runtime)
+    local talents = {}
+    do
+        local i = 0
+        while i < hero:GetAbilityCount() do
+            do
+                local ab = hero:GetAbilityByIndex(i)
+                if not ab or ab:IsNull() then
+                    goto __continue26
+                end
+                local name = ab:GetAbilityName()
+                if __TS__StringStartsWith(name, "special_bonus_") and not __TS__StringStartsWith(name, "special_bonus_evo_") then
+                    talents[#talents + 1] = ab
+                end
+            end
+            ::__continue26::
+            i = i + 1
+        end
+    end
+    local heroLevel = hero:GetLevel()
+    local ____pairs = math.min(
+        4,
+        math.floor(#talents / 2)
+    )
+    local brain = getBossBrain(nil, definition.id)
+    do
+        local tier = 0
+        while tier < ____pairs do
+            do
+                if heroLevel < TALENT_FIRST_UNLOCK_LEVELS[tier + 1] then
+                    goto __continue29
+                end
+                local left = talents[tier * 2 + 1]
+                local right = talents[tier * 2 + 1 + 1]
+                if left:GetLevel() > 0 or right:GetLevel() > 0 then
+                    goto __continue29
+                end
+                local ____opt_1 = brain and brain.chooseTalent
+                local preferred = ____opt_1 and ____opt_1(
+                    brain,
+                    runtime,
+                    hero,
+                    tier,
+                    left,
+                    right
+                )
+                if preferred and not skipped:has(preferred:GetAbilityName()) then
+                    return preferred
+                end
+                local opts = __TS__ArrayFilter(
+                    {left, right},
+                    function(____, t) return not skipped:has(t:GetAbilityName()) end
+                )
+                if #opts > 0 then
+                    return opts[RandomInt(0, #opts - 1) + 1]
+                end
+            end
+            ::__continue29::
+            tier = tier + 1
+        end
+    end
+    do
+        local tier = 0
+        while tier < ____pairs do
+            do
+                if heroLevel < TALENT_SECOND_UNLOCK_LEVELS[tier + 1] then
+                    goto __continue35
+                end
+                local left = talents[tier * 2 + 1]
+                local right = talents[tier * 2 + 1 + 1]
+                if left:GetLevel() == 0 and not skipped:has(left:GetAbilityName()) then
+                    return left
+                end
+                if right:GetLevel() == 0 and not skipped:has(right:GetAbilityName()) then
+                    return right
+                end
+            end
+            ::__continue35::
+            tier = tier + 1
+        end
+    end
+    return nil
+end
 function canUpgradeBossAbility(self, hero, ability, skipped)
     if not ability or ability:IsNull() then
         return false
@@ -46,7 +131,7 @@ function canUpgradeBossAbility(self, hero, ability, skipped)
     end
     return true
 end
-function pickNextAbilityToUpgrade(self, hero, definition, skipped)
+function pickNextAbilityToUpgrade(self, hero, definition, skipped, runtime)
     local abilityCount = hero:GetAbilityCount()
     do
         local i = 0
@@ -54,15 +139,25 @@ function pickNextAbilityToUpgrade(self, hero, definition, skipped)
             do
                 local ability = hero:GetAbilityByIndex(i)
                 if not canUpgradeBossAbility(nil, hero, ability, skipped) then
-                    goto __continue34
+                    goto __continue47
                 end
                 if ability:GetAbilityType() == 1 then
                     return ability
                 end
             end
-            ::__continue34::
+            ::__continue47::
             i = i + 1
         end
+    end
+    local talent = pickNextBossTalent(
+        nil,
+        hero,
+        definition,
+        skipped,
+        runtime
+    )
+    if talent then
+        return talent
     end
     for ____, preferredName in ipairs(definition.abilityUpgradeOrder) do
         local ability = hero:FindAbilityByName(preferredName)
@@ -82,50 +177,44 @@ function pickNextAbilityToUpgrade(self, hero, definition, skipped)
             do
                 local ability = hero:GetAbilityByIndex(i)
                 if not canUpgradeBossAbility(nil, hero, ability, skipped) then
-                    goto __continue43
+                    goto __continue57
                 end
                 local name = ability:GetAbilityName()
                 if __TS__StringStartsWith(name, "special_bonus_") or ability:IsAttributeBonus() then
-                    goto __continue43
+                    goto __continue57
                 end
                 return ability
             end
-            ::__continue43::
-            i = i + 1
-        end
-    end
-    do
-        local i = 0
-        while i < abilityCount do
-            do
-                local ability = hero:GetAbilityByIndex(i)
-                if not canUpgradeBossAbility(nil, hero, ability, skipped) then
-                    goto __continue46
-                end
-                if __TS__StringStartsWith(
-                    ability:GetAbilityName(),
-                    "special_bonus_"
-                ) then
-                    return ability
-                end
-            end
-            ::__continue46::
+            ::__continue57::
             i = i + 1
         end
     end
     return nil
 end
-function ____exports.upgradeBossHeroAbilities(self, hero, definition)
+function ____exports.upgradeBossHeroAbilities(self, hero, definition, runtime)
     local skipped = __TS__New(Set)
     local safety = 40
     while hero:GetAbilityPoints() > 0 and safety > 0 do
         safety = safety - 1
         local pointsBefore = hero:GetAbilityPoints()
-        local chosen = pickNextAbilityToUpgrade(nil, hero, definition, skipped)
+        local chosen = pickNextAbilityToUpgrade(
+            nil,
+            hero,
+            definition,
+            skipped,
+            runtime
+        )
         if not chosen then
             break
         end
         hero:UpgradeAbility(chosen)
+        if __TS__StringStartsWith(
+            chosen:GetAbilityName(),
+            "special_bonus_"
+        ) and chosen:GetLevel() == 0 then
+            chosen:SetLevel(1)
+            hero:SetAbilityPoints(math.max(0, pointsBefore - 1))
+        end
         if hero:GetAbilityPoints() >= pointsBefore then
             skipped:add(chosen:GetAbilityName())
         end
@@ -145,7 +234,7 @@ function ____exports.syncBossAbilitiesLevel(self, unit, bossLevel)
             do
                 local ability = unit:GetAbilityByIndex(i)
                 if not ability or ability:IsNull() then
-                    goto __continue54
+                    goto __continue66
                 end
                 local capped = math.min(
                     ability:GetMaxLevel(),
@@ -155,7 +244,7 @@ function ____exports.syncBossAbilitiesLevel(self, unit, bossLevel)
                     ability:SetLevel(capped)
                 end
             end
-            ::__continue54::
+            ::__continue66::
             i = i + 1
         end
     end
@@ -204,7 +293,7 @@ function ____exports.grantBossProgress(self, runtime, xpDelta, goldDelta, allowW
     end
     if unit:IsHero() then
         if unit:GetAbilityPoints() > 0 then
-            ____exports.upgradeBossHeroAbilities(nil, unit, runtime.definition)
+            ____exports.upgradeBossHeroAbilities(nil, unit, runtime.definition, runtime)
         end
     else
         ____exports.syncBossAbilitiesLevel(nil, unit, runtime.level)
@@ -252,7 +341,7 @@ function ____exports.computeLobbyPowerIndex(self)
                 )
                 local effLevel = math.min(
                     EVO_CONSTANTS.BOSS_MAX_LEVEL,
-                    tier * 7 + hero:GetLevel()
+                    (tier - 1) * 4 + hero:GetLevel() + 1
                 )
                 local itemValue = 0
                 do
@@ -348,47 +437,26 @@ function ____exports.tickBossLiveCatchup(self, runtime, unit, now)
     local index = ____exports.computeLobbyPowerIndex(nil)
     unit:AddNewModifier(unit, nil, "modifier_evo_boss_resilience", {lobby_tier = index.targetTier})
     ____exports.applyBossMutations(nil, runtime, unit, index.targetTier)
-    local xpDelta = 0
-    if index.targetLevel > runtime.level then
-        local stepLevel = math.min(index.targetLevel, runtime.level + 5)
-        xpDelta = math.max(
-            0,
-            getBossRequiredXp(nil, stepLevel) - runtime.xp
-        )
-    end
     local goldDelta = 0
     local desiredNetworth = math.floor(index.targetNetworth * 1.15)
     local currentNetworth = runtime.spentGold + runtime.gold
     if desiredNetworth > currentNetworth then
         goldDelta = math.min(3500, desiredNetworth - currentNetworth)
     end
-    if xpDelta > 0 or goldDelta > 0 then
-        ____exports.grantBossProgress(nil, runtime, xpDelta, goldDelta)
+    if goldDelta > 0 then
+        ____exports.grantBossProgress(nil, runtime, 0, goldDelta)
         tickBossAdaptiveItemizer(nil, runtime, unit, now)
     end
 end
+TALENT_FIRST_UNLOCK_LEVELS = {10, 15, 20, 25}
+TALENT_SECOND_UNLOCK_LEVELS = {27, 28, 29, 30}
 function ____exports.equipPurchasedItems(self, unit, runtime)
     for ____, itemName in ipairs(runtime.purchasedItems) do
         unit:AddItemByName(itemName)
     end
 end
-function ____exports.syncBossCatchupOnSpawn(self, runtime, matchTime)
+function ____exports.syncBossCatchupOnSpawn(self, runtime, _matchTime)
     local index = ____exports.computeLobbyPowerIndex(nil)
-    local timeBaselineLevel = math.max(
-        1,
-        math.floor(math.max(0, matchTime - EVO_CONSTANTS.PHASE1_END_TIME) / 28) + 1
-    )
-    local targetLevel = math.min(
-        EVO_CONSTANTS.BOSS_MAX_LEVEL,
-        math.max(timeBaselineLevel, index.targetLevel)
-    )
-    if targetLevel > runtime.level then
-        local reqXp = getBossRequiredXp(nil, targetLevel)
-        if reqXp > runtime.xp then
-            runtime.xp = reqXp
-        end
-        runtime.level = targetLevel
-    end
     local desiredNetworth = math.floor(index.targetNetworth * 1.15)
     local currentNetworth = runtime.spentGold + runtime.gold
     if desiredNetworth > currentNetworth then

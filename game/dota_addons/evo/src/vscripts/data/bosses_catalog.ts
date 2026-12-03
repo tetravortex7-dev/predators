@@ -94,6 +94,77 @@ export const EVO_BOSSES_CATALOG: readonly BossDefinition[] = [
         maxScoreReward: 125,
         destroyCoreScoreBonus: 15,
     },
+    {
+        id: "evo_boss_nevermore",
+        unitName: "npc_dota_hero_nevermore",
+        modelScaleMin: 0.95,
+        modelScaleMax: 1.25,
+        coreItemName: "item_evo_boss_core_beta",
+        grantedAbilityName: "nevermore_requiem",
+        ownerHeroName: "npc_dota_hero_nevermore",
+        abilities: [
+            "nevermore_shadowraze1",
+            "nevermore_shadowraze2",
+            "nevermore_shadowraze3",
+            "nevermore_necromastery",
+            "nevermore_dark_lord",
+            "nevermore_requiem",
+        ],
+        abilityUpgradeOrder: [
+            "nevermore_shadowraze1",
+            "nevermore_necromastery",
+            "nevermore_dark_lord",
+        ],
+        abilityRules: [
+            {
+                abilityName: "nevermore_shadowraze1",
+                usage: "FARM_AND_HERO",
+                minManaRatioForFarm: 0.42,
+                minFarmTargets: 2,
+                maxCastDistance: 335,
+            },
+            {
+                abilityName: "nevermore_shadowraze2",
+                usage: "FARM_AND_HERO",
+                minManaRatioForFarm: 0.42,
+                minFarmTargets: 2,
+                maxCastDistance: 585,
+            },
+            {
+                abilityName: "nevermore_shadowraze3",
+                usage: "FARM_AND_HERO",
+                minManaRatioForFarm: 0.42,
+                minFarmTargets: 2,
+                maxCastDistance: 835,
+            },
+            {
+                abilityName: "nevermore_requiem",
+                usage: "ULTIMATE_COMBAT",
+                maxCastDistance: 420,
+            },
+        ],
+        itemBuilds: [
+            [
+                { itemName: "item_power_treads", goldCost: 1400 },
+                { itemName: "item_dragon_lance", goldCost: 1900 },
+                { itemName: "item_black_king_bar", goldCost: 4050 },
+                { itemName: "item_hurricane_pike", goldCost: 2550 },
+                { itemName: "item_skadi", goldCost: 5300 },
+                { itemName: "item_satanic", goldCost: 5050 },
+            ],
+            [
+                { itemName: "item_power_treads", goldCost: 1400 },
+                { itemName: "item_blink", goldCost: 2250 },
+                { itemName: "item_cyclone", goldCost: 2725 },
+                { itemName: "item_black_king_bar", goldCost: 4050 },
+                { itemName: "item_shivas_guard", goldCost: 5175 },
+                { itemName: "item_octarine_core", goldCost: 4800 },
+            ],
+        ],
+        baseScoreReward: 50,
+        maxScoreReward: 125,
+        destroyCoreScoreBonus: 15,
+    },
 ];
 
 export function getBossDefinition(bossId: string): BossDefinition | undefined {

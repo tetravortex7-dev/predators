@@ -98,6 +98,10 @@ export class LazyPrecacheManager {
         }
 
         for (const boss of EVO_BOSSES_CATALOG) {
+            if (boss.unitName.startsWith("npc_dota_hero_") && !seenBoss.has(boss.unitName)) {
+                seenBoss.add(boss.unitName);
+                bosses.push(boss.unitName);
+            }
             if (
                 boss.ownerHeroName &&
                 boss.ownerHeroName.length > 0 &&
@@ -113,6 +117,16 @@ export class LazyPrecacheManager {
         this.bossUnits = bosses;
     }
 
+    private getFirstValidPlayerId(): PlayerID | undefined {
+        for (let i = 0; i < DOTA_MAX_TEAM_PLAYERS; i++) {
+            const pid = i as PlayerID;
+            if (PlayerResource.IsValidPlayerID(pid) && PlayerResource.GetPlayer(pid) !== undefined) {
+                return pid;
+            }
+        }
+        return undefined;
+    }
+
     private startBossPrecache(): void {
         if (this.bossUnits.length === 0) return;
         let idx = 0;
@@ -120,9 +134,11 @@ export class LazyPrecacheManager {
             "EvoLazyBossPrecache",
             () => {
                 if (idx >= this.bossUnits.length) return undefined;
+                const playerId = this.getFirstValidPlayerId();
+                if (playerId === undefined) return 1.0;
                 const unitName = this.bossUnits[idx];
                 idx += 1;
-                PrecacheUnitByNameAsync(unitName, () => {});
+                PrecacheUnitByNameAsync(unitName, () => {}, playerId);
                 return idx < this.bossUnits.length ? STEP_INTERVAL_SECONDS : undefined;
             },
             2.5

@@ -29,6 +29,13 @@ export interface BossBrain {
         dist: number
     ): number;
     getPreferredEngageRange?(runtime: ActiveBossRuntime, unit: CDOTA_BaseNPC): number | undefined;
+    chooseTalent?(
+        runtime: ActiveBossRuntime | undefined,
+        hero: CDOTA_BaseNPC_Hero,
+        tier: number,
+        left: CDOTABaseAbility,
+        right: CDOTABaseAbility
+    ): CDOTABaseAbility | undefined;
     useCombatAbilities?(
         unit: CDOTA_BaseNPC,
         target: CDOTA_BaseNPC,

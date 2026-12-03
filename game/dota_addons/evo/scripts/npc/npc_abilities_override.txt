@@ -119,4 +119,15 @@
 			"attack_count"				"3"
 		}
 	}
+
+	"nevermore_necromastery"
+	{
+		"AbilityValues"
+		{
+			"necromastery_max_souls"
+			{
+				"value"					"35"
+			}
+		}
+	}
 }

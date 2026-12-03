@@ -4,40 +4,20 @@ import { EVO_CONSTANTS } from "../data/game_constants";
 import { HeroAppearance, HeroAppearancePreset } from "../lib/HeroAppearance";
 import { pickRandomBossSpawnOrigin, tickBossRoamingAI } from "./boss/boss_combat";
 import {
-    applyBossMutations,
-    computeLobbyPowerIndex,
-    dropBossCore,
-    equipPurchasedItems,
-    grantBossProgress,
-    syncBossAbilitiesLevel,
-    syncBossCatchupOnSpawn,
-    tickBossLiveCatchup,
-    upgradeBossHeroAbilities,
+    applyBossMutations, computeLobbyPowerIndex, dropBossCore, equipPurchasedItems,
+    grantBossProgress, syncBossAbilitiesLevel, syncBossCatchupOnSpawn,
+    tickBossLiveCatchup, upgradeBossHeroAbilities,
 } from "./boss/boss_progression";
 import {
-    applyBossPlaystyleAppearance,
-    pickSmartWaypoint,
-    recordBossIncomingThreat,
-    recordBossMapHotspot,
+    applyBossPlaystyleAppearance, pickSmartWaypoint,
+    recordBossIncomingThreat, recordBossMapHotspot,
 } from "./boss/boss_tactics";
 import {
-    ActiveBossRuntime,
-    BOSS_AI_TICK_SECONDS,
-    BOSS_CREEP_XP_MULTIPLIER,
-    BOSS_DEAD_PASSIVE_RATIO,
-    BOSS_HERO_KILL_GOLD,
-    BOSS_HERO_KILL_XP,
-    BOSS_PASSIVE_GOLD_PER_SEC,
-    BOSS_PASSIVE_XP_PER_SEC,
-    BOSS_TEAM,
-    BossSpawnPoint,
-    PatrolWaypoint,
-    computeBossScale,
-    createBossRuntime,
-    discoverBossMapPositions,
-    getBossRequiredXp,
-    resetBossCombatState,
-    updateBossMinimapVision,
+    ActiveBossRuntime, BOSS_AI_TICK_SECONDS, BOSS_CREEP_XP_MULTIPLIER,
+    BOSS_DEAD_PASSIVE_RATIO, BOSS_HERO_KILL_GOLD, BOSS_HERO_KILL_XP,
+    BOSS_PASSIVE_GOLD_PER_SEC, BOSS_PASSIVE_XP_PER_SEC, BOSS_TEAM,
+    BossSpawnPoint, PatrolWaypoint, computeBossScale, createBossRuntime,
+    discoverBossMapPositions, getBossRequiredXp, resetBossCombatState, updateBossMinimapVision,
 } from "./boss/boss_types";
 
 export class BossManager {
@@ -144,10 +124,19 @@ export class BossManager {
     }
 
     public spawnMatchBosses(): void {
-        const idsToSpawn =
-            this.activeBossIds.length > 0
-                ? this.activeBossIds
-                : EVO_BOSSES_CATALOG.slice(0, EVO_CONSTANTS.BOSS_COUNT_PER_MATCH).map((b) => b.id);
+        if (this.activeBossIds.length === 0 && EVO_BOSSES_CATALOG.length > 0) {
+            const forcedBossId: string = EVO_CONSTANTS.DEV_FORCE_BOSS_ID;
+            if (IsInToolsMode() && forcedBossId !== "" && getBossDefinition(forcedBossId)) {
+                this.activeBossIds.push(forcedBossId);
+            } else {
+                const pool = EVO_BOSSES_CATALOG.map((b) => b.id);
+                while (this.activeBossIds.length < EVO_CONSTANTS.BOSS_COUNT_PER_MATCH && pool.length > 0) {
+                    const pick = RandomInt(0, pool.length - 1);
+                    this.activeBossIds.push(pool.splice(pick, 1)[0]);
+                }
+            }
+        }
+        const idsToSpawn = this.activeBossIds;
         const now = GameRules.GetDOTATime(false, false);
 
         for (const bossId of idsToSpawn) {
@@ -239,7 +228,7 @@ export class BossManager {
         if (unit.IsHero()) {
             unit.SetRespawnsDisabled(true);
             while (unit.GetLevel() < runtime.level) unit.HeroLevelUp(false);
-            upgradeBossHeroAbilities(unit, runtime.definition);
+            upgradeBossHeroAbilities(unit, runtime.definition, runtime);
         } else if (unit.IsCreature()) {
             const delta = runtime.level - unit.GetLevel();
             if (delta > 0) unit.CreatureLevelUp(delta);
