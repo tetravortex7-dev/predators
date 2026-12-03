@@ -8,10 +8,12 @@ import {
     isHeroProtectedByFountain,
     isNearAnyFountain,
 } from "../../boss_types";
+import { countLiveNeutralsNear } from "../../boss_tactics";
 import { BossBrain, BossBrainContext } from "../boss_brain_types";
 import { useChaosKnightCombatAbilities, useChaosKnightFarmAbilities } from "./use_abilities";
 
 const illusionLastOrderTime: Map<EntityIndex, number> = new Map();
+const illusionTargetSpot: Map<EntityIndex, Vector> = new Map();
 
 function pickIllusionFarmSpot(
     illuOrigin: Vector,
@@ -20,14 +22,15 @@ function pickIllusionFarmSpot(
     patrolWaypoints: readonly PatrolWaypoint[],
     fountainPositions: readonly Vector[]
 ): Vector | undefined {
-    const unlocked = patrolWaypoints.filter(
+    const populated = patrolWaypoints.filter(
         (wp) =>
             isCampUnlockedForBoss(wp.campSize, matchTime) &&
-            !isNearAnyFountain(wp.position, fountainPositions, 1550)
+            !isNearAnyFountain(wp.position, fountainPositions, 1550) &&
+            countLiveNeutralsNear(wp.position, 600) > 0
     );
-    if (unlocked.length === 0) return undefined;
+    if (populated.length === 0) return undefined;
 
-    const sorted = [...unlocked].sort(
+    const sorted = [...populated].sort(
         (a, b) => distance2D(illuOrigin, a.position) - distance2D(illuOrigin, b.position)
     );
     const pickIdx = Math.min(sorted.length - 1, slotOffset % Math.min(3, sorted.length));
@@ -114,9 +117,21 @@ function controlChaosKnightIllusions(ctx: BossBrainContext): void {
             continue;
         }
 
-        if (!illu.IsAttacking() && (!illu.IsMoving() || now - lastOrder >= 1.5)) {
-            const farmSpot = pickIllusionFarmSpot(illuPos, i, now, patrolWaypoints, fountainPositions);
+        const currentSpot = illusionTargetSpot.get(illuIdx);
+        const spotStillPopulated = currentSpot !== undefined && countLiveNeutralsNear(currentSpot, 600) > 0;
+        const needsNewSpot =
+            !spotStillPopulated ||
+            distance2D(illuPos, currentSpot!) <= 240 ||
+            (!illu.IsAttacking() && !illu.IsMoving()) ||
+            now - lastOrder >= 1.5;
+
+        if (!illu.IsAttacking() && needsNewSpot) {
+            const farmSpot =
+                spotStillPopulated && currentSpot !== undefined && distance2D(illuPos, currentSpot) > 240
+                    ? currentSpot
+                    : pickIllusionFarmSpot(illuPos, i, now, patrolWaypoints, fountainPositions);
             if (farmSpot) {
+                illusionTargetSpot.set(illuIdx, farmSpot);
                 illusionLastOrderTime.set(illuIdx, now);
                 ExecuteOrderFromTable({
                     UnitIndex: illuIdx,
@@ -124,6 +139,17 @@ function controlChaosKnightIllusions(ctx: BossBrainContext): void {
                     Position: farmSpot,
                     Queue: false,
                 });
+            } else {
+                illusionTargetSpot.delete(illuIdx);
+                if (distance2D(illuPos, ctx.origin) > 450 && now - lastOrder >= 1.2) {
+                    illusionLastOrderTime.set(illuIdx, now);
+                    ExecuteOrderFromTable({
+                        UnitIndex: illuIdx,
+                        OrderType: UnitOrder.ATTACK_MOVE,
+                        Position: ctx.origin,
+                        Queue: false,
+                    });
+                }
             }
         }
     }

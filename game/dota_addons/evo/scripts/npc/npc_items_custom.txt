@@ -89,6 +89,9 @@
 	"item_bottle"
 	{"ItemCost"						"300"}
 
+	"item_gem"
+	{"ItemCost"						"1800"}
+
 	"item_ultimate_scepter"
 	{"ItemPurchasable"				"0"}
 	"item_recipe_ultimate_scepter"

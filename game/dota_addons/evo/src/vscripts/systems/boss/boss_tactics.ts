@@ -370,6 +370,28 @@ export function pickVectorRetreatPosition(
     return bossSpawnPoints[0]?.position ?? Vector(0, 0, 128);
 }
 
+export function countLiveNeutralsNear(pos: Vector, radius: number = 600): number {
+    const units = FindUnitsInRadius(
+        BOSS_TEAM,
+        pos,
+        undefined,
+        radius,
+        UnitTargetTeam.ENEMY,
+        UnitTargetType.BASIC,
+        UnitTargetFlags.NONE,
+        FindOrder.ANY,
+        false
+    );
+    let count = 0;
+    for (const u of units) {
+        if (!u || u.IsNull() || !IsValidEntity(u) || !u.IsAlive()) continue;
+        if (u.GetTeamNumber() !== DotaTeam.NEUTRALS) continue;
+        if (u.IsInvulnerable() || u.IsOutOfGame()) continue;
+        count += 1;
+    }
+    return count;
+}
+
 export function pickSmartWaypoint(
     runtime: ActiveBossRuntime,
     currentPos: Vector,
@@ -413,22 +435,35 @@ export function pickSmartWaypoint(
         return pool[0];
     }
 
-    let best = pool[RandomInt(0, pool.length - 1)];
+    const populated: { wp: PatrolWaypoint; count: number }[] = [];
+    for (const wp of pool) {
+        const count = countLiveNeutralsNear(wp.position, 600);
+        if (count > 0) {
+            populated.push({ wp, count });
+        }
+    }
+
+    const candidates = populated.length > 0 ? populated : pool.map((wp) => ({ wp, count: 0 }));
+    let best = candidates[0].wp;
     let bestScore = -999999;
 
-    for (const wp of pool) {
+    for (const { wp, count } of candidates) {
         const dist = distance2D(currentPos, wp.position);
         const lastVisited = runtime.visitedWaypoints.get(wp.key);
         const recentlyVisited = lastVisited !== undefined && matchTime - lastVisited < BOSS_WAYPOINT_COOLDOWN_SECONDS;
 
-        let score = RandomFloat(0, 320);
-        if (recentlyVisited) score -= 1200;
-        if (dist < 600) {
-            score -= 900;
-        } else if (dist <= 3000) {
-            score += 450 - Math.abs(dist - 1600) * 0.12;
+        let score = RandomFloat(0, 180) + count * 70;
+        if (count > 0) {
+            score -= dist * 0.22;
         } else {
-            score -= (dist - 3000) * 0.2;
+            if (recentlyVisited) score -= 1200;
+            if (dist < 600) {
+                score -= 900;
+            } else if (dist <= 3000) {
+                score += 450 - Math.abs(dist - 1600) * 0.12;
+            } else {
+                score -= (dist - 3000) * 0.2;
+            }
         }
 
         const farmBonus = runtime.playstyle === "FARMER" ? 1.5 : 1.0;

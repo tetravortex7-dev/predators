@@ -57,6 +57,7 @@ interface EvoDetectionSlotPayload {
     charges?: number;
     cooldown_end?: number;
     cooldown_duration?: number;
+    is_permanent?: boolean | 0 | 1;
 }
 
 interface EvoGemCandidateEntry {

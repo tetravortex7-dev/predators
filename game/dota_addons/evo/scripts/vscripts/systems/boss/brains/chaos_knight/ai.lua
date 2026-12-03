@@ -4,7 +4,7 @@ local __TS__New = ____lualib.__TS__New
 local __TS__ArrayFilter = ____lualib.__TS__ArrayFilter
 local __TS__ArraySort = ____lualib.__TS__ArraySort
 local __TS__SourceMapTraceBack = ____lualib.__TS__SourceMapTraceBack
-__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["9"] = 2,["10"] = 4,["11"] = 6,["12"] = 7,["13"] = 8,["14"] = 9,["15"] = 12,["16"] = 12,["17"] = 12,["18"] = 14,["19"] = 16,["20"] = 23,["21"] = 23,["22"] = 23,["23"] = 23,["24"] = 28,["25"] = 28,["27"] = 30,["28"] = 30,["29"] = 30,["30"] = 30,["31"] = 33,["32"] = 33,["33"] = 33,["34"] = 33,["35"] = 34,["36"] = 16,["37"] = 37,["38"] = 38,["39"] = 38,["40"] = 38,["41"] = 38,["42"] = 38,["43"] = 38,["44"] = 39,["45"] = 41,["46"] = 41,["47"] = 41,["48"] = 41,["49"] = 41,["50"] = 41,["51"] = 41,["52"] = 41,["53"] = 41,["54"] = 41,["55"] = 41,["56"] = 53,["57"] = 54,["59"] = 55,["60"] = 55,["62"] = 56,["63"] = 56,["65"] = 57,["66"] = 57,["68"] = 58,["72"] = 60,["75"] = 62,["76"] = 71,["77"] = 71,["78"] = 71,["79"] = 71,["81"] = 73,["82"] = 73,["84"] = 74,["85"] = 75,["86"] = 76,["87"] = 78,["88"] = 79,["89"] = 80,["90"] = 81,["91"] = 81,["92"] = 81,["93"] = 81,["94"] = 81,["95"] = 81,["97"] = 88,["99"] = 91,["100"] = 92,["101"] = 92,["102"] = 92,["103"] = 92,["104"] = 92,["105"] = 92,["106"] = 92,["107"] = 92,["108"] = 92,["109"] = 92,["110"] = 92,["111"] = 92,["112"] = 92,["113"] = 92,["114"] = 104,["115"] = 105,["116"] = 106,["117"] = 107,["118"] = 107,["119"] = 107,["120"] = 107,["121"] = 107,["122"] = 107,["124"] = 114,["126"] = 117,["127"] = 118,["128"] = 118,["129"] = 118,["130"] = 118,["131"] = 118,["132"] = 118,["133"] = 118,["134"] = 118,["135"] = 119,["136"] = 120,["137"] = 121,["142"] = 73,["145"] = 37,["146"] = 132,["147"] = 132,["148"] = 135,["149"] = 141,["150"] = 141,["152"] = 142,["153"] = 143,["154"] = 144,["156"] = 146,["157"] = 147,["158"] = 148,["160"] = 150,["161"] = 151,["163"] = 153,["164"] = 132,["165"] = 156,["166"] = 162,["167"] = 163,["168"] = 164,["170"] = 166,["171"] = 167,["172"] = 168,["174"] = 170,["175"] = 132,["176"] = 173,["177"] = 174,["178"] = 175,["179"] = 176,["180"] = 176,["181"] = 176,["182"] = 176,["183"] = 176,["184"] = 176,["185"] = 176,["187"] = 178,["188"] = 132,["189"] = 132,["190"] = 132,["191"] = 132,["192"] = 132});
+__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["9"] = 2,["10"] = 4,["11"] = 6,["12"] = 7,["13"] = 8,["14"] = 9,["15"] = 11,["16"] = 11,["17"] = 13,["18"] = 13,["19"] = 13,["20"] = 15,["21"] = 16,["22"] = 18,["23"] = 25,["24"] = 25,["25"] = 25,["26"] = 25,["27"] = 31,["28"] = 31,["30"] = 33,["31"] = 33,["32"] = 33,["33"] = 33,["34"] = 36,["35"] = 36,["36"] = 36,["37"] = 36,["38"] = 37,["39"] = 18,["40"] = 40,["41"] = 41,["42"] = 41,["43"] = 41,["44"] = 41,["45"] = 41,["46"] = 41,["47"] = 42,["48"] = 44,["49"] = 44,["50"] = 44,["51"] = 44,["52"] = 44,["53"] = 44,["54"] = 44,["55"] = 44,["56"] = 44,["57"] = 44,["58"] = 44,["59"] = 56,["60"] = 57,["62"] = 58,["63"] = 58,["65"] = 59,["66"] = 59,["68"] = 60,["69"] = 60,["71"] = 61,["75"] = 63,["78"] = 65,["79"] = 74,["80"] = 74,["81"] = 74,["82"] = 74,["84"] = 76,["85"] = 76,["87"] = 77,["88"] = 78,["89"] = 79,["90"] = 81,["91"] = 82,["92"] = 83,["93"] = 84,["94"] = 84,["95"] = 84,["96"] = 84,["97"] = 84,["98"] = 84,["100"] = 91,["102"] = 94,["103"] = 95,["104"] = 95,["105"] = 95,["106"] = 95,["107"] = 95,["108"] = 95,["109"] = 95,["110"] = 95,["111"] = 95,["112"] = 95,["113"] = 95,["114"] = 95,["115"] = 95,["116"] = 95,["117"] = 107,["118"] = 108,["119"] = 109,["120"] = 110,["121"] = 110,["122"] = 110,["123"] = 110,["124"] = 110,["125"] = 110,["127"] = 117,["129"] = 120,["130"] = 121,["131"] = 122,["132"] = 128,["133"] = 129,["134"] = 132,["135"] = 132,["136"] = 132,["137"] = 132,["138"] = 132,["139"] = 132,["140"] = 132,["141"] = 133,["142"] = 134,["143"] = 135,["144"] = 136,["146"] = 143,["147"] = 144,["148"] = 145,["149"] = 146,["155"] = 76,["158"] = 40,["159"] = 158,["160"] = 158,["161"] = 161,["162"] = 167,["163"] = 167,["165"] = 168,["166"] = 169,["167"] = 170,["169"] = 172,["170"] = 173,["171"] = 174,["173"] = 176,["174"] = 177,["176"] = 179,["177"] = 158,["178"] = 182,["179"] = 188,["180"] = 189,["181"] = 190,["183"] = 192,["184"] = 193,["185"] = 194,["187"] = 196,["188"] = 158,["189"] = 199,["190"] = 200,["191"] = 201,["192"] = 202,["193"] = 202,["194"] = 202,["195"] = 202,["196"] = 202,["197"] = 202,["198"] = 202,["200"] = 204,["201"] = 158,["202"] = 158,["203"] = 158,["204"] = 158,["205"] = 158});
 local ____exports = {}
 local ____boss_types = require("systems.boss.boss_types")
 local BOSS_TEAM = ____boss_types.BOSS_TEAM
@@ -12,20 +12,23 @@ local distance2D = ____boss_types.distance2D
 local isCampUnlockedForBoss = ____boss_types.isCampUnlockedForBoss
 local isHeroProtectedByFountain = ____boss_types.isHeroProtectedByFountain
 local isNearAnyFountain = ____boss_types.isNearAnyFountain
+local ____boss_tactics = require("systems.boss.boss_tactics")
+local countLiveNeutralsNear = ____boss_tactics.countLiveNeutralsNear
 local ____use_abilities = require("systems.boss.brains.chaos_knight.use_abilities")
 local useChaosKnightCombatAbilities = ____use_abilities.useChaosKnightCombatAbilities
 local useChaosKnightFarmAbilities = ____use_abilities.useChaosKnightFarmAbilities
 local illusionLastOrderTime = __TS__New(Map)
+local illusionTargetSpot = __TS__New(Map)
 local function pickIllusionFarmSpot(self, illuOrigin, slotOffset, matchTime, patrolWaypoints, fountainPositions)
-    local unlocked = __TS__ArrayFilter(
+    local populated = __TS__ArrayFilter(
         patrolWaypoints,
-        function(____, wp) return isCampUnlockedForBoss(nil, wp.campSize, matchTime) and not isNearAnyFountain(nil, wp.position, fountainPositions, 1550) end
+        function(____, wp) return isCampUnlockedForBoss(nil, wp.campSize, matchTime) and not isNearAnyFountain(nil, wp.position, fountainPositions, 1550) and countLiveNeutralsNear(nil, wp.position, 600) > 0 end
     )
-    if #unlocked == 0 then
+    if #populated == 0 then
         return nil
     end
     local sorted = __TS__ArraySort(
-        {unpack(unlocked)},
+        {unpack(populated)},
         function(____, a, b) return distance2D(nil, illuOrigin, a.position) - distance2D(nil, illuOrigin, b.position) end
     )
     local pickIdx = math.min(
@@ -123,8 +126,11 @@ local function controlChaosKnightIllusions(self, ctx)
                     end
                     goto __continue13
                 end
-                if not illu:IsAttacking() and (not illu:IsMoving() or now - lastOrder >= 1.5) then
-                    local farmSpot = pickIllusionFarmSpot(
+                local currentSpot = illusionTargetSpot:get(illuIdx)
+                local spotStillPopulated = currentSpot ~= nil and countLiveNeutralsNear(nil, currentSpot, 600) > 0
+                local needsNewSpot = not spotStillPopulated or distance2D(nil, illuPos, currentSpot) <= 240 or not illu:IsAttacking() and not illu:IsMoving() or now - lastOrder >= 1.5
+                if not illu:IsAttacking() and needsNewSpot then
+                    local farmSpot = spotStillPopulated and currentSpot ~= nil and distance2D(nil, illuPos, currentSpot) > 240 and currentSpot or pickIllusionFarmSpot(
                         nil,
                         illuPos,
                         i,
@@ -133,8 +139,15 @@ local function controlChaosKnightIllusions(self, ctx)
                         fountainPositions
                     )
                     if farmSpot then
+                        illusionTargetSpot:set(illuIdx, farmSpot)
                         illusionLastOrderTime:set(illuIdx, now)
                         ExecuteOrderFromTable({UnitIndex = illuIdx, OrderType = 3, Position = farmSpot, Queue = false})
+                    else
+                        illusionTargetSpot:delete(illuIdx)
+                        if distance2D(nil, illuPos, ctx.origin) > 450 and now - lastOrder >= 1.2 then
+                            illusionLastOrderTime:set(illuIdx, now)
+                            ExecuteOrderFromTable({UnitIndex = illuIdx, OrderType = 3, Position = ctx.origin, Queue = false})
+                        end
                     end
                 end
             end

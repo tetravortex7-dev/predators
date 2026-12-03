@@ -5,7 +5,7 @@ local __TS__New = ____lualib.__TS__New
 local Set = ____lualib.Set
 local __TS__Iterator = ____lualib.__TS__Iterator
 local __TS__SourceMapTraceBack = ____lualib.__TS__SourceMapTraceBack
-__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["10"] = 2,["11"] = 2,["12"] = 29,["13"] = 29,["14"] = 29,["15"] = 32,["16"] = 32,["17"] = 30,["18"] = 32,["19"] = 34,["20"] = 35,["21"] = 35,["22"] = 35,["23"] = 36,["24"] = 37,["26"] = 35,["27"] = 35,["28"] = 35,["29"] = 41,["30"] = 41,["31"] = 41,["32"] = 42,["33"] = 43,["34"] = 44,["35"] = 45,["37"] = 47,["39"] = 41,["40"] = 41,["41"] = 41,["42"] = 51,["43"] = 51,["44"] = 51,["45"] = 51,["46"] = 51,["47"] = 52,["48"] = 52,["49"] = 52,["50"] = 52,["51"] = 52,["52"] = 54,["53"] = 54,["54"] = 54,["55"] = 54,["56"] = 54,["57"] = 55,["58"] = 54,["59"] = 54,["60"] = 58,["61"] = 58,["62"] = 58,["63"] = 59,["64"] = 58,["65"] = 58,["66"] = 61,["67"] = 61,["68"] = 61,["69"] = 62,["70"] = 61,["71"] = 61,["72"] = 65,["73"] = 65,["74"] = 67,["76"] = 68,["77"] = 68,["78"] = 69,["79"] = 70,["80"] = 71,["82"] = 68,["85"] = 74,["86"] = 65,["87"] = 65,["88"] = 65,["89"] = 34,["90"] = 80,["91"] = 81,["92"] = 82,["93"] = 83,["94"] = 83,["95"] = 83,["96"] = 83,["97"] = 83,["98"] = 83,["99"] = 83,["100"] = 83,["101"] = 91,["103"] = 93,["104"] = 80,["105"] = 96,["106"] = 97,["107"] = 96,["108"] = 100,["109"] = 101,["112"] = 102,["113"] = 103,["114"] = 103,["115"] = 105,["116"] = 106,["117"] = 107,["118"] = 103,["119"] = 103,["120"] = 103,["121"] = 100,["122"] = 113,["123"] = 114,["126"] = 115,["127"] = 116,["130"] = 118,["131"] = 119,["132"] = 120,["133"] = 121,["134"] = 123,["135"] = 124,["136"] = 125,["137"] = 126,["141"] = 130,["142"] = 130,["144"] = 131,["145"] = 132,["146"] = 132,["148"] = 133,["149"] = 134,["150"] = 134,["152"] = 136,["153"] = 137,["155"] = 140,["156"] = 141,["158"] = 144,["159"] = 145,["160"] = 146,["161"] = 146,["162"] = 146,["163"] = 146,["164"] = 147,["165"] = 148,["166"] = 149,["167"] = 150,["169"] = 152,["170"] = 153,["171"] = 154,["172"] = 158,["173"] = 161,["174"] = 162,["175"] = 163,["176"] = 164,["179"] = 167,["180"] = 168,["181"] = 169,["182"] = 170,["183"] = 171,["184"] = 171,["185"] = 171,["186"] = 171,["187"] = 172,["188"] = 173,["189"] = 174,["193"] = 130,["196"] = 178,["197"] = 179,["199"] = 113,["200"] = 183,["201"] = 184,["202"] = 185,["205"] = 187,["206"] = 188,["209"] = 189,["212"] = 191,["213"] = 192,["216"] = 194,["217"] = 195,["218"] = 196,["219"] = 197,["220"] = 198,["224"] = 203,["225"] = 204,["226"] = 205,["227"] = 205,["228"] = 205,["229"] = 205,["230"] = 205,["231"] = 205,["232"] = 205,["233"] = 205,["234"] = 205,["235"] = 217,["236"] = 218,["237"] = 219,["238"] = 220,["239"] = 221,["240"] = 222,["242"] = 224,["245"] = 228,["246"] = 229,["247"] = 230,["248"] = 232,["249"] = 240,["250"] = 244,["251"] = 245,["252"] = 246,["253"] = 247,["254"] = 248,["255"] = 249,["256"] = 250,["258"] = 252,["261"] = 255,["262"] = 257,["263"] = 258,["264"] = 258,["265"] = 258,["266"] = 258,["267"] = 258,["268"] = 258,["269"] = 258,["270"] = 258,["271"] = 258,["272"] = 270,["273"] = 271,["274"] = 272,["275"] = 183,["276"] = 275,["277"] = 276,["278"] = 277,["281"] = 279,["282"] = 280,["285"] = 282,["286"] = 283,["289"] = 285,["290"] = 286,["291"] = 287,["292"] = 289,["293"] = 290,["294"] = 291,["295"] = 292,["296"] = 294,["297"] = 295,["299"] = 298,["300"] = 299,["301"] = 306,["302"] = 307,["303"] = 308,["304"] = 309,["305"] = 310,["307"] = 312,["308"] = 313,["310"] = 315,["312"] = 316,["313"] = 316,["314"] = 317,["315"] = 318,["318"] = 316,["321"] = 322,["322"] = 323,["324"] = 325,["325"] = 325,["326"] = 325,["327"] = 325,["330"] = 329,["331"] = 330,["332"] = 275,["333"] = 333,["334"] = 334,["335"] = 335,["338"] = 336,["341"] = 337,["344"] = 339,["345"] = 340,["348"] = 342,["349"] = 343,["352"] = 345,["353"] = 348,["354"] = 348,["355"] = 349,["357"] = 350,["359"] = 347,["360"] = 351,["361"] = 352,["362"] = 353,["363"] = 353,["364"] = 353,["365"] = 353,["367"] = 355,["368"] = 355,["369"] = 355,["370"] = 355,["371"] = 355,["372"] = 357,["373"] = 358,["374"] = 359,["375"] = 360,["376"] = 333,["377"] = 363,["378"] = 364,["379"] = 365,["382"] = 366,["385"] = 368,["386"] = 369,["389"] = 371,["390"] = 372,["391"] = 373,["392"] = 374,["393"] = 363,["394"] = 377,["395"] = 378,["398"] = 379,["399"] = 380,["402"] = 382,["403"] = 383,["404"] = 384,["405"] = 377,["406"] = 387,["407"] = 388,["410"] = 389,["411"] = 390,["413"] = 387,["414"] = 394,["415"] = 395,["416"] = 396,["417"] = 396,["418"] = 396,["419"] = 396,["420"] = 396,["421"] = 394});
+__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["10"] = 2,["11"] = 2,["12"] = 29,["13"] = 29,["14"] = 29,["15"] = 32,["16"] = 32,["17"] = 30,["18"] = 32,["19"] = 34,["20"] = 35,["21"] = 35,["22"] = 35,["23"] = 36,["24"] = 37,["26"] = 35,["27"] = 35,["28"] = 35,["29"] = 41,["30"] = 41,["31"] = 41,["32"] = 42,["33"] = 43,["34"] = 44,["35"] = 45,["36"] = 46,["38"] = 48,["40"] = 41,["41"] = 41,["42"] = 41,["43"] = 52,["44"] = 52,["45"] = 52,["46"] = 52,["47"] = 52,["48"] = 53,["49"] = 53,["50"] = 53,["51"] = 53,["52"] = 53,["53"] = 55,["54"] = 55,["55"] = 55,["56"] = 55,["57"] = 55,["58"] = 56,["59"] = 55,["60"] = 55,["61"] = 59,["62"] = 59,["63"] = 59,["64"] = 60,["65"] = 59,["66"] = 59,["67"] = 62,["68"] = 62,["69"] = 62,["70"] = 63,["71"] = 62,["72"] = 62,["73"] = 65,["74"] = 65,["75"] = 65,["76"] = 66,["77"] = 65,["78"] = 65,["79"] = 69,["80"] = 69,["81"] = 71,["83"] = 72,["84"] = 72,["85"] = 73,["86"] = 74,["87"] = 75,["89"] = 72,["92"] = 78,["93"] = 69,["94"] = 69,["95"] = 69,["96"] = 34,["97"] = 84,["98"] = 85,["99"] = 86,["100"] = 87,["101"] = 87,["102"] = 87,["103"] = 87,["104"] = 87,["105"] = 87,["106"] = 87,["107"] = 87,["108"] = 87,["109"] = 96,["111"] = 98,["112"] = 84,["113"] = 101,["114"] = 102,["115"] = 101,["116"] = 105,["117"] = 106,["120"] = 107,["121"] = 108,["122"] = 108,["123"] = 110,["124"] = 111,["125"] = 112,["126"] = 108,["127"] = 108,["128"] = 108,["129"] = 105,["130"] = 118,["131"] = 119,["134"] = 120,["135"] = 121,["138"] = 123,["139"] = 124,["140"] = 125,["141"] = 126,["142"] = 128,["143"] = 129,["144"] = 130,["145"] = 131,["148"] = 135,["152"] = 137,["153"] = 137,["155"] = 138,["156"] = 139,["157"] = 139,["159"] = 140,["160"] = 140,["162"] = 142,["163"] = 143,["165"] = 146,["166"] = 147,["168"] = 150,["169"] = 151,["170"] = 152,["171"] = 153,["172"] = 154,["173"] = 155,["175"] = 157,["176"] = 158,["177"] = 162,["178"] = 165,["179"] = 166,["180"] = 167,["181"] = 168,["183"] = 170,["184"] = 171,["185"] = 172,["189"] = 137,["192"] = 176,["193"] = 177,["195"] = 118,["196"] = 181,["197"] = 182,["198"] = 183,["201"] = 185,["202"] = 186,["205"] = 187,["208"] = 189,["209"] = 190,["212"] = 192,["213"] = 193,["214"] = 194,["215"] = 195,["216"] = 196,["220"] = 201,["221"] = 202,["222"] = 203,["223"] = 205,["224"] = 213,["225"] = 217,["226"] = 218,["227"] = 219,["228"] = 220,["229"] = 221,["230"] = 222,["231"] = 223,["233"] = 225,["236"] = 228,["237"] = 230,["238"] = 231,["239"] = 231,["240"] = 231,["241"] = 231,["242"] = 231,["243"] = 231,["244"] = 231,["245"] = 231,["246"] = 231,["247"] = 243,["248"] = 244,["249"] = 245,["250"] = 181,["251"] = 248,["252"] = 249,["253"] = 250,["256"] = 251,["259"] = 253,["260"] = 254,["263"] = 256,["264"] = 257,["267"] = 259,["268"] = 260,["269"] = 261,["270"] = 262,["271"] = 263,["275"] = 268,["276"] = 269,["277"] = 270,["278"] = 271,["279"] = 273,["280"] = 274,["281"] = 275,["282"] = 276,["284"] = 278,["285"] = 248,["286"] = 281,["287"] = 282,["288"] = 283,["291"] = 285,["292"] = 286,["295"] = 288,["296"] = 289,["299"] = 291,["300"] = 292,["301"] = 293,["302"] = 294,["303"] = 296,["304"] = 298,["305"] = 299,["306"] = 304,["307"] = 305,["308"] = 306,["309"] = 307,["310"] = 308,["312"] = 310,["314"] = 311,["315"] = 311,["316"] = 312,["317"] = 313,["320"] = 311,["323"] = 317,["324"] = 318,["326"] = 320,["327"] = 320,["328"] = 320,["329"] = 320,["330"] = 321,["333"] = 325,["334"] = 326,["335"] = 281,["336"] = 329,["337"] = 330,["338"] = 331,["341"] = 332,["344"] = 333,["347"] = 335,["348"] = 336,["351"] = 338,["352"] = 339,["355"] = 341,["356"] = 343,["357"] = 343,["358"] = 343,["359"] = 343,["360"] = 345,["361"] = 345,["362"] = 346,["364"] = 347,["366"] = 344,["367"] = 348,["368"] = 349,["369"] = 350,["371"] = 352,["372"] = 354,["373"] = 355,["374"] = 356,["375"] = 357,["376"] = 358,["377"] = 359,["378"] = 329,["379"] = 362,["380"] = 363,["381"] = 364,["384"] = 365,["387"] = 367,["388"] = 368,["391"] = 370,["392"] = 371,["393"] = 372,["394"] = 373,["395"] = 362,["396"] = 376,["397"] = 377,["400"] = 378,["401"] = 379,["404"] = 381,["405"] = 382,["406"] = 383,["407"] = 376,["408"] = 386,["409"] = 387,["412"] = 388,["413"] = 389,["415"] = 386,["416"] = 393,["417"] = 394,["418"] = 395,["419"] = 395,["420"] = 395,["421"] = 398,["422"] = 398,["423"] = 398,["424"] = 398,["425"] = 398,["426"] = 398,["427"] = 395,["428"] = 395,["429"] = 393});
 local ____exports = {}
 local ____game_constants = require("data.game_constants")
 local EVO_CONSTANTS = ____game_constants.EVO_CONSTANTS
@@ -20,7 +20,7 @@ function DetectionSlotManager.prototype.init(self)
     ListenToGameEvent(
         "dota_item_purchased",
         function(event)
-            if event.itemname == "item_dust" or event.itemname == "item_gem" then
+            if event.itemname == "item_gem" then
                 self:scheduleAbsorb(event.PlayerID)
             end
         end,
@@ -29,10 +29,11 @@ function DetectionSlotManager.prototype.init(self)
     ListenToGameEvent(
         "dota_item_picked_up",
         function(event)
-            if event.itemname == "item_dust" or event.itemname == "item_gem" then
+            if event.itemname == "item_gem" then
                 local state = self.playerStates:get(event.PlayerID)
                 if state then
                     state.ejectedItemIds:clear()
+                    state.ejectIgnoreUntil = 0
                 end
                 self:scheduleAbsorb(event.PlayerID)
             end
@@ -69,6 +70,12 @@ function DetectionSlotManager.prototype.init(self)
             self:onEject(event)
         end
     )
+    CustomGameEventManager:RegisterListener(
+        "evo_detection_slot_upgrade",
+        function(_, event)
+            self:onUpgrade(event)
+        end
+    )
     GameRules:GetGameModeEntity():SetContextThink(
         "EvoDetectionSlotSync",
         function()
@@ -95,6 +102,7 @@ function DetectionSlotManager.prototype.getOrCreateState(self, playerId)
             charges = 0,
             cooldownEndTime = 0,
             cooldownDuration = 0,
+            isPermanent = false,
             ejectIgnoreUntil = 0,
             ejectedItemIds = __TS__New(Set)
         }
@@ -137,59 +145,47 @@ function DetectionSlotManager.prototype.absorbDetectionItems(self, playerId)
             state.ejectedItemIds:delete(entIdx)
         end
     end
+    if state.itemType ~= "NONE" then
+        return
+    end
     do
         local slot = 0
         while slot <= maxSlot do
             do
                 local item = hero:GetItemInSlot(slot)
                 if not item or item:IsNull() or not IsValidEntity(item) then
-                    goto __continue29
+                    goto __continue31
                 end
-                local name = item:GetAbilityName()
-                if name ~= "item_dust" and name ~= "item_gem" then
-                    goto __continue29
+                if item:GetAbilityName() ~= "item_gem" then
+                    goto __continue31
                 end
                 if state.ejectedItemIds:has(item:entindex()) then
-                    goto __continue29
+                    goto __continue31
                 end
-                if now < state.ejectIgnoreUntil and name == state.ejectIgnoreType then
-                    goto __continue29
+                if now < state.ejectIgnoreUntil then
+                    goto __continue31
                 end
-                if state.itemType == "NONE" then
-                    state.itemType = name
-                    state.charges = name == "item_dust" and math.max(
-                        1,
-                        item:GetCurrentCharges()
-                    ) or 1
-                    local rem = item:GetCooldownTimeRemaining()
-                    if rem > 0 then
-                        state.cooldownEndTime = math.max(state.cooldownEndTime, now + rem)
-                        state.cooldownDuration = math.max(state.cooldownDuration, rem)
-                    end
-                    if name == "item_gem" then
-                        local purchaser = item:GetPurchaser()
-                        local purchaserPid = purchaser and not purchaser:IsNull() and IsValidEntity(purchaser) and purchaser:GetPlayerOwnerID() or playerId
-                        state.gemPurchaserId = PlayerResource:IsValidPlayerID(purchaserPid) and purchaserPid or playerId
-                        self:ensureGemAura(hero, state)
-                        local player = PlayerResource:GetPlayer(playerId)
-                        if player and not player:IsNull() then
-                            EmitSoundOnClient("Item.PickUpGemShop", player)
-                        end
-                    end
-                    hero:TakeItem(item)
-                    UTIL_Remove(item)
-                    changed = true
-                elseif state.itemType == "item_dust" and name == "item_dust" then
-                    state.charges = state.charges + math.max(
-                        1,
-                        item:GetCurrentCharges()
-                    )
-                    hero:TakeItem(item)
-                    UTIL_Remove(item)
-                    changed = true
+                state.itemType = "item_gem"
+                state.charges = 1
+                local rem = item:GetCooldownTimeRemaining()
+                if rem > 0 then
+                    state.cooldownEndTime = math.max(state.cooldownEndTime, now + rem)
+                    state.cooldownDuration = math.max(state.cooldownDuration, rem)
                 end
+                local purchaser = item:GetPurchaser()
+                local purchaserPid = purchaser and not purchaser:IsNull() and IsValidEntity(purchaser) and purchaser:GetPlayerOwnerID() or playerId
+                state.gemPurchaserId = PlayerResource:IsValidPlayerID(purchaserPid) and purchaserPid or playerId
+                self:ensureGemAura(hero, state)
+                local player = PlayerResource:GetPlayer(playerId)
+                if player and not player:IsNull() then
+                    EmitSoundOnClient("Item.PickUpGemShop", player)
+                end
+                hero:TakeItem(item)
+                UTIL_Remove(item)
+                changed = true
+                break
             end
-            ::__continue29::
+            ::__continue31::
             slot = slot + 1
         end
     end
@@ -210,7 +206,7 @@ function DetectionSlotManager.prototype.onUse(self, event)
         return
     end
     local state = self:getOrCreateState(playerId)
-    if state.itemType == "NONE" or state.charges <= 0 then
+    if state.itemType ~= "item_gem" or state.charges <= 0 then
         return
     end
     local now = self:nowTime()
@@ -219,27 +215,6 @@ function DetectionSlotManager.prototype.onUse(self, event)
         if player and not player:IsNull() then
             EmitSoundOnClient("General.CastFail_AbilityInCooldown", player)
         end
-        return
-    end
-    if state.itemType == "item_dust" then
-        hero:EmitSound("DOTA_Item.DustOfAppearance.Activate")
-        CreateModifierThinker(
-            hero,
-            nil,
-            "modifier_evo_detection_dust_cloud",
-            {duration = EVO_CONSTANTS.DETECTION_DUST_CLOUD_DURATION, radius = EVO_CONSTANTS.DETECTION_DUST_RADIUS},
-            hero:GetAbsOrigin(),
-            hero:GetTeamNumber(),
-            false
-        )
-        state.charges = state.charges - 1
-        state.cooldownDuration = EVO_CONSTANTS.DETECTION_DUST_COOLDOWN
-        state.cooldownEndTime = now + EVO_CONSTANTS.DETECTION_DUST_COOLDOWN
-        if state.charges <= 0 then
-            state.itemType = "NONE"
-            state.charges = 0
-        end
-        self:syncPlayer(playerId)
         return
     end
     local heroPos = hero:GetAbsOrigin()
@@ -273,6 +248,41 @@ function DetectionSlotManager.prototype.onUse(self, event)
     state.cooldownEndTime = now + EVO_CONSTANTS.DETECTION_GEM_ACTIVE_COOLDOWN
     self:syncPlayer(playerId)
 end
+function DetectionSlotManager.prototype.onUpgrade(self, event)
+    local playerId = event.PlayerID
+    if not PlayerResource:IsValidPlayerID(playerId) then
+        return
+    end
+    if GameRules:State_Get() >= 11 then
+        return
+    end
+    local hero = PlayerResource:GetSelectedHeroEntity(playerId)
+    if not hero or hero:IsNull() or not IsValidEntity(hero) or not hero:IsAlive() then
+        return
+    end
+    local state = self:getOrCreateState(playerId)
+    if state.itemType ~= "item_gem" or state.isPermanent then
+        return
+    end
+    local cost = EVO_CONSTANTS.DETECTION_GEM_PERMANENT_COST
+    if PlayerResource:GetGold(playerId) < cost then
+        local player = PlayerResource:GetPlayer(playerId)
+        if player and not player:IsNull() then
+            EmitSoundOnClient("General.NoGold", player)
+        end
+        return
+    end
+    hero:SpendGold(cost, 4)
+    state.isPermanent = true
+    state.gemPurchaserId = playerId
+    self:ensureGemAura(hero, state)
+    local player = PlayerResource:GetPlayer(playerId)
+    if player and not player:IsNull() then
+        EmitSoundOnClient("General.Buy", player)
+        EmitSoundOnClient("Item.PickUpGemShop", player)
+    end
+    self:syncPlayer(playerId)
+end
 function DetectionSlotManager.prototype.onEject(self, event)
     local playerId = event.PlayerID
     if not PlayerResource:IsValidPlayerID(playerId) then
@@ -283,27 +293,19 @@ function DetectionSlotManager.prototype.onEject(self, event)
         return
     end
     local state = self:getOrCreateState(playerId)
-    if state.itemType == "NONE" then
+    if state.itemType ~= "item_gem" or state.isPermanent then
         return
     end
-    local ejectedType = state.itemType
-    local ejectedCharges = state.charges
     local now = self:nowTime()
-    state.ejectIgnoreType = ejectedType
     state.ejectIgnoreUntil = now + 1.5
     state.itemType = "NONE"
     state.charges = 0
-    if ejectedType == "item_gem" then
-        hero:RemoveModifierByName("modifier_evo_detection_gem_aura")
-    end
+    hero:RemoveModifierByName("modifier_evo_detection_gem_aura")
     local ownerPlayer = PlayerResource:GetPlayer(playerId)
-    local ownerHero = ejectedType == "item_gem" and state.gemPurchaserId ~= nil and PlayerResource:IsValidPlayerID(state.gemPurchaserId) and (PlayerResource:GetSelectedHeroEntity(state.gemPurchaserId) or hero) or hero
-    local item = CreateItem(ejectedType, ownerPlayer, ownerHero)
+    local ownerHero = state.gemPurchaserId ~= nil and PlayerResource:IsValidPlayerID(state.gemPurchaserId) and (PlayerResource:GetSelectedHeroEntity(state.gemPurchaserId) or hero) or hero
+    local item = CreateItem("item_gem", ownerPlayer, ownerHero)
     if item and not item:IsNull() and IsValidEntity(item) then
         state.ejectedItemIds:add(item:entindex())
-        if ejectedType == "item_dust" then
-            item:SetCurrentCharges(math.max(1, ejectedCharges))
-        end
         if now < state.cooldownEndTime then
             item:StartCooldown(state.cooldownEndTime - now)
         end
@@ -321,10 +323,11 @@ function DetectionSlotManager.prototype.onEject(self, event)
         if hasFreeSlot then
             hero:AddItem(item)
         else
-            CreateItemOnPositionSync(
+            local dropPos = GetGroundPosition(
                 hero:GetAbsOrigin(),
-                item
+                hero
             )
+            CreateItemOnPositionSync(dropPos, item)
         end
     end
     state.gemPurchaserId = nil
@@ -346,10 +349,14 @@ function DetectionSlotManager.prototype.onEntityKilled(self, event)
         return
     end
     local state = self.playerStates:get(playerId)
-    if not state or state.itemType ~= "item_gem" then
+    if not state or state.itemType ~= "item_gem" or state.isPermanent then
         return
     end
     victim:RemoveModifierByName("modifier_evo_detection_gem_aura")
+    local dropPos = GetGroundPosition(
+        victim:GetAbsOrigin(),
+        victim
+    )
     local ____temp_0
     if state.gemPurchaserId ~= nil and PlayerResource:IsValidPlayerID(state.gemPurchaserId) then
         ____temp_0 = PlayerResource:GetSelectedHeroEntity(state.gemPurchaserId)
@@ -359,19 +366,14 @@ function DetectionSlotManager.prototype.onEntityKilled(self, event)
     local purchaserHero = ____temp_0
     local dropped = CreateItem("item_gem", nil, purchaserHero)
     if dropped and not dropped:IsNull() and IsValidEntity(dropped) then
-        CreateItemOnPositionSync(
-            victim:GetAbsOrigin(),
-            dropped
-        )
+        CreateItemOnPositionSync(dropPos, dropped)
     end
-    EmitSoundOnLocationWithCaster(
-        victim:GetAbsOrigin(),
-        "Item.DropGemWorld",
-        victim
-    )
+    EmitSoundOnLocationWithCaster(dropPos, "Item.DropGemWorld", victim)
     state.itemType = "NONE"
     state.charges = 0
     state.gemPurchaserId = nil
+    state.ejectIgnoreUntil = 0
+    state.ejectedItemIds:clear()
     self:syncPlayer(playerId)
 end
 function DetectionSlotManager.prototype.onNpcSpawned(self, event)
@@ -416,7 +418,13 @@ function DetectionSlotManager.prototype.syncPlayer(self, playerId)
     CustomNetTables:SetTableValue(
         "detection_slot",
         tostring(playerId),
-        {item_type = state.itemType, charges = state.charges, cooldown_end = state.cooldownEndTime, cooldown_duration = state.cooldownDuration}
+        {
+            item_type = state.itemType,
+            charges = state.charges,
+            cooldown_end = state.cooldownEndTime,
+            cooldown_duration = state.cooldownDuration,
+            is_permanent = state.isPermanent and 1 or 0
+        }
     )
 end
 return ____exports

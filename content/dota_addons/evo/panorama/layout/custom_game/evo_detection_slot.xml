@@ -22,6 +22,10 @@
             </Button>
         </Panel>
 
+        <Button id="EvoDetectionUpgradeBtn" class="EvoDetectionUpgradeBtn">
+            <Label class="EvoDetectionUpgradeLabel" text="#evo_detection_upgrade_btn" hittest="false" />
+        </Button>
+
         <Panel id="EvoDetectionRebindPopup" class="EvoDetectionRebindPopup">
             <Panel class="EvoDetectionRebindHeader">
                 <Label class="EvoDetectionRebindTitle" text="#evo_detection_hotkey_title" />

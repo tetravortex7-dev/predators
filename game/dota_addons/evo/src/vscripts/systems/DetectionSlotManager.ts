@@ -1,14 +1,14 @@
 import { EventBus } from "../core/EventBus";
 import { EVO_CONSTANTS } from "../data/game_constants";
 
-type DetectionItemType = "NONE" | "item_dust" | "item_gem";
+type DetectionItemType = "NONE" | "item_gem";
 
 interface PlayerDetectionSlotState {
     itemType: DetectionItemType;
     charges: number;
     cooldownEndTime: number;
     cooldownDuration: number;
-    ejectIgnoreType?: "item_dust" | "item_gem";
+    isPermanent: boolean;
     ejectIgnoreUntil: number;
     ejectedItemIds: Set<EntityIndex>;
     gemPurchaserId?: PlayerID;
@@ -33,16 +33,17 @@ export class DetectionSlotManager {
 
     public init(): void {
         ListenToGameEvent("dota_item_purchased", (event) => {
-            if (event.itemname === "item_dust" || event.itemname === "item_gem") {
+            if (event.itemname === "item_gem") {
                 this.scheduleAbsorb(event.PlayerID);
             }
         }, undefined);
 
         ListenToGameEvent("dota_item_picked_up", (event) => {
-            if (event.itemname === "item_dust" || event.itemname === "item_gem") {
+            if (event.itemname === "item_gem") {
                 const state = this.playerStates.get(event.PlayerID);
                 if (state) {
                     state.ejectedItemIds.clear();
+                    state.ejectIgnoreUntil = 0;
                 }
                 this.scheduleAbsorb(event.PlayerID);
             }
@@ -60,6 +61,9 @@ export class DetectionSlotManager {
         });
         CustomGameEventManager.RegisterListener("evo_detection_slot_eject", (_, event) => {
             this.onEject(event as unknown as EjectDetectionPayload);
+        });
+        CustomGameEventManager.RegisterListener("evo_detection_slot_upgrade", (_, event) => {
+            this.onUpgrade(event as unknown as EjectDetectionPayload);
         });
 
         GameRules.GetGameModeEntity().SetContextThink(
@@ -85,6 +89,7 @@ export class DetectionSlotManager {
                 charges: 0,
                 cooldownEndTime: 0,
                 cooldownDuration: 0,
+                isPermanent: false,
                 ejectIgnoreUntil: 0,
                 ejectedItemIds: new Set(),
             };
@@ -127,52 +132,45 @@ export class DetectionSlotManager {
             }
         }
 
+        if (state.itemType !== "NONE") return;
+
         for (let slot = 0; slot <= maxSlot; slot++) {
             const item = hero.GetItemInSlot(slot);
             if (!item || item.IsNull() || !IsValidEntity(item)) continue;
-            const name = item.GetAbilityName();
-            if (name !== "item_dust" && name !== "item_gem") continue;
+            if (item.GetAbilityName() !== "item_gem") continue;
 
             if (state.ejectedItemIds.has(item.entindex())) {
                 continue;
             }
 
-            if (now < state.ejectIgnoreUntil && name === state.ejectIgnoreType) {
+            if (now < state.ejectIgnoreUntil) {
                 continue;
             }
 
-            if (state.itemType === "NONE") {
-                state.itemType = name;
-                state.charges = name === "item_dust" ? Math.max(1, item.GetCurrentCharges()) : 1;
-                const rem = item.GetCooldownTimeRemaining();
-                if (rem > 0) {
-                    state.cooldownEndTime = Math.max(state.cooldownEndTime, now + rem);
-                    state.cooldownDuration = Math.max(state.cooldownDuration, rem);
-                }
-                if (name === "item_gem") {
-                    const purchaser = item.GetPurchaser();
-                    const purchaserPid =
-                        purchaser && !purchaser.IsNull() && IsValidEntity(purchaser)
-                            ? purchaser.GetPlayerOwnerID()
-                            : playerId;
-                    state.gemPurchaserId = PlayerResource.IsValidPlayerID(purchaserPid)
-                        ? purchaserPid
-                        : playerId;
-                    this.ensureGemAura(hero, state);
-                    const player = PlayerResource.GetPlayer(playerId);
-                    if (player && !player.IsNull()) {
-                        EmitSoundOnClient("Item.PickUpGemShop", player);
-                    }
-                }
-                hero.TakeItem(item);
-                UTIL_Remove(item);
-                changed = true;
-            } else if (state.itemType === "item_dust" && name === "item_dust") {
-                state.charges += Math.max(1, item.GetCurrentCharges());
-                hero.TakeItem(item);
-                UTIL_Remove(item);
-                changed = true;
+            state.itemType = "item_gem";
+            state.charges = 1;
+            const rem = item.GetCooldownTimeRemaining();
+            if (rem > 0) {
+                state.cooldownEndTime = Math.max(state.cooldownEndTime, now + rem);
+                state.cooldownDuration = Math.max(state.cooldownDuration, rem);
             }
+            const purchaser = item.GetPurchaser();
+            const purchaserPid =
+                purchaser && !purchaser.IsNull() && IsValidEntity(purchaser)
+                    ? purchaser.GetPlayerOwnerID()
+                    : playerId;
+            state.gemPurchaserId = PlayerResource.IsValidPlayerID(purchaserPid)
+                ? purchaserPid
+                : playerId;
+            this.ensureGemAura(hero, state);
+            const player = PlayerResource.GetPlayer(playerId);
+            if (player && !player.IsNull()) {
+                EmitSoundOnClient("Item.PickUpGemShop", player);
+            }
+            hero.TakeItem(item);
+            UTIL_Remove(item);
+            changed = true;
+            break;
         }
 
         if (changed) {
@@ -189,7 +187,7 @@ export class DetectionSlotManager {
         if (hero.IsStunned() || hero.IsHexed() || hero.IsMuted() || hero.IsOutOfGame()) return;
 
         const state = this.getOrCreateState(playerId);
-        if (state.itemType === "NONE" || state.charges <= 0) return;
+        if (state.itemType !== "item_gem" || state.charges <= 0) return;
 
         const now = this.nowTime();
         if (now < state.cooldownEndTime) {
@@ -197,31 +195,6 @@ export class DetectionSlotManager {
             if (player && !player.IsNull()) {
                 EmitSoundOnClient("General.CastFail_AbilityInCooldown", player);
             }
-            return;
-        }
-
-        if (state.itemType === "item_dust") {
-            hero.EmitSound("DOTA_Item.DustOfAppearance.Activate");
-            CreateModifierThinker(
-                hero,
-                undefined,
-                "modifier_evo_detection_dust_cloud",
-                {
-                    duration: EVO_CONSTANTS.DETECTION_DUST_CLOUD_DURATION,
-                    radius: EVO_CONSTANTS.DETECTION_DUST_RADIUS,
-                },
-                hero.GetAbsOrigin(),
-                hero.GetTeamNumber(),
-                false
-            );
-            state.charges -= 1;
-            state.cooldownDuration = EVO_CONSTANTS.DETECTION_DUST_COOLDOWN;
-            state.cooldownEndTime = now + EVO_CONSTANTS.DETECTION_DUST_COOLDOWN;
-            if (state.charges <= 0) {
-                state.itemType = "NONE";
-                state.charges = 0;
-            }
-            this.syncPlayer(playerId);
             return;
         }
 
@@ -272,6 +245,39 @@ export class DetectionSlotManager {
         this.syncPlayer(playerId);
     }
 
+    private onUpgrade(event: EjectDetectionPayload): void {
+        const playerId = event.PlayerID;
+        if (!PlayerResource.IsValidPlayerID(playerId)) return;
+        if (GameRules.State_Get() >= GameState.POST_GAME) return;
+
+        const hero = PlayerResource.GetSelectedHeroEntity(playerId);
+        if (!hero || hero.IsNull() || !IsValidEntity(hero) || !hero.IsAlive()) return;
+
+        const state = this.getOrCreateState(playerId);
+        if (state.itemType !== "item_gem" || state.isPermanent) return;
+
+        const cost = EVO_CONSTANTS.DETECTION_GEM_PERMANENT_COST;
+        if (PlayerResource.GetGold(playerId) < cost) {
+            const player = PlayerResource.GetPlayer(playerId);
+            if (player && !player.IsNull()) {
+                EmitSoundOnClient("General.NoGold", player);
+            }
+            return;
+        }
+
+        hero.SpendGold(cost, ModifyGoldReason.PURCHASE_ITEM);
+        state.isPermanent = true;
+        state.gemPurchaserId = playerId;
+        this.ensureGemAura(hero, state);
+
+        const player = PlayerResource.GetPlayer(playerId);
+        if (player && !player.IsNull()) {
+            EmitSoundOnClient("General.Buy", player);
+            EmitSoundOnClient("Item.PickUpGemShop", player);
+        }
+        this.syncPlayer(playerId);
+    }
+
     private onEject(event: EjectDetectionPayload): void {
         const playerId = event.PlayerID;
         if (!PlayerResource.IsValidPlayerID(playerId)) return;
@@ -280,35 +286,24 @@ export class DetectionSlotManager {
         if (!hero || hero.IsNull() || !IsValidEntity(hero) || !hero.IsAlive()) return;
 
         const state = this.getOrCreateState(playerId);
-        if (state.itemType === "NONE") return;
+        if (state.itemType !== "item_gem" || state.isPermanent) return;
 
-        const ejectedType = state.itemType;
-        const ejectedCharges = state.charges;
         const now = this.nowTime();
-
-        state.ejectIgnoreType = ejectedType;
         state.ejectIgnoreUntil = now + 1.5;
         state.itemType = "NONE";
         state.charges = 0;
 
-        if (ejectedType === "item_gem") {
-            hero.RemoveModifierByName("modifier_evo_detection_gem_aura");
-        }
+        hero.RemoveModifierByName("modifier_evo_detection_gem_aura");
 
         const ownerPlayer = PlayerResource.GetPlayer(playerId);
         const ownerHero =
-            ejectedType === "item_gem" &&
-            state.gemPurchaserId !== undefined &&
-            PlayerResource.IsValidPlayerID(state.gemPurchaserId)
+            state.gemPurchaserId !== undefined && PlayerResource.IsValidPlayerID(state.gemPurchaserId)
                 ? (PlayerResource.GetSelectedHeroEntity(state.gemPurchaserId) ?? hero)
                 : hero;
 
-        const item = CreateItem(ejectedType, ownerPlayer, ownerHero);
+        const item = CreateItem("item_gem", ownerPlayer, ownerHero);
         if (item && !item.IsNull() && IsValidEntity(item)) {
             state.ejectedItemIds.add(item.entindex());
-            if (ejectedType === "item_dust") {
-                item.SetCurrentCharges(Math.max(1, ejectedCharges));
-            }
             if (now < state.cooldownEndTime) {
                 item.StartCooldown(state.cooldownEndTime - now);
             }
@@ -322,7 +317,8 @@ export class DetectionSlotManager {
             if (hasFreeSlot) {
                 hero.AddItem(item);
             } else {
-                CreateItemOnPositionSync(hero.GetAbsOrigin(), item);
+                const dropPos = GetGroundPosition(hero.GetAbsOrigin(), hero);
+                CreateItemOnPositionSync(dropPos, item);
             }
         }
 
@@ -340,23 +336,26 @@ export class DetectionSlotManager {
         if (!PlayerResource.IsValidPlayerID(playerId)) return;
 
         const state = this.playerStates.get(playerId);
-        if (!state || state.itemType !== "item_gem") return;
+        if (!state || state.itemType !== "item_gem" || state.isPermanent) return;
 
         victim.RemoveModifierByName("modifier_evo_detection_gem_aura");
 
+        const dropPos = GetGroundPosition(victim.GetAbsOrigin(), victim);
         const purchaserHero =
             state.gemPurchaserId !== undefined && PlayerResource.IsValidPlayerID(state.gemPurchaserId)
                 ? PlayerResource.GetSelectedHeroEntity(state.gemPurchaserId)
                 : undefined;
         const dropped = CreateItem("item_gem", undefined, purchaserHero);
         if (dropped && !dropped.IsNull() && IsValidEntity(dropped)) {
-            CreateItemOnPositionSync(victim.GetAbsOrigin(), dropped);
+            CreateItemOnPositionSync(dropPos, dropped);
         }
-        EmitSoundOnLocationWithCaster(victim.GetAbsOrigin(), "Item.DropGemWorld", victim);
+        EmitSoundOnLocationWithCaster(dropPos, "Item.DropGemWorld", victim);
 
         state.itemType = "NONE";
         state.charges = 0;
         state.gemPurchaserId = undefined;
+        state.ejectIgnoreUntil = 0;
+        state.ejectedItemIds.clear();
         this.syncPlayer(playerId);
     }
 
@@ -401,6 +400,7 @@ export class DetectionSlotManager {
                 charges: state.charges,
                 cooldown_end: state.cooldownEndTime,
                 cooldown_duration: state.cooldownDuration,
+                is_permanent: state.isPermanent ? 1 : 0,
             } as never
         );
     }

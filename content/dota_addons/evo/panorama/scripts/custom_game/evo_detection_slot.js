@@ -8,6 +8,7 @@
     const chargeLabel = $("#EvoDetectionChargeLabel");
     const keyBtn = $("#EvoDetectionKeyBtn");
     const keyLabel = $("#EvoDetectionKeyLabel");
+    const upgradeBtn = $("#EvoDetectionUpgradeBtn");
     const rebindPopup = $("#EvoDetectionRebindPopup");
     const rebindClose = $("#EvoDetectionRebindClose");
     const presetGrid = $("#EvoDetectionPresetGrid");
@@ -25,9 +26,10 @@
     ]);
     const registeredCommandKeys = new Set();
     const presetButtons = new Map();
+    const PERMANENT_UPGRADE_COST = 6000;
     let activeHotkey = "N";
     let currentItemType = "NONE";
-    let currentCharges = 0;
+    let isPermanent = false;
     let cooldownEnd = 0;
     let isHoveredSlot = false;
     let isRebindOpen = false;
@@ -126,19 +128,26 @@
         if (!slotBtn || !slotBtn.IsValid())
             return;
         const title = $.Localize("#evo_detection_slot_title");
-        let body = "";
-        if (currentItemType === "item_dust") {
-            body = $.Localize("#evo_detection_slot_dust_desc")
-                .replace("{charges}", String(currentCharges))
-                .replace("{key}", activeHotkey);
-        }
-        else if (currentItemType === "item_gem") {
-            body = $.Localize("#evo_detection_slot_gem_desc").replace("{key}", activeHotkey);
-        }
-        else {
-            body = $.Localize("#evo_detection_slot_empty_desc").replace("{key}", activeHotkey);
+        let body = $.Localize("#evo_detection_slot_empty_desc").replace("{key}", activeHotkey);
+        if (currentItemType === "item_gem") {
+            const locKey = isPermanent
+                ? "#evo_detection_slot_gem_permanent_desc"
+                : "#evo_detection_slot_gem_desc";
+            body = $.Localize(locKey).replace("{key}", activeHotkey);
         }
         $.DispatchEvent("DOTAShowTitleTextTooltip", slotBtn, title, body);
+    }
+    function updateUpgradeAffordability() {
+        if (!upgradeBtn || !upgradeBtn.IsValid())
+            return;
+        const canShow = currentItemType === "item_gem" && !isPermanent;
+        upgradeBtn.SetHasClass("Visible", canShow);
+        if (!canShow) {
+            upgradeBtn.SetHasClass("Affordable", false);
+            return;
+        }
+        const gold = Players.GetGold(Players.GetLocalPlayer());
+        upgradeBtn.SetHasClass("Affordable", gold >= PERMANENT_UPGRADE_COST);
     }
     function setRebindVisible(visible) {
         isRebindOpen = visible;
@@ -173,25 +182,25 @@
         updatePresetSelection();
     }
     function applyState(payload) {
-        var _a, _b, _c;
+        var _a, _b;
         currentItemType = (_a = payload === null || payload === void 0 ? void 0 : payload.item_type) !== null && _a !== void 0 ? _a : "NONE";
-        currentCharges = (_b = payload === null || payload === void 0 ? void 0 : payload.charges) !== null && _b !== void 0 ? _b : 0;
-        cooldownEnd = (_c = payload === null || payload === void 0 ? void 0 : payload.cooldown_end) !== null && _c !== void 0 ? _c : 0;
-        const hasItem = currentItemType === "item_dust" || currentItemType === "item_gem";
+        isPermanent = (payload === null || payload === void 0 ? void 0 : payload.is_permanent) === true || (payload === null || payload === void 0 ? void 0 : payload.is_permanent) === 1;
+        cooldownEnd = (_b = payload === null || payload === void 0 ? void 0 : payload.cooldown_end) !== null && _b !== void 0 ? _b : 0;
+        const hasGem = currentItemType === "item_gem";
         if (slotBtn && slotBtn.IsValid()) {
-            slotBtn.SetHasClass("Empty", !hasItem);
-            slotBtn.SetHasClass("HasItem", hasItem);
-            slotBtn.SetHasClass("HasDust", currentItemType === "item_dust");
-            slotBtn.SetHasClass("HasGem", currentItemType === "item_gem");
+            slotBtn.SetHasClass("Empty", !hasGem);
+            slotBtn.SetHasClass("HasItem", hasGem);
+            slotBtn.SetHasClass("HasGem", hasGem);
+            slotBtn.SetHasClass("Permanent", hasGem && isPermanent);
         }
         if (itemImg && itemImg.IsValid()) {
-            itemImg.itemname = hasItem ? currentItemType : "";
+            itemImg.itemname = hasGem ? "item_gem" : "";
         }
         if (chargeLabel && chargeLabel.IsValid()) {
-            const showCharges = currentItemType === "item_dust" && currentCharges > 0;
-            chargeLabel.SetHasClass("Visible", showCharges);
-            chargeLabel.text = showCharges ? String(currentCharges) : "";
+            chargeLabel.SetHasClass("Visible", false);
+            chargeLabel.text = "";
         }
+        updateUpgradeAffordability();
         updateCooldownDisplay();
         if (isHoveredSlot) {
             showSlotTooltip();
@@ -231,6 +240,10 @@
             positionedKey = key;
             anchor.style.marginLeft = `${targetX.toFixed(1)}px`;
             anchor.style.marginTop = `${targetY.toFixed(1)}px`;
+            if (upgradeBtn && upgradeBtn.IsValid()) {
+                upgradeBtn.style.marginLeft = `${Math.max(4, targetX - 14).toFixed(1)}px`;
+                upgradeBtn.style.marginTop = `${Math.max(4, targetY - 26).toFixed(1)}px`;
+            }
             if (rebindPopup && rebindPopup.IsValid()) {
                 rebindPopup.style.marginLeft = `${Math.max(8, targetX - 96).toFixed(1)}px`;
                 rebindPopup.style.marginTop = `${Math.max(8, targetY - 178).toFixed(1)}px`;
@@ -242,7 +255,7 @@
             triggerUse(false);
         });
         slotBtn.SetPanelEvent("oncontextmenu", () => {
-            if (currentItemType === "NONE")
+            if (currentItemType === "NONE" || isPermanent)
                 return;
             GameEvents.SendCustomGameEventToServer("evo_detection_slot_eject", {});
         });
@@ -269,6 +282,23 @@
         keyBtn.SetPanelEvent("onmouseout", () => {
             if (keyBtn.IsValid()) {
                 $.DispatchEvent("DOTAHideTextTooltip", keyBtn);
+            }
+        });
+    }
+    if (upgradeBtn) {
+        upgradeBtn.SetPanelEvent("onactivate", () => {
+            if (currentItemType !== "item_gem" || isPermanent)
+                return;
+            GameEvents.SendCustomGameEventToServer("evo_detection_slot_upgrade", {});
+        });
+        upgradeBtn.SetPanelEvent("onmouseover", () => {
+            if (upgradeBtn.IsValid()) {
+                $.DispatchEvent("DOTAShowTitleTextTooltip", upgradeBtn, $.Localize("#evo_detection_upgrade_title"), $.Localize("#evo_detection_upgrade_desc"));
+            }
+        });
+        upgradeBtn.SetPanelEvent("onmouseout", () => {
+            if (upgradeBtn.IsValid()) {
+                $.DispatchEvent("DOTAHideTitleTextTooltip", upgradeBtn);
             }
         });
     }
@@ -301,6 +331,7 @@
     applyState(CustomNetTables.GetTableValue("detection_slot", localKey));
     function periodicSync() {
         alignToInventory();
+        updateUpgradeAffordability();
         const onCd = updateCooldownDisplay();
         $.Schedule(onCd ? 0.1 : 0.25, periodicSync);
     }

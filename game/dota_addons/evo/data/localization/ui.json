@@ -316,36 +316,40 @@
     "en": "Active effect of your chosen evolution mutation."
   },
   "DOTA_Tooltip_modifier_evo_detection_gem_aura": {
-    "ru": "Слот детекции: Gem of True Sight",
-    "en": "Detection Slot: Gem of True Sight"
+    "ru": "Слот Gem: Gem of True Sight",
+    "en": "Gem Slot: Gem of True Sight"
   },
   "DOTA_Tooltip_modifier_evo_detection_gem_aura_Description": {
     "ru": "Раскрывает невидимых врагов и варды в радиусе 900. Выпадает на землю при смерти владельца.",
     "en": "Reveals invisible enemies and wards within 900 radius. Drops on death."
   },
-  "DOTA_Tooltip_modifier_evo_detection_dust_debuff": {
-    "ru": "Пыль проявления (Слот детекции)",
-    "en": "Dust of Appearance (Detection Slot)"
-  },
-  "DOTA_Tooltip_modifier_evo_detection_dust_debuff_Description": {
-    "ru": "Раскрыт. Скорость передвижения в невидимости изменена на <font color='#7998b5'>%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>.",
-    "en": "Revealed. Movement speed while invisible modified by <font color='#7998b5'>%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%</font>."
-  },
   "evo_detection_slot_title": {
-    "ru": "Слот детекции",
-    "en": "Detection Slot"
+    "ru": "Слот для Gem",
+    "en": "Gem Slot"
   },
   "evo_detection_slot_empty_desc": {
-    "ru": "Автоматически принимает Dust of Appearance или Gem of True Sight (только один тип одновременно).\n\nКлавиша: {key} (нажмите на значок клавиши, чтобы изменить).",
-    "en": "Automatically absorbs Dust of Appearance or Gem of True Sight (only one type at a time).\n\nHotkey: {key} (click the key badge to rebind)."
-  },
-  "evo_detection_slot_dust_desc": {
-    "ru": "Активировать Dust of Appearance ({charges} шт.): облако 1050 на 12 сек., раскрывает невидимых врагов и замедляет их на 20%.\n\nЛКМ / {key} — применить | ПКМ — выложить.",
-    "en": "Activate Dust of Appearance ({charges}): 1050 radius cloud for 12s, revealing invisible enemies and slowing them by 20%.\n\nLMB / {key} — use | RMB — eject."
+    "ru": "Автоматически принимает Gem of True Sight (выпадает при смерти). Dust of Appearance занимает обычный слот инвентаря.\n\nКлавиша: {key} (нажмите на значок клавиши, чтобы изменить).",
+    "en": "Automatically absorbs Gem of True Sight (drops on death). Dust of Appearance uses a regular inventory slot.\n\nHotkey: {key} (click the key badge to rebind)."
   },
   "evo_detection_slot_gem_desc": {
-    "ru": "Пассивно: True Sight в радиусе 900 (выпадает при смерти).\nАктивно: раскрытие области 300 на 4 сек. (КД 12 сек.).\n\nЛКМ / {key} — раскрыть область | ПКМ — выложить.",
-    "en": "Passive: 900 radius True Sight aura (drops on death).\nActive: reveals a 300 radius area for 4s (12s CD).\n\nLMB / {key} — reveal area | RMB — eject."
+    "ru": "Пассивно: True Sight в радиусе 900 (выпадает при смерти).\nАктивно: раскрытие области 300 на 4 сек. (КД 12 сек.).\n\nЛКМ / {key} — раскрыть область | ПКМ — выложить.\nКнопка «Улучшить» (6000 з.) делает Gem вечным и невыпадаемым.",
+    "en": "Passive: 900 radius True Sight aura (drops on death).\nActive: reveals a 300 radius area for 4s (12s CD).\n\nLMB / {key} — reveal area | RMB — eject.\nUse the 'Upgrade' button (6000g) to make the Gem permanent and undroppable."
+  },
+  "evo_detection_slot_gem_permanent_desc": {
+    "ru": "Вечный Gem of True Sight (не выпадает при смерти).\nПассивно: True Sight в радиусе 900.\nАктивно: раскрытие области 300 на 4 сек. (КД 12 сек.).\n\nЛКМ / {key} — раскрыть область.",
+    "en": "Eternal Gem of True Sight (never drops on death).\nPassive: 900 radius True Sight aura.\nActive: reveals a 300 radius area for 4s (12s CD).\n\nLMB / {key} — reveal area."
+  },
+  "evo_detection_upgrade_btn": {
+    "ru": "Улучшить",
+    "en": "Upgrade"
+  },
+  "evo_detection_upgrade_title": {
+    "ru": "Вечный Gem (6000 з.)",
+    "en": "Eternal Gem (6000g)"
+  },
+  "evo_detection_upgrade_desc": {
+    "ru": "Заплатить 6000 золота, чтобы сделать Gem of True Sight перманентным — он перестанет выпадать при смерти.",
+    "en": "Pay 6000 gold to make your Gem of True Sight permanent — it will no longer drop on death."
   },
   "evo_detection_hotkey_title": {
     "ru": "Хоткей детекции",

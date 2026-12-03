@@ -9,6 +9,7 @@ import { consumeRuneForBoss, tryMaintainBossHealth } from "./boss_progression";
 import { getBossBrain } from "./brains/boss_brain_registry";
 import {
     computeLeadPosition,
+    countLiveNeutralsNear,
     detectBossStuck,
     evaluateBossPlaystyle,
     gatherBossHeroCandidates,
@@ -434,13 +435,22 @@ export function tickBossRoamingAI(
 
     const stuck = detectBossStuck(runtime, origin, now);
     const shouldRefreshGank = runtime.playstyle === "GANKER" && now - runtime.lastMoveOrderTime >= 3.0;
+    const isCampWaypoint =
+        runtime.targetWaypoint !== undefined &&
+        runtime.targetWaypoint.campSize !== "gank" &&
+        runtime.targetWaypoint.campSize !== "hotspot";
+    const campClearedMidRoute =
+        isCampWaypoint &&
+        runtime.targetWaypoint !== undefined &&
+        countLiveNeutralsNear(runtime.targetWaypoint.position, 600) === 0;
     if (
         !runtime.targetWaypoint ||
         distance2D(origin, runtime.targetWaypoint.position) <= 280 ||
         stuck ||
-        shouldRefreshGank
+        shouldRefreshGank ||
+        campClearedMidRoute
     ) {
-        if (runtime.targetWaypoint && !stuck && runtime.targetWaypoint.campSize !== "gank") {
+        if (runtime.targetWaypoint && !stuck && isCampWaypoint) {
             runtime.visitedWaypoints.set(runtime.targetWaypoint.key, now);
         }
         runtime.targetWaypoint = pickSmartWaypoint(runtime, origin, now, patrolWaypoints, fountainPositions);
