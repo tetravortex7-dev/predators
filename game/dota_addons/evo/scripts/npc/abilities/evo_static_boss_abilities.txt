@@ -1,0 +1,17 @@
+"DOTAAbilities"
+{
+	"evo_static_boss_passive"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/bosses/evo_static_boss_passive"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"AbilityTextureName"			"necronomicon_warrior_sight"
+		"MaxLevel"						"1"
+		"AbilityValues"
+		{
+			"true_sight_radius"			"1000"
+			"status_resistance"			"35"
+		}
+	}
+}

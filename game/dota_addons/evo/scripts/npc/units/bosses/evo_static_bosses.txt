@@ -1,0 +1,471 @@
+"DOTAUnits"
+{
+	"evo_static_boss_slarkling"
+	{
+		"BaseClass"					"npc_dota_creature"
+		"Model"						"models/heroes/slark/slark.vmdl"
+		"SoundSet"					"Hero_Slark"
+		"Level"						"12"
+		"IsAncient"					"1"
+		"CanBeDominated"			"0"
+		"ImmuneToInfest"			"1"
+		"ImmuneToOmnislash"			"1"
+		"ConsideredHero"			"1"
+		"ModelScale"				"1.65"
+		"IsNeutralUnitType"			"1"
+		"UnitLabel"					"evo_static_boss"
+		"MinimapIcon"				"minimap_roshancamp"
+		"MinimapIconSize"			"650"
+		"MinimapDisableTint"		"1"
+		"Ability1"					"slark_dark_pact"
+		"Ability2"					"slark_pounce"
+		"Ability3"					"slark_essence_shift"
+		"Ability4"					"slark_shadow_dance"
+		"Ability5"					"evo_static_boss_passive"
+		"ArmorPhysical"				"14"
+		"MagicalResistance"			"25"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"			"135"
+		"AttackDamageMax"			"160"
+		"AttackRate"				"1.25"
+		"AttackAnimationPoint"		"0.4"
+		"AttackAcquisitionRange"	"600"
+		"AttackRange"				"175"
+		"RingRadius"				"110"
+		"HealthBarOffset"			"320"
+		"BountyXP"					"450"
+		"BountyGoldMin"				"400"
+		"BountyGoldMax"				"500"
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed"				"360"
+		"StatusHealth"				"6500"
+		"StatusHealthRegen"			"25"
+		"StatusMana"				"1500"
+		"StatusManaRegen"			"20"
+		"VisionDaytimeRange"		"900"
+		"VisionNighttimeRange"		"900"
+		"TeamName"					"DOTA_TEAM_NEUTRALS"
+		"CombatClassAttack"			"DOTA_COMBAT_CLASS_ATTACK_HERO"
+		"CombatClassDefend"			"DOTA_COMBAT_CLASS_DEFEND_HERO"
+		"UnitRelationshipClass"		"DOTA_NPC_UNIT_RELATIONSHIP_TYPE_DEFAULT"
+		"precache"
+		{
+			"model"					"models/heroes/slark/slark.vmdl"
+			"soundfile"				"soundevents/game_sounds_heroes/game_sounds_slark.vsndevts"
+		}
+		"Creature"
+		{
+			"AttachWearables"
+			{
+				"Wearable1"	{"ItemDef"	"9164"}
+				"Wearable2"	{"ItemDef"	"7974"}
+				"Wearable3"	{"ItemDef"	"13547"}
+				"Wearable4"	{"ItemDef"	"17680"}
+				"Wearable5"	{"ItemDef"	"17681"}
+			}
+		}
+	}
+
+	"evo_static_boss_night_stalker"
+	{
+		"BaseClass"					"npc_dota_creature"
+		"Model"						"models/heroes/nightstalker/nightstalker.vmdl"
+		"SoundSet"					"Hero_NightStalker"
+		"Level"						"14"
+		"IsAncient"					"1"
+		"CanBeDominated"			"0"
+		"ImmuneToInfest"			"1"
+		"ImmuneToOmnislash"			"1"
+		"ConsideredHero"			"1"
+		"ModelScale"				"1.6"
+		"IsNeutralUnitType"			"1"
+		"UnitLabel"					"evo_static_boss"
+		"MinimapIcon"				"minimap_roshancamp"
+		"MinimapIconSize"			"650"
+		"MinimapDisableTint"		"1"
+		"Ability1"					"night_stalker_void"
+		"Ability2"					"night_stalker_crippling_fear"
+		"Ability3"					"night_stalker_hunter_in_the_night"
+		"Ability4"					"night_stalker_darkness"
+		"Ability5"					"evo_static_boss_passive"
+		"ArmorPhysical"				"16"
+		"MagicalResistance"			"25"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"			"155"
+		"AttackDamageMax"			"195"
+		"AttackRate"				"1.25"
+		"AttackAnimationPoint"		"0.45"
+		"AttackAcquisitionRange"	"600"
+		"AttackRange"				"185"
+		"RingRadius"				"115"
+		"HealthBarOffset"			"340"
+		"BountyXP"					"520"
+		"BountyGoldMin"				"450"
+		"BountyGoldMax"				"550"
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed"				"365"
+		"StatusHealth"				"8000"
+		"StatusHealthRegen"			"30"
+		"StatusMana"				"1800"
+		"StatusManaRegen"			"25"
+		"VisionDaytimeRange"		"900"
+		"VisionNighttimeRange"		"1200"
+		"TeamName"					"DOTA_TEAM_NEUTRALS"
+		"CombatClassAttack"			"DOTA_COMBAT_CLASS_ATTACK_HERO"
+		"CombatClassDefend"			"DOTA_COMBAT_CLASS_DEFEND_HERO"
+		"UnitRelationshipClass"		"DOTA_NPC_UNIT_RELATIONSHIP_TYPE_DEFAULT"
+		"precache"
+		{
+			"model"					"models/heroes/nightstalker/nightstalker.vmdl"
+			"soundfile"				"soundevents/game_sounds_heroes/game_sounds_nightstalker.vsndevts"
+		}
+		"Creature"
+		{
+			"AttachWearables"
+			{
+				"Wearable1"	{"ItemDef"	"5086"}
+				"Wearable2"	{"ItemDef"	"13776"}
+				"Wearable3"	{"ItemDef"	"12282"}
+				"Wearable4"	{"ItemDef"	"12287"}
+				"Wearable5"	{"ItemDef"	"12288"}
+			}
+		}
+	}
+
+	"evo_static_boss_doomling"
+	{
+		"BaseClass"					"npc_dota_creature"
+		"Model"						"models/heroes/doom/doom.vmdl"
+		"SoundSet"					"Hero_DoomBringer"
+		"Level"						"16"
+		"IsAncient"					"1"
+		"CanBeDominated"			"0"
+		"ImmuneToInfest"			"1"
+		"ImmuneToOmnislash"			"1"
+		"ConsideredHero"			"1"
+		"ModelScale"				"1.45"
+		"IsNeutralUnitType"			"1"
+		"UnitLabel"					"evo_static_boss"
+		"MinimapIcon"				"minimap_roshancamp"
+		"MinimapIconSize"			"650"
+		"MinimapDisableTint"		"1"
+		"Ability1"					"doom_bringer_scorched_earth"
+		"Ability2"					"doom_bringer_infernal_blade"
+		"Ability3"					"doom_bringer_doom"
+		"Ability4"					"evo_static_boss_passive"
+		"ArmorPhysical"				"24"
+		"MagicalResistance"			"30"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"			"215"
+		"AttackDamageMax"			"245"
+		"AttackRate"				"1.4"
+		"AttackAnimationPoint"		"0.5"
+		"AttackAcquisitionRange"	"600"
+		"AttackRange"				"220"
+		"RingRadius"				"125"
+		"HealthBarOffset"			"380"
+		"BountyXP"					"650"
+		"BountyGoldMin"				"550"
+		"BountyGoldMax"				"680"
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed"				"375"
+		"StatusHealth"				"10500"
+		"StatusHealthRegen"			"38"
+		"StatusMana"				"2200"
+		"StatusManaRegen"			"30"
+		"VisionDaytimeRange"		"900"
+		"VisionNighttimeRange"		"900"
+		"TeamName"					"DOTA_TEAM_NEUTRALS"
+		"CombatClassAttack"			"DOTA_COMBAT_CLASS_ATTACK_HERO"
+		"CombatClassDefend"			"DOTA_COMBAT_CLASS_DEFEND_HERO"
+		"UnitRelationshipClass"		"DOTA_NPC_UNIT_RELATIONSHIP_TYPE_DEFAULT"
+		"precache"
+		{
+			"model"					"models/heroes/doom/doom.vmdl"
+			"soundfile"				"soundevents/game_sounds_heroes/game_sounds_doombringer.vsndevts"
+		}
+		"Creature"
+		{
+			"AttachWearables"
+			{
+				"Wearable1"	{"ItemDef"	"13858"}
+				"Wearable2"	{"ItemDef"	"13859"}
+				"Wearable3"	{"ItemDef"	"13860"}
+				"Wearable4"	{"ItemDef"	"13861"}
+				"Wearable5"	{"ItemDef"	"13862"}
+				"Wearable6"	{"ItemDef"	"13863"}
+				"Wearable7"	{"ItemDef"	"13864"}
+			}
+		}
+	}
+
+	"evo_static_boss_nevermore_magic"
+	{
+		"BaseClass"					"npc_dota_creature"
+		"Model"						"models/heroes/shadow_fiend/shadow_fiend_arcana.vmdl"
+		"SoundSet"					"Hero_Nevermore"
+		"Level"						"18"
+		"IsAncient"					"1"
+		"CanBeDominated"			"0"
+		"ImmuneToInfest"			"1"
+		"ImmuneToOmnislash"			"1"
+		"ConsideredHero"			"1"
+		"ModelScale"				"1.85"
+		"IsNeutralUnitType"			"1"
+		"UnitLabel"					"evo_static_boss"
+		"MinimapIcon"				"minimap_roshancamp"
+		"MinimapIconSize"			"650"
+		"MinimapDisableTint"		"1"
+		"Ability1"					"nevermore_shadowraze1"
+		"Ability2"					"nevermore_shadowraze2"
+		"Ability3"					"nevermore_shadowraze3"
+		"Ability4"					"nevermore_necromastery"
+		"Ability5"					"nevermore_dark_lord"
+		"Ability6"					"nevermore_requiem"
+		"Ability7"					"evo_static_boss_passive"
+		"ArmorPhysical"				"18"
+		"MagicalResistance"			"35"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_RANGED_ATTACK"
+		"AttackDamageMin"			"200"
+		"AttackDamageMax"			"245"
+		"AttackRate"				"1.1"
+		"AttackAnimationPoint"		"0.45"
+		"AttackAcquisitionRange"	"700"
+		"ProjectileModel"			"particles/units/heroes/hero_nevermore/nevermore_base_attack.vpcf"
+		"ProjectileSpeed"			"1200"
+		"AttackRange"				"500"
+		"RingRadius"				"125"
+		"HealthBarOffset"			"420"
+		"BountyXP"					"750"
+		"BountyGoldMin"				"650"
+		"BountyGoldMax"				"800"
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed"				"340"
+		"StatusHealth"				"12000"
+		"StatusHealthRegen"			"40"
+		"StatusMana"				"3000"
+		"StatusManaRegen"			"45"
+		"VisionDaytimeRange"		"900"
+		"VisionNighttimeRange"		"900"
+		"TeamName"					"DOTA_TEAM_NEUTRALS"
+		"CombatClassAttack"			"DOTA_COMBAT_CLASS_ATTACK_HERO"
+		"CombatClassDefend"			"DOTA_COMBAT_CLASS_DEFEND_HERO"
+		"UnitRelationshipClass"		"DOTA_NPC_UNIT_RELATIONSHIP_TYPE_DEFAULT"
+		"precache"
+		{
+			"model"					"models/heroes/shadow_fiend/shadow_fiend_arcana.vmdl"
+			"particle"				"particles/units/heroes/hero_nevermore/nevermore_base_attack.vpcf"
+			"soundfile"				"soundevents/game_sounds_heroes/game_sounds_nevermore.vsndevts"
+		}
+		"Creature"
+		{
+			"AttachWearables"
+			{
+				"Wearable1"	{"ItemDef"	"6996"}
+				"Wearable2"	{"ItemDef"	"8259"}
+				"Wearable3"	{"ItemDef"	"13507"}
+			}
+		}
+	}
+
+	"evo_static_boss_nevermore_physic"
+	{
+		"BaseClass"					"npc_dota_creature"
+		"Model"						"models/heroes/shadow_fiend/shadow_fiend.vmdl"
+		"SoundSet"					"Hero_Nevermore"
+		"Level"						"18"
+		"IsAncient"					"1"
+		"CanBeDominated"			"0"
+		"ImmuneToInfest"			"1"
+		"ImmuneToOmnislash"			"1"
+		"ConsideredHero"			"1"
+		"ModelScale"				"1.85"
+		"IsNeutralUnitType"			"1"
+		"UnitLabel"					"evo_static_boss"
+		"MinimapIcon"				"minimap_roshancamp"
+		"MinimapIconSize"			"650"
+		"MinimapDisableTint"		"1"
+		"Ability1"					"nevermore_shadowraze1"
+		"Ability2"					"nevermore_necromastery"
+		"Ability3"					"nevermore_dark_lord"
+		"Ability4"					"nevermore_requiem"
+		"Ability5"					"evo_static_boss_passive"
+		"ArmorPhysical"				"20"
+		"MagicalResistance"			"30"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_RANGED_ATTACK"
+		"AttackDamageMin"			"245"
+		"AttackDamageMax"			"290"
+		"AttackRate"				"0.95"
+		"AttackAnimationPoint"		"0.4"
+		"AttackAcquisitionRange"	"700"
+		"ProjectileModel"			"particles/units/heroes/hero_nevermore/nevermore_base_attack.vpcf"
+		"ProjectileSpeed"			"1200"
+		"AttackRange"				"500"
+		"RingRadius"				"125"
+		"HealthBarOffset"			"420"
+		"BountyXP"					"750"
+		"BountyGoldMin"				"650"
+		"BountyGoldMax"				"800"
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed"				"345"
+		"StatusHealth"				"12500"
+		"StatusHealthRegen"			"40"
+		"StatusMana"				"2400"
+		"StatusManaRegen"			"35"
+		"VisionDaytimeRange"		"900"
+		"VisionNighttimeRange"		"900"
+		"TeamName"					"DOTA_TEAM_NEUTRALS"
+		"CombatClassAttack"			"DOTA_COMBAT_CLASS_ATTACK_HERO"
+		"CombatClassDefend"			"DOTA_COMBAT_CLASS_DEFEND_HERO"
+		"UnitRelationshipClass"		"DOTA_NPC_UNIT_RELATIONSHIP_TYPE_DEFAULT"
+		"precache"
+		{
+			"model"					"models/heroes/shadow_fiend/shadow_fiend.vmdl"
+			"particle"				"particles/units/heroes/hero_nevermore/nevermore_base_attack.vpcf"
+			"soundfile"				"soundevents/game_sounds_heroes/game_sounds_nevermore.vsndevts"
+		}
+		"Creature"
+		{
+			"AttachWearables"
+			{
+				"Wearable1"	{"ItemDef"	"18034"}
+				"Wearable2"	{"ItemDef"	"18035"}
+				"Wearable3"	{"ItemDef"	"18036"}
+			}
+		}
+	}
+
+	"evo_static_boss_sandking"
+	{
+		"BaseClass"					"npc_dota_creature"
+		"Model"						"models/heroes/sand_king/sand_king.vmdl"
+		"SoundSet"					"Hero_SandKing"
+		"Level"						"20"
+		"IsAncient"					"1"
+		"CanBeDominated"			"0"
+		"ImmuneToInfest"			"1"
+		"ImmuneToOmnislash"			"1"
+		"ConsideredHero"			"1"
+		"ModelScale"				"2.2"
+		"IsNeutralUnitType"			"1"
+		"UnitLabel"					"evo_static_boss"
+		"MinimapIcon"				"minimap_roshancamp"
+		"MinimapIconSize"			"650"
+		"MinimapDisableTint"		"1"
+		"Ability1"					"sandking_burrowstrike"
+		"Ability2"					"sandking_sand_storm"
+		"Ability3"					"sandking_caustic_finale"
+		"Ability4"					"sandking_epicenter"
+		"Ability5"					"evo_static_boss_passive"
+		"ArmorPhysical"				"24"
+		"MagicalResistance"			"35"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"			"275"
+		"AttackDamageMax"			"315"
+		"AttackRate"				"1.2"
+		"AttackAnimationPoint"		"0.45"
+		"AttackAcquisitionRange"	"650"
+		"AttackRange"				"200"
+		"RingRadius"				"140"
+		"HealthBarOffset"			"420"
+		"BountyXP"					"900"
+		"BountyGoldMin"				"800"
+		"BountyGoldMax"				"950"
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed"				"370"
+		"StatusHealth"				"16000"
+		"StatusHealthRegen"			"55"
+		"StatusMana"				"3000"
+		"StatusManaRegen"			"40"
+		"VisionDaytimeRange"		"900"
+		"VisionNighttimeRange"		"900"
+		"TeamName"					"DOTA_TEAM_NEUTRALS"
+		"CombatClassAttack"			"DOTA_COMBAT_CLASS_ATTACK_HERO"
+		"CombatClassDefend"			"DOTA_COMBAT_CLASS_DEFEND_HERO"
+		"UnitRelationshipClass"		"DOTA_NPC_UNIT_RELATIONSHIP_TYPE_DEFAULT"
+		"precache"
+		{
+			"model"					"models/heroes/sand_king/sand_king.vmdl"
+			"soundfile"				"soundevents/game_sounds_heroes/game_sounds_sandking.vsndevts"
+		}
+		"Creature"
+		{
+			"AttachWearables"
+			{
+				"Wearable1"	{"ItemDef"	"8074"}
+				"Wearable2"	{"ItemDef"	"7809"}
+				"Wearable3"	{"ItemDef"	"22302"}
+				"Wearable4"	{"ItemDef"	"22304"}
+				"Wearable5"	{"ItemDef"	"22305"}
+			}
+		}
+	}
+
+	"evo_static_boss_bounty_huntling"
+	{
+		"BaseClass"					"npc_dota_creature"
+		"Model"						"models/heroes/bounty_hunter/bounty_hunter.vmdl"
+		"SoundSet"					"Hero_BountyHunter"
+		"Level"						"22"
+		"IsAncient"					"1"
+		"CanBeDominated"			"0"
+		"ImmuneToInfest"			"1"
+		"ImmuneToOmnislash"			"1"
+		"ConsideredHero"			"1"
+		"ModelScale"				"1.75"
+		"IsNeutralUnitType"			"1"
+		"UnitLabel"					"evo_static_boss"
+		"MinimapIcon"				"minimap_roshancamp"
+		"MinimapIconSize"			"650"
+		"MinimapDisableTint"		"1"
+		"Ability1"					"bounty_hunter_shuriken_toss"
+		"Ability2"					"bounty_hunter_jinada"
+		"Ability3"					"bounty_hunter_wind_walk"
+		"Ability4"					"bounty_hunter_track"
+		"Ability5"					"evo_static_boss_passive"
+		"ArmorPhysical"				"28"
+		"MagicalResistance"			"35"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"			"320"
+		"AttackDamageMax"			"380"
+		"AttackRate"				"1.05"
+		"AttackAnimationPoint"		"0.4"
+		"AttackAcquisitionRange"	"650"
+		"AttackRange"				"200"
+		"RingRadius"				"125"
+		"HealthBarOffset"			"380"
+		"BountyXP"					"1050"
+		"BountyGoldMin"				"950"
+		"BountyGoldMax"				"1150"
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed"				"400"
+		"StatusHealth"				"19000"
+		"StatusHealthRegen"			"60"
+		"StatusMana"				"3000"
+		"StatusManaRegen"			"40"
+		"VisionDaytimeRange"		"950"
+		"VisionNighttimeRange"		"950"
+		"TeamName"					"DOTA_TEAM_NEUTRALS"
+		"CombatClassAttack"			"DOTA_COMBAT_CLASS_ATTACK_HERO"
+		"CombatClassDefend"			"DOTA_COMBAT_CLASS_DEFEND_HERO"
+		"UnitRelationshipClass"		"DOTA_NPC_UNIT_RELATIONSHIP_TYPE_DEFAULT"
+		"precache"
+		{
+			"model"					"models/heroes/bounty_hunter/bounty_hunter.vmdl"
+			"soundfile"				"soundevents/game_sounds_heroes/game_sounds_bounty_hunter.vsndevts"
+		}
+		"Creature"
+		{
+			"AttachWearables"
+			{
+				"Wearable1"	{"ItemDef"	"13081"}
+				"Wearable2"	{"ItemDef"	"7934"}
+				"Wearable3"	{"ItemDef"	"6525"}
+				"Wearable4"	{"ItemDef"	"6529"}
+				"Wearable5"	{"ItemDef"	"6528"}
+				"Wearable6"	{"ItemDef"	"6537"}
+				"Wearable7"	{"ItemDef"	"4178"}
+			}
+		}
+	}
+}

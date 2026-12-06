@@ -163,7 +163,7 @@ function PhaseManager.prototype.syncFowVoteNetTable(self)
     for ____, ____value in __TS__Iterator(self.fowVotes:entries()) do
         local pid = ____value[1]
         local opt = ____value[2]
-        votesObj[String(nil, pid)] = opt
+        votesObj[tostring(pid)] = opt
     end
     CustomNetTables:SetTableValue("match_state", "fow_vote", {votes = votesObj, result_seconds = self.fowRevealSeconds, is_full_match = self.fowRevealSeconds == -1 and 1 or 0, vote_count = self.fowVotes.size})
 end

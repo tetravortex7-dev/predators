@@ -1,4 +1,5 @@
 #base abilities/evo_generic_talents.txt
+#base abilities/evo_static_boss_abilities.txt
 #base abilities/evo_bristle_abilities.txt
 #base abilities/evo_morph_abilities.txt
 #base abilities/evo_nyx_abilities.txt

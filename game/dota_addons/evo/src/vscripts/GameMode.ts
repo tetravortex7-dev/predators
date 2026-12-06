@@ -8,6 +8,7 @@ import { linkMutationModifiers } from "./modifiers/modifier_evo_mutation_runtime
 import { registerMutationDamageHooks } from "./modifiers/mutations/mutation_damage_hooks";
 import { linkDetectionSlotModifiers } from "./modifiers/modifier_evo_detection_slot";
 import { BossManager } from "./systems/BossManager";
+import { StaticBossManager } from "./systems/StaticBossManager";
 import { filterBossShardOrder } from "./systems/boss/boss_progression";
 import { DamageFilterManager } from "./systems/DamageFilterManager";
 import { DetectionSlotManager } from "./systems/DetectionSlotManager";
@@ -40,6 +41,7 @@ export class EvoGameMode {
     public readonly neutralCampsManager: NeutralCampsManager;
     public readonly runeManager: RuneManager;
     public readonly bossManager: BossManager;
+    public readonly staticBossManager: StaticBossManager;
     public readonly matchScoreManager: MatchScoreManager;
     public readonly duelManager: DuelManager;
     public readonly fountainManager: FountainManager;
@@ -71,6 +73,7 @@ export class EvoGameMode {
         this.neutralCampsManager = new NeutralCampsManager(this.eventBus);
         this.runeManager = new RuneManager();
         this.bossManager = new BossManager(this.eventBus);
+        this.staticBossManager = new StaticBossManager();
         this.matchScoreManager = new MatchScoreManager(this.eventBus);
         this.duelManager = new DuelManager(this.eventBus, this.bossManager);
         this.fountainManager = new FountainManager(this.eventBus, (unit) =>
@@ -138,6 +141,7 @@ export class EvoGameMode {
         gameMode.SetBuybackEnabled(true);
         gameMode.SetCustomScanCooldown(EVO_CONSTANTS.SCAN_COOLDOWN_SECONDS);
         gameMode.SetCustomScanMaxCharges(EVO_CONSTANTS.SCAN_MAX_CHARGES);
+        gameMode.SetFogOfWarDisabled(EVO_CONSTANTS.REVEAL_FULL_MAP);
     }
 
     public configureTeams(teamCount: number, playersPerTeam: number): void {
@@ -215,6 +219,7 @@ export class EvoGameMode {
         this.neutralCampsManager.init();
         this.runeManager.init();
         this.bossManager.init();
+        this.staticBossManager.init();
         this.matchScoreManager.init();
         this.duelManager.init();
         this.fountainManager.init();

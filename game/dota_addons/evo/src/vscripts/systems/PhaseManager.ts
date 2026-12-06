@@ -151,7 +151,7 @@ export class PhaseManager {
     private syncFowVoteNetTable(): void {
         const votesObj: Record<string, number> = {};
         for (const [pid, opt] of this.fowVotes.entries()) {
-            votesObj[String(pid)] = opt;
+            votesObj[tostring(pid)] = opt;
         }
         CustomNetTables.SetTableValue(
             "match_state" as never,

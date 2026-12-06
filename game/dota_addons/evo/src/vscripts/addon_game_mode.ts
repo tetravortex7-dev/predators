@@ -1,6 +1,7 @@
 import { EvoGameMode } from "./GameMode";
 import { EVO_BODIES_CATALOG } from "./data/bodies_catalog";
 import { EVO_BOSSES_CATALOG } from "./data/bosses_catalog";
+import { EVO_STATIC_BOSSES_CATALOG } from "./data/static_bosses_catalog";
 import { EVO_NEUTRAL_CREEP_MODELS } from "./data/neutral_creeps_catalog";
 import { getInitialStartBody } from "./data/start_body_override";
 import { HeroAppearancePreset } from "./lib/HeroAppearance";
@@ -176,6 +177,15 @@ function Precache(this: void, context: CScriptPrecacheContext): void {
                     precacheUniquePreset(preset, seenModels, seenParticles, context);
                 }
             }
+        }
+    }
+
+    const seenStaticSounds = new Set<string>();
+    for (const staticBoss of EVO_STATIC_BOSSES_CATALOG) {
+        PrecacheUnitByNameSync(staticBoss.unitName, context);
+        if (staticBoss.soundfile && !seenStaticSounds.has(staticBoss.soundfile)) {
+            seenStaticSounds.add(staticBoss.soundfile);
+            PrecacheResource("soundfile", staticBoss.soundfile, context);
         }
     }
 
