@@ -80,7 +80,7 @@ export const EVO_CONSTANTS = {
     DEFAULT_TEAM_COUNT: 8,
     DEFAULT_PLAYERS_PER_TEAM: 1,
     BASE_HERO_NAME: "npc_dota_hero_wisp",
-    DEV_START_BODY_ID: "evo_body_t1_slardar",
+    DEV_START_BODY_ID: "",
     DEV_FORCE_BOSS_ID: "evo_boss_nevermore",
     PRE_GAME_TIME_DEV: 5,
     PRE_GAME_TIME_PROD: 30,
