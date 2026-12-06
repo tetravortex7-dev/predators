@@ -69,6 +69,7 @@ function Precache(this: void, context: CScriptPrecacheContext): void {
     seenParticles.add(lionImpaleVpcf);
     PrecacheResource("particle", lionImpaleVpcf, context);
     PrecacheResource("soundfile", "soundevents/game_sounds_heroes/game_sounds_lion.vsndevts", context);
+    PrecacheResource("soundfile", "soundevents/voscripts/game_sounds_vo_announcer_killing_spree.vsndevts", context);
 
     const extraModels = [
         "models/heroes/venomancer/venomancer_ward.vmdl",

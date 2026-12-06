@@ -10,5 +10,13 @@
   "evo_boss_killed_hero": {
     "ru": "Босс убивает {player} за {gold} золота!",
     "en": "Boss killed {player} for {gold} gold!"
+  },
+  "evo_boss_chaos_knight": {
+    "ru": "Апекс Chaos Knight",
+    "en": "Apex Chaos Knight"
+  },
+  "evo_boss_nevermore": {
+    "ru": "Апекс Shadow Fiend",
+    "en": "Apex Shadow Fiend"
   }
 }

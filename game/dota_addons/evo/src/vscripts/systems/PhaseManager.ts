@@ -17,13 +17,19 @@ export class PhaseManager {
     private unlockedTimedTiers: Set<number> = new Set([0]);
     private lastSyncedEscalation = 1.0;
     private centerFowOrigin: Vector = Vector(0, 0, 128);
+    private readonly fowVotes: Map<PlayerID, number> = new Map();
+    private fowRevealSeconds: number = EVO_CONSTANTS.CENTER_FOW_REVEAL_SECONDS;
 
     constructor(private readonly eventBus: EventBus) {}
 
     public init(): void {
         ListenToGameEvent("game_rules_state_change", () => this.onGameStateChange(), undefined);
         ListenToGameEvent("npc_spawned", (event) => this.onNpcSpawned(event), undefined);
+        CustomGameEventManager.RegisterListener("evo_fow_vote", (_, event) =>
+            this.onFowVote(event as unknown as { PlayerID?: PlayerID; option?: number })
+        );
 
+        this.syncFowVoteNetTable();
         this.syncMatchState(0);
     }
 
@@ -93,7 +99,7 @@ export class PhaseManager {
     }
 
     private refreshCenterFowVision(elapsed: number): void {
-        if (elapsed >= EVO_CONSTANTS.CENTER_FOW_REVEAL_SECONDS) return;
+        if (this.fowRevealSeconds !== -1 && elapsed >= this.fowRevealSeconds) return;
         for (const team of EVO_PLAYABLE_TEAMS) {
             AddFOWViewer(
                 team,
@@ -103,6 +109,60 @@ export class PhaseManager {
                 false
             );
         }
+    }
+
+    private onFowVote(payload: { PlayerID?: PlayerID; option?: number }): void {
+        if (GameRules.State_Get() > GameState.CUSTOM_GAME_SETUP) return;
+        const playerId = payload.PlayerID;
+        if (playerId === undefined || !PlayerResource.IsValidPlayerID(playerId)) return;
+        const opt = tonumber(payload.option);
+        if (opt !== 5 && opt !== 10 && opt !== 15 && opt !== -1) return;
+
+        this.fowVotes.set(playerId, opt);
+        this.recalculateFowRevealDuration();
+        this.syncFowVoteNetTable();
+        this.syncMatchState(0);
+    }
+
+    private recalculateFowRevealDuration(): void {
+        const total = this.fowVotes.size;
+        if (total === 0) {
+            this.fowRevealSeconds = EVO_CONSTANTS.CENTER_FOW_REVEAL_SECONDS;
+            return;
+        }
+        let fullCount = 0;
+        let sumMinutes = 0;
+        for (const opt of this.fowVotes.values()) {
+            if (opt === -1) {
+                fullCount++;
+                sumMinutes += 25;
+            } else {
+                sumMinutes += opt;
+            }
+        }
+        if (fullCount > 0 && fullCount * 2 >= total) {
+            this.fowRevealSeconds = -1;
+            return;
+        }
+        const avgMinutes = sumMinutes / total;
+        this.fowRevealSeconds = Math.max(60, Math.round(avgMinutes * 60));
+    }
+
+    private syncFowVoteNetTable(): void {
+        const votesObj: Record<string, number> = {};
+        for (const [pid, opt] of this.fowVotes.entries()) {
+            votesObj[String(pid)] = opt;
+        }
+        CustomNetTables.SetTableValue(
+            "match_state" as never,
+            "fow_vote",
+            {
+                votes: votesObj,
+                result_seconds: this.fowRevealSeconds,
+                is_full_match: this.fowRevealSeconds === -1 ? 1 : 0,
+                vote_count: this.fowVotes.size,
+            } as never
+        );
     }
 
     private resolveCenterFowOrigin(): Vector {
@@ -254,6 +314,7 @@ export class PhaseManager {
         existing.target_score = calculateTargetTeamScore(getLobbyPlayerCount());
         existing.escalation_mult = calculateEscalationMultiplier(elapsed);
         existing.announced_bosses = this.announcedBosses;
+        existing.fow_reveal_seconds = this.fowRevealSeconds;
         CustomNetTables.SetTableValue("match_state" as never, "state", existing as never);
     }
 }

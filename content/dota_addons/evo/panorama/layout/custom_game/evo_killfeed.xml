@@ -1,0 +1,35 @@
+<root>
+    <styles>
+        <include src="s2r://panorama/styles/dotastyles.vcss_c" />
+        <include src="file://{resources}/styles/custom_game/evo_team_icons.css" />
+        <include src="file://{resources}/styles/custom_game/evo_killfeed.css" />
+    </styles>
+    <scripts>
+        <include src="file://{resources}/scripts/custom_game/evo_killfeed.js" />
+    </scripts>
+    <Panel class="EvoKillfeedRoot" hittest="false">
+        <Panel id="EvoKillfeedList" class="EvoKillfeedList" hittest="false" />
+        <Panel id="EvoBossBanner" class="EvoBossBanner" hittest="false">
+            <Panel class="EvoBossBannerLineTop" hittest="false" />
+            <Panel class="EvoBossBannerBody" hittest="false">
+                <Label id="EvoBossBannerEyebrow" class="EvoBossBannerEyebrow" text="#evo_kf_monster_kill_eyebrow" hittest="false" />
+                <Panel class="EvoBossBannerClashRow" hittest="false">
+                    <Panel class="EvoBossBannerSide" hittest="false">
+                        <DOTAHeroImage id="EvoBossBannerBossImg" class="EvoBossBannerPortrait EvoBossPortraitFrame" heroimagestyle="landscape" hittest="false" />
+                        <Label id="EvoBossBannerBossName" class="EvoBossBannerBossName" text="" hittest="false" />
+                    </Panel>
+                    <Panel class="EvoBossBannerKillIcon" hittest="false" />
+                    <Panel class="EvoBossBannerSide" hittest="false">
+                        <Panel id="EvoBossBannerVictimBadge" class="EvoBossBannerTeamBadge" hittest="false">
+                            <Image id="EvoBossBannerVictimIcon" class="EvoBossBannerTeamIcon" hittest="false" />
+                        </Panel>
+                        <DOTAHeroImage id="EvoBossBannerVictimImg" class="EvoBossBannerPortrait EvoVictimPortraitFrame" heroimagestyle="landscape" hittest="false" />
+                        <Label id="EvoBossBannerVictimName" class="EvoBossBannerVictimName" text="" hittest="false" />
+                    </Panel>
+                </Panel>
+                <Label id="EvoBossBannerSub" class="EvoBossBannerSub" text="" hittest="false" />
+            </Panel>
+            <Panel class="EvoBossBannerLineBottom" hittest="false" />
+        </Panel>
+    </Panel>
+</root>

@@ -1,0 +1,26 @@
+.EvoTeamPreloadPuma { background-image: url("file://{images}/custom_game/teams/team_puma.png"); }
+.EvoTeamPreloadCapybara { background-image: url("file://{images}/custom_game/teams/team_capybara.png"); }
+.EvoTeamPreloadBeaver { background-image: url("file://{images}/custom_game/teams/team_beaver.png"); }
+.EvoTeamPreloadRaccoon { background-image: url("file://{images}/custom_game/teams/team_raccoon.png"); }
+.EvoTeamPreloadScorpion { background-image: url("file://{images}/custom_game/teams/team_scorpion.png"); }
+.EvoTeamPreloadRaven { background-image: url("file://{images}/custom_game/teams/team_raven.png"); }
+.EvoTeamPreloadCrayfish { background-image: url("file://{images}/custom_game/teams/team_crayfish.png"); }
+.EvoTeamPreloadWolf { background-image: url("file://{images}/custom_game/teams/team_wolf.png"); }
+
+.EvoTeamBadge
+{
+    width: 24px;
+    height: 24px;
+    border-radius: 4px;
+    border: 1px solid #000000cc;
+    box-shadow: #00000099 0px 1px 3px 0px;
+}
+
+.EvoTeamBadgeIcon
+{
+    width: 18px;
+    height: 18px;
+    horizontal-align: center;
+    vertical-align: center;
+    wash-color: #14161a;
+}

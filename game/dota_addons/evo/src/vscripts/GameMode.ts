@@ -2,7 +2,7 @@ import { EventBus } from "./core/EventBus";
 import { LazyPrecacheManager } from "./core/LazyPrecacheManager";
 import { LevelingManager } from "./core/LevelingManager";
 import { getInitialStartBody } from "./data/start_body_override";
-import { EVO_CONSTANTS, EVO_PLAYABLE_TEAMS } from "./data/game_constants";
+import { EVO_CONSTANTS, EVO_PLAYABLE_TEAMS, EVO_TEAM_COLORS } from "./data/game_constants";
 import { DevCheats } from "./dev/DevCheats";
 import { linkMutationModifiers } from "./modifiers/modifier_evo_mutation_runtime";
 import { registerMutationDamageHooks } from "./modifiers/mutations/mutation_damage_hooks";
@@ -16,6 +16,7 @@ import { EvolutionManager } from "./systems/EvolutionManager";
 import { FountainManager } from "./systems/FountainManager";
 import { GemFortificationManager } from "./systems/GemFortificationManager";
 import { ItemSystemManager } from "./systems/ItemSystemManager";
+import { KillfeedManager } from "./systems/KillfeedManager";
 import { MatchScoreManager } from "./systems/MatchScoreManager";
 import { NeutralCampsManager } from "./systems/NeutralCampsManager";
 import { OrderFilterManager } from "./systems/OrderFilterManager";
@@ -47,6 +48,7 @@ export class EvoGameMode {
     public readonly detectionSlotManager: DetectionSlotManager;
     public readonly itemSystemManager: ItemSystemManager;
     public readonly gemFortificationManager: GemFortificationManager;
+    public readonly killfeedManager: KillfeedManager;
     public readonly devCheats: DevCheats;
 
     constructor() {
@@ -82,6 +84,7 @@ export class EvoGameMode {
             this.orderFilterManager
         );
         this.gemFortificationManager = new GemFortificationManager(this.eventBus);
+        this.killfeedManager = new KillfeedManager(this.eventBus, this.bossManager);
         this.devCheats = new DevCheats(this.eventBus, this.levelingManager);
 
         this.configureGameRules();
@@ -142,8 +145,13 @@ export class EvoGameMode {
         GameRules.SetCustomGameTeamMaxPlayers(DotaTeam.CUSTOM_8, 0);
 
         for (let i = 0; i < EVO_PLAYABLE_TEAMS.length; i++) {
+            const team = EVO_PLAYABLE_TEAMS[i];
             const slots = i < teamCount ? playersPerTeam : 0;
-            GameRules.SetCustomGameTeamMaxPlayers(EVO_PLAYABLE_TEAMS[i], slots);
+            GameRules.SetCustomGameTeamMaxPlayers(team, slots);
+            const rgb = EVO_TEAM_COLORS[team];
+            if (rgb !== undefined) {
+                SetTeamCustomHealthbarColor(team, rgb[0], rgb[1], rgb[2]);
+            }
         }
     }
 
@@ -215,6 +223,7 @@ export class EvoGameMode {
         this.detectionSlotManager.init();
         this.itemSystemManager.init();
         this.gemFortificationManager.init();
+        this.killfeedManager.init();
         if (IsInToolsMode()) {
             this.devCheats.init();
         }

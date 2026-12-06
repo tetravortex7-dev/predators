@@ -1,4 +1,5 @@
 import { EventBus } from "../core/EventBus";
+import { EVO_CONSTANTS } from "../data/game_constants";
 import { isShardBlockedForHero } from "./OrderFilterManager";
 import { ITEM_RECIPES, ItemRecipeEntry } from "../data/item_recipe_graph";
 import { GEM_CONFIG_BY_NAME, GemConfig, applyFortificationToTarget, getFortifiableCandidates, isFortifiableCandidate, lockFortifiedItem, registerGemSocketOpener } from "../items/boss/evo_boss_relics";
@@ -30,8 +31,10 @@ export class GemFortificationManager {
     constructor(private readonly eventBus: EventBus) {}
 
     public init(): void {
-        registerGemSocketOpener((caster, gemItem, config) => this.openSocketPicker(caster, gemItem, config));
         GameRules.GetGameModeEntity().SetItemAddedToInventoryFilter((event) => this.onItemAddedToInventory(event), this);
+        if (!EVO_CONSTANTS.ENABLE_GEM_FORTIFICATION) return;
+
+        registerGemSocketOpener((caster, gemItem, config) => this.openSocketPicker(caster, gemItem, config));
         ListenToGameEvent("dota_item_combined", (event) => this.onItemCombined(event), undefined);
         ListenToGameEvent("npc_spawned", (event) => this.onNpcSpawned(event), undefined);
         this.eventBus.on("body_morphed", ({ playerId }) => this.syncHeroState(playerId));
@@ -133,6 +136,7 @@ export class GemFortificationManager {
         const addedItem = asValidItem(EntIndexToHScript(event.item_entindex_const));
         if (!addedItem) return true;
         if (isShardBlockedForHero(parent, addedItem)) return false;
+        if (!EVO_CONSTANTS.ENABLE_GEM_FORTIFICATION) return true;
         if (addedItem.IsCombineLocked()) return true;
 
         const unlockedPool: CDOTA_Item[] = [];

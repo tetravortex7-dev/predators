@@ -3,16 +3,21 @@
     GameUI.SetDefaultUIEnabled(DotaDefaultUIElement_t.DOTA_DEFAULT_UI_TOP_HEROES, false);
     GameUI.SetDefaultUIEnabled(DotaDefaultUIElement_t.DOTA_DEFAULT_UI_TOP_TIMEOFDAY, false);
     GameUI.SetDefaultUIEnabled(DotaDefaultUIElement_t.DOTA_DEFAULT_UI_TOP_BAR_BACKGROUND, false);
-    const TEAM_COLORS = {
-        2: "#5e9940",
-        3: "#b84b39",
-        6: "#4c79b8",
-        7: "#bf7d3b",
-        8: "#8f5ca6",
-        9: "#b5a84a",
-        11: "#3ea89c",
-        12: "#c96b96",
+    const FALLBACK_TEAM_COLORS = {
+        2: "#FFFC01",
+        3: "#FE8A0E",
+        6: "#1CE6B9",
+        7: "#959697",
+        8: "#E55BB0",
+        9: "#7EBFF1",
+        11: "#FF0303",
+        12: "#20C000",
     };
+    function getTeamColor(teamId) {
+        var _a, _b;
+        const configured = GameUI.CustomUIConfig().team_colors;
+        return (_b = (_a = configured === null || configured === void 0 ? void 0 : configured[teamId]) !== null && _a !== void 0 ? _a : FALLBACK_TEAM_COLORS[teamId]) !== null && _b !== void 0 ? _b : "#FFFC01";
+    }
     const PLAYABLE_TEAMS = [
         DOTATeam_t.DOTA_TEAM_GOODGUYS,
         DOTATeam_t.DOTA_TEAM_BADGUYS,
@@ -43,10 +48,9 @@
         return teams.map((t) => `${t.teamId}:${t.players.join(",")}`).join("|");
     }
     function createTeamGroup(parent, teamId, players) {
-        var _a;
         const group = $.CreatePanel("Panel", parent, "");
         group.AddClass("EvoTopBarTeamGroup");
-        const color = (_a = TEAM_COLORS[teamId]) !== null && _a !== void 0 ? _a : "#5e9940";
+        const color = getTeamColor(teamId);
         for (const pid of players) {
             const card = $.CreatePanel("Panel", group, "");
             card.AddClass("EvoTopBarHeroCard");

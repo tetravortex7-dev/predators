@@ -1,0 +1,76 @@
+<root>
+    <styles>
+        <include src="s2r://panorama/styles/dotastyles.vcss_c" />
+        <include src="file://{resources}/styles/custom_game/evo_team_icons.css" />
+        <include src="file://{resources}/styles/custom_game/evo_team_select.css" />
+    </styles>
+    <scripts>
+        <include src="file://{resources}/scripts/custom_game/evo_team_config.js" />
+        <include src="file://{resources}/scripts/custom_game/evo_team_select.js" />
+    </scripts>
+    <Panel class="EvoTeamSelectRoot" hittest="false">
+        <Panel class="EvoLobbyDock">
+            <Panel class="EvoTeamsColumn">
+                <Label class="EvoColumnTitle" text="#evo_lobby_team_select" />
+                <Panel id="EvoTeamsList" class="EvoTeamsList" />
+                <Panel id="EvoHostShuffleRow" class="EvoHostShuffleRow">
+                    <Button id="EvoShuffleButton" class="EvoTextActionBtn">
+                        <Label class="EvoTextActionLabel" text="#evo_lobby_shuffle" />
+                    </Button>
+                </Panel>
+            </Panel>
+            <Panel class="EvoSidebarDivider" />
+            <Panel class="EvoSidebar">
+                <Panel class="EvoSidebarHeader">
+                    <Label class="EvoGameTitle" text="#addon_game_name" />
+                    <Label id="EvoMapLabel" class="EvoMapLabel" text="" />
+                </Panel>
+                <Panel class="EvoTimerBlock">
+                    <Panel id="EvoTimerCircle" class="EvoTimerCircle">
+                        <Label id="EvoTimerValue" class="EvoTimerValue" text="10" />
+                    </Panel>
+                    <Label id="EvoTimerCaption" class="EvoTimerCaption" text="#evo_lobby_starting_in" />
+                </Panel>
+                <Panel id="EvoUnassignedBox" class="EvoUnassignedBox">
+                    <Panel class="EvoUnassignedHeader">
+                        <Label class="EvoUnassignedTitle" text="#evo_lobby_unassigned" />
+                    </Panel>
+                    <Panel id="EvoUnassignedList" class="EvoUnassignedList" />
+                </Panel>
+                <Panel id="EvoFowVoteBox" class="EvoFowVoteBox">
+                    <Panel class="EvoFowVoteHeader">
+                        <Label class="EvoFowVoteTitle" text="#evo_lobby_fow_vote_title" />
+                        <Label id="EvoFowVoteResult" class="EvoFowVoteResult" text="5:00" />
+                    </Panel>
+                    <Panel class="EvoFowVoteGrid">
+                        <Panel class="EvoFowVoteRow">
+                            <Button id="EvoFowBtn5" class="EvoFowVoteBtn">
+                                <Label id="EvoFowBtnLabel5" class="EvoFowVoteBtnLabel" text="#evo_lobby_fow_opt_5" />
+                            </Button>
+                            <Button id="EvoFowBtn10" class="EvoFowVoteBtn">
+                                <Label id="EvoFowBtnLabel10" class="EvoFowVoteBtnLabel" text="#evo_lobby_fow_opt_10" />
+                            </Button>
+                        </Panel>
+                        <Panel class="EvoFowVoteRow">
+                            <Button id="EvoFowBtn15" class="EvoFowVoteBtn">
+                                <Label id="EvoFowBtnLabel15" class="EvoFowVoteBtnLabel" text="#evo_lobby_fow_opt_15" />
+                            </Button>
+                            <Button id="EvoFowBtnFull" class="EvoFowVoteBtn">
+                                <Label id="EvoFowBtnLabelFull" class="EvoFowVoteBtnLabel" text="#evo_lobby_fow_opt_full" />
+                            </Button>
+                        </Panel>
+                    </Panel>
+                </Panel>
+                <Panel id="EvoHostControls" class="EvoHostControls">
+                    <Button id="EvoAutoAssignButton" class="EvoTextActionBtn EvoAutoAssignBtn">
+                        <Label class="EvoTextActionLabel" text="#evo_lobby_auto_assign" />
+                    </Button>
+                    <Button id="EvoStartButton" class="EvoStartButton">
+                        <Label id="EvoStartButtonLabel" class="EvoStartButtonLabel" text="#evo_lobby_start_game" />
+                    </Button>
+                </Panel>
+                <Label id="EvoWaitingHostLabel" class="EvoWaitingHostLabel" text="#evo_lobby_waiting_host" />
+            </Panel>
+        </Panel>
+    </Panel>
+</root>

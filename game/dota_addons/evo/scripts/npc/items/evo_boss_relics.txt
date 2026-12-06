@@ -195,6 +195,8 @@
 		{
 			"regular_gem_chance"		"23.5"
 			"elite_core_chance"			"6"
+			"min_gold"					"150"
+			"max_gold"					"450"
 		}
 	}
 }

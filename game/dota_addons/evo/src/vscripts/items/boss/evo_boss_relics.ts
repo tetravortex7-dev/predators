@@ -1,3 +1,4 @@
+import { EVO_CONSTANTS } from "../../data/game_constants";
 import { BaseItem, registerItem } from "../../lib/dota_ts_adapter";
 import { EvoItemStateStore, isValidUnit } from "../item_helpers";
 
@@ -354,6 +355,7 @@ class EvoFortificationGemBase extends BaseItem {
 
     public CastFilterResult(): UnitFilterResult {
         if (!IsServer()) return UnitFilterResult.SUCCESS;
+        if (!EVO_CONSTANTS.ENABLE_GEM_FORTIFICATION) return UnitFilterResult.FAIL_CUSTOM;
         const caster = this.GetCaster();
         if (
             !isValidUnit(caster) ||
@@ -372,7 +374,7 @@ class EvoFortificationGemBase extends BaseItem {
     }
 
     public OnSpellStart(): void {
-        if (!IsServer()) return;
+        if (!IsServer() || !EVO_CONSTANTS.ENABLE_GEM_FORTIFICATION) return;
         const caster = this.GetCaster();
         if (!isValidUnit(caster) || caster.IsIllusion() || !caster.IsAlive() || !caster.HasInventory()) return;
         const config = this.getGemConfig();
@@ -423,7 +425,7 @@ export class item_evo_grand_magus_core extends EvoFortificationGemBase {
 @registerItem("item_evo_boss_reward_chest")
 export class item_evo_boss_reward_chest extends BaseItem {
     public OnSpellStart(): void {
-        if (!IsServer()) return;
+        if (!IsServer() || !EVO_CONSTANTS.ENABLE_GEM_FORTIFICATION) return;
         const caster = this.GetCaster();
         if (!isValidUnit(caster) || caster.IsIllusion() || !caster.IsAlive() || !caster.HasInventory()) return;
 
@@ -435,6 +437,26 @@ export class item_evo_boss_reward_chest extends BaseItem {
         const purchaser = caster.IsHero()
             ? caster
             : (PlayerResource.IsValidPlayerID(playerId) ? PlayerResource.GetSelectedHeroEntity(playerId) : undefined);
+
+        if (!EVO_CONSTANTS.ENABLE_GEM_FORTIFICATION) {
+            const minutes = Math.max(0, GameRules.GetDOTATime(false, false) / 60);
+            const progress = Math.min(1, minutes / EVO_CONSTANTS.BOSS_CHEST_GOLD_SCALE_MINUTES);
+            const spread = 100;
+            const span = Math.max(0, EVO_CONSTANTS.BOSS_CHEST_GOLD_MAX - EVO_CONSTANTS.BOSS_CHEST_GOLD_MIN - spread);
+            const minRoll = Math.round(EVO_CONSTANTS.BOSS_CHEST_GOLD_MIN + progress * span);
+            const maxRoll = Math.min(EVO_CONSTANTS.BOSS_CHEST_GOLD_MAX, minRoll + spread);
+            const goldReward = RandomInt(minRoll, maxRoll);
+
+            consumeSingleItemUse(caster, this);
+            if (purchaser && isValidUnit(purchaser)) {
+                purchaser.ModifyGold(goldReward, true, ModifyGoldReason.BOUNTY_RUNE);
+            } else if (PlayerResource.IsValidPlayerID(playerId)) {
+                PlayerResource.ModifyGold(playerId, goldReward, true, ModifyGoldReason.BOUNTY_RUNE);
+            }
+            caster.EmitSound("General.CoinsBig");
+            SendOverheadEventMessage(undefined, OverheadAlert.GOLD, caster, goldReward, undefined);
+            return;
+        }
 
         const reward = rollChestReward();
         consumeSingleItemUse(caster, this);

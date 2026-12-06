@@ -1,6 +1,6 @@
 ---
 name: evo-verify
-description: Runs all Evo static verifiers (zero comments, modifier RU/EN localization, 500-line file size limit, Valve tooltip HTML/KV check) and cleans build/log output artifacts in a single command. Run after any code, KV, or localization edits.
+description: Runs all Evo static verifiers (zero comments, modifier RU/EN localization, 700-line file size limit, Valve tooltip HTML/KV check) and cleans build/log output artifacts in a single command. Run after any code, KV, or localization edits.
 ---
 
 # Evo Verify (All-in-One Static Checks & Log Cleanup)

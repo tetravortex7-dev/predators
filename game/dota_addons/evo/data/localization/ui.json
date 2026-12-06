@@ -71,6 +71,22 @@
     "ru": "Количество выигранных и проигранных вами дуэлей 1×1.",
     "en": "Number of 1v1 duels you have won and lost."
   },
+  "evo_hud_fow_short": {
+    "ru": "ОБЗОР",
+    "en": "VISION"
+  },
+  "evo_hud_fow_tooltip_title": {
+    "ru": "Начальное открытие карты",
+    "en": "Initial Map Reveal"
+  },
+  "evo_hud_fow_tooltip_body": {
+    "ru": "Центр карты открыт для всех игроков до окончания таймера (выбрано голосованием в лобби).",
+    "en": "The center of the map is revealed to all players until the timer expires (voted in lobby)."
+  },
+  "evo_hud_fow_tooltip_body_full": {
+    "ru": "Центр карты открыт для всех игроков на весь матч (выбрано голосованием в лобби).",
+    "en": "The center of the map remains revealed for the entire match (voted in lobby)."
+  },
   "evo_hud_esc_tooltip_title": {
     "ru": "Ускорение очков (x{mult})",
     "en": "Score Escalation (x{mult})"
@@ -92,72 +108,168 @@
     "en": "Match Over"
   },
   "evo_team_2": {
-    "ru": "Player 1",
-    "en": "Player 1"
+    "ru": "Пума",
+    "en": "Puma"
   },
   "evo_team_3": {
-    "ru": "Player 2",
-    "en": "Player 2"
+    "ru": "Капибара",
+    "en": "Capybara"
   },
   "evo_team_6": {
-    "ru": "Player 3",
-    "en": "Player 3"
+    "ru": "Бобрик",
+    "en": "Beaver"
   },
   "evo_team_7": {
-    "ru": "Player 4",
-    "en": "Player 4"
+    "ru": "Енот",
+    "en": "Raccoon"
   },
   "evo_team_8": {
-    "ru": "Player 5",
-    "en": "Player 5"
+    "ru": "Скорпион",
+    "en": "Scorpion"
   },
   "evo_team_9": {
-    "ru": "Player 6",
-    "en": "Player 6"
+    "ru": "Ворон",
+    "en": "Raven"
   },
   "evo_team_11": {
-    "ru": "Player 7",
-    "en": "Player 7"
+    "ru": "Рак",
+    "en": "Crayfish"
   },
   "evo_team_12": {
-    "ru": "Player 8",
-    "en": "Player 8"
+    "ru": "Волк",
+    "en": "Wolf"
   },
   "DOTA_GoodGuys": {
-    "ru": "Player 1",
-    "en": "Player 1"
+    "ru": "Пума",
+    "en": "Puma"
   },
   "DOTA_BadGuys": {
-    "ru": "Player 2",
-    "en": "Player 2"
+    "ru": "Капибара",
+    "en": "Capybara"
   },
   "DOTA_Custom1": {
-    "ru": "Player 3",
-    "en": "Player 3"
+    "ru": "Бобрик",
+    "en": "Beaver"
   },
   "DOTA_Custom2": {
-    "ru": "Player 4",
-    "en": "Player 4"
+    "ru": "Енот",
+    "en": "Raccoon"
   },
   "DOTA_Custom3": {
-    "ru": "Player 5",
-    "en": "Player 5"
+    "ru": "Скорпион",
+    "en": "Scorpion"
   },
   "DOTA_Custom4": {
-    "ru": "Player 6",
-    "en": "Player 6"
+    "ru": "Ворон",
+    "en": "Raven"
   },
   "DOTA_Custom5": {
     "ru": "Player 9",
     "en": "Player 9"
   },
   "DOTA_Custom6": {
-    "ru": "Player 7",
-    "en": "Player 7"
+    "ru": "Рак",
+    "en": "Crayfish"
   },
   "DOTA_Custom7": {
-    "ru": "Player 8",
-    "en": "Player 8"
+    "ru": "Волк",
+    "en": "Wolf"
+  },
+  "evo_lobby_team_select": {
+    "ru": "Выбор команды",
+    "en": "Team Select"
+  },
+  "evo_lobby_empty_slot": {
+    "ru": "Пустой слот",
+    "en": "Empty slot"
+  },
+  "evo_lobby_shuffle": {
+    "ru": "Перемешать",
+    "en": "Shuffle"
+  },
+  "evo_lobby_starting_in": {
+    "ru": "До начала",
+    "en": "Starting in"
+  },
+  "evo_lobby_locked": {
+    "ru": "Запуск через",
+    "en": "Launching in"
+  },
+  "evo_lobby_unassigned": {
+    "ru": "Неопределившиеся",
+    "en": "Unassigned"
+  },
+  "evo_lobby_auto_assign": {
+    "ru": "« Автораспределение",
+    "en": "« Auto-Assign"
+  },
+  "evo_lobby_start_game": {
+    "ru": "Начать игру",
+    "en": "Start Game"
+  },
+  "evo_lobby_unlock_teams": {
+    "ru": "Отменить",
+    "en": "Cancel"
+  },
+  "evo_lobby_waiting_host": {
+    "ru": "Ожидание хоста...",
+    "en": "Waiting for host..."
+  },
+  "evo_lobby_map_prefix": {
+    "ru": "Карта:",
+    "en": "Map:"
+  },
+  "evo_lobby_fow_vote_title": {
+    "ru": "Открытие карты",
+    "en": "Map Reveal"
+  },
+  "evo_lobby_fow_opt_5": {
+    "ru": "5 мин",
+    "en": "5m"
+  },
+  "evo_lobby_fow_opt_10": {
+    "ru": "10 мин",
+    "en": "10m"
+  },
+  "evo_lobby_fow_opt_15": {
+    "ru": "15 мин",
+    "en": "15m"
+  },
+  "evo_lobby_fow_opt_full": {
+    "ru": "Весь матч",
+    "en": "Full Match"
+  },
+  "evo_kf_monster_kill_eyebrow": {
+    "ru": "МОНСТР-КИЛЛ • АПЕКС-БОСС",
+    "en": "MONSTER KILL • APEX BOSS"
+  },
+  "evo_kf_boss_banner_sub": {
+    "ru": "{boss} сокрушил {victim} (+{gold} золота боссу)",
+    "en": "{boss} obliterated {victim} (+{gold} boss gold)"
+  },
+  "evo_kf_solo_tag": {
+    "ru": "СОЛО",
+    "en": "SOLO"
+  },
+  "evo_kf_neutrals": {
+    "ru": "Нейтралы",
+    "en": "Neutrals"
+  },
+  "evo_kf_denied_self": {
+    "ru": "погиб от своих рук",
+    "en": "denied themselves"
+  },
+  "evo_kf_boss_drop_tag": {
+    "ru": "ШАРД + СУНДУК",
+    "en": "SHARD + CHEST"
+  },
+  "evo_kf_won_duel": {
+    "ru": "победил в дуэли",
+    "en": "won the duel vs"
+  },
+  "evo_kf_dropped_rune": {
+    "ru": "подкинул руну {rune} на арену!",
+    "en": "dropped {rune} rune into the arena!"
   },
   "DOTA_Custom8": {
     "ru": "Player 10",

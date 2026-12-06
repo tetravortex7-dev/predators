@@ -62,6 +62,25 @@ export class BossManager {
         }
     }
 
+    public getBossInfoByEntity(entity: CDOTA_BaseNPC): { bossId: string; unitName: string } | undefined {
+        const entIndex = entity.entindex();
+        for (const runtime of this.bosses.values()) {
+            if (runtime.entIndex === entIndex) {
+                return { bossId: runtime.definition.id, unitName: runtime.definition.unitName };
+            }
+        }
+        const owner = entity.GetOwner();
+        if (owner && !owner.IsNull() && IsValidEntity(owner)) {
+            const ownerIdx = owner.entindex();
+            for (const runtime of this.bosses.values()) {
+                if (runtime.entIndex === ownerIdx) {
+                    return { bossId: runtime.definition.id, unitName: runtime.definition.unitName };
+                }
+            }
+        }
+        return undefined;
+    }
+
     public getStrongestAliveBoss(): { bossId: string; unit: CDOTA_BaseNPC; level: number } | undefined {
         let best: { bossId: string; unit: CDOTA_BaseNPC; level: number } | undefined;
         for (const runtime of this.bosses.values()) {
@@ -449,19 +468,6 @@ export class BossManager {
 
         if (victim.IsRealHero()) {
             grantBossProgress(killerBoss, BOSS_HERO_KILL_XP, BOSS_HERO_KILL_GOLD);
-            const victimPid = victim.GetPlayerOwnerID();
-            if (PlayerResource.IsValidPlayerID(victimPid)) {
-                CustomGameEventManager.Send_ServerToAllClients(
-                    "evo_boss_killed_hero" as never,
-                    {
-                        boss_id: killerBossId,
-                        boss_unit: killerBoss.definition.unitName,
-                        victim_player_id: victimPid,
-                        victim_hero: victim.GetUnitName(),
-                        gold: BOSS_HERO_KILL_GOLD,
-                    } as never
-                );
-            }
         } else {
             const creepXp = Math.max(15, Math.floor(victim.GetDeathXP() * BOSS_CREEP_XP_MULTIPLIER));
             const creepGold = Math.max(15, victim.GetGoldBounty());

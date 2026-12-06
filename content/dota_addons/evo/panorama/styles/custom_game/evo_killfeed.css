@@ -1,0 +1,381 @@
+.EvoKillfeedRoot
+{
+    width: 100%;
+    height: 100%;
+}
+
+.EvoKillfeedList
+{
+    horizontal-align: left;
+    vertical-align: bottom;
+    margin-bottom: 315px;
+    margin-left: 0px;
+    width: 720px;
+    flow-children: down;
+    overflow: noclip;
+}
+
+.EvoKfRow
+{
+    horizontal-align: left;
+    flow-children: right;
+    height: 30px;
+    margin-top: 5px;
+    overflow: noclip;
+    opacity: 0.0;
+    transform: translateX(-40px);
+    transition-property: opacity, transform;
+    transition-duration: 0.2s;
+}
+
+.EvoKfRow.Visible
+{
+    opacity: 1.0;
+    transform: none;
+}
+
+.EvoKfRow.Fading
+{
+    opacity: 0.0;
+    transform: translateX(-40px);
+    transition-duration: 0.25s;
+}
+
+.EvoKfBody
+{
+    flow-children: right;
+    height: 30px;
+    padding-left: 12px;
+    padding-right: 6px;
+    background-color: gradient(linear, 100% 0%, 0% 0%, from(#00000099), to(#1e262fcc));
+}
+
+.EvoKfRow.AllyTone .EvoKfBody
+{
+    background-color: gradient(linear, 100% 0%, 0% 0%, from(#00000099), to(#2E4826cc));
+}
+
+.EvoKfRow.EnemyTone .EvoKfBody
+{
+    background-color: gradient(linear, 100% 0%, 0% 0%, from(#00000099), to(#5B3525cc));
+}
+
+.EvoKfRow.GoldTone .EvoKfBody
+{
+    background-color: gradient(linear, 100% 0%, 0% 0%, from(#00000099), to(#4a3a18cc));
+}
+
+.EvoKfSlash
+{
+    width: 18px;
+    height: 30px;
+    background-color: #00000099;
+    opacity-mask: url("s2r://panorama/images/masks/combat_event_slant_left_psd.vtex");
+    overflow: clip;
+}
+
+.EvoKfSlashBar
+{
+    width: 12px;
+    height: 44px;
+    margin-left: 7px;
+    margin-top: -6px;
+    transform: rotateZ(25deg);
+    background-color: #d1471f;
+}
+
+.EvoKfBadge
+{
+    width: 20px;
+    height: 20px;
+    vertical-align: center;
+    margin-right: 4px;
+    border: 1px solid #000000cc;
+}
+
+.EvoKfBadgeIcon
+{
+    width: 15px;
+    height: 15px;
+    horizontal-align: center;
+    vertical-align: center;
+    wash-color: #14161a;
+}
+
+.EvoKfHeroIcon
+{
+    width: 24px;
+    height: 24px;
+    vertical-align: center;
+    margin-right: 5px;
+}
+
+.EvoKfRoshanIcon
+{
+    width: 22px;
+    height: 22px;
+    vertical-align: center;
+    margin-right: 5px;
+    wash-color: #ff3030;
+    background-image: url("s2r://panorama/images/hud/icon_roshan_psd.vtex");
+    background-size: 100%;
+}
+
+.EvoKfRoshanIcon.Gold
+{
+    wash-color: #ffd166;
+}
+
+.EvoKfName
+{
+    font-size: 16px;
+    font-weight: bold;
+    color: #ffffff;
+    vertical-align: center;
+    text-shadow: 2px 1px 0px 2 black;
+    max-width: 160px;
+    text-overflow: shrink;
+    white-space: nowrap;
+}
+
+.EvoKfActionText
+{
+    font-size: 16px;
+    font-weight: bold;
+    color: #e6e6e6;
+    vertical-align: center;
+    margin-left: 5px;
+    margin-right: 5px;
+    text-shadow: 2px 1px 0px 2 black;
+}
+
+.EvoKfKillIcon
+{
+    width: 44px;
+    height: 28px;
+    vertical-align: center;
+    margin-left: 3px;
+    margin-right: 3px;
+    background-image: url("s2r://panorama/images/hud/icon_kill_enemy_psd.vtex");
+    background-size: 100%;
+}
+
+.EvoKfKillIcon.Ally
+{
+    background-image: url("s2r://panorama/images/hud/icon_kill_ally_psd.vtex");
+}
+
+.EvoKfDenyIcon
+{
+    width: 44px;
+    height: 28px;
+    vertical-align: center;
+    margin-left: 3px;
+    margin-right: 3px;
+    background-image: url("s2r://panorama/images/hud/icon_suicide_enemy_psd.vtex");
+    background-size: 100%;
+}
+
+.EvoKfGoldIcon
+{
+    width: 18px;
+    height: 18px;
+    vertical-align: center;
+    margin-left: 6px;
+    margin-right: 2px;
+    background-image: url("s2r://panorama/images/hud/icon_gold_psd.vtex");
+    background-size: 100%;
+}
+
+.EvoKfShardIcon
+{
+    width: 22px;
+    height: 22px;
+    vertical-align: center;
+    margin-left: 5px;
+    background-image: url("s2r://panorama/images/hud/reborn/aghsstatus_shard_on_psd.vtex");
+    background-size: 100%;
+}
+
+.EvoKfMetaText
+{
+    font-size: 15px;
+    font-weight: bold;
+    color: #ffd859;
+    vertical-align: center;
+    margin-left: 5px;
+    text-shadow: 2px 1px 0px 2 black;
+}
+
+.EvoKfMetaText.Score
+{
+    color: #9ef0a8;
+}
+
+.EvoKfMetaText.Streak
+{
+    color: #ff6e54;
+}
+
+.EvoKfMetaText.Solo
+{
+    color: #c2d6eb;
+}
+
+.EvoBossBanner
+{
+    horizontal-align: center;
+    vertical-align: top;
+    margin-top: 120px;
+    width: 680px;
+    flow-children: down;
+    background-color: gradient(linear, 0% 0%, 100% 0%, from(#00000000), color-stop(0.14, #140808e6), color-stop(0.5, #290b0bf0), color-stop(0.86, #140808e6), to(#00000000));
+    opacity: 0.0;
+    transform: scale3d(0.94, 0.94, 1.0);
+    transition-property: opacity, transform;
+    transition-duration: 0.22s;
+    transition-timing-function: ease-out;
+    visibility: collapse;
+}
+
+.EvoBossBanner.Visible
+{
+    visibility: visible;
+    opacity: 1.0;
+    transform: scale3d(1.0, 1.0, 1.0);
+}
+
+.EvoBossBanner.Fading
+{
+    visibility: visible;
+    opacity: 0.0;
+    transition-duration: 0.4s;
+}
+
+.EvoBossBannerLineTop
+{
+    width: 100%;
+    height: 2px;
+    background-color: gradient(linear, 0% 0%, 100% 0%, from(#00000000), color-stop(0.2, #9e261acc), color-stop(0.5, #e6b84cff), color-stop(0.8, #9e261acc), to(#00000000));
+}
+
+.EvoBossBannerLineBottom
+{
+    width: 100%;
+    height: 1px;
+    background-color: gradient(linear, 0% 0%, 100% 0%, from(#00000000), color-stop(0.25, #9e261acc), color-stop(0.5, #d1471fff), color-stop(0.75, #9e261acc), to(#00000000));
+}
+
+.EvoBossBannerBody
+{
+    width: 100%;
+    flow-children: down;
+    padding: 10px 24px 12px 24px;
+}
+
+.EvoBossBannerEyebrow
+{
+    horizontal-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #f0c75e;
+    text-shadow: 2px 2px 0px 2 black;
+    margin-bottom: 6px;
+}
+
+.EvoBossBannerClashRow
+{
+    horizontal-align: center;
+    flow-children: right;
+    margin-bottom: 5px;
+}
+
+.EvoBossBannerSide
+{
+    flow-children: right;
+    vertical-align: center;
+}
+
+.EvoBossBannerPortrait
+{
+    width: 68px;
+    height: 38px;
+    vertical-align: center;
+    box-shadow: #000000cc 0px 2px 6px 0px;
+}
+
+.EvoBossPortraitFrame
+{
+    border: 1px solid #d1471fff;
+    margin-right: 9px;
+}
+
+.EvoVictimPortraitFrame
+{
+    border: 1px solid #8894a0cc;
+    margin-right: 9px;
+    saturation: 0.35;
+}
+
+.EvoBossBannerTeamBadge
+{
+    width: 30px;
+    height: 30px;
+    vertical-align: center;
+    margin-right: 7px;
+    border: 1px solid #000000dd;
+}
+
+.EvoBossBannerTeamIcon
+{
+    width: 22px;
+    height: 22px;
+    horizontal-align: center;
+    vertical-align: center;
+    wash-color: #14161a;
+}
+
+.EvoBossBannerBossName
+{
+    font-size: 20px;
+    font-weight: bold;
+    color: #ff4f3b;
+    vertical-align: center;
+    text-shadow: 2px 2px 0px 2 black;
+    max-width: 180px;
+    text-overflow: shrink;
+    white-space: nowrap;
+}
+
+.EvoBossBannerVictimName
+{
+    font-size: 20px;
+    font-weight: bold;
+    color: #ffffff;
+    vertical-align: center;
+    text-shadow: 2px 2px 0px 2 black;
+    max-width: 180px;
+    text-overflow: shrink;
+    white-space: nowrap;
+}
+
+.EvoBossBannerKillIcon
+{
+    width: 56px;
+    height: 34px;
+    vertical-align: center;
+    margin: 0px 14px;
+    background-image: url("s2r://panorama/images/hud/icon_kill_enemy_psd.vtex");
+    background-size: 100%;
+}
+
+.EvoBossBannerSub
+{
+    horizontal-align: center;
+    font-size: 15px;
+    font-weight: bold;
+    color: #dcdcdc;
+    text-shadow: 2px 1px 0px 2 black;
+}

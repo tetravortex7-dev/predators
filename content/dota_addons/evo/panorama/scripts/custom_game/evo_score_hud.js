@@ -13,11 +13,14 @@
     let duelValueRow = null;
     let duelRecordHeaderLabel = null;
     let duelRecordRowPanel = null;
+    let fowHeaderLabel = null;
+    let fowValueRow = null;
     let currentScoreLabel = null;
     let targetScoreLabel = null;
     let escalationLabel = null;
     let duelValueLabel = null;
     let duelRecordLabel = null;
+    let fowValueLabel = null;
     let mounted = false;
     function alignQuickStatRowStep(step, retries) {
         var _a, _b;
@@ -25,6 +28,7 @@
             [scoreHeaderLabel, scoreValueRow],
             [duelHeaderLabel, duelValueRow],
             [duelRecordHeaderLabel, duelRecordRowPanel],
+            [fowHeaderLabel, fowValueRow],
         ];
         if (step >= pairs.length || retries > 20) {
             return;
@@ -64,6 +68,7 @@
     let candidateCountdownUntil = 0;
     let duelWins = 0;
     let duelLosses = 0;
+    let fowRevealSeconds = 300;
     function formatTimer(seconds) {
         const clamped = Math.max(0, Math.floor(seconds));
         const mins = Math.floor(clamped / 60);
@@ -97,6 +102,25 @@
         }
         if (duelRecordLabel && duelRecordLabel.IsValid()) {
             duelRecordLabel.text = `${duelWins}/${duelLosses}`;
+        }
+        if (fowHeaderLabel && fowHeaderLabel.IsValid() && fowValueRow && fowValueRow.IsValid() && fowValueLabel && fowValueLabel.IsValid()) {
+            if (fowRevealSeconds < 0) {
+                fowHeaderLabel.visible = true;
+                fowValueRow.visible = true;
+                fowValueLabel.text = "∞";
+                fowValueLabel.style.color = "#d4b876";
+            }
+            else {
+                const elapsed = Math.max(0, Game.GetDOTATime(false, false));
+                const remaining = Math.max(0, Math.ceil(fowRevealSeconds - elapsed));
+                const show = remaining > 0;
+                fowHeaderLabel.visible = show;
+                fowValueRow.visible = show;
+                if (show) {
+                    fowValueLabel.text = formatTimer(remaining);
+                    fowValueLabel.style.color = remaining <= 30 ? "#e07a5f" : "#d6dee6";
+                }
+            }
         }
     }
     function tryMountIntoQuickStats() {
@@ -134,6 +158,12 @@
         const oldDuelRecordRow = currentCol.FindChild("EvoQuickDuelRecordRow");
         if (oldDuelRecordRow)
             oldDuelRecordRow.DeleteAsync(0);
+        const oldFowHeader = headerCol.FindChild("EvoQuickFowHeader");
+        if (oldFowHeader)
+            oldFowHeader.DeleteAsync(0);
+        const oldFowRow = currentCol.FindChild("EvoQuickFowRow");
+        if (oldFowRow)
+            oldFowRow.DeleteAsync(0);
         scoreHeaderLabel = $.CreatePanel("Label", headerCol, "EvoQuickScoreHeader");
         scoreHeaderLabel.AddClass("QuickStatLabel");
         scoreHeaderLabel.AddClass("QuickStatLabelHeader");
@@ -146,6 +176,10 @@
         duelRecordHeaderLabel.AddClass("QuickStatLabel");
         duelRecordHeaderLabel.AddClass("QuickStatLabelHeader");
         duelRecordHeaderLabel.text = $.Localize("#evo_hud_duel_record_short");
+        fowHeaderLabel = $.CreatePanel("Label", headerCol, "EvoQuickFowHeader");
+        fowHeaderLabel.AddClass("QuickStatLabel");
+        fowHeaderLabel.AddClass("QuickStatLabelHeader");
+        fowHeaderLabel.text = $.Localize("#evo_hud_fow_short");
         scoreValueRow = $.CreatePanel("Panel", currentCol, "EvoQuickScoreRow");
         scoreValueRow.AddClass("QuickStatContainerMargin");
         scoreValueRow.style.flowChildren = "right";
@@ -204,6 +238,25 @@
                 return;
             $.DispatchEvent("DOTAHideTitleTextTooltip", duelRecordLabel);
         });
+        fowValueRow = $.CreatePanel("Panel", currentCol, "EvoQuickFowRow");
+        fowValueRow.AddClass("QuickStatContainerMargin");
+        fowValueRow.style.flowChildren = "right";
+        fowValueLabel = $.CreatePanel("Label", fowValueRow, "EvoFowTimerValue");
+        fowValueLabel.AddClass("QuickStatValue");
+        fowValueLabel.hittest = true;
+        fowValueLabel.text = "5:00";
+        fowValueLabel.SetPanelEvent("onmouseover", () => {
+            if (!fowValueLabel || !fowValueLabel.IsValid())
+                return;
+            const title = $.Localize("#evo_hud_fow_tooltip_title");
+            const body = $.Localize(fowRevealSeconds < 0 ? "#evo_hud_fow_tooltip_body_full" : "#evo_hud_fow_tooltip_body");
+            $.DispatchEvent("DOTAShowTitleTextTooltip", fowValueLabel, title, body);
+        });
+        fowValueLabel.SetPanelEvent("onmouseout", () => {
+            if (!fowValueLabel || !fowValueLabel.IsValid())
+                return;
+            $.DispatchEvent("DOTAHideTitleTextTooltip", fowValueLabel);
+        });
         mounted = true;
         applyValues();
         $.Schedule(0.1, () => alignQuickStatRowStep(0, 0));
@@ -226,8 +279,20 @@
         }
         else if (key === "state") {
             const state = data;
-            if (state && state.escalation_mult !== undefined) {
-                cachedEscalation = state.escalation_mult;
+            if (state) {
+                if (state.escalation_mult !== undefined) {
+                    cachedEscalation = state.escalation_mult;
+                }
+                if (state.fow_reveal_seconds !== undefined) {
+                    fowRevealSeconds = state.fow_reveal_seconds;
+                }
+                applyValues();
+            }
+        }
+        else if (key === "fow_vote") {
+            const vote = data;
+            if (vote && vote.result_seconds !== undefined) {
+                fowRevealSeconds = vote.result_seconds;
                 applyValues();
             }
         }
@@ -259,10 +324,25 @@
         applyValues();
     });
     const initialState = CustomNetTables.GetTableValue("match_state", "state");
-    if (initialState && initialState.escalation_mult !== undefined) {
-        cachedEscalation = initialState.escalation_mult;
+    if (initialState) {
+        if (initialState.escalation_mult !== undefined) {
+            cachedEscalation = initialState.escalation_mult;
+        }
+        if (initialState.fow_reveal_seconds !== undefined) {
+            fowRevealSeconds = initialState.fow_reveal_seconds;
+        }
+    }
+    const initialVote = CustomNetTables.GetTableValue("match_state", "fow_vote");
+    if (initialVote && initialVote.result_seconds !== undefined) {
+        fowRevealSeconds = initialVote.result_seconds;
     }
     onScoresUpdate(CustomNetTables.GetTableValue("match_state", "scores"));
     onDuelStateUpdate(CustomNetTables.GetTableValue("duel_state", "state"));
     tryMountIntoQuickStats();
+    function fowTick() {
+        if (mounted)
+            applyValues();
+        $.Schedule(0.5, fowTick);
+    }
+    fowTick();
 })();

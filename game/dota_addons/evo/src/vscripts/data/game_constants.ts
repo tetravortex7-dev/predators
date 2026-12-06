@@ -64,6 +64,17 @@ export const EVO_PLAYABLE_TEAMS: readonly DotaTeam[] = [
     DotaTeam.CUSTOM_7,
 ];
 
+export const EVO_TEAM_COLORS: Readonly<Record<number, readonly [number, number, number]>> = {
+    [DotaTeam.GOODGUYS]: [255, 252, 1],
+    [DotaTeam.BADGUYS]: [254, 138, 14],
+    [DotaTeam.CUSTOM_1]: [28, 230, 185],
+    [DotaTeam.CUSTOM_2]: [149, 150, 151],
+    [DotaTeam.CUSTOM_3]: [229, 91, 176],
+    [DotaTeam.CUSTOM_4]: [126, 191, 241],
+    [DotaTeam.CUSTOM_6]: [255, 3, 3],
+    [DotaTeam.CUSTOM_7]: [32, 192, 0],
+};
+
 export const EVO_CONSTANTS = {
     MAX_PLAYERS: 8,
     DEFAULT_TEAM_COUNT: 8,
@@ -89,6 +100,10 @@ export const EVO_CONSTANTS = {
     MUTATION_SLOT_THRESHOLDS: [10, 25, 40] as readonly number[],
     ENABLE_ABILITY_DRAFT: false,
     ENABLE_MUTATION_DRAFT: true,
+    ENABLE_GEM_FORTIFICATION: false,
+    BOSS_CHEST_GOLD_MIN: 150,
+    BOSS_CHEST_GOLD_MAX: 450,
+    BOSS_CHEST_GOLD_SCALE_MINUTES: 20,
     ABILITY_DRAFT_LEVELS: [3, 7, 13] as readonly number[],
     MUTATION_DRAFT_LEVELS: [5, 10, 15] as readonly number[],
     MUTATION_DRAFT_TIERS: [2, 3, 4] as readonly number[],

@@ -19,6 +19,14 @@ interface EvoMatchStateNetPayload {
     target_score?: number;
     escalation_mult?: number;
     announced_bosses?: Record<string, string>;
+    fow_reveal_seconds?: number;
+}
+
+interface EvoFowVoteNetPayload {
+    votes?: Record<string, number>;
+    result_seconds?: number;
+    is_full_match?: number;
+    vote_count?: number;
 }
 
 interface EvoFountainPlayerState {
@@ -93,11 +101,26 @@ interface EvoGemUiNetPayload {
     fortified_slots: Record<string, EvoGemSlotBadge>;
 }
 
+interface EvoTeamMeta {
+    teamId: number;
+    color: string;
+    icon: string;
+    locKey: string;
+    silhouetteWash: string;
+}
+
+interface CustomUIConfig {
+    team_colors?: Record<number, string>;
+    team_icons?: Record<number, string>;
+    evo_team_meta?: Record<number, EvoTeamMeta>;
+}
+
 interface CustomNetTableDeclarations {
     match_state: {
         state: EvoMatchStateNetPayload;
         scores: EvoScoresNetPayload;
         fountains: Record<string, EvoFountainPlayerState>;
+        fow_vote: EvoFowVoteNetPayload;
     };
     player_evo: Record<string, Record<string, unknown>>;
     spell_shop: Record<string, Record<string, unknown>>;

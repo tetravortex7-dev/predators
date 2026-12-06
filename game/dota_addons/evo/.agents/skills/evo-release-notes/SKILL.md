@@ -17,7 +17,7 @@ Activate whenever the user says **"пуш"**, **"пушик"**, **"push"**, **"�
 1. Read `releases.md` to get the latest version and last recorded release commit hash.
 2. Inspect pending changes (`git status -s`, `git diff --stat`) and any unpushed/unreleased commits since `<last_hash>` (`git log <last_hash>..HEAD --oneline`).
 3. Determine the next `vX.Y.Z` version using the rules above.
-4. Distill ONLY player-visible changes into **1–2 short, punchy sentences** in English (for Steam Workshop / prod push). No bullet lists, no technical/internal jargon (no file paths, refactors, TSTL, KV, `evo-verify`, or `AGENTS.md`), no AI-slop hype words.
+4. Distill ONLY player-visible changes into **one ultra-brief, generalized sentence** (~5–15 words, e.g., `New boss (Shadow Fiend), boss talents, and build improvements.`) in English. No granular numbers/mechanics breakdown, no bullet lists, no technical/internal jargon (no file paths, refactors, TSTL, KV, `evo-verify`, or `AGENTS.md`), no AI-slop hype words.
 5. Prepend the new release entry to `releases.md` right under `# Releases` using the current date (`YYYY-MM-DD`):
    ```markdown
    - **vX.Y.Z** — YYYY-MM-DD: <1–2 sentence changelog>

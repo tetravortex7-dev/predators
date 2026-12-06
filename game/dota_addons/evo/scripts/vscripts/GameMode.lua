@@ -2,7 +2,7 @@ local ____lualib = require("lualib_bundle")
 local __TS__Class = ____lualib.__TS__Class
 local __TS__New = ____lualib.__TS__New
 local __TS__SourceMapTraceBack = ____lualib.__TS__SourceMapTraceBack
-__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["7"] = 1,["8"] = 1,["9"] = 2,["10"] = 2,["11"] = 3,["12"] = 3,["13"] = 4,["14"] = 4,["15"] = 5,["16"] = 5,["17"] = 5,["18"] = 6,["19"] = 6,["20"] = 7,["21"] = 7,["22"] = 8,["23"] = 8,["24"] = 9,["25"] = 9,["26"] = 10,["27"] = 10,["28"] = 11,["29"] = 11,["30"] = 12,["31"] = 12,["32"] = 13,["33"] = 13,["34"] = 14,["35"] = 14,["36"] = 15,["37"] = 15,["38"] = 16,["39"] = 16,["40"] = 17,["41"] = 17,["42"] = 18,["43"] = 18,["44"] = 19,["45"] = 19,["46"] = 20,["47"] = 20,["48"] = 21,["49"] = 21,["50"] = 22,["51"] = 22,["52"] = 23,["53"] = 23,["54"] = 24,["55"] = 24,["56"] = 25,["57"] = 25,["58"] = 26,["59"] = 26,["60"] = 27,["61"] = 27,["62"] = 29,["63"] = 29,["64"] = 29,["66"] = 53,["67"] = 54,["68"] = 55,["69"] = 56,["70"] = 57,["71"] = 58,["72"] = 58,["73"] = 58,["74"] = 58,["75"] = 58,["76"] = 58,["77"] = 58,["78"] = 58,["79"] = 65,["80"] = 66,["81"] = 67,["82"] = 68,["83"] = 69,["84"] = 70,["85"] = 71,["86"] = 72,["87"] = 73,["88"] = 74,["89"] = 74,["90"] = 74,["91"] = 74,["92"] = 74,["93"] = 77,["94"] = 78,["95"] = 79,["96"] = 84,["97"] = 85,["98"] = 87,["99"] = 88,["100"] = 89,["101"] = 91,["102"] = 52,["103"] = 94,["104"] = 95,["105"] = 97,["106"] = 98,["107"] = 99,["108"] = 100,["109"] = 103,["110"] = 108,["111"] = 109,["112"] = 113,["113"] = 115,["114"] = 116,["115"] = 117,["116"] = 118,["117"] = 119,["118"] = 120,["119"] = 121,["120"] = 122,["121"] = 123,["122"] = 124,["123"] = 125,["124"] = 126,["125"] = 127,["126"] = 128,["127"] = 129,["128"] = 130,["129"] = 131,["130"] = 132,["131"] = 133,["132"] = 135,["133"] = 136,["134"] = 137,["135"] = 94,["136"] = 140,["137"] = 141,["138"] = 142,["140"] = 144,["141"] = 144,["142"] = 145,["143"] = 146,["144"] = 144,["147"] = 140,["148"] = 150,["149"] = 151,["150"] = 156,["151"] = 157,["152"] = 158,["153"] = 163,["154"] = 168,["155"] = 173,["156"] = 178,["157"] = 183,["158"] = 188,["159"] = 194,["160"] = 195,["161"] = 196,["162"] = 197,["163"] = 198,["164"] = 199,["165"] = 200,["166"] = 201,["167"] = 202,["168"] = 203,["169"] = 204,["170"] = 207,["171"] = 208,["172"] = 209,["173"] = 210,["174"] = 211,["175"] = 212,["176"] = 213,["177"] = 214,["178"] = 215,["179"] = 216,["180"] = 217,["181"] = 218,["182"] = 219,["184"] = 150});
+__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["7"] = 1,["8"] = 1,["9"] = 2,["10"] = 2,["11"] = 3,["12"] = 3,["13"] = 4,["14"] = 4,["15"] = 5,["16"] = 5,["17"] = 5,["18"] = 5,["19"] = 6,["20"] = 6,["21"] = 7,["22"] = 7,["23"] = 8,["24"] = 8,["25"] = 9,["26"] = 9,["27"] = 10,["28"] = 10,["29"] = 11,["30"] = 11,["31"] = 12,["32"] = 12,["33"] = 13,["34"] = 13,["35"] = 14,["36"] = 14,["37"] = 15,["38"] = 15,["39"] = 16,["40"] = 16,["41"] = 17,["42"] = 17,["43"] = 18,["44"] = 18,["45"] = 19,["46"] = 19,["47"] = 20,["48"] = 20,["49"] = 21,["50"] = 21,["51"] = 22,["52"] = 22,["53"] = 23,["54"] = 23,["55"] = 24,["56"] = 24,["57"] = 25,["58"] = 25,["59"] = 26,["60"] = 26,["61"] = 27,["62"] = 27,["63"] = 28,["64"] = 28,["65"] = 30,["66"] = 30,["67"] = 30,["69"] = 55,["70"] = 56,["71"] = 57,["72"] = 58,["73"] = 59,["74"] = 60,["75"] = 60,["76"] = 60,["77"] = 60,["78"] = 60,["79"] = 60,["80"] = 60,["81"] = 60,["82"] = 67,["83"] = 68,["84"] = 69,["85"] = 70,["86"] = 71,["87"] = 72,["88"] = 73,["89"] = 74,["90"] = 75,["91"] = 76,["92"] = 76,["93"] = 76,["94"] = 76,["95"] = 76,["96"] = 79,["97"] = 80,["98"] = 81,["99"] = 86,["100"] = 87,["101"] = 88,["102"] = 90,["103"] = 91,["104"] = 92,["105"] = 94,["106"] = 54,["107"] = 97,["108"] = 98,["109"] = 100,["110"] = 101,["111"] = 102,["112"] = 103,["113"] = 106,["114"] = 111,["115"] = 112,["116"] = 116,["117"] = 118,["118"] = 119,["119"] = 120,["120"] = 121,["121"] = 122,["122"] = 123,["123"] = 124,["124"] = 125,["125"] = 126,["126"] = 127,["127"] = 128,["128"] = 129,["129"] = 130,["130"] = 131,["131"] = 132,["132"] = 133,["133"] = 134,["134"] = 135,["135"] = 136,["136"] = 138,["137"] = 139,["138"] = 140,["139"] = 97,["140"] = 143,["141"] = 144,["142"] = 145,["144"] = 147,["145"] = 147,["146"] = 148,["147"] = 149,["148"] = 150,["149"] = 151,["150"] = 152,["151"] = 153,["153"] = 147,["156"] = 143,["157"] = 158,["158"] = 159,["159"] = 164,["160"] = 165,["161"] = 166,["162"] = 171,["163"] = 176,["164"] = 181,["165"] = 186,["166"] = 191,["167"] = 196,["168"] = 202,["169"] = 203,["170"] = 204,["171"] = 205,["172"] = 206,["173"] = 207,["174"] = 208,["175"] = 209,["176"] = 210,["177"] = 211,["178"] = 212,["179"] = 215,["180"] = 216,["181"] = 217,["182"] = 218,["183"] = 219,["184"] = 220,["185"] = 221,["186"] = 222,["187"] = 223,["188"] = 224,["189"] = 225,["190"] = 226,["191"] = 227,["192"] = 228,["194"] = 158});
 local ____exports = {}
 local ____EventBus = require("core.EventBus")
 local EventBus = ____EventBus.EventBus
@@ -15,6 +15,7 @@ local getInitialStartBody = ____start_body_override.getInitialStartBody
 local ____game_constants = require("data.game_constants")
 local EVO_CONSTANTS = ____game_constants.EVO_CONSTANTS
 local EVO_PLAYABLE_TEAMS = ____game_constants.EVO_PLAYABLE_TEAMS
+local EVO_TEAM_COLORS = ____game_constants.EVO_TEAM_COLORS
 local ____DevCheats = require("dev.DevCheats")
 local DevCheats = ____DevCheats.DevCheats
 local ____modifier_evo_mutation_runtime = require("modifiers.modifier_evo_mutation_runtime")
@@ -41,6 +42,8 @@ local ____GemFortificationManager = require("systems.GemFortificationManager")
 local GemFortificationManager = ____GemFortificationManager.GemFortificationManager
 local ____ItemSystemManager = require("systems.ItemSystemManager")
 local ItemSystemManager = ____ItemSystemManager.ItemSystemManager
+local ____KillfeedManager = require("systems.KillfeedManager")
+local KillfeedManager = ____KillfeedManager.KillfeedManager
 local ____MatchScoreManager = require("systems.MatchScoreManager")
 local MatchScoreManager = ____MatchScoreManager.MatchScoreManager
 local ____NeutralCampsManager = require("systems.NeutralCampsManager")
@@ -94,6 +97,7 @@ function EvoGameMode.prototype.____constructor(self)
     self.detectionSlotManager = __TS__New(DetectionSlotManager, self.eventBus)
     self.itemSystemManager = __TS__New(ItemSystemManager, self.eventBus, self.damageFilterManager, self.orderFilterManager)
     self.gemFortificationManager = __TS__New(GemFortificationManager, self.eventBus)
+    self.killfeedManager = __TS__New(KillfeedManager, self.eventBus, self.bossManager)
     self.devCheats = __TS__New(DevCheats, self.eventBus, self.levelingManager)
     self:configureGameRules()
     self:configureTeams(EVO_CONSTANTS.DEFAULT_TEAM_COUNT, EVO_CONSTANTS.DEFAULT_PLAYERS_PER_TEAM)
@@ -139,8 +143,13 @@ function EvoGameMode.prototype.configureTeams(self, teamCount, playersPerTeam)
     do
         local i = 0
         while i < #EVO_PLAYABLE_TEAMS do
+            local team = EVO_PLAYABLE_TEAMS[i + 1]
             local slots = i < teamCount and playersPerTeam or 0
-            GameRules:SetCustomGameTeamMaxPlayers(EVO_PLAYABLE_TEAMS[i + 1], slots)
+            GameRules:SetCustomGameTeamMaxPlayers(team, slots)
+            local rgb = EVO_TEAM_COLORS[team]
+            if rgb ~= nil then
+                SetTeamCustomHealthbarColor(team, rgb[1], rgb[2], rgb[3])
+            end
             i = i + 1
         end
     end
@@ -178,6 +187,7 @@ function EvoGameMode.prototype.initManagers(self)
     self.detectionSlotManager:init()
     self.itemSystemManager:init()
     self.gemFortificationManager:init()
+    self.killfeedManager:init()
     if IsInToolsMode() then
         self.devCheats:init()
     end

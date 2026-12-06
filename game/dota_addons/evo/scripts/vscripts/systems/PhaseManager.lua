@@ -2,10 +2,12 @@ local ____lualib = require("lualib_bundle")
 local __TS__Class = ____lualib.__TS__Class
 local Set = ____lualib.Set
 local __TS__New = ____lualib.__TS__New
+local Map = ____lualib.Map
+local __TS__Iterator = ____lualib.__TS__Iterator
 local __TS__ArrayMap = ____lualib.__TS__ArrayMap
 local __TS__ArraySplice = ____lualib.__TS__ArraySplice
 local __TS__SourceMapTraceBack = ____lualib.__TS__SourceMapTraceBack
-__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["10"] = 2,["11"] = 2,["12"] = 3,["13"] = 4,["14"] = 5,["15"] = 6,["16"] = 7,["17"] = 8,["18"] = 9,["19"] = 11,["20"] = 11,["21"] = 13,["22"] = 13,["23"] = 13,["24"] = 21,["25"] = 21,["26"] = 14,["27"] = 15,["28"] = 16,["29"] = 17,["30"] = 18,["31"] = 19,["32"] = 21,["33"] = 23,["34"] = 24,["35"] = 24,["36"] = 24,["37"] = 24,["38"] = 24,["39"] = 25,["40"] = 25,["41"] = 25,["42"] = 25,["43"] = 25,["44"] = 27,["45"] = 23,["46"] = 30,["47"] = 31,["48"] = 30,["49"] = 34,["50"] = 35,["51"] = 34,["52"] = 38,["53"] = 39,["54"] = 40,["55"] = 41,["56"] = 42,["57"] = 43,["58"] = 44,["59"] = 45,["60"] = 45,["61"] = 45,["62"] = 45,["63"] = 45,["65"] = 38,["66"] = 53,["67"] = 54,["68"] = 55,["70"] = 58,["71"] = 59,["72"] = 61,["73"] = 63,["74"] = 67,["75"] = 68,["78"] = 75,["79"] = 76,["80"] = 77,["82"] = 79,["83"] = 80,["84"] = 81,["85"] = 82,["86"] = 83,["89"] = 87,["90"] = 53,["91"] = 90,["92"] = 91,["93"] = 92,["94"] = 90,["95"] = 95,["96"] = 96,["99"] = 97,["100"] = 98,["101"] = 98,["102"] = 98,["103"] = 98,["104"] = 98,["105"] = 98,["106"] = 98,["108"] = 95,["109"] = 108,["110"] = 109,["111"] = 110,["113"] = 111,["114"] = 111,["116"] = 112,["120"] = 114,["121"] = 114,["123"] = 115,["124"] = 115,["126"] = 116,["127"] = 117,["128"] = 118,["130"] = 119,["131"] = 119,["133"] = 120,["134"] = 120,["135"] = 121,["136"] = 122,["137"] = 123,["138"] = 124,["139"] = 125,["140"] = 126,["141"] = 127,["143"] = 120,["146"] = 119,["149"] = 131,["150"] = 108,["151"] = 134,["152"] = 135,["155"] = 136,["156"] = 137,["157"] = 139,["158"] = 145,["159"] = 134,["160"] = 148,["161"] = 149,["162"] = 149,["163"] = 149,["164"] = 149,["165"] = 150,["166"] = 153,["167"] = 156,["168"] = 157,["169"] = 158,["170"] = 159,["171"] = 159,["172"] = 161,["173"] = 166,["175"] = 148,["176"] = 177,["177"] = 178,["180"] = 179,["181"] = 180,["184"] = 181,["187"] = 182,["190"] = 184,["191"] = 184,["192"] = 184,["193"] = 184,["194"] = 185,["195"] = 177,["196"] = 188,["197"] = 193,["198"] = 194,["199"] = 197,["200"] = 200,["201"] = 201,["203"] = 205,["204"] = 209,["205"] = 210,["207"] = 213,["208"] = 215,["209"] = 221,["210"] = 222,["212"] = 224,["214"] = 227,["215"] = 227,["216"] = 228,["217"] = 229,["218"] = 230,["220"] = 233,["221"] = 188,["222"] = 236,["224"] = 237,["225"] = 237,["227"] = 238,["228"] = 239,["229"] = 239,["231"] = 240,["232"] = 241,["233"] = 241,["235"] = 242,["238"] = 237,["241"] = 236,["242"] = 246,["243"] = 247,["244"] = 247,["245"] = 247,["247"] = 247,["248"] = 251,["249"] = 252,["250"] = 253,["251"] = 254,["252"] = 254,["253"] = 254,["254"] = 254,["255"] = 255,["256"] = 256,["257"] = 257,["258"] = 246});
+__TS__SourceMapTraceBack(debug.getinfo(1).short_src, {["12"] = 2,["13"] = 2,["14"] = 3,["15"] = 4,["16"] = 5,["17"] = 6,["18"] = 7,["19"] = 8,["20"] = 9,["21"] = 11,["22"] = 11,["23"] = 13,["24"] = 13,["25"] = 13,["26"] = 23,["27"] = 23,["28"] = 14,["29"] = 15,["30"] = 16,["31"] = 17,["32"] = 18,["33"] = 19,["34"] = 20,["35"] = 21,["36"] = 23,["37"] = 25,["38"] = 26,["39"] = 26,["40"] = 26,["41"] = 26,["42"] = 26,["43"] = 27,["44"] = 27,["45"] = 27,["46"] = 27,["47"] = 27,["48"] = 28,["49"] = 28,["50"] = 28,["51"] = 28,["52"] = 32,["53"] = 33,["54"] = 25,["55"] = 36,["56"] = 37,["57"] = 36,["58"] = 40,["59"] = 41,["60"] = 40,["61"] = 44,["62"] = 45,["63"] = 46,["64"] = 47,["65"] = 48,["66"] = 49,["67"] = 50,["68"] = 51,["69"] = 51,["70"] = 51,["71"] = 51,["72"] = 51,["74"] = 44,["75"] = 59,["76"] = 60,["77"] = 61,["79"] = 64,["80"] = 65,["81"] = 67,["82"] = 69,["83"] = 73,["84"] = 74,["87"] = 81,["88"] = 82,["89"] = 83,["91"] = 85,["92"] = 86,["93"] = 87,["94"] = 88,["95"] = 89,["98"] = 93,["99"] = 59,["100"] = 96,["101"] = 97,["102"] = 98,["103"] = 96,["104"] = 101,["105"] = 102,["108"] = 103,["109"] = 104,["110"] = 104,["111"] = 104,["112"] = 104,["113"] = 104,["114"] = 104,["115"] = 104,["117"] = 101,["118"] = 114,["119"] = 115,["122"] = 116,["123"] = 117,["126"] = 118,["127"] = 119,["130"] = 121,["131"] = 122,["132"] = 123,["133"] = 124,["134"] = 114,["135"] = 127,["136"] = 128,["137"] = 129,["138"] = 130,["141"] = 133,["142"] = 134,["143"] = 135,["144"] = 136,["145"] = 137,["146"] = 138,["148"] = 140,["151"] = 143,["152"] = 144,["155"] = 147,["156"] = 148,["157"] = 148,["158"] = 148,["159"] = 148,["160"] = 127,["161"] = 151,["162"] = 152,["163"] = 153,["164"] = 153,["165"] = 153,["166"] = 154,["168"] = 156,["169"] = 151,["170"] = 168,["171"] = 169,["172"] = 170,["174"] = 171,["175"] = 171,["177"] = 172,["181"] = 174,["182"] = 174,["184"] = 175,["185"] = 175,["187"] = 176,["188"] = 177,["189"] = 178,["191"] = 179,["192"] = 179,["194"] = 180,["195"] = 180,["196"] = 181,["197"] = 182,["198"] = 183,["199"] = 184,["200"] = 185,["201"] = 186,["202"] = 187,["204"] = 180,["207"] = 179,["210"] = 191,["211"] = 168,["212"] = 194,["213"] = 195,["216"] = 196,["217"] = 197,["218"] = 199,["219"] = 205,["220"] = 194,["221"] = 208,["222"] = 209,["223"] = 209,["224"] = 209,["225"] = 209,["226"] = 210,["227"] = 213,["228"] = 216,["229"] = 217,["230"] = 218,["231"] = 219,["232"] = 219,["233"] = 221,["234"] = 226,["236"] = 208,["237"] = 237,["238"] = 238,["241"] = 239,["242"] = 240,["245"] = 241,["248"] = 242,["251"] = 244,["252"] = 244,["253"] = 244,["254"] = 244,["255"] = 245,["256"] = 237,["257"] = 248,["258"] = 253,["259"] = 254,["260"] = 257,["261"] = 260,["262"] = 261,["264"] = 265,["265"] = 269,["266"] = 270,["268"] = 273,["269"] = 275,["270"] = 281,["271"] = 282,["273"] = 284,["275"] = 287,["276"] = 287,["277"] = 288,["278"] = 289,["279"] = 290,["281"] = 293,["282"] = 248,["283"] = 296,["285"] = 297,["286"] = 297,["288"] = 298,["289"] = 299,["290"] = 299,["292"] = 300,["293"] = 301,["294"] = 301,["296"] = 302,["299"] = 297,["302"] = 296,["303"] = 306,["304"] = 307,["305"] = 307,["306"] = 307,["308"] = 307,["309"] = 311,["310"] = 312,["311"] = 313,["312"] = 314,["313"] = 314,["314"] = 314,["315"] = 314,["316"] = 315,["317"] = 316,["318"] = 317,["319"] = 318,["320"] = 306});
 local ____exports = {}
 local ____bosses_catalog = require("data.bosses_catalog")
 local EVO_BOSSES_CATALOG = ____bosses_catalog.EVO_BOSSES_CATALOG
@@ -29,6 +31,8 @@ function PhaseManager.prototype.____constructor(self, eventBus)
     self.unlockedTimedTiers = __TS__New(Set, {0})
     self.lastSyncedEscalation = 1
     self.centerFowOrigin = Vector(0, 0, 128)
+    self.fowVotes = __TS__New(Map)
+    self.fowRevealSeconds = EVO_CONSTANTS.CENTER_FOW_REVEAL_SECONDS
 end
 function PhaseManager.prototype.init(self)
     ListenToGameEvent(
@@ -41,6 +45,11 @@ function PhaseManager.prototype.init(self)
         function(event) return self:onNpcSpawned(event) end,
         nil
     )
+    CustomGameEventManager:RegisterListener(
+        "evo_fow_vote",
+        function(_, event) return self:onFowVote(event) end
+    )
+    self:syncFowVoteNetTable()
     self:syncMatchState(0)
 end
 function PhaseManager.prototype.getCurrentPhase(self)
@@ -93,7 +102,7 @@ function PhaseManager.prototype.transitionToSurface(self, elapsed)
     self:transitionToPhase("SURFACE", elapsed)
 end
 function PhaseManager.prototype.refreshCenterFowVision(self, elapsed)
-    if elapsed >= EVO_CONSTANTS.CENTER_FOW_REVEAL_SECONDS then
+    if self.fowRevealSeconds ~= -1 and elapsed >= self.fowRevealSeconds then
         return
     end
     for ____, team in ipairs(EVO_PLAYABLE_TEAMS) do
@@ -106,16 +115,68 @@ function PhaseManager.prototype.refreshCenterFowVision(self, elapsed)
         )
     end
 end
+function PhaseManager.prototype.onFowVote(self, payload)
+    if GameRules:State_Get() > 2 then
+        return
+    end
+    local playerId = payload.PlayerID
+    if playerId == nil or not PlayerResource:IsValidPlayerID(playerId) then
+        return
+    end
+    local opt = tonumber(payload.option)
+    if opt ~= 5 and opt ~= 10 and opt ~= 15 and opt ~= -1 then
+        return
+    end
+    self.fowVotes:set(playerId, opt)
+    self:recalculateFowRevealDuration()
+    self:syncFowVoteNetTable()
+    self:syncMatchState(0)
+end
+function PhaseManager.prototype.recalculateFowRevealDuration(self)
+    local total = self.fowVotes.size
+    if total == 0 then
+        self.fowRevealSeconds = EVO_CONSTANTS.CENTER_FOW_REVEAL_SECONDS
+        return
+    end
+    local fullCount = 0
+    local sumMinutes = 0
+    for ____, opt in __TS__Iterator(self.fowVotes:values()) do
+        if opt == -1 then
+            fullCount = fullCount + 1
+            sumMinutes = sumMinutes + 25
+        else
+            sumMinutes = sumMinutes + opt
+        end
+    end
+    if fullCount > 0 and fullCount * 2 >= total then
+        self.fowRevealSeconds = -1
+        return
+    end
+    local avgMinutes = sumMinutes / total
+    self.fowRevealSeconds = math.max(
+        60,
+        math.floor(avgMinutes * 60 + 0.5)
+    )
+end
+function PhaseManager.prototype.syncFowVoteNetTable(self)
+    local votesObj = {}
+    for ____, ____value in __TS__Iterator(self.fowVotes:entries()) do
+        local pid = ____value[1]
+        local opt = ____value[2]
+        votesObj[String(nil, pid)] = opt
+    end
+    CustomNetTables:SetTableValue("match_state", "fow_vote", {votes = votesObj, result_seconds = self.fowRevealSeconds, is_full_match = self.fowRevealSeconds == -1 and 1 or 0, vote_count = self.fowVotes.size})
+end
 function PhaseManager.prototype.resolveCenterFowOrigin(self)
     local fountains = {}
     for ____, ent in ipairs(Entities:FindAllByClassname("ent_dota_fountain")) do
         do
             if not ent or ent:IsNull() or not IsValidEntity(ent) then
-                goto __continue26
+                goto __continue41
             end
             fountains[#fountains + 1] = ent:GetAbsOrigin()
         end
-        ::__continue26::
+        ::__continue41::
     end
     if #fountains == 0 then
         return Vector(0, 0, 128)
@@ -226,15 +287,15 @@ function PhaseManager.prototype.clearPeaceTimeModifiers(self)
             do
                 local playerId = i
                 if not PlayerResource:IsValidPlayerID(playerId) then
-                    goto __continue51
+                    goto __continue66
                 end
                 local hero = PlayerResource:GetSelectedHeroEntity(playerId)
                 if not hero or hero:IsNull() or not IsValidEntity(hero) then
-                    goto __continue51
+                    goto __continue66
                 end
                 hero:RemoveModifierByName("modifier_evo_peace_time")
             end
-            ::__continue51::
+            ::__continue66::
             i = i + 1
         end
     end
@@ -254,6 +315,7 @@ function PhaseManager.prototype.syncMatchState(self, elapsed)
     )
     existing.escalation_mult = calculateEscalationMultiplier(nil, elapsed)
     existing.announced_bosses = self.announcedBosses
+    existing.fow_reveal_seconds = self.fowRevealSeconds
     CustomNetTables:SetTableValue("match_state", "state", existing)
 end
 return ____exports

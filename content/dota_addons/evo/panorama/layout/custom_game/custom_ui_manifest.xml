@@ -1,19 +1,22 @@
 <root>
     <styles>
         <include src="file://{resources}/styles/custom_game/evo_innate_icons.css" />
+        <include src="file://{resources}/styles/custom_game/evo_team_icons.css" />
     </styles>
     <scripts>
+        <include src="file://{resources}/scripts/custom_game/evo_team_config.js" />
         <include src="file://{resources}/scripts/custom_game/hud_bootstrap.js" />
         <include src="file://{resources}/scripts/custom_game/evo_aghs_tooltip.js" />
         <include src="file://{resources}/scripts/custom_game/evo_innate_tooltip.js" />
     </scripts>
     <Panel>
+        <CustomUIElement type="GameSetup" layoutfile="file://{resources}/layout/custom_game/evo_team_select.xml" />
         <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/evo_score_hud.xml" />
         <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/evo_evolution_draft.xml" />
         <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/evo_duel_overlay.xml" />
         <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/evo_fountain_teleport.xml" />
         <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/evo_talent_tree.xml" />
-        <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/evo_boss_killfeed.xml" />
+        <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/evo_killfeed.xml" />
         <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/evo_detection_slot.xml" />
         <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/evo_gem_modal.xml" />
     </Panel>

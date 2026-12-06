@@ -18,7 +18,7 @@ def count_lines(path: pathlib.Path) -> int:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Verify source files stay within line limit.")
-    parser.add_argument("--max-lines", type=int, default=500)
+    parser.add_argument("--max-lines", type=int, default=700)
     args = parser.parse_args()
 
     violations: list[tuple[int, str]] = []

@@ -24,8 +24,10 @@ export class DevCheats {
         }
 
         const text = (event.text ?? "").trim();
+        const lowerText = text.toLowerCase();
+        const isEvoTest = lowerText === "evo_test" || lowerText.startsWith("evo_test ");
         const isPlusLevel = text === "+" || (text.startsWith("+") && tonumber(text.slice(1).trim()) !== undefined);
-        if (!isPlusLevel && !text.startsWith("-evo_")) {
+        if (!isPlusLevel && !isEvoTest && !text.startsWith("-evo_")) {
             return;
         }
 
@@ -46,7 +48,8 @@ export class DevCheats {
         }
 
         const parts = text.split(" ").filter((token) => token.length > 0);
-        const command = parts[0].toLowerCase();
+        const rawCommand = parts[0].toLowerCase();
+        const command = rawCommand === "evo_test" ? "-evo_test" : rawCommand;
         const args = parts.slice(1);
 
         switch (command) {
@@ -86,7 +89,8 @@ export class DevCheats {
             case "-evo_boss":
             case "-evo_score":
             case "-evo_tp":
-            case "-evo_mut": {
+            case "-evo_mut":
+            case "-evo_test": {
                 this.eventBus.emit("dev_command", { playerId, command, args });
                 this.say(`[Dev] Dispatched ${command} ${args.join(" ")}`);
                 break;

@@ -14,16 +14,21 @@
         mpFill: Panel;
     }
 
-    const TEAM_COLORS: Record<number, string> = {
-        2: "#5e9940",
-        3: "#b84b39",
-        6: "#4c79b8",
-        7: "#bf7d3b",
-        8: "#8f5ca6",
-        9: "#b5a84a",
-        11: "#3ea89c",
-        12: "#c96b96",
+    const FALLBACK_TEAM_COLORS: Record<number, string> = {
+        2: "#FFFC01",
+        3: "#FE8A0E",
+        6: "#1CE6B9",
+        7: "#959697",
+        8: "#E55BB0",
+        9: "#7EBFF1",
+        11: "#FF0303",
+        12: "#20C000",
     };
+
+    function getTeamColor(teamId: DOTATeam_t): string {
+        const configured = GameUI.CustomUIConfig().team_colors;
+        return configured?.[teamId] ?? FALLBACK_TEAM_COLORS[teamId] ?? "#FFFC01";
+    }
 
     const PLAYABLE_TEAMS: readonly DOTATeam_t[] = [
         DOTATeam_t.DOTA_TEAM_GOODGUYS,
@@ -66,7 +71,7 @@
     ): void {
         const group = $.CreatePanel("Panel", parent, "");
         group.AddClass("EvoTopBarTeamGroup");
-        const color = TEAM_COLORS[teamId] ?? "#5e9940";
+        const color = getTeamColor(teamId);
 
         for (const pid of players) {
             const card = $.CreatePanel("Panel", group, "");

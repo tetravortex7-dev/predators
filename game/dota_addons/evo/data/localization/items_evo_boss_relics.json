@@ -76,12 +76,12 @@
     "en": "Boss Reward Chest"
   },
   "DOTA_Tooltip_ability_item_evo_boss_reward_chest_Description": {
-    "ru": "<h1>Активка: Открыть награду босса</h1> Содержит случайный гем инкрустации:<br><br><b>%regular_gem_chance%%%</b> — Янтарный, Тёмный, Изумрудный или Солнечный гем<br><font color='#d8ae53'><b>%elite_core_chance%%%</b> — Ядро Великого Магуса</font>",
-    "en": "<h1>Use: Open Boss Reward</h1> Rolls a random inlay gem:<br><br><b>%regular_gem_chance%%%</b> — Amber, Dark, Emerald, or Solar Inlay Gem<br><font color='#d8ae53'><b>%elite_core_chance%%%</b> — Grand Magus Core</font>"
+    "ru": "<h1>Активка: Открыть награду босса</h1> Даёт случайную сумму <font color='#d8ae53'><b>%min_gold%–%max_gold% золота</b></font> — чем позже минута матча, тем выше награда.",
+    "en": "<h1>Use: Open Boss Reward</h1> Grants a random bounty of <font color='#d8ae53'><b>%min_gold%–%max_gold% gold</b></font>, scaling upward with match duration."
   },
   "DOTA_Tooltip_ability_item_evo_boss_reward_chest_Note0": {
-    "ru": "Не содержит Маску-реликвию. Если инвентарь полон, награда выпадает под ноги владельцу.",
-    "en": "Excludes Relic Mask. Drops the rolled reward at the hero's feet if the inventory is full."
+    "ru": "Надёжное золото начисляется мгновенно при открытии сундука.",
+    "en": "Reliable gold is granted immediately upon opening the chest."
   },
   "evo_gem_no_fortifiable_item": {
     "ru": "Нет подходящего неукреплённого постоянного предмета в основном инвентаре",
